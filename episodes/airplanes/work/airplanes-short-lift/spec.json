@@ -64,7 +64,7 @@
       "milo": {
         "engine": "kokoro",
         "voice": "am_puck",
-        "speed": 1.07,
+        "speed": 0.78,
         "pitch": 1.0
       },
       "tilly": {
@@ -76,7 +76,7 @@
       "zuzu": {
         "engine": "kokoro",
         "voice": "af_sky",
-        "speed": 1.1,
+        "speed": 0.95,
         "pitch": 1.06
       },
       "gale": {
@@ -279,12 +279,14 @@
         },
         {
           "kind": "deflect",
-          "at": "line:a_l6"
+          "at": "line:a_l6",
+          "hideDuringPause": true
         },
         {
           "kind": "lift",
           "at": "line:a_l6",
-          "offset": 0.35
+          "offset": 0.35,
+          "hideDuringPause": true
         }
       ],
       "beats": [
@@ -300,7 +302,15 @@
           "kind": "say",
           "id": "a_l4",
           "speaker": "milo",
-          "text": "Air over the top moves faster, so the pressure up there gets lower.",
+          "text": "Air over the top moves faster.",
+          "emote": "explaining",
+          "gesture": "point"
+        },
+        {
+          "kind": "say",
+          "id": "a_l4b",
+          "speaker": "milo",
+          "text": "So the pressure up there gets lower.",
           "emote": "explaining",
           "gesture": "point"
         },
@@ -316,14 +326,30 @@
           "kind": "say",
           "id": "a_l6",
           "speaker": "milo",
-          "text": "The wing pushes air down, and the air pushes the wing up. That's LIFT!",
+          "text": "The wing pushes air down.",
           "emote": "excited",
           "gesture": "pointUp"
         },
         {
+          "kind": "say",
+          "id": "a_l6b",
+          "speaker": "milo",
+          "text": "And the air pushes the wing up. That's LIFT!",
+          "emote": "excited",
+          "gesture": "pointUp"
+        },
+        {
+          "kind": "say",
+          "id": "a_lq",
+          "speaker": "milo",
+          "text": "Quick question! Which way does a wing push the air?",
+          "emote": "curious",
+          "gesture": "think"
+        },
+        {
           "kind": "pause",
           "id": "a_p1",
-          "dur": 2.0,
+          "dur": 3.0,
           "prompt": "Which way does a wing push the air?",
           "hint": "Pause and think!",
           "y": {

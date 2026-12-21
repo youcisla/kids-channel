@@ -56,7 +56,7 @@ Schemas inspected 2026-12-21 via read-only `tools/list` (38 tools). Relevant fac
 | **Instagram** | `options.instagram{publishAs: feed|story, publishAsFrom, aiGenerated}` | **No explicit "reel" enum** — a 9:16 `feed` video is normally published as a Reel by Instagram, but this must be verified before enabling IG distribution automatically. Account candidate: `cute.baby_family`. |
 | **Facebook** | `options.facebook{publishAs: video|reel|story, aiGenerated}` | `reel` supported explicitly. Pages: Jarche / Mixelc — which one is the children's page must be confirmed by the owner before allowlisting. |
 
-Other verified MCP capabilities used by the v2 design: `social_request_media_upload` + `social_sign_upload_parts` + `social_finalize_media_upload` (presigned multipart for >20 MB; our long-form video will use this path), `social_upload_media` (≤20 MB base64), `social_schedule_post{mode: at|queue|prioritise, at ISO-8601 with offset, timezone}`, `social_list_posts` (supports `updatedSince` + `status` filters, pagination cursor), `social_get_post`, `social_cancel_post`, `social_get_analytics{postId|platformPostId|accountId, windowDays:30}`.
+Other verified MCP capabilities used by the v2 design: `social_request_media_upload` + `social_sign_upload_parts` + `social_finalize_media_upload` (presigned multipart for >20 MB; our long-form video will use this path), `social_upload_media` (small base64 uploads; `brightbean.mjs` uses this inline path only when the file is **≤ 14 MB**, leaving headroom under the MCP's 20 MB limit, and the presigned multipart path above 14 MB), `social_schedule_post{mode: at|queue|prioritise, at ISO-8601 with offset, timezone}`, `social_list_posts` (supports `updatedSince` + `status` filters, pagination cursor), `social_get_post`, `social_cancel_post`, `social_get_analytics{postId|platformPostId|accountId, windowDays:30}`.
 
 **Not verified live (by instruction):** upload, draft creation, scheduling, publishing. The presigned multipart upload path and scheduling are implemented from the published schema but untested against the live API. Nothing has been uploaded, drafted, scheduled or published.
 
@@ -70,7 +70,7 @@ Other verified MCP capabilities used by the v2 design: `social_request_media_upl
 ## 7. Costs & unit economics
 
 - Paid API spend this pilot: **$0.00** (Kokoro local, procedural music/SFX, Canvas art, local render).
-- Storage: shorts ≈ 55–65 MB output each (+ ~60 MB work dir), long-form see report.
+- Storage (measured, final rebuild): shorts ≈ 75–79 MB output dir each (video 9.9–11.8 MB + stems + TTS cache) and 0.37 MB work dir; long-form 738 MB output dir (video 92.2 MB + stems + cache) and 0.69 MB work dir. See `reports/production_report.json` `storage_mb`.
 - Production time: measured per stage in `out/<prod>/reports/production_report.json`; rendering dominates machine time; human review time is the main real cost.
 - Formulas implemented in `pipeline/feedback_report.py`: revenue per finished video = revenue / videos; revenue per production hour = revenue / (pipeline hours + human hours); production cost per minute = cost / finished minutes.
 

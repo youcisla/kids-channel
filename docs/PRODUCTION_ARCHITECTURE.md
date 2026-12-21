@@ -94,7 +94,7 @@ Key structures:
 - **TTS provider:** **Kokoro-82M** via `kokoro-onnx` 0.4.7 in the existing venv `C:/Users/Y.CHEHBOUB/AppData/Local/ffpmeg-kokoro-venv` (model + voices at `C:/Users/Y.CHEHBOUB/.cache/hyperframes/tts/`). Apache-2.0; runs locally; 4 separate character voices + narrator option.
 - **Evaluation vs Edge-TTS:** see `MONETIZATION_AND_COMPLIANCE.md` §3 — Edge-TTS is an unofficial client of Microsoft Edge's online TTS and is **not** used for v2 production audio; v1 prototype keeps it only as a dev fixture.
 - **Stems & timing:** `voice_lines/*.wav`, `voice_by_speaker/*.wav`, `voice_full.wav`, `music.wav`, `ambience.wav`, `sfx.wav`, `master.wav`; `captions.srt`; `timing.json`; `audio_report.json`.
-- **Automated audio checks:** all lines present, −14 LUFS ±1.5, true peak ≤ −1.0 dBTP, zero-clipping, voice-over-music ≥ 6 dB while speaking, caption-sync consistency, no unexpected > 4 s silence.
+- **Automated audio checks:** all lines present, −14 LUFS ±1.5, true peak ≤ −1.0 dBTP (`true_peak_le_-1.0dbtp`), zero-clipping, voice-over-music ≥ 6 dB while speaking, caption-sync consistency (order, in-line bounds, first-word alignment, **no consecutive-cue overlap**), speech-rate guideline (long ≤ 190 wpm, Shorts ≤ 200 wpm — `speech_rate_guideline`), no unexpected > 4 s silence.
 - **Profiles:** `music_voice_sfx` (default), `music_voice`, `voice_only`, `sfx_only` via `spec.audio.profile`.
 
 ## 7. Renderer
@@ -102,20 +102,20 @@ Key structures:
 - `render_fast.mjs` launches one headless Chrome and N worker pages with **software 2D canvas** flags, load the staged `work/<prod>/index.html`, and pull frames from a shared counter: `seekTo(t)` + `page.screenshot(jpeg q92)` written to `_frames_<name>/f_%06d.jpg`. Existing frames are skipped (`--resume`).
 - ffmpeg encodes `libx264 -preset fast -crf 18`, converting JPEG full-range → **yuv420p TV-range BT.709**; AAC 192 kbps 48 kHz from `master.wav`; `+faststart`.
 - **Resumable / incremental:** TTS cache + `--resume` frames; re-rendering only happens if spec/timing changed.
-- **Benchmarks (this machine, Ryzen-class 14 logical CPUs):** see each `out/<prod>/reports/production_report.json` → `stages`, `render.framesPerSec`. Shorts: ~7–9 fps aggregate at ~1100 frames ≈ 2.2–2.5 min. Long-form: see report.
+- **Benchmarks (measured on the final rebuilt pilot, this machine, 14 logical CPUs, 6 workers, software 2D canvas):** Shorts — `airplanes-short-lift` 1,371 frames in 161.9 s render (8.47 fps aggregate; audio stage 70.4 s (10 freshly synthesized + 2 cached lines), readcheck 31.2 s, video QA 18.8 s, whole build 335.9 s); `airplanes-short-thrust` 1,382 frames in 153.2 s render (9.02 fps; audio stage 14.3 s fully from TTS cache, readcheck 15.6 s, video QA 13.7 s, whole build 201.9 s); out dir 75.1–78.7 MB incl. stems and TTS cache, work dir 0.37 MB. Long-form: audio stage 77.7 s (all 83 lines served from the TTS cache, incl. music synthesis), readcheck 12.8 s, render 10,928 frames in 822.6 s (13.29 fps aggregate, ≈ 13.7 min), video QA 43.6 s, whole build 960.0 s (≈ 16.0 min), out dir 738.0 MB (video 92.2 MB + five ~70 MB WAV stems + `_tts_cache`), work dir 0.69 MB. Earlier pre-review build with the same engine is recorded in git history / round-1 reports (long render 9,669 frames @ 8.38 fps). Frame counts are `ceil(duration × fps)` as rendered and screenshot-captured; for the two Shorts the encoder emits one fewer frame (ffprobe `nb_frames` 1,370 / 1,381, a 33 ms tail difference) — duration/QA checks still pass. Paid API $0. Full values: `out/<prod>/reports/production_report.json`.
 - **Why parallel:** single-page sequential render of v1 gave ~5–6 fps; 6 workers give 8–15 fps aggregate and keep the machine responsive.
-- **Debugging note (fixed):** an early render showed intermittent dark frames; root cause was an unbalanced `ctx.save()` in overlay `pill()`/`captionBar()` leaking `globalAlpha` across frames — found by the flash QA scan, fixed by restoring state in every overlay, and verified with 0 luminance reversals.
+- **Debugging notes (fixed):** (1) an early render showed intermittent dark frames; root cause was an unbalanced `ctx.save()` in overlay `pill()`/`captionBar()` leaking `globalAlpha` across frames — found by the flash QA scan and fixed by restoring state in every overlay; final flash readings: long 3 reversals (0.49/min, max delta 0.0815), short-lift 0, short-thrust 0. (2) During the post-review rebuild the G9 gate **failed the long-form build non-zero** (`max_reversal_delta` 0.2328 > 0.18): splitting the wing lab into s05a→s05b produced a dark→cream→dark swing because the scene-start cream fade ran between two dark winglab scenes. Fixed by skipping the cream fade when consecutive scenes share the same environment (also removed the one reversal at the short-thrust airfield→airfield cut). This is evidence that the QA gate now blocks regressions instead of being advisory.
 
 ## 8. Quality gate coupling
 
-`studio_build.py` runs: schema validation (`qa/schema_validation.json`) → audio build (fails non-zero on audio checks) → engine readcheck **both aspects** (`qa/readcheck.json`) → render (`qa/render_benchmark.json`) → `qa_video.py` (`qa/video_qa.json` + `preview/contact_sheet.jpg`) → `reports/production_report.json`.
+`studio_build.py` runs: schema validation (`qa/schema_validation.json`) → audio build (fails non-zero on audio checks) → engine readcheck **both aspects** (`qa/readcheck.json`; non-zero exit on failure, before spending render time) → render (`qa/render_benchmark.json`) → `qa_video.py` (`qa/video_qa.json` + `preview/contact_sheet.jpg`; stale `video_qa.json` is deleted first, and a non-zero exit or `passed != true` fails the build) → `reports/production_report.json` (`gates{}`, `all_gates_passed`; the build exits 2 unless schema, audio, readcheck and videoQA all passed). A gate only counts as passed when its stage actually ran in the same invocation: dev flags `--skip-audio`, `--skip-readcheck` and `--skip-render` leave the corresponding gate not-passed rather than reusing an earlier report. `qa_video.py` is run with a Python that has Pillow (the TTS venv does not install PIL).
 
 ## 9. Cost & time model
 
 - **Paid API cost: $0** — Kokoro local, music/SFX procedural, art code, render local, ffmpeg local.
 - Human time is the only real cost; pipeline wall time measured per stage (audio, readcheck, render, QA).
 - Cost per finished minute (API) = $0.00; compute-time per finished minute is reported as `render_wall_s / finishedMinutes`.
-- Storage per production: shorts ≈ 55–65 MB out + ≈ 60 MB work dir; long-form ≈ see report.
+- Storage per production (measured, final rebuild): shorts out dir 75.1–78.7 MB (video 9.9–11.8 MB + five WAV stems + `_tts_cache`) and work dir **0.37 MB** (render frames are written to a temporary `_frames_video/` in the out dir and deleted after encoding); long-form out dir 738.0 MB (video 92.2 MB + five ~70 MB WAV stems + `_tts_cache`), work dir 0.69 MB. Per-production numbers: `reports/production_report.json` `storage_mb`.
 
 ## 10. Reproducible commands
 
@@ -127,8 +127,11 @@ python episodes/airplanes/scripts/author_pilot_specs.py
 python pipeline/studio_build.py episodes/airplanes/specs/long.json
 python pipeline/studio_build.py episodes/airplanes/specs/short-lift.json
 python pipeline/studio_build.py episodes/airplanes/specs/short-thrust.json
-# thumbnails
+# thumbnails (run after author_pilot_specs.py so copy matches the final specs)
 node pipeline/shot.mjs "studio/renderer/thumb.html?data=/episodes/airplanes/thumbs/long.json" --out episodes/airplanes/out/airplanes-long/thumbnails/thumb_1280x720.jpg --w 1280 --h 720
+node pipeline/shot.mjs "studio/renderer/thumb.html?data=/episodes/airplanes/thumbs/long.json" --out episodes/airplanes/out/airplanes-long/thumbnails/thumb_1920x1080.jpg --w 1920 --h 1080
+node pipeline/shot.mjs "studio/renderer/thumb.html?data=/episodes/airplanes/thumbs/short-lift.json" --out episodes/airplanes/out/airplanes-short-lift/thumbnails/thumb_1080x1920.jpg --w 1080 --h 1920
+node pipeline/shot.mjs "studio/renderer/thumb.html?data=/episodes/airplanes/thumbs/short-thrust.json" --out episodes/airplanes/out/airplanes-short-thrust/thumbnails/thumb_1080x1920.jpg --w 1080 --h 1920
 # dry-run distribution plan
 python pipeline/plan_distribution.py episodes/airplanes/specs/long.json
 # v1 regression fixture still builds

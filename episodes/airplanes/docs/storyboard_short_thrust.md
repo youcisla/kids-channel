@@ -11,18 +11,19 @@
 | 2 | say `b_l2` | tilly | Let's look at the propeller! | excited, point |
 
 ## Scene `b02_prop` — thrust_drag · environment: airfield · mood: adventure
-- Cues: thrust←line:b_l3, drag←line:b_l7
+- Cues: thrust←line:b_l3, drag←line:b_l7, steady←line:b_l8
 
 | # | Beat | Speaker | Line / Prompt | Direction |
 |---|------|---------|----------------|-----------|
 | 1 | say `b_l3` | tilly | The propeller spins and pushes air backward! | excited, point |
 | 2 | say `b_l4` | milo | And the air pushes the airplane forward! Whoosh! | excited, point |
-| 3 | say `b_l5` | tilly | That push is called THRUST. Jet engines do it too, by pushing hot air backward. | happy, explain |
-| 4 | pause `b_p1` | — | What does a propeller push backward? (2.0s) | Pause and think! |
-| 5 | say `b_l6` | milo | Air! But something pushes back, right? | excited, think, answer=AIR! |
-| 6 | say `b_l7` | tilly | Yes! DRAG is air pushing back. Smooth shapes cut through it! | happy, explain |
-| 7 | say `b_l8` | milo | So when thrust equals drag, the airplane goes at a steady speed? | curious, think |
-| 8 | say `b_l9` | tilly | Exactly! Thrust and drag, working together! | excited, pointUp |
+| 3 | say `b_l5` | tilly | That push is called THRUST. Jet engines do it too, by pushing hot gas backward. | happy, explain |
+| 4 | say `b_lq` | tilly | Quick question! What does a propeller push backward? | curious, think |
+| 5 | pause `b_p1` | — | What does a propeller push backward? (3.0s) | Pause and think! |
+| 6 | say `b_l6` | milo | Air! But something pushes back, right? | excited, think, answer=AIR! |
+| 7 | say `b_l7` | tilly | Yes! DRAG is air pushing back. Smooth shapes cut through it! | happy, explain |
+| 8 | say `b_l8` | milo | So when thrust equals drag, the airplane goes at a steady speed? | curious, think |
+| 9 | say `b_l9` | tilly | Exactly! When thrust equals drag, the speed stays steady — they work together! | excited, pointUp |
 
 ## Scene `b03_outro` — outro · environment: cloudcanyon · mood: celebrate
 

@@ -838,7 +838,7 @@ export function drawSkyhopper(ctx, o = {}) {
   ctx.restore();
 }
 
-export function drawPaperPlane(ctx, x, y, s = 1, angle = 0, flip = false, t = 0, color = "#FFFDF6") {
+export function drawPaperPlane(ctx, x, y, s = 1, angle = 0, flip = false, t = 0, color = "#FFFDF6", bent = 0) {
   ctx.save();
   ctx.translate(x, y);
   ctx.scale(flip ? -s : s, s);
@@ -855,6 +855,24 @@ export function drawPaperPlane(ctx, x, y, s = 1, angle = 0, flip = false, t = 0,
   ctx.lineWidth = 4.5;
   ctx.lineJoin = "round";
   ctx.stroke();
+  if (bent > 0.02) {
+    // one wing tip folded upward (the "wobbly wing")
+    ctx.save();
+    ctx.translate(66, -30);
+    ctx.rotate(-0.7 * bent);
+    ctx.fillStyle = "#FFD7D7";
+    ctx.beginPath();
+    ctx.moveTo(0, 0);
+    ctx.lineTo(34, -22);
+    ctx.lineTo(10, 28);
+    ctx.closePath();
+    ctx.fill();
+    ctx.strokeStyle = "#E8503A";
+    ctx.lineWidth = 4.5;
+    ctx.lineJoin = "round";
+    ctx.stroke();
+    ctx.restore();
+  }
   // fold shadow
   ctx.fillStyle = "#D7E4F2";
   ctx.beginPath();

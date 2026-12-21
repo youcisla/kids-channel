@@ -216,7 +216,8 @@
         "kind": { "type": "string" },
         "at": { "type": "string", "pattern": "^(line|pause|scene):" },
         "offset": { "type": "number" },
-        "dur": { "type": "number", "minimum": 0.1 }
+        "dur": { "type": "number", "minimum": 0.1 },
+        "hideDuringPause": { "type": "boolean", "description": "Hide this cue's visuals while a think-pause is active in the same scene (prevents revealing pause answers)." }
       }
     },
     "scene": {

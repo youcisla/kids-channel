@@ -262,11 +262,16 @@
       "cues": [
         {
           "kind": "thrust",
-          "at": "line:b_l3"
+          "at": "line:b_l3",
+          "hideDuringPause": true
         },
         {
           "kind": "drag",
           "at": "line:b_l7"
+        },
+        {
+          "kind": "steady",
+          "at": "line:b_l8"
         }
       ],
       "beats": [
@@ -290,14 +295,22 @@
           "kind": "say",
           "id": "b_l5",
           "speaker": "tilly",
-          "text": "That push is called THRUST. Jet engines do it too, by pushing hot air backward.",
+          "text": "That push is called THRUST. Jet engines do it too, by pushing hot gas backward.",
           "emote": "happy",
           "gesture": "explain"
         },
         {
+          "kind": "say",
+          "id": "b_lq",
+          "speaker": "tilly",
+          "text": "Quick question! What does a propeller push backward?",
+          "emote": "curious",
+          "gesture": "think"
+        },
+        {
           "kind": "pause",
           "id": "b_p1",
-          "dur": 2.0,
+          "dur": 3.0,
           "prompt": "What does a propeller push backward?",
           "hint": "Pause and think!",
           "y": {
@@ -336,7 +349,7 @@
           "kind": "say",
           "id": "b_l9",
           "speaker": "tilly",
-          "text": "Exactly! Thrust and drag, working together!",
+          "text": "Exactly! When thrust equals drag, the speed stays steady — they work together!",
           "emote": "excited",
           "gesture": "pointUp"
         }

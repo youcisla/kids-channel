@@ -191,7 +191,8 @@ function buildPostingPlan(filePath, accountOverride) {
       const qp = path.join(outDir, name);
       if (!fs.existsSync(qp)) { errors.push(`QA report missing: ${name}`); continue; }
       const q = JSON.parse(fs.readFileSync(qp, "utf-8"));
-      if (q.passed === false || q.ok === false) errors.push(`QA report not passed: ${name}`);
+      const ok = key === "schema" ? q.ok === true : q.passed === true;
+      if (!ok) errors.push(`QA report not passed: ${name}`);
     }
     // account selection
     const targets = accountOverride && accountOverride.length ? accountOverride : Object.values(pub.targets || {}).flat().map((t) => t.accountId);

@@ -16,11 +16,14 @@
 | # | Beat | Speaker | Line / Prompt | Direction |
 |---|------|---------|----------------|-----------|
 | 1 | say `a_l3` | milo | Look! A wing is curved on top and flatter underneath. | excited, point |
-| 2 | say `a_l4` | milo | Air over the top moves faster, so the pressure up there gets lower. | explaining, point |
-| 3 | say `a_l5` | milo | Under the wing, slower air pushes with higher pressure. | explaining, point |
-| 4 | say `a_l6` | milo | The wing pushes air down, and the air pushes the wing up. That's LIFT! | excited, pointUp |
-| 5 | pause `a_p1` | — | Which way does a wing push the air? (2.0s) | Pause and think! |
-| 6 | say `a_l7` | milo | Down! Push air down, and lift goes up! | excited, armsUp, answer=DOWN! |
+| 2 | say `a_l4` | milo | Air over the top moves faster. | explaining, point |
+| 3 | say `a_l4b` | milo | So the pressure up there gets lower. | explaining, point |
+| 4 | say `a_l5` | milo | Under the wing, slower air pushes with higher pressure. | explaining, point |
+| 5 | say `a_l6` | milo | The wing pushes air down. | excited, pointUp |
+| 6 | say `a_l6b` | milo | And the air pushes the wing up. That's LIFT! | excited, pointUp |
+| 7 | say `a_lq` | milo | Quick question! Which way does a wing push the air? | curious, think |
+| 8 | pause `a_p1` | — | Which way does a wing push the air? (3.0s) | Pause and think! |
+| 9 | say `a_l7` | milo | Down! Push air down, and lift goes up! | excited, armsUp, answer=DOWN! |
 
 ## Scene `a03_outro` — outro · environment: cloudcanyon · mood: celebrate
 

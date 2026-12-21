@@ -1,26 +1,26 @@
 {
   "schemaVersion": "2.0",
   "productionId": "airplanes-short-lift",
-  "duration": 32.282,
+  "duration": 45.699,
   "fps": 30,
   "sampleRate": 48000,
   "scenes": [
     {
       "id": "a01_hook",
       "start": 0.0,
-      "end": 7.046,
+      "end": 8.504,
       "environment": "cloudcanyon"
     },
     {
       "id": "a02_wing",
-      "start": 7.046,
-      "end": 25.963,
+      "start": 8.504,
+      "end": 38.354,
       "environment": "winglab"
     },
     {
       "id": "a03_outro",
-      "start": 25.963,
-      "end": 32.282,
+      "start": 38.354,
+      "end": 45.699,
       "environment": "cloudcanyon"
     }
   ],
@@ -31,181 +31,185 @@
       "speaker": "zuzu",
       "text": "Milo! Why doesn't that giant airplane fall out of the sky?",
       "start": 0.45,
-      "end": 3.584,
-      "dur": 3.134,
+      "end": 3.911,
+      "dur": 3.461,
       "words": [
         {
           "text": "Milo!",
           "start": 0.5,
-          "end": 0.845
+          "end": 0.882
         },
         {
           "text": "Why",
-          "start": 0.845,
-          "end": 1.037
+          "start": 0.882,
+          "end": 1.094
         },
         {
           "text": "doesn't",
-          "start": 1.037,
-          "end": 1.42
+          "start": 1.094,
+          "end": 1.518
         },
         {
           "text": "that",
-          "start": 1.42,
-          "end": 1.676
+          "start": 1.518,
+          "end": 1.801
         },
         {
           "text": "giant",
-          "start": 1.676,
-          "end": 1.995
+          "start": 1.801,
+          "end": 2.155
         },
         {
           "text": "airplane",
-          "start": 1.995,
-          "end": 2.506
+          "start": 2.155,
+          "end": 2.721
         },
         {
           "text": "fall",
-          "start": 2.506,
-          "end": 2.762
+          "start": 2.721,
+          "end": 3.004
         },
         {
           "text": "out",
-          "start": 2.762,
-          "end": 2.954
+          "start": 3.004,
+          "end": 3.216
         },
         {
           "text": "of",
-          "start": 2.954,
-          "end": 3.081
+          "start": 3.216,
+          "end": 3.357
         },
         {
           "text": "the",
-          "start": 3.081,
-          "end": 3.273
+          "start": 3.357,
+          "end": 3.569
         },
         {
           "text": "sky?",
-          "start": 3.273,
-          "end": 3.554
+          "start": 3.569,
+          "end": 3.881
         }
       ],
       "cues": [
         {
           "start": 0.5,
-          "end": 0.895,
+          "end": 0.872,
           "text": "Milo!",
           "words": [
             {
               "text": "Milo!",
               "start": 0.5,
-              "end": 0.845
+              "end": 0.882
             }
           ]
         },
         {
-          "start": 0.845,
-          "end": 3.004,
+          "start": 0.882,
+          "end": 3.206,
           "text": "Why doesn't that giant airplane fall out",
           "words": [
             {
               "text": "Why",
-              "start": 0.845,
-              "end": 1.037
+              "start": 0.882,
+              "end": 1.094
             },
             {
               "text": "doesn't",
-              "start": 1.037,
-              "end": 1.42
+              "start": 1.094,
+              "end": 1.518
             },
             {
               "text": "that",
-              "start": 1.42,
-              "end": 1.676
+              "start": 1.518,
+              "end": 1.801
             },
             {
               "text": "giant",
-              "start": 1.676,
-              "end": 1.995
+              "start": 1.801,
+              "end": 2.155
             },
             {
               "text": "airplane",
-              "start": 1.995,
-              "end": 2.506
+              "start": 2.155,
+              "end": 2.721
             },
             {
               "text": "fall",
-              "start": 2.506,
-              "end": 2.762
+              "start": 2.721,
+              "end": 3.004
             },
             {
               "text": "out",
-              "start": 2.762,
-              "end": 2.954
+              "start": 3.004,
+              "end": 3.216
             }
           ]
         },
         {
-          "start": 2.954,
-          "end": 3.584,
+          "start": 3.216,
+          "end": 3.911,
           "text": "of the sky?",
           "words": [
             {
               "text": "of",
-              "start": 2.954,
-              "end": 3.081
+              "start": 3.216,
+              "end": 3.357
             },
             {
               "text": "the",
-              "start": 3.081,
-              "end": 3.273
+              "start": 3.357,
+              "end": 3.569
             },
             {
               "text": "sky?",
-              "start": 3.273,
-              "end": 3.554
+              "start": 3.569,
+              "end": 3.881
             }
           ]
         }
       ],
       "talkEnv": [
-        0.855,
-        0.971,
-        0.999,
-        0.793,
-        0.803,
-        0.615,
-        0.139,
-        0.279,
-        0.967,
-        0.875,
+        0.78,
         1.0,
+        0.941,
+        0.938,
+        0.795,
+        0.699,
+        0.58,
+        0.12,
+        0.021,
+        0.667,
         1.0,
-        0.722,
-        0.728,
-        0.257,
-        0.713,
-        0.874,
-        0.913,
-        0.782,
-        0.589,
-        0.84,
-        0.311,
-        0.582,
-        0.88,
-        0.86,
-        0.304,
+        0.847,
+        0.941,
+        1.0,
+        0.631,
+        0.76,
+        0.245,
+        0.456,
+        0.826,
         0.822,
-        0.79,
-        0.743,
-        0.552,
-        0.375,
-        0.545,
-        0.629,
-        0.62,
-        0.409,
-        0.393,
-        0.276
+        0.886,
+        0.63,
+        0.554,
+        0.816,
+        0.427,
+        0.437,
+        0.833,
+        0.863,
+        0.553,
+        0.645,
+        0.829,
+        0.709,
+        0.632,
+        0.285,
+        0.535,
+        0.391,
+        0.741,
+        0.501,
+        0.363,
+        0.381,
+        0.203
       ],
       "timingMethod": "char-weight-estimate",
       "emote": "amazed",
@@ -216,171 +220,184 @@
       "sceneId": "a01_hook",
       "speaker": "milo",
       "text": "Great question! Let's zoom in on the wing and find out!",
-      "start": 3.944,
-      "end": 6.696,
-      "dur": 2.752,
+      "start": 4.271,
+      "end": 8.154,
+      "dur": 3.883,
       "words": [
         {
           "text": "Great",
-          "start": 3.994,
-          "end": 4.292
+          "start": 4.321,
+          "end": 4.745
         },
         {
           "text": "question!",
-          "start": 4.292,
-          "end": 4.853
+          "start": 4.745,
+          "end": 5.543
         },
         {
           "text": "Let's",
-          "start": 4.853,
-          "end": 5.091
+          "start": 5.543,
+          "end": 5.883
         },
         {
           "text": "zoom",
-          "start": 5.091,
-          "end": 5.33
+          "start": 5.883,
+          "end": 6.222
         },
         {
           "text": "in",
-          "start": 5.33,
-          "end": 5.449
+          "start": 6.222,
+          "end": 6.392
         },
         {
           "text": "on",
-          "start": 5.449,
-          "end": 5.569
+          "start": 6.392,
+          "end": 6.562
         },
         {
           "text": "the",
-          "start": 5.569,
-          "end": 5.747
+          "start": 6.562,
+          "end": 6.816
         },
         {
           "text": "wing",
-          "start": 5.747,
-          "end": 5.986
+          "start": 6.816,
+          "end": 7.156
         },
         {
           "text": "and",
-          "start": 5.986,
-          "end": 6.165
+          "start": 7.156,
+          "end": 7.411
         },
         {
           "text": "find",
-          "start": 6.165,
-          "end": 6.404
+          "start": 7.411,
+          "end": 7.75
         },
         {
           "text": "out!",
-          "start": 6.404,
-          "end": 6.666
+          "start": 7.75,
+          "end": 8.124
         }
       ],
       "cues": [
         {
-          "start": 3.994,
-          "end": 4.903,
+          "start": 4.321,
+          "end": 5.533,
           "text": "Great question!",
           "words": [
             {
               "text": "Great",
-              "start": 3.994,
-              "end": 4.292
+              "start": 4.321,
+              "end": 4.745
             },
             {
               "text": "question!",
-              "start": 4.292,
-              "end": 4.853
+              "start": 4.745,
+              "end": 5.543
             }
           ]
         },
         {
-          "start": 4.853,
-          "end": 6.696,
+          "start": 5.543,
+          "end": 8.154,
           "text": "Let's zoom in on the wing and find out!",
           "words": [
             {
               "text": "Let's",
-              "start": 4.853,
-              "end": 5.091
+              "start": 5.543,
+              "end": 5.883
             },
             {
               "text": "zoom",
-              "start": 5.091,
-              "end": 5.33
+              "start": 5.883,
+              "end": 6.222
             },
             {
               "text": "in",
-              "start": 5.33,
-              "end": 5.449
+              "start": 6.222,
+              "end": 6.392
             },
             {
               "text": "on",
-              "start": 5.449,
-              "end": 5.569
+              "start": 6.392,
+              "end": 6.562
             },
             {
               "text": "the",
-              "start": 5.569,
-              "end": 5.747
+              "start": 6.562,
+              "end": 6.816
             },
             {
               "text": "wing",
-              "start": 5.747,
-              "end": 5.986
+              "start": 6.816,
+              "end": 7.156
             },
             {
               "text": "and",
-              "start": 5.986,
-              "end": 6.165
+              "start": 7.156,
+              "end": 7.411
             },
             {
               "text": "find",
-              "start": 6.165,
-              "end": 6.404
+              "start": 7.411,
+              "end": 7.75
             },
             {
               "text": "out!",
-              "start": 6.404,
-              "end": 6.666
+              "start": 7.75,
+              "end": 8.124
             }
           ]
         }
       ],
       "talkEnv": [
-        0.771,
-        0.986,
-        0.239,
+        0.228,
+        0.565,
         1.0,
-        1.0,
-        0.547,
-        0.704,
-        0.755,
-        0.582,
-        0.424,
-        0.665,
-        0.597,
-        0.823,
-        0.931,
-        0.883,
-        0.799,
-        0.708,
-        0.71,
-        0.702,
-        0.599,
-        0.678,
-        0.613,
-        0.539,
-        0.204,
-        0.688,
-        0.634,
-        0.58,
-        0.558,
+        0.961,
+        0.157,
         0.336,
-        0.131,
-        0.103,
-        0.088,
-        0.057
+        1.0,
+        1.0,
+        0.598,
+        0.331,
+        0.52,
+        0.628,
+        0.469,
+        0.327,
+        0.091,
+        0.633,
+        0.493,
+        0.594,
+        0.62,
+        0.92,
+        0.886,
+        0.732,
+        0.469,
+        0.731,
+        0.619,
+        0.618,
+        0.687,
+        0.665,
+        0.494,
+        0.68,
+        0.621,
+        0.568,
+        0.506,
+        0.189,
+        0.624,
+        0.641,
+        0.581,
+        0.593,
+        0.582,
+        0.489,
+        0.254,
+        0.17,
+        0.097,
+        0.078,
+        0.062,
+        0.072
       ],
       "timingMethod": "char-weight-estimate",
       "emote": "curious",
@@ -391,167 +408,180 @@
       "sceneId": "a02_wing",
       "speaker": "milo",
       "text": "Look! A wing is curved on top and flatter underneath.",
-      "start": 7.496,
-      "end": 10.163,
-      "dur": 2.667,
+      "start": 8.954,
+      "end": 12.709,
+      "dur": 3.755,
       "words": [
         {
           "text": "Look!",
-          "start": 7.546,
-          "end": 7.858
+          "start": 9.004,
+          "end": 9.447
         },
         {
           "text": "A",
-          "start": 7.858,
-          "end": 7.916
+          "start": 9.447,
+          "end": 9.529
         },
         {
           "text": "wing",
-          "start": 7.916,
-          "end": 8.146
+          "start": 9.529,
+          "end": 9.857
         },
         {
           "text": "is",
-          "start": 8.146,
-          "end": 8.262
+          "start": 9.857,
+          "end": 10.021
         },
         {
           "text": "curved",
-          "start": 8.262,
-          "end": 8.608
+          "start": 10.021,
+          "end": 10.513
         },
         {
           "text": "on",
-          "start": 8.608,
-          "end": 8.724
+          "start": 10.513,
+          "end": 10.677
         },
         {
           "text": "top",
-          "start": 8.724,
-          "end": 8.897
+          "start": 10.677,
+          "end": 10.923
         },
         {
           "text": "and",
-          "start": 8.897,
-          "end": 9.07
+          "start": 10.923,
+          "end": 11.169
         },
         {
           "text": "flatter",
-          "start": 9.07,
-          "end": 9.474
+          "start": 11.169,
+          "end": 11.744
         },
         {
           "text": "underneath.",
-          "start": 9.474,
-          "end": 10.133
+          "start": 11.744,
+          "end": 12.679
         }
       ],
       "cues": [
         {
-          "start": 7.546,
-          "end": 7.908,
+          "start": 9.004,
+          "end": 9.437,
           "text": "Look!",
           "words": [
             {
               "text": "Look!",
-              "start": 7.546,
-              "end": 7.858
+              "start": 9.004,
+              "end": 9.447
             }
           ]
         },
         {
-          "start": 7.858,
-          "end": 9.524,
+          "start": 9.447,
+          "end": 11.734,
           "text": "A wing is curved on top and flatter",
           "words": [
             {
               "text": "A",
-              "start": 7.858,
-              "end": 7.916
+              "start": 9.447,
+              "end": 9.529
             },
             {
               "text": "wing",
-              "start": 7.916,
-              "end": 8.146
+              "start": 9.529,
+              "end": 9.857
             },
             {
               "text": "is",
-              "start": 8.146,
-              "end": 8.262
+              "start": 9.857,
+              "end": 10.021
             },
             {
               "text": "curved",
-              "start": 8.262,
-              "end": 8.608
+              "start": 10.021,
+              "end": 10.513
             },
             {
               "text": "on",
-              "start": 8.608,
-              "end": 8.724
+              "start": 10.513,
+              "end": 10.677
             },
             {
               "text": "top",
-              "start": 8.724,
-              "end": 8.897
+              "start": 10.677,
+              "end": 10.923
             },
             {
               "text": "and",
-              "start": 8.897,
-              "end": 9.07
+              "start": 10.923,
+              "end": 11.169
             },
             {
               "text": "flatter",
-              "start": 9.07,
-              "end": 9.474
+              "start": 11.169,
+              "end": 11.744
             }
           ]
         },
         {
-          "start": 9.474,
-          "end": 10.163,
+          "start": 11.744,
+          "end": 12.709,
           "text": "underneath.",
           "words": [
             {
               "text": "underneath.",
-              "start": 9.474,
-              "end": 10.133
+              "start": 11.744,
+              "end": 12.679
             }
           ]
         }
       ],
       "talkEnv": [
-        0.808,
-        0.743,
-        0.386,
+        0.403,
         1.0,
-        0.98,
-        0.997,
         1.0,
-        0.74,
-        0.377,
-        0.98,
-        0.865,
-        0.7,
-        0.789,
-        0.482,
-        0.857,
-        0.807,
-        0.426,
-        0.614,
-        0.293,
-        0.773,
-        0.878,
-        0.704,
+        0.244,
+        0.343,
+        0.962,
+        0.701,
+        1.0,
+        0.937,
+        0.874,
+        0.72,
+        0.722,
+        0.274,
+        0.675,
+        0.949,
+        0.895,
+        0.373,
+        0.831,
+        0.746,
+        0.528,
+        0.404,
+        0.893,
+        0.837,
+        0.478,
+        0.188,
+        0.549,
+        0.452,
+        0.303,
+        0.794,
+        0.852,
+        0.744,
+        0.703,
+        0.638,
+        0.584,
+        0.653,
         0.662,
-        0.589,
-        0.609,
-        0.565,
-        0.334,
-        0.21,
-        0.162,
-        0.106,
-        0.08,
-        0.051
+        0.568,
+        0.372,
+        0.229,
+        0.147,
+        0.172,
+        0.088,
+        0.057,
+        0.077,
+        0.052
       ],
       "timingMethod": "char-weight-estimate",
       "emote": "excited",
@@ -561,203 +591,232 @@
       "id": "a_l4",
       "sceneId": "a02_wing",
       "speaker": "milo",
-      "text": "Air over the top moves faster, so the pressure up there gets lower.",
-      "start": 10.523,
-      "end": 14.192,
-      "dur": 3.669,
+      "text": "Air over the top moves faster.",
+      "start": 13.069,
+      "end": 15.373,
+      "dur": 2.304,
       "words": [
         {
           "text": "Air",
-          "start": 10.573,
-          "end": 10.766
+          "start": 13.119,
+          "end": 13.382
         },
         {
           "text": "over",
-          "start": 10.766,
-          "end": 11.023
+          "start": 13.382,
+          "end": 13.732
         },
         {
           "text": "the",
-          "start": 11.023,
-          "end": 11.216
+          "start": 13.732,
+          "end": 13.995
         },
         {
           "text": "top",
-          "start": 11.216,
-          "end": 11.409
+          "start": 13.995,
+          "end": 14.257
         },
         {
           "text": "moves",
-          "start": 11.409,
-          "end": 11.731
+          "start": 14.257,
+          "end": 14.695
         },
         {
-          "text": "faster,",
-          "start": 11.731,
-          "end": 12.207
-        },
-        {
-          "text": "so",
-          "start": 12.207,
-          "end": 12.336
-        },
-        {
-          "text": "the",
-          "start": 12.336,
-          "end": 12.528
-        },
-        {
-          "text": "pressure",
-          "start": 12.528,
-          "end": 13.043
-        },
-        {
-          "text": "up",
-          "start": 13.043,
-          "end": 13.172
-        },
-        {
-          "text": "there",
-          "start": 13.172,
-          "end": 13.493
-        },
-        {
-          "text": "gets",
-          "start": 13.493,
-          "end": 13.751
-        },
-        {
-          "text": "lower.",
-          "start": 13.751,
-          "end": 14.162
+          "text": "faster.",
+          "start": 14.695,
+          "end": 15.343
         }
       ],
       "cues": [
         {
-          "start": 10.573,
-          "end": 12.257,
-          "text": "Air over the top moves faster,",
+          "start": 13.119,
+          "end": 15.373,
+          "text": "Air over the top moves faster.",
           "words": [
             {
               "text": "Air",
-              "start": 10.573,
-              "end": 10.766
+              "start": 13.119,
+              "end": 13.382
             },
             {
               "text": "over",
-              "start": 10.766,
-              "end": 11.023
+              "start": 13.382,
+              "end": 13.732
             },
             {
               "text": "the",
-              "start": 11.023,
-              "end": 11.216
+              "start": 13.732,
+              "end": 13.995
             },
             {
               "text": "top",
-              "start": 11.216,
-              "end": 11.409
+              "start": 13.995,
+              "end": 14.257
             },
             {
               "text": "moves",
-              "start": 11.409,
-              "end": 11.731
+              "start": 14.257,
+              "end": 14.695
             },
             {
-              "text": "faster,",
-              "start": 11.731,
-              "end": 12.207
-            }
-          ]
-        },
-        {
-          "start": 12.207,
-          "end": 14.192,
-          "text": "so the pressure up there gets lower.",
-          "words": [
-            {
-              "text": "so",
-              "start": 12.207,
-              "end": 12.336
-            },
-            {
-              "text": "the",
-              "start": 12.336,
-              "end": 12.528
-            },
-            {
-              "text": "pressure",
-              "start": 12.528,
-              "end": 13.043
-            },
-            {
-              "text": "up",
-              "start": 13.043,
-              "end": 13.172
-            },
-            {
-              "text": "there",
-              "start": 13.172,
-              "end": 13.493
-            },
-            {
-              "text": "gets",
-              "start": 13.493,
-              "end": 13.751
-            },
-            {
-              "text": "lower.",
-              "start": 13.751,
-              "end": 14.162
+              "text": "faster.",
+              "start": 14.695,
+              "end": 15.343
             }
           ]
         }
       ],
       "talkEnv": [
-        0.593,
-        0.976,
+        0.408,
+        0.863,
         1.0,
         1.0,
-        0.874,
-        0.875,
-        0.481,
-        0.981,
-        1.0,
-        0.309,
-        0.945,
-        0.981,
-        0.544,
-        0.483,
-        0.806,
-        0.843,
-        0.601,
-        0.41,
-        0.515,
-        0.463,
-        0.304,
-        0.442,
-        0.718,
-        0.648,
-        0.333,
-        0.921,
-        0.677,
-        0.728,
-        0.871,
-        0.501,
-        0.537,
-        0.644,
+        0.754,
+        0.886,
+        0.789,
         0.467,
-        0.662,
-        0.447,
-        0.481,
-        0.669,
-        0.589,
-        0.459,
-        0.315,
-        0.095,
-        0.086,
-        0.097,
-        0.053
+        0.826,
+        0.888,
+        0.357,
+        0.782,
+        0.889,
+        0.523,
+        0.489,
+        0.167,
+        0.807,
+        0.799,
+        0.65,
+        0.473,
+        0.317,
+        0.558,
+        0.469,
+        0.339,
+        0.193,
+        0.105,
+        0.051
+      ],
+      "timingMethod": "char-weight-estimate",
+      "emote": "explaining",
+      "gesture": "point"
+    },
+    {
+      "id": "a_l4b",
+      "sceneId": "a02_wing",
+      "speaker": "milo",
+      "text": "So the pressure up there gets lower.",
+      "start": 15.733,
+      "end": 18.122,
+      "dur": 2.389,
+      "words": [
+        {
+          "text": "So",
+          "start": 15.783,
+          "end": 15.935
+        },
+        {
+          "text": "the",
+          "start": 15.935,
+          "end": 16.163
+        },
+        {
+          "text": "pressure",
+          "start": 16.163,
+          "end": 16.771
+        },
+        {
+          "text": "up",
+          "start": 16.771,
+          "end": 16.922
+        },
+        {
+          "text": "there",
+          "start": 16.922,
+          "end": 17.302
+        },
+        {
+          "text": "gets",
+          "start": 17.302,
+          "end": 17.606
+        },
+        {
+          "text": "lower.",
+          "start": 17.606,
+          "end": 18.092
+        }
+      ],
+      "cues": [
+        {
+          "start": 15.783,
+          "end": 18.122,
+          "text": "So the pressure up there gets lower.",
+          "words": [
+            {
+              "text": "So",
+              "start": 15.783,
+              "end": 15.935
+            },
+            {
+              "text": "the",
+              "start": 15.935,
+              "end": 16.163
+            },
+            {
+              "text": "pressure",
+              "start": 16.163,
+              "end": 16.771
+            },
+            {
+              "text": "up",
+              "start": 16.771,
+              "end": 16.922
+            },
+            {
+              "text": "there",
+              "start": 16.922,
+              "end": 17.302
+            },
+            {
+              "text": "gets",
+              "start": 17.302,
+              "end": 17.606
+            },
+            {
+              "text": "lower.",
+              "start": 17.606,
+              "end": 18.092
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.301,
+        0.853,
+        1.0,
+        0.647,
+        0.453,
+        1.0,
+        1.0,
+        0.555,
+        0.801,
+        0.86,
+        0.583,
+        0.429,
+        0.841,
+        0.421,
+        0.856,
+        0.636,
+        0.473,
+        0.495,
+        0.688,
+        0.803,
+        0.741,
+        0.643,
+        0.479,
+        0.403,
+        0.243,
+        0.118,
+        0.059,
+        0.051
       ],
       "timingMethod": "char-weight-estimate",
       "emote": "explaining",
@@ -768,148 +827,163 @@
       "sceneId": "a02_wing",
       "speaker": "milo",
       "text": "Under the wing, slower air pushes with higher pressure.",
-      "start": 14.552,
-      "end": 17.133,
-      "dur": 2.581,
+      "start": 18.482,
+      "end": 22.258,
+      "dur": 3.776,
       "words": [
         {
           "text": "Under",
-          "start": 14.602,
-          "end": 14.864
+          "start": 18.532,
+          "end": 18.919
         },
         {
           "text": "the",
-          "start": 14.864,
-          "end": 15.021
+          "start": 18.919,
+          "end": 19.151
         },
         {
           "text": "wing,",
-          "start": 15.021,
-          "end": 15.303
+          "start": 19.151,
+          "end": 19.568
         },
         {
           "text": "slower",
-          "start": 15.303,
-          "end": 15.617
+          "start": 19.568,
+          "end": 20.032
         },
         {
           "text": "air",
-          "start": 15.617,
-          "end": 15.774
+          "start": 20.032,
+          "end": 20.264
         },
         {
           "text": "pushes",
-          "start": 15.774,
-          "end": 16.088
+          "start": 20.264,
+          "end": 20.728
         },
         {
           "text": "with",
-          "start": 16.088,
-          "end": 16.297
+          "start": 20.728,
+          "end": 21.037
         },
         {
           "text": "higher",
-          "start": 16.297,
-          "end": 16.611
+          "start": 21.037,
+          "end": 21.501
         },
         {
           "text": "pressure.",
-          "start": 16.611,
-          "end": 17.103
+          "start": 21.501,
+          "end": 22.228
         }
       ],
       "cues": [
         {
-          "start": 14.602,
-          "end": 15.353,
+          "start": 18.532,
+          "end": 19.558,
           "text": "Under the wing,",
           "words": [
             {
               "text": "Under",
-              "start": 14.602,
-              "end": 14.864
+              "start": 18.532,
+              "end": 18.919
             },
             {
               "text": "the",
-              "start": 14.864,
-              "end": 15.021
+              "start": 18.919,
+              "end": 19.151
             },
             {
               "text": "wing,",
-              "start": 15.021,
-              "end": 15.303
+              "start": 19.151,
+              "end": 19.568
             }
           ]
         },
         {
-          "start": 15.303,
-          "end": 17.133,
+          "start": 19.568,
+          "end": 22.258,
           "text": "slower air pushes with higher pressure.",
           "words": [
             {
               "text": "slower",
-              "start": 15.303,
-              "end": 15.617
+              "start": 19.568,
+              "end": 20.032
             },
             {
               "text": "air",
-              "start": 15.617,
-              "end": 15.774
+              "start": 20.032,
+              "end": 20.264
             },
             {
               "text": "pushes",
-              "start": 15.774,
-              "end": 16.088
+              "start": 20.264,
+              "end": 20.728
             },
             {
               "text": "with",
-              "start": 16.088,
-              "end": 16.297
+              "start": 20.728,
+              "end": 21.037
             },
             {
               "text": "higher",
-              "start": 16.297,
-              "end": 16.611
+              "start": 21.037,
+              "end": 21.501
             },
             {
               "text": "pressure.",
-              "start": 16.611,
-              "end": 17.103
+              "start": 21.501,
+              "end": 22.228
             }
           ]
         }
       ],
       "talkEnv": [
-        0.591,
-        0.892,
-        1.0,
+        0.42,
+        0.908,
+        0.972,
         0.969,
         1.0,
-        0.89,
-        0.748,
+        0.845,
+        1.0,
+        0.845,
+        0.722,
+        0.528,
+        0.675,
+        0.574,
+        0.973,
+        0.995,
+        1.0,
+        0.56,
+        0.646,
+        0.778,
         0.653,
-        0.953,
-        0.999,
-        0.752,
-        0.73,
-        0.666,
-        0.376,
-        0.906,
-        0.537,
-        0.65,
-        0.507,
-        0.492,
-        0.572,
-        0.841,
-        0.695,
-        0.265,
-        0.74,
+        0.113,
+        0.489,
+        0.909,
+        0.636,
         0.608,
-        0.418,
-        0.383,
-        0.28,
-        0.081,
-        0.079
+        0.729,
+        0.422,
+        0.565,
+        0.271,
+        0.324,
+        0.928,
+        0.775,
+        0.698,
+        0.458,
+        0.219,
+        0.598,
+        0.837,
+        0.495,
+        0.425,
+        0.457,
+        0.394,
+        0.234,
+        0.088,
+        0.057,
+        0.063,
+        0.052
       ],
       "timingMethod": "char-weight-estimate",
       "emote": "explaining",
@@ -919,356 +993,572 @@
       "id": "a_l6",
       "sceneId": "a02_wing",
       "speaker": "milo",
-      "text": "The wing pushes air down, and the air pushes the wing up. That's LIFT!",
-      "start": 17.493,
-      "end": 21.226,
-      "dur": 3.733,
+      "text": "The wing pushes air down.",
+      "start": 22.618,
+      "end": 24.623,
+      "dur": 2.005,
       "words": [
         {
           "text": "The",
-          "start": 17.543,
-          "end": 17.735
+          "start": 22.668,
+          "end": 22.938
         },
         {
           "text": "wing",
-          "start": 17.735,
-          "end": 17.99
+          "start": 22.938,
+          "end": 23.298
         },
         {
           "text": "pushes",
-          "start": 17.99,
-          "end": 18.373
+          "start": 23.298,
+          "end": 23.838
         },
         {
           "text": "air",
-          "start": 18.373,
-          "end": 18.565
+          "start": 23.838,
+          "end": 24.108
         },
         {
-          "text": "down,",
-          "start": 18.565,
-          "end": 18.91
-        },
-        {
-          "text": "and",
-          "start": 18.91,
-          "end": 19.101
-        },
-        {
-          "text": "the",
-          "start": 19.101,
-          "end": 19.293
-        },
-        {
-          "text": "air",
-          "start": 19.293,
-          "end": 19.485
-        },
-        {
-          "text": "pushes",
-          "start": 19.485,
-          "end": 19.868
-        },
-        {
-          "text": "the",
-          "start": 19.868,
-          "end": 20.059
-        },
-        {
-          "text": "wing",
-          "start": 20.059,
-          "end": 20.315
-        },
-        {
-          "text": "up.",
-          "start": 20.315,
-          "end": 20.532
-        },
-        {
-          "text": "That's",
-          "start": 20.532,
-          "end": 20.851
-        },
-        {
-          "text": "LIFT!",
-          "start": 20.851,
-          "end": 21.196
+          "text": "down.",
+          "start": 24.108,
+          "end": 24.593
         }
       ],
       "cues": [
         {
-          "start": 17.543,
-          "end": 18.96,
-          "text": "The wing pushes air down,",
+          "start": 22.668,
+          "end": 24.623,
+          "text": "The wing pushes air down.",
           "words": [
             {
               "text": "The",
-              "start": 17.543,
-              "end": 17.735
+              "start": 22.668,
+              "end": 22.938
             },
             {
               "text": "wing",
-              "start": 17.735,
-              "end": 17.99
+              "start": 22.938,
+              "end": 23.298
             },
             {
               "text": "pushes",
-              "start": 17.99,
-              "end": 18.373
+              "start": 23.298,
+              "end": 23.838
             },
             {
               "text": "air",
-              "start": 18.373,
-              "end": 18.565
+              "start": 23.838,
+              "end": 24.108
             },
             {
-              "text": "down,",
-              "start": 18.565,
-              "end": 18.91
-            }
-          ]
-        },
-        {
-          "start": 18.91,
-          "end": 20.582,
-          "text": "and the air pushes the wing up.",
-          "words": [
-            {
-              "text": "and",
-              "start": 18.91,
-              "end": 19.101
-            },
-            {
-              "text": "the",
-              "start": 19.101,
-              "end": 19.293
-            },
-            {
-              "text": "air",
-              "start": 19.293,
-              "end": 19.485
-            },
-            {
-              "text": "pushes",
-              "start": 19.485,
-              "end": 19.868
-            },
-            {
-              "text": "the",
-              "start": 19.868,
-              "end": 20.059
-            },
-            {
-              "text": "wing",
-              "start": 20.059,
-              "end": 20.315
-            },
-            {
-              "text": "up.",
-              "start": 20.315,
-              "end": 20.532
-            }
-          ]
-        },
-        {
-          "start": 20.532,
-          "end": 21.226,
-          "text": "That's LIFT!",
-          "words": [
-            {
-              "text": "That's",
-              "start": 20.532,
-              "end": 20.851
-            },
-            {
-              "text": "LIFT!",
-              "start": 20.851,
-              "end": 21.196
+              "text": "down.",
+              "start": 24.108,
+              "end": 24.593
             }
           ]
         }
       ],
       "talkEnv": [
-        0.59,
-        0.964,
+        0.222,
+        0.95,
+        0.805,
         1.0,
-        0.934,
-        0.906,
+        0.983,
+        0.857,
+        0.506,
         1.0,
-        0.789,
-        0.732,
-        0.633,
-        1.0,
-        0.744,
-        0.951,
-        0.849,
-        0.785,
-        0.7,
-        0.681,
-        0.761,
-        0.494,
-        0.826,
-        0.803,
-        0.298,
-        0.787,
-        0.532,
         0.603,
-        0.579,
-        0.638,
-        0.756,
-        0.707,
-        0.709,
-        0.58,
-        0.165,
-        0.248,
-        0.121,
-        0.094,
-        0.782,
-        0.525,
-        0.644,
-        0.772,
-        0.614,
-        0.247,
-        0.194,
-        0.16,
-        0.078,
-        0.083
+        0.768,
+        0.596,
+        0.317,
+        0.824,
+        0.914,
+        0.527,
+        0.732,
+        0.8,
+        0.72,
+        0.567,
+        0.346,
+        0.215,
+        0.067,
+        0.05,
+        0.041
       ],
       "timingMethod": "char-weight-estimate",
       "emote": "excited",
       "gesture": "pointUp"
     },
     {
-      "id": "a_l7",
+      "id": "a_l6b",
       "sceneId": "a02_wing",
       "speaker": "milo",
-      "text": "Down! Push air down, and lift goes up!",
-      "start": 23.586,
-      "end": 25.613,
-      "dur": 2.027,
+      "text": "And the air pushes the wing up. That's LIFT!",
+      "start": 24.983,
+      "end": 27.948,
+      "dur": 2.965,
       "words": [
         {
-          "text": "Down!",
-          "start": 23.636,
-          "end": 23.962
+          "text": "And",
+          "start": 25.033,
+          "end": 25.275
         },
         {
-          "text": "Push",
-          "start": 23.962,
-          "end": 24.204
+          "text": "the",
+          "start": 25.275,
+          "end": 25.517
         },
         {
           "text": "air",
-          "start": 24.204,
-          "end": 24.386
+          "start": 25.517,
+          "end": 25.758
         },
         {
-          "text": "down,",
-          "start": 24.386,
-          "end": 24.712
+          "text": "pushes",
+          "start": 25.758,
+          "end": 26.242
         },
         {
-          "text": "and",
-          "start": 24.712,
-          "end": 24.893
+          "text": "the",
+          "start": 26.242,
+          "end": 26.484
         },
         {
-          "text": "lift",
-          "start": 24.893,
-          "end": 25.135
+          "text": "wing",
+          "start": 26.484,
+          "end": 26.806
         },
         {
-          "text": "goes",
-          "start": 25.135,
-          "end": 25.377
+          "text": "up.",
+          "start": 26.806,
+          "end": 27.08
         },
         {
-          "text": "up!",
-          "start": 25.377,
-          "end": 25.583
+          "text": "That's",
+          "start": 27.08,
+          "end": 27.483
+        },
+        {
+          "text": "LIFT!",
+          "start": 27.483,
+          "end": 27.918
         }
       ],
       "cues": [
         {
-          "start": 23.636,
-          "end": 24.012,
-          "text": "Down!",
+          "start": 25.033,
+          "end": 27.07,
+          "text": "And the air pushes the wing up.",
           "words": [
             {
-              "text": "Down!",
-              "start": 23.636,
-              "end": 23.962
+              "text": "And",
+              "start": 25.033,
+              "end": 25.275
+            },
+            {
+              "text": "the",
+              "start": 25.275,
+              "end": 25.517
+            },
+            {
+              "text": "air",
+              "start": 25.517,
+              "end": 25.758
+            },
+            {
+              "text": "pushes",
+              "start": 25.758,
+              "end": 26.242
+            },
+            {
+              "text": "the",
+              "start": 26.242,
+              "end": 26.484
+            },
+            {
+              "text": "wing",
+              "start": 26.484,
+              "end": 26.806
+            },
+            {
+              "text": "up.",
+              "start": 26.806,
+              "end": 27.08
             }
           ]
         },
         {
-          "start": 23.962,
-          "end": 25.613,
-          "text": "Push air down, and lift goes up!",
+          "start": 27.08,
+          "end": 27.948,
+          "text": "That's LIFT!",
           "words": [
             {
-              "text": "Push",
-              "start": 23.962,
-              "end": 24.204
+              "text": "That's",
+              "start": 27.08,
+              "end": 27.483
             },
             {
-              "text": "air",
-              "start": 24.204,
-              "end": 24.386
-            },
-            {
-              "text": "down,",
-              "start": 24.386,
-              "end": 24.712
-            },
-            {
-              "text": "and",
-              "start": 24.712,
-              "end": 24.893
-            },
-            {
-              "text": "lift",
-              "start": 24.893,
-              "end": 25.135
-            },
-            {
-              "text": "goes",
-              "start": 25.135,
-              "end": 25.377
-            },
-            {
-              "text": "up!",
-              "start": 25.377,
-              "end": 25.583
+              "text": "LIFT!",
+              "start": 27.483,
+              "end": 27.918
             }
           ]
         }
       ],
       "talkEnv": [
-        0.661,
+        0.457,
+        0.868,
+        0.998,
+        0.589,
+        1.0,
+        1.0,
+        0.831,
+        0.306,
+        0.912,
+        0.696,
+        0.703,
+        0.659,
+        0.337,
+        0.782,
+        0.644,
+        0.774,
+        0.726,
+        0.679,
+        0.628,
+        0.125,
+        0.184,
+        0.078,
+        0.549,
         0.935,
+        0.629,
+        0.597,
+        0.522,
+        0.749,
+        0.695,
+        0.402,
+        0.165,
+        0.192,
+        0.154,
+        0.057,
+        0.053
+      ],
+      "timingMethod": "char-weight-estimate",
+      "emote": "excited",
+      "gesture": "pointUp"
+    },
+    {
+      "id": "a_lq",
+      "sceneId": "a02_wing",
+      "speaker": "milo",
+      "text": "Quick question! Which way does a wing push the air?",
+      "start": 28.308,
+      "end": 31.935,
+      "dur": 3.627,
+      "words": [
+        {
+          "text": "Quick",
+          "start": 28.358,
+          "end": 28.772
+        },
+        {
+          "text": "question!",
+          "start": 28.772,
+          "end": 29.551
+        },
+        {
+          "text": "Which",
+          "start": 29.551,
+          "end": 29.966
+        },
+        {
+          "text": "way",
+          "start": 29.966,
+          "end": 30.214
+        },
+        {
+          "text": "does",
+          "start": 30.214,
+          "end": 30.546
+        },
+        {
+          "text": "a",
+          "start": 30.546,
+          "end": 30.629
+        },
+        {
+          "text": "wing",
+          "start": 30.629,
+          "end": 30.96
+        },
+        {
+          "text": "push",
+          "start": 30.96,
+          "end": 31.291
+        },
+        {
+          "text": "the",
+          "start": 31.291,
+          "end": 31.54
+        },
+        {
+          "text": "air?",
+          "start": 31.54,
+          "end": 31.905
+        }
+      ],
+      "cues": [
+        {
+          "start": 28.358,
+          "end": 29.541,
+          "text": "Quick question!",
+          "words": [
+            {
+              "text": "Quick",
+              "start": 28.358,
+              "end": 28.772
+            },
+            {
+              "text": "question!",
+              "start": 28.772,
+              "end": 29.551
+            }
+          ]
+        },
+        {
+          "start": 29.551,
+          "end": 31.935,
+          "text": "Which way does a wing push the air?",
+          "words": [
+            {
+              "text": "Which",
+              "start": 29.551,
+              "end": 29.966
+            },
+            {
+              "text": "way",
+              "start": 29.966,
+              "end": 30.214
+            },
+            {
+              "text": "does",
+              "start": 30.214,
+              "end": 30.546
+            },
+            {
+              "text": "a",
+              "start": 30.546,
+              "end": 30.629
+            },
+            {
+              "text": "wing",
+              "start": 30.629,
+              "end": 30.96
+            },
+            {
+              "text": "push",
+              "start": 30.96,
+              "end": 31.291
+            },
+            {
+              "text": "the",
+              "start": 31.291,
+              "end": 31.54
+            },
+            {
+              "text": "air?",
+              "start": 31.54,
+              "end": 31.905
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.195,
+        0.577,
         1.0,
-        0.551,
+        0.27,
+        0.24,
+        0.422,
         1.0,
-        0.99,
-        0.538,
-        0.99,
-        0.852,
-        0.873,
-        0.821,
-        0.775,
-        0.692,
-        0.715,
-        0.762,
-        0.246,
-        0.742,
-        0.701,
-        0.663,
-        0.66,
-        0.35,
-        0.187,
-        0.14,
-        0.052
+        1.0,
+        0.601,
+        0.313,
+        0.617,
+        0.553,
+        0.463,
+        0.3,
+        0.183,
+        0.773,
+        0.388,
+        0.465,
+        0.926,
+        0.961,
+        0.783,
+        0.636,
+        0.725,
+        0.565,
+        0.729,
+        0.689,
+        0.607,
+        0.281,
+        0.557,
+        0.803,
+        0.454,
+        0.412,
+        0.533,
+        0.531,
+        0.496,
+        0.621,
+        0.576,
+        0.414,
+        0.304,
+        0.111,
+        0.076,
+        0.057,
+        0.062
+      ],
+      "timingMethod": "char-weight-estimate",
+      "emote": "curious",
+      "gesture": "think"
+    },
+    {
+      "id": "a_l7",
+      "sceneId": "a02_wing",
+      "speaker": "milo",
+      "text": "Down! Push air down, and lift goes up!",
+      "start": 35.295,
+      "end": 38.004,
+      "dur": 2.709,
+      "words": [
+        {
+          "text": "Down!",
+          "start": 35.345,
+          "end": 35.786
+        },
+        {
+          "text": "Push",
+          "start": 35.786,
+          "end": 36.113
+        },
+        {
+          "text": "air",
+          "start": 36.113,
+          "end": 36.358
+        },
+        {
+          "text": "down,",
+          "start": 36.358,
+          "end": 36.798
+        },
+        {
+          "text": "and",
+          "start": 36.798,
+          "end": 37.043
+        },
+        {
+          "text": "lift",
+          "start": 37.043,
+          "end": 37.37
+        },
+        {
+          "text": "goes",
+          "start": 37.37,
+          "end": 37.697
+        },
+        {
+          "text": "up!",
+          "start": 37.697,
+          "end": 37.974
+        }
+      ],
+      "cues": [
+        {
+          "start": 35.345,
+          "end": 35.776,
+          "text": "Down!",
+          "words": [
+            {
+              "text": "Down!",
+              "start": 35.345,
+              "end": 35.786
+            }
+          ]
+        },
+        {
+          "start": 35.786,
+          "end": 38.004,
+          "text": "Push air down, and lift goes up!",
+          "words": [
+            {
+              "text": "Push",
+              "start": 35.786,
+              "end": 36.113
+            },
+            {
+              "text": "air",
+              "start": 36.113,
+              "end": 36.358
+            },
+            {
+              "text": "down,",
+              "start": 36.358,
+              "end": 36.798
+            },
+            {
+              "text": "and",
+              "start": 36.798,
+              "end": 37.043
+            },
+            {
+              "text": "lift",
+              "start": 37.043,
+              "end": 37.37
+            },
+            {
+              "text": "goes",
+              "start": 37.37,
+              "end": 37.697
+            },
+            {
+              "text": "up!",
+              "start": 37.697,
+              "end": 37.974
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.249,
+        0.968,
+        1.0,
+        0.986,
+        0.965,
+        0.653,
+        0.406,
+        1.0,
+        0.76,
+        0.496,
+        0.766,
+        0.938,
+        0.512,
+        0.85,
+        0.737,
+        0.694,
+        0.651,
+        0.642,
+        0.736,
+        0.63,
+        0.209,
+        0.698,
+        0.814,
+        0.611,
+        0.527,
+        0.688,
+        0.476,
+        0.112,
+        0.245,
+        0.126,
+        0.053,
+        0.065
       ],
       "timingMethod": "char-weight-estimate",
       "emote": "excited",
@@ -1283,109 +1573,117 @@
       "sceneId": "a03_outro",
       "speaker": "milo",
       "text": "Now you know the secret of lift!",
-      "start": 26.363,
-      "end": 27.899,
-      "dur": 1.536,
+      "start": 38.754,
+      "end": 40.973,
+      "dur": 2.219,
       "words": [
         {
           "text": "Now",
-          "start": 26.413,
-          "end": 26.578
+          "start": 38.804,
+          "end": 39.047
         },
         {
           "text": "you",
-          "start": 26.578,
-          "end": 26.744
+          "start": 39.047,
+          "end": 39.29
         },
         {
           "text": "know",
-          "start": 26.744,
-          "end": 26.965
+          "start": 39.29,
+          "end": 39.614
         },
         {
           "text": "the",
-          "start": 26.965,
-          "end": 27.13
+          "start": 39.614,
+          "end": 39.857
         },
         {
           "text": "secret",
-          "start": 27.13,
-          "end": 27.461
+          "start": 39.857,
+          "end": 40.343
         },
         {
           "text": "of",
-          "start": 27.461,
-          "end": 27.571
+          "start": 40.343,
+          "end": 40.505
         },
         {
           "text": "lift!",
-          "start": 27.571,
-          "end": 27.869
+          "start": 40.505,
+          "end": 40.943
         }
       ],
       "cues": [
         {
-          "start": 26.413,
-          "end": 27.899,
+          "start": 38.804,
+          "end": 40.973,
           "text": "Now you know the secret of lift!",
           "words": [
             {
               "text": "Now",
-              "start": 26.413,
-              "end": 26.578
+              "start": 38.804,
+              "end": 39.047
             },
             {
               "text": "you",
-              "start": 26.578,
-              "end": 26.744
+              "start": 39.047,
+              "end": 39.29
             },
             {
               "text": "know",
-              "start": 26.744,
-              "end": 26.965
+              "start": 39.29,
+              "end": 39.614
             },
             {
               "text": "the",
-              "start": 26.965,
-              "end": 27.13
+              "start": 39.614,
+              "end": 39.857
             },
             {
               "text": "secret",
-              "start": 27.13,
-              "end": 27.461
+              "start": 39.857,
+              "end": 40.343
             },
             {
               "text": "of",
-              "start": 27.461,
-              "end": 27.571
+              "start": 40.343,
+              "end": 40.505
             },
             {
               "text": "lift!",
-              "start": 27.571,
-              "end": 27.869
+              "start": 40.505,
+              "end": 40.943
             }
           ]
         }
       ],
       "talkEnv": [
-        0.581,
-        0.992,
-        0.997,
-        0.987,
+        0.428,
+        0.818,
         1.0,
-        0.753,
-        0.635,
-        0.688,
-        0.254,
-        0.814,
-        0.668,
-        0.605,
-        0.738,
-        0.418,
-        0.162,
-        0.202,
-        0.122,
-        0.084
+        1.0,
+        0.958,
+        0.914,
+        0.943,
+        0.92,
+        0.683,
+        0.628,
+        0.578,
+        0.727,
+        0.309,
+        0.647,
+        0.818,
+        0.683,
+        0.459,
+        0.733,
+        0.835,
+        0.544,
+        0.19,
+        0.144,
+        0.228,
+        0.128,
+        0.093,
+        0.063
       ],
       "timingMethod": "char-weight-estimate",
       "emote": "excited",
@@ -1396,182 +1694,186 @@
       "sceneId": "a03_outro",
       "speaker": "zuzu",
       "text": "Ask a grown-up to follow Tiny Encounters for more big discoveries!",
-      "start": 28.259,
-      "end": 31.982,
-      "dur": 3.723,
+      "start": 41.333,
+      "end": 45.399,
+      "dur": 4.066,
       "words": [
         {
           "text": "Ask",
-          "start": 28.309,
-          "end": 28.506
+          "start": 41.383,
+          "end": 41.599
         },
         {
           "text": "a",
-          "start": 28.506,
-          "end": 28.572
+          "start": 41.599,
+          "end": 41.671
         },
         {
           "text": "grown-up",
-          "start": 28.572,
-          "end": 29.032
+          "start": 41.671,
+          "end": 42.174
         },
         {
           "text": "to",
-          "start": 29.032,
-          "end": 29.164
+          "start": 42.174,
+          "end": 42.318
         },
         {
           "text": "follow",
-          "start": 29.164,
-          "end": 29.558
+          "start": 42.318,
+          "end": 42.75
         },
         {
           "text": "Tiny",
-          "start": 29.558,
-          "end": 29.821
+          "start": 42.75,
+          "end": 43.038
         },
         {
           "text": "Encounters",
-          "start": 29.821,
-          "end": 30.479
+          "start": 43.038,
+          "end": 43.757
         },
         {
           "text": "for",
-          "start": 30.479,
-          "end": 30.676
+          "start": 43.757,
+          "end": 43.973
         },
         {
           "text": "more",
-          "start": 30.676,
-          "end": 30.939
+          "start": 43.973,
+          "end": 44.261
         },
         {
           "text": "big",
-          "start": 30.939,
-          "end": 31.137
+          "start": 44.261,
+          "end": 44.476
         },
         {
           "text": "discoveries!",
-          "start": 31.137,
-          "end": 31.952
+          "start": 44.476,
+          "end": 45.369
         }
       ],
       "cues": [
         {
-          "start": 28.309,
-          "end": 30.529,
+          "start": 41.383,
+          "end": 43.747,
           "text": "Ask a grown-up to follow Tiny Encounters",
           "words": [
             {
               "text": "Ask",
-              "start": 28.309,
-              "end": 28.506
+              "start": 41.383,
+              "end": 41.599
             },
             {
               "text": "a",
-              "start": 28.506,
-              "end": 28.572
+              "start": 41.599,
+              "end": 41.671
             },
             {
               "text": "grown-up",
-              "start": 28.572,
-              "end": 29.032
+              "start": 41.671,
+              "end": 42.174
             },
             {
               "text": "to",
-              "start": 29.032,
-              "end": 29.164
+              "start": 42.174,
+              "end": 42.318
             },
             {
               "text": "follow",
-              "start": 29.164,
-              "end": 29.558
+              "start": 42.318,
+              "end": 42.75
             },
             {
               "text": "Tiny",
-              "start": 29.558,
-              "end": 29.821
+              "start": 42.75,
+              "end": 43.038
             },
             {
               "text": "Encounters",
-              "start": 29.821,
-              "end": 30.479
+              "start": 43.038,
+              "end": 43.757
             }
           ]
         },
         {
-          "start": 30.479,
-          "end": 31.982,
+          "start": 43.757,
+          "end": 45.399,
           "text": "for more big discoveries!",
           "words": [
             {
               "text": "for",
-              "start": 30.479,
-              "end": 30.676
+              "start": 43.757,
+              "end": 43.973
             },
             {
               "text": "more",
-              "start": 30.676,
-              "end": 30.939
+              "start": 43.973,
+              "end": 44.261
             },
             {
               "text": "big",
-              "start": 30.939,
-              "end": 31.137
+              "start": 44.261,
+              "end": 44.476
             },
             {
               "text": "discoveries!",
-              "start": 31.137,
-              "end": 31.952
+              "start": 44.476,
+              "end": 45.369
             }
           ]
         }
       ],
       "talkEnv": [
-        0.841,
+        0.852,
+        0.909,
+        0.594,
+        0.412,
+        0.781,
+        0.598,
+        1.0,
+        0.979,
+        0.906,
+        0.633,
+        0.032,
+        0.659,
+        0.191,
+        1.0,
+        0.936,
+        0.777,
         0.747,
-        0.444,
-        0.71,
-        0.639,
+        0.243,
+        0.254,
+        0.754,
+        0.998,
         1.0,
-        0.997,
-        0.833,
-        0.346,
-        0.209,
-        0.608,
-        0.676,
-        1.0,
-        0.783,
-        0.768,
-        0.43,
-        0.28,
-        0.705,
-        0.922,
-        1.0,
-        0.764,
-        0.824,
-        0.255,
-        0.749,
-        0.649,
-        0.429,
-        0.532,
-        0.366,
-        0.206,
-        0.684,
-        0.856,
-        0.872,
-        0.764,
-        0.632,
-        0.77,
-        0.284,
-        0.534,
-        0.425,
-        0.725,
-        0.507,
-        0.442,
-        0.377,
-        0.286,
-        0.274
+        0.808,
+        0.92,
+        0.226,
+        0.732,
+        0.808,
+        0.538,
+        0.522,
+        0.483,
+        0.374,
+        0.188,
+        0.708,
+        0.904,
+        0.92,
+        0.842,
+        0.562,
+        0.876,
+        0.342,
+        0.591,
+        0.492,
+        0.637,
+        0.803,
+        0.458,
+        0.486,
+        0.387,
+        0.327,
+        0.32
       ],
       "timingMethod": "char-weight-estimate",
       "emote": "excited",
@@ -1582,8 +1884,8 @@
     {
       "id": "a_p1",
       "sceneId": "a02_wing",
-      "start": 21.586,
-      "end": 23.586,
+      "start": 32.295,
+      "end": 35.295,
       "prompt": "Which way does a wing push the air?",
       "hint": "Pause and think!",
       "y": {
@@ -1595,59 +1897,71 @@
     "scenes": {
       "a01_hook": {
         "start": 0.0,
-        "end": 7.046
+        "end": 8.504
       },
       "a02_wing": {
-        "start": 7.046,
-        "end": 25.963
+        "start": 8.504,
+        "end": 38.354
       },
       "a03_outro": {
-        "start": 25.963,
-        "end": 32.282
+        "start": 38.354,
+        "end": 45.699
       }
     },
     "lines": {
       "a_l1": {
         "start": 0.45,
-        "end": 3.584
+        "end": 3.911
       },
       "a_l2": {
-        "start": 3.944,
-        "end": 6.696
+        "start": 4.271,
+        "end": 8.154
       },
       "a_l3": {
-        "start": 7.496,
-        "end": 10.163
+        "start": 8.954,
+        "end": 12.709
       },
       "a_l4": {
-        "start": 10.523,
-        "end": 14.192
+        "start": 13.069,
+        "end": 15.373
+      },
+      "a_l4b": {
+        "start": 15.733,
+        "end": 18.122
       },
       "a_l5": {
-        "start": 14.552,
-        "end": 17.133
+        "start": 18.482,
+        "end": 22.258
       },
       "a_l6": {
-        "start": 17.493,
-        "end": 21.226
+        "start": 22.618,
+        "end": 24.623
+      },
+      "a_l6b": {
+        "start": 24.983,
+        "end": 27.948
+      },
+      "a_lq": {
+        "start": 28.308,
+        "end": 31.935
       },
       "a_l7": {
-        "start": 23.586,
-        "end": 25.613
+        "start": 35.295,
+        "end": 38.004
       },
       "a_l8": {
-        "start": 26.363,
-        "end": 27.899
+        "start": 38.754,
+        "end": 40.973
       },
       "a_l9": {
-        "start": 28.259,
-        "end": 31.982
+        "start": 41.333,
+        "end": 45.399
       }
     },
     "pauses": {
       "a_p1": {
-        "start": 21.586,
-        "end": 23.586
+        "start": 32.295,
+        "end": 35.295
       }
     }
   }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.0",
   "productionId": "airplanes-short-thrust",
-  "duration": 39.521,
+  "duration": 46.065,
   "fps": 30,
   "sampleRate": 48000,
   "scenes": [
@@ -14,13 +14,13 @@
     {
       "id": "b02_prop",
       "start": 5.234,
-      "end": 32.232,
+      "end": 38.776,
       "environment": "airfield"
     },
     {
       "id": "b03_outro",
-      "start": 32.232,
-      "end": 39.521,
+      "start": 38.776,
+      "end": 46.065,
       "environment": "cloudcanyon"
     }
   ],
@@ -83,7 +83,7 @@
       "cues": [
         {
           "start": 0.5,
-          "end": 2.069,
+          "end": 2.009,
           "text": "This airplane is really heavy!",
           "words": [
             {
@@ -318,7 +318,7 @@
       "cues": [
         {
           "start": 5.734,
-          "end": 7.56,
+          "end": 7.5,
           "text": "The propeller spins and pushes air",
           "words": [
             {
@@ -454,7 +454,7 @@
       "cues": [
         {
           "start": 8.526,
-          "end": 10.494,
+          "end": 10.434,
           "text": "And the air pushes the airplane forward!",
           "words": [
             {
@@ -545,337 +545,485 @@
       "id": "b_l5",
       "sceneId": "b02_prop",
       "speaker": "tilly",
-      "text": "That push is called THRUST. Jet engines do it too, by pushing hot air backward.",
+      "text": "That push is called THRUST. Jet engines do it too, by pushing hot gas backward.",
       "start": 11.247,
-      "end": 16.602,
-      "dur": 5.355,
+      "end": 16.751,
+      "dur": 5.504,
       "words": [
         {
           "text": "That",
           "start": 11.297,
-          "end": 11.616
+          "end": 11.625
         },
         {
           "text": "push",
-          "start": 11.616,
-          "end": 11.934
+          "start": 11.625,
+          "end": 11.952
         },
         {
           "text": "is",
-          "start": 11.934,
-          "end": 12.094
+          "start": 11.952,
+          "end": 12.116
         },
         {
           "text": "called",
-          "start": 12.094,
-          "end": 12.572
+          "start": 12.116,
+          "end": 12.608
         },
         {
           "text": "THRUST.",
-          "start": 12.572,
-          "end": 13.161
+          "start": 12.608,
+          "end": 13.214
         },
         {
           "text": "Jet",
-          "start": 13.161,
-          "end": 13.4
+          "start": 13.214,
+          "end": 13.46
         },
         {
           "text": "engines",
-          "start": 13.4,
-          "end": 13.958
+          "start": 13.46,
+          "end": 14.034
         },
         {
           "text": "do",
-          "start": 13.958,
-          "end": 14.118
+          "start": 14.034,
+          "end": 14.197
         },
         {
           "text": "it",
-          "start": 14.118,
-          "end": 14.277
+          "start": 14.197,
+          "end": 14.361
         },
         {
           "text": "too,",
-          "start": 14.277,
-          "end": 14.628
+          "start": 14.361,
+          "end": 14.722
         },
         {
           "text": "by",
-          "start": 14.628,
-          "end": 14.787
+          "start": 14.722,
+          "end": 14.886
         },
         {
           "text": "pushing",
-          "start": 14.787,
-          "end": 15.345
+          "start": 14.886,
+          "end": 15.459
         },
         {
           "text": "hot",
-          "start": 15.345,
-          "end": 15.584
+          "start": 15.459,
+          "end": 15.705
         },
         {
-          "text": "air",
-          "start": 15.584,
-          "end": 15.823
+          "text": "gas",
+          "start": 15.705,
+          "end": 15.951
         },
         {
           "text": "backward.",
-          "start": 15.823,
-          "end": 16.572
+          "start": 15.951,
+          "end": 16.721
         }
       ],
       "cues": [
         {
           "start": 11.297,
-          "end": 13.211,
+          "end": 13.204,
           "text": "That push is called THRUST.",
           "words": [
             {
               "text": "That",
               "start": 11.297,
-              "end": 11.616
+              "end": 11.625
             },
             {
               "text": "push",
-              "start": 11.616,
-              "end": 11.934
+              "start": 11.625,
+              "end": 11.952
             },
             {
               "text": "is",
-              "start": 11.934,
-              "end": 12.094
+              "start": 11.952,
+              "end": 12.116
             },
             {
               "text": "called",
-              "start": 12.094,
-              "end": 12.572
+              "start": 12.116,
+              "end": 12.608
             },
             {
               "text": "THRUST.",
-              "start": 12.572,
-              "end": 13.161
+              "start": 12.608,
+              "end": 13.214
             }
           ]
         },
         {
-          "start": 13.161,
-          "end": 14.678,
+          "start": 13.214,
+          "end": 14.712,
           "text": "Jet engines do it too,",
           "words": [
             {
               "text": "Jet",
-              "start": 13.161,
-              "end": 13.4
+              "start": 13.214,
+              "end": 13.46
             },
             {
               "text": "engines",
-              "start": 13.4,
-              "end": 13.958
+              "start": 13.46,
+              "end": 14.034
             },
             {
               "text": "do",
-              "start": 13.958,
-              "end": 14.118
+              "start": 14.034,
+              "end": 14.197
             },
             {
               "text": "it",
-              "start": 14.118,
-              "end": 14.277
+              "start": 14.197,
+              "end": 14.361
             },
             {
               "text": "too,",
-              "start": 14.277,
-              "end": 14.628
+              "start": 14.361,
+              "end": 14.722
             }
           ]
         },
         {
-          "start": 14.628,
-          "end": 16.602,
-          "text": "by pushing hot air backward.",
+          "start": 14.722,
+          "end": 16.751,
+          "text": "by pushing hot gas backward.",
           "words": [
             {
               "text": "by",
-              "start": 14.628,
-              "end": 14.787
+              "start": 14.722,
+              "end": 14.886
             },
             {
               "text": "pushing",
-              "start": 14.787,
-              "end": 15.345
+              "start": 14.886,
+              "end": 15.459
             },
             {
               "text": "hot",
-              "start": 15.345,
-              "end": 15.584
+              "start": 15.459,
+              "end": 15.705
             },
             {
-              "text": "air",
-              "start": 15.584,
-              "end": 15.823
+              "text": "gas",
+              "start": 15.705,
+              "end": 15.951
             },
             {
               "text": "backward.",
-              "start": 15.823,
-              "end": 16.572
+              "start": 15.951,
+              "end": 16.721
             }
           ]
         }
       ],
       "talkEnv": [
-        0.849,
-        0.832,
-        0.168,
-        0.721,
-        0.78,
-        0.56,
-        0.715,
-        0.333,
-        0.63,
-        0.609,
-        0.293,
-        0.166,
-        0.607,
-        0.548,
-        0.276,
-        0.516,
-        0.351,
-        0.245,
+        0.859,
+        0.833,
+        0.164,
+        0.727,
+        0.794,
+        0.566,
+        0.712,
+        0.324,
+        0.638,
+        0.623,
+        0.317,
+        0.183,
+        0.619,
+        0.561,
+        0.278,
+        0.49,
+        0.338,
+        0.231,
         0.034,
         0.026,
         0.019,
-        0.014,
+        0.015,
         0.012,
-        0.731,
-        0.933,
-        0.95,
-        0.408,
+        0.767,
+        0.964,
+        0.956,
+        0.475,
         1.0,
         1.0,
-        0.953,
+        0.966,
         1.0,
         1.0,
-        0.623,
-        0.872,
-        0.83,
-        0.417,
-        0.464,
-        0.54,
-        0.666,
-        0.409,
-        0.33,
-        0.041,
-        0.03,
-        0.744,
-        0.913,
-        0.217,
-        0.8,
-        0.693,
-        0.733,
-        0.746,
-        0.448,
-        0.81,
-        0.828,
-        0.242,
-        0.691,
-        0.656,
-        0.595,
-        0.601,
-        0.591,
-        0.341,
-        0.322,
+        0.634,
+        0.879,
+        0.839,
+        0.444,
+        0.459,
+        0.536,
+        0.67,
+        0.411,
+        0.359,
+        0.042,
+        0.035,
+        0.022,
+        0.931,
+        0.823,
+        0.175,
+        0.895,
+        0.559,
+        0.838,
+        0.715,
+        0.77,
+        0.85,
+        0.286,
+        0.501,
+        0.704,
+        0.603,
+        0.549,
+        0.454,
+        0.602,
+        0.582,
+        0.157,
+        0.356,
         0.308,
-        0.29,
-        0.152
+        0.288,
+        0.092
       ],
       "timingMethod": "char-weight-estimate",
       "emote": "happy",
       "gesture": "explain"
     },
     {
-      "id": "b_l6",
+      "id": "b_lq",
       "sceneId": "b02_prop",
-      "speaker": "milo",
-      "text": "Air! But something pushes back, right?",
-      "start": 18.962,
-      "end": 20.647,
-      "dur": 1.685,
+      "speaker": "tilly",
+      "text": "Quick question! What does a propeller push backward?",
+      "start": 17.111,
+      "end": 19.97,
+      "dur": 2.859,
       "words": [
         {
-          "text": "Air!",
-          "start": 19.012,
-          "end": 19.219
+          "text": "Quick",
+          "start": 17.161,
+          "end": 17.464
         },
         {
-          "text": "But",
-          "start": 19.219,
-          "end": 19.359
+          "text": "question!",
+          "start": 17.464,
+          "end": 18.035
         },
         {
-          "text": "something",
-          "start": 19.359,
-          "end": 19.782
+          "text": "What",
+          "start": 18.035,
+          "end": 18.277
         },
         {
-          "text": "pushes",
-          "start": 19.782,
-          "end": 20.063
+          "text": "does",
+          "start": 18.277,
+          "end": 18.52
         },
         {
-          "text": "back,",
-          "start": 20.063,
-          "end": 20.317
+          "text": "a",
+          "start": 18.52,
+          "end": 18.581
         },
         {
-          "text": "right?",
-          "start": 20.317,
-          "end": 20.617
+          "text": "propeller",
+          "start": 18.581,
+          "end": 19.127
+        },
+        {
+          "text": "push",
+          "start": 19.127,
+          "end": 19.369
+        },
+        {
+          "text": "backward?",
+          "start": 19.369,
+          "end": 19.94
         }
       ],
       "cues": [
         {
-          "start": 19.012,
-          "end": 19.269,
-          "text": "Air!",
+          "start": 17.161,
+          "end": 18.025,
+          "text": "Quick question!",
           "words": [
             {
-              "text": "Air!",
-              "start": 19.012,
-              "end": 19.219
+              "text": "Quick",
+              "start": 17.161,
+              "end": 17.464
+            },
+            {
+              "text": "question!",
+              "start": 17.464,
+              "end": 18.035
             }
           ]
         },
         {
-          "start": 19.219,
-          "end": 20.647,
+          "start": 18.035,
+          "end": 19.97,
+          "text": "What does a propeller push backward?",
+          "words": [
+            {
+              "text": "What",
+              "start": 18.035,
+              "end": 18.277
+            },
+            {
+              "text": "does",
+              "start": 18.277,
+              "end": 18.52
+            },
+            {
+              "text": "a",
+              "start": 18.52,
+              "end": 18.581
+            },
+            {
+              "text": "propeller",
+              "start": 18.581,
+              "end": 19.127
+            },
+            {
+              "text": "push",
+              "start": 19.127,
+              "end": 19.369
+            },
+            {
+              "text": "backward?",
+              "start": 19.369,
+              "end": 19.94
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.281,
+        0.999,
+        0.124,
+        0.257,
+        0.962,
+        0.7,
+        0.38,
+        0.556,
+        0.509,
+        0.438,
+        0.128,
+        0.04,
+        0.027,
+        0.018,
+        0.789,
+        1.0,
+        0.966,
+        1.0,
+        0.8,
+        0.67,
+        0.768,
+        0.923,
+        0.852,
+        0.314,
+        0.758,
+        0.678,
+        0.502,
+        0.687,
+        0.728,
+        0.485,
+        0.396,
+        0.417,
+        0.362,
+        0.228
+      ],
+      "timingMethod": "char-weight-estimate",
+      "emote": "curious",
+      "gesture": "think"
+    },
+    {
+      "id": "b_l6",
+      "sceneId": "b02_prop",
+      "speaker": "milo",
+      "text": "Air! But something pushes back, right?",
+      "start": 23.33,
+      "end": 25.015,
+      "dur": 1.685,
+      "words": [
+        {
+          "text": "Air!",
+          "start": 23.38,
+          "end": 23.587
+        },
+        {
+          "text": "But",
+          "start": 23.587,
+          "end": 23.727
+        },
+        {
+          "text": "something",
+          "start": 23.727,
+          "end": 24.15
+        },
+        {
+          "text": "pushes",
+          "start": 24.15,
+          "end": 24.431
+        },
+        {
+          "text": "back,",
+          "start": 24.431,
+          "end": 24.685
+        },
+        {
+          "text": "right?",
+          "start": 24.685,
+          "end": 24.985
+        }
+      ],
+      "cues": [
+        {
+          "start": 23.38,
+          "end": 23.577,
+          "text": "Air!",
+          "words": [
+            {
+              "text": "Air!",
+              "start": 23.38,
+              "end": 23.587
+            }
+          ]
+        },
+        {
+          "start": 23.587,
+          "end": 25.015,
           "text": "But something pushes back, right?",
           "words": [
             {
               "text": "But",
-              "start": 19.219,
-              "end": 19.359
+              "start": 23.587,
+              "end": 23.727
             },
             {
               "text": "something",
-              "start": 19.359,
-              "end": 19.782
+              "start": 23.727,
+              "end": 24.15
             },
             {
               "text": "pushes",
-              "start": 19.782,
-              "end": 20.063
+              "start": 24.15,
+              "end": 24.431
             },
             {
               "text": "back,",
-              "start": 20.063,
-              "end": 20.317
+              "start": 24.431,
+              "end": 24.685
             },
             {
               "text": "right?",
-              "start": 20.317,
-              "end": 20.617
+              "start": 24.685,
+              "end": 24.985
             }
           ]
         }
@@ -915,140 +1063,140 @@
       "sceneId": "b02_prop",
       "speaker": "tilly",
       "text": "Yes! DRAG is air pushing back. Smooth shapes cut through it!",
-      "start": 21.007,
-      "end": 24.783,
+      "start": 25.375,
+      "end": 29.151,
       "dur": 3.776,
       "words": [
         {
           "text": "Yes!",
-          "start": 21.057,
-          "end": 21.375
+          "start": 25.425,
+          "end": 25.743
         },
         {
           "text": "DRAG",
-          "start": 21.375,
-          "end": 21.663
+          "start": 25.743,
+          "end": 26.031
         },
         {
           "text": "is",
-          "start": 21.663,
-          "end": 21.808
+          "start": 26.031,
+          "end": 26.176
         },
         {
           "text": "air",
-          "start": 21.808,
-          "end": 22.024
+          "start": 26.176,
+          "end": 26.392
         },
         {
           "text": "pushing",
-          "start": 22.024,
-          "end": 22.53
+          "start": 26.392,
+          "end": 26.898
         },
         {
           "text": "back.",
-          "start": 22.53,
-          "end": 22.919
+          "start": 26.898,
+          "end": 27.287
         },
         {
           "text": "Smooth",
-          "start": 22.919,
-          "end": 23.353
+          "start": 27.287,
+          "end": 27.721
         },
         {
           "text": "shapes",
-          "start": 23.353,
-          "end": 23.786
+          "start": 27.721,
+          "end": 28.154
         },
         {
           "text": "cut",
-          "start": 23.786,
-          "end": 24.002
+          "start": 28.154,
+          "end": 28.37
         },
         {
           "text": "through",
-          "start": 24.002,
-          "end": 24.508
+          "start": 28.37,
+          "end": 28.876
         },
         {
           "text": "it!",
-          "start": 24.508,
-          "end": 24.753
+          "start": 28.876,
+          "end": 29.121
         }
       ],
       "cues": [
         {
-          "start": 21.057,
-          "end": 21.425,
+          "start": 25.425,
+          "end": 25.733,
           "text": "Yes!",
           "words": [
             {
               "text": "Yes!",
-              "start": 21.057,
-              "end": 21.375
+              "start": 25.425,
+              "end": 25.743
             }
           ]
         },
         {
-          "start": 21.375,
-          "end": 22.969,
+          "start": 25.743,
+          "end": 27.277,
           "text": "DRAG is air pushing back.",
           "words": [
             {
               "text": "DRAG",
-              "start": 21.375,
-              "end": 21.663
+              "start": 25.743,
+              "end": 26.031
             },
             {
               "text": "is",
-              "start": 21.663,
-              "end": 21.808
+              "start": 26.031,
+              "end": 26.176
             },
             {
               "text": "air",
-              "start": 21.808,
-              "end": 22.024
+              "start": 26.176,
+              "end": 26.392
             },
             {
               "text": "pushing",
-              "start": 22.024,
-              "end": 22.53
+              "start": 26.392,
+              "end": 26.898
             },
             {
               "text": "back.",
-              "start": 22.53,
-              "end": 22.919
+              "start": 26.898,
+              "end": 27.287
             }
           ]
         },
         {
-          "start": 22.919,
-          "end": 24.783,
+          "start": 27.287,
+          "end": 29.151,
           "text": "Smooth shapes cut through it!",
           "words": [
             {
               "text": "Smooth",
-              "start": 22.919,
-              "end": 23.353
+              "start": 27.287,
+              "end": 27.721
             },
             {
               "text": "shapes",
-              "start": 23.353,
-              "end": 23.786
+              "start": 27.721,
+              "end": 28.154
             },
             {
               "text": "cut",
-              "start": 23.786,
-              "end": 24.002
+              "start": 28.154,
+              "end": 28.37
             },
             {
               "text": "through",
-              "start": 24.002,
-              "end": 24.508
+              "start": 28.37,
+              "end": 28.876
             },
             {
               "text": "it!",
-              "start": 24.508,
-              "end": 24.753
+              "start": 28.876,
+              "end": 29.121
             }
           ]
         }
@@ -1109,143 +1257,143 @@
       "sceneId": "b02_prop",
       "speaker": "milo",
       "text": "So when thrust equals drag, the airplane goes at a steady speed?",
-      "start": 25.143,
-      "end": 28.727,
+      "start": 29.511,
+      "end": 33.095,
       "dur": 3.584,
       "words": [
         {
           "text": "So",
-          "start": 25.193,
-          "end": 25.323
+          "start": 29.561,
+          "end": 29.691
         },
         {
           "text": "when",
-          "start": 25.323,
-          "end": 25.584
+          "start": 29.691,
+          "end": 29.952
         },
         {
           "text": "thrust",
-          "start": 25.584,
-          "end": 25.975
+          "start": 29.952,
+          "end": 30.343
         },
         {
           "text": "equals",
-          "start": 25.975,
-          "end": 26.365
+          "start": 30.343,
+          "end": 30.733
         },
         {
           "text": "drag,",
-          "start": 26.365,
-          "end": 26.717
+          "start": 30.733,
+          "end": 31.085
         },
         {
           "text": "the",
-          "start": 26.717,
-          "end": 26.912
+          "start": 31.085,
+          "end": 31.28
         },
         {
           "text": "airplane",
-          "start": 26.912,
-          "end": 27.433
+          "start": 31.28,
+          "end": 31.801
         },
         {
           "text": "goes",
-          "start": 27.433,
-          "end": 27.694
+          "start": 31.801,
+          "end": 32.062
         },
         {
           "text": "at",
-          "start": 27.694,
-          "end": 27.824
+          "start": 32.062,
+          "end": 32.192
         },
         {
           "text": "a",
-          "start": 27.824,
-          "end": 27.889
+          "start": 32.192,
+          "end": 32.257
         },
         {
           "text": "steady",
-          "start": 27.889,
-          "end": 28.28
+          "start": 32.257,
+          "end": 32.648
         },
         {
           "text": "speed?",
-          "start": 28.28,
-          "end": 28.697
+          "start": 32.648,
+          "end": 33.065
         }
       ],
       "cues": [
         {
-          "start": 25.193,
-          "end": 26.767,
+          "start": 29.561,
+          "end": 31.075,
           "text": "So when thrust equals drag,",
           "words": [
             {
               "text": "So",
-              "start": 25.193,
-              "end": 25.323
+              "start": 29.561,
+              "end": 29.691
             },
             {
               "text": "when",
-              "start": 25.323,
-              "end": 25.584
+              "start": 29.691,
+              "end": 29.952
             },
             {
               "text": "thrust",
-              "start": 25.584,
-              "end": 25.975
+              "start": 29.952,
+              "end": 30.343
             },
             {
               "text": "equals",
-              "start": 25.975,
-              "end": 26.365
+              "start": 30.343,
+              "end": 30.733
             },
             {
               "text": "drag,",
-              "start": 26.365,
-              "end": 26.717
+              "start": 30.733,
+              "end": 31.085
             }
           ]
         },
         {
-          "start": 26.717,
-          "end": 28.727,
+          "start": 31.085,
+          "end": 33.095,
           "text": "the airplane goes at a steady speed?",
           "words": [
             {
               "text": "the",
-              "start": 26.717,
-              "end": 26.912
+              "start": 31.085,
+              "end": 31.28
             },
             {
               "text": "airplane",
-              "start": 26.912,
-              "end": 27.433
+              "start": 31.28,
+              "end": 31.801
             },
             {
               "text": "goes",
-              "start": 27.433,
-              "end": 27.694
+              "start": 31.801,
+              "end": 32.062
             },
             {
               "text": "at",
-              "start": 27.694,
-              "end": 27.824
+              "start": 32.062,
+              "end": 32.192
             },
             {
               "text": "a",
-              "start": 27.824,
-              "end": 27.889
+              "start": 32.192,
+              "end": 32.257
             },
             {
               "text": "steady",
-              "start": 27.889,
-              "end": 28.28
+              "start": 32.257,
+              "end": 32.648
             },
             {
               "text": "speed?",
-              "start": 28.28,
-              "end": 28.697
+              "start": 32.648,
+              "end": 33.065
             }
           ]
         }
@@ -1303,122 +1451,232 @@
       "id": "b_l9",
       "sceneId": "b02_prop",
       "speaker": "tilly",
-      "text": "Exactly! Thrust and drag, working together!",
-      "start": 29.087,
-      "end": 31.882,
-      "dur": 2.795,
+      "text": "Exactly! When thrust equals drag, the speed stays steady \u2014 they work together!",
+      "start": 33.455,
+      "end": 38.426,
+      "dur": 4.971,
       "words": [
         {
           "text": "Exactly!",
-          "start": 29.137,
-          "end": 29.719
+          "start": 33.505,
+          "end": 34.116
         },
         {
-          "text": "Thrust",
-          "start": 29.719,
-          "end": 30.134
+          "text": "When",
+          "start": 34.116,
+          "end": 34.407
         },
         {
-          "text": "and",
-          "start": 30.134,
-          "end": 30.342
+          "text": "thrust",
+          "start": 34.407,
+          "end": 34.844
+        },
+        {
+          "text": "equals",
+          "start": 34.844,
+          "end": 35.281
         },
         {
           "text": "drag,",
-          "start": 30.342,
-          "end": 30.716
+          "start": 35.281,
+          "end": 35.674
         },
         {
-          "text": "working",
-          "start": 30.716,
-          "end": 31.201
+          "text": "the",
+          "start": 35.674,
+          "end": 35.892
+        },
+        {
+          "text": "speed",
+          "start": 35.892,
+          "end": 36.256
+        },
+        {
+          "text": "stays",
+          "start": 36.256,
+          "end": 36.62
+        },
+        {
+          "text": "steady",
+          "start": 36.62,
+          "end": 37.057
+        },
+        {
+          "text": "\u2014",
+          "start": 37.057,
+          "end": 37.129
+        },
+        {
+          "text": "they",
+          "start": 37.129,
+          "end": 37.42
+        },
+        {
+          "text": "work",
+          "start": 37.42,
+          "end": 37.712
         },
         {
           "text": "together!",
-          "start": 31.201,
-          "end": 31.852
+          "start": 37.712,
+          "end": 38.396
         }
       ],
       "cues": [
         {
-          "start": 29.137,
-          "end": 29.769,
+          "start": 33.505,
+          "end": 34.106,
           "text": "Exactly!",
           "words": [
             {
               "text": "Exactly!",
-              "start": 29.137,
-              "end": 29.719
+              "start": 33.505,
+              "end": 34.116
             }
           ]
         },
         {
-          "start": 29.719,
-          "end": 31.882,
-          "text": "Thrust and drag, working together!",
+          "start": 34.116,
+          "end": 35.664,
+          "text": "When thrust equals drag,",
           "words": [
             {
-              "text": "Thrust",
-              "start": 29.719,
-              "end": 30.134
+              "text": "When",
+              "start": 34.116,
+              "end": 34.407
             },
             {
-              "text": "and",
-              "start": 30.134,
-              "end": 30.342
+              "text": "thrust",
+              "start": 34.407,
+              "end": 34.844
+            },
+            {
+              "text": "equals",
+              "start": 34.844,
+              "end": 35.281
             },
             {
               "text": "drag,",
-              "start": 30.342,
-              "end": 30.716
+              "start": 35.281,
+              "end": 35.674
+            }
+          ]
+        },
+        {
+          "start": 35.674,
+          "end": 37.702,
+          "text": "the speed stays steady \u2014 they work",
+          "words": [
+            {
+              "text": "the",
+              "start": 35.674,
+              "end": 35.892
             },
             {
-              "text": "working",
-              "start": 30.716,
-              "end": 31.201
+              "text": "speed",
+              "start": 35.892,
+              "end": 36.256
             },
+            {
+              "text": "stays",
+              "start": 36.256,
+              "end": 36.62
+            },
+            {
+              "text": "steady",
+              "start": 36.62,
+              "end": 37.057
+            },
+            {
+              "text": "\u2014",
+              "start": 37.057,
+              "end": 37.129
+            },
+            {
+              "text": "they",
+              "start": 37.129,
+              "end": 37.42
+            },
+            {
+              "text": "work",
+              "start": 37.42,
+              "end": 37.712
+            }
+          ]
+        },
+        {
+          "start": 37.712,
+          "end": 38.426,
+          "text": "together!",
+          "words": [
             {
               "text": "together!",
-              "start": 31.201,
-              "end": 31.852
+              "start": 37.712,
+              "end": 38.396
             }
           ]
         }
       ],
       "talkEnv": [
-        0.95,
-        0.922,
-        0.752,
-        0.854,
-        0.531,
-        0.158,
-        0.445,
-        0.357,
-        0.184,
-        0.032,
-        0.026,
-        0.018,
-        0.026,
-        0.514,
         1.0,
-        0.762,
-        0.759,
         1.0,
-        0.606,
-        0.762,
-        0.711,
-        0.61,
-        0.495,
-        0.378,
-        0.843,
-        0.324,
-        0.847,
-        0.677,
-        0.514,
-        0.644,
-        0.459,
+        0.842,
+        0.972,
+        0.629,
+        0.168,
+        0.444,
         0.33,
-        0.226
+        0.196,
+        0.034,
+        0.029,
+        0.021,
+        0.016,
+        0.686,
+        1.0,
+        0.92,
+        0.467,
+        1.0,
+        0.862,
+        0.434,
+        0.492,
+        0.916,
+        0.181,
+        0.84,
+        0.625,
+        0.378,
+        0.735,
+        0.736,
+        0.666,
+        0.543,
+        0.453,
+        0.093,
+        0.029,
+        0.847,
+        0.778,
+        0.434,
+        0.641,
+        0.864,
+        0.938,
+        0.57,
+        0.514,
+        0.844,
+        0.726,
+        0.527,
+        0.421,
+        0.784,
+        0.602,
+        0.462,
+        0.404,
+        0.615,
+        0.742,
+        0.715,
+        0.522,
+        0.388,
+        0.562,
+        0.539,
+        0.41,
+        0.324,
+        0.252
       ],
       "timingMethod": "char-weight-estimate",
       "emote": "excited",
@@ -1429,66 +1687,66 @@
       "sceneId": "b03_outro",
       "speaker": "milo",
       "text": "Thrust pushes the airplane forward!",
-      "start": 32.632,
-      "end": 34.424,
+      "start": 39.176,
+      "end": 40.968,
       "dur": 1.792,
       "words": [
         {
           "text": "Thrust",
-          "start": 32.682,
-          "end": 33.009
+          "start": 39.226,
+          "end": 39.553
         },
         {
           "text": "pushes",
-          "start": 33.009,
-          "end": 33.336
+          "start": 39.553,
+          "end": 39.88
         },
         {
           "text": "the",
-          "start": 33.336,
-          "end": 33.5
+          "start": 39.88,
+          "end": 40.044
         },
         {
           "text": "airplane",
-          "start": 33.5,
-          "end": 33.936
+          "start": 40.044,
+          "end": 40.48
         },
         {
           "text": "forward!",
-          "start": 33.936,
-          "end": 34.394
+          "start": 40.48,
+          "end": 40.938
         }
       ],
       "cues": [
         {
-          "start": 32.682,
-          "end": 34.424,
+          "start": 39.226,
+          "end": 40.968,
           "text": "Thrust pushes the airplane forward!",
           "words": [
             {
               "text": "Thrust",
-              "start": 32.682,
-              "end": 33.009
+              "start": 39.226,
+              "end": 39.553
             },
             {
               "text": "pushes",
-              "start": 33.009,
-              "end": 33.336
+              "start": 39.553,
+              "end": 39.88
             },
             {
               "text": "the",
-              "start": 33.336,
-              "end": 33.5
+              "start": 39.88,
+              "end": 40.044
             },
             {
               "text": "airplane",
-              "start": 33.5,
-              "end": 33.936
+              "start": 40.044,
+              "end": 40.48
             },
             {
               "text": "forward!",
-              "start": 33.936,
-              "end": 34.394
+              "start": 40.48,
+              "end": 40.938
             }
           ]
         }
@@ -1525,133 +1783,133 @@
       "sceneId": "b03_outro",
       "speaker": "tilly",
       "text": "Ask a grown-up to follow Tiny Encounters for more big discoveries!",
-      "start": 34.784,
-      "end": 39.221,
+      "start": 41.328,
+      "end": 45.765,
       "dur": 4.437,
       "words": [
         {
           "text": "Ask",
-          "start": 34.834,
-          "end": 35.07
+          "start": 41.378,
+          "end": 41.614
         },
         {
           "text": "a",
-          "start": 35.07,
-          "end": 35.149
+          "start": 41.614,
+          "end": 41.693
         },
         {
           "text": "grown-up",
-          "start": 35.149,
-          "end": 35.699
+          "start": 41.693,
+          "end": 42.243
         },
         {
           "text": "to",
-          "start": 35.699,
-          "end": 35.856
+          "start": 42.243,
+          "end": 42.4
         },
         {
           "text": "follow",
-          "start": 35.856,
-          "end": 36.328
+          "start": 42.4,
+          "end": 42.872
         },
         {
           "text": "Tiny",
-          "start": 36.328,
-          "end": 36.643
+          "start": 42.872,
+          "end": 43.187
         },
         {
           "text": "Encounters",
-          "start": 36.643,
-          "end": 37.43
+          "start": 43.187,
+          "end": 43.974
         },
         {
           "text": "for",
-          "start": 37.43,
-          "end": 37.665
+          "start": 43.974,
+          "end": 44.209
         },
         {
           "text": "more",
-          "start": 37.665,
-          "end": 37.98
+          "start": 44.209,
+          "end": 44.524
         },
         {
           "text": "big",
-          "start": 37.98,
-          "end": 38.216
+          "start": 44.524,
+          "end": 44.76
         },
         {
           "text": "discoveries!",
-          "start": 38.216,
-          "end": 39.191
+          "start": 44.76,
+          "end": 45.735
         }
       ],
       "cues": [
         {
-          "start": 34.834,
-          "end": 37.48,
+          "start": 41.378,
+          "end": 43.964,
           "text": "Ask a grown-up to follow Tiny Encounters",
           "words": [
             {
               "text": "Ask",
-              "start": 34.834,
-              "end": 35.07
+              "start": 41.378,
+              "end": 41.614
             },
             {
               "text": "a",
-              "start": 35.07,
-              "end": 35.149
+              "start": 41.614,
+              "end": 41.693
             },
             {
               "text": "grown-up",
-              "start": 35.149,
-              "end": 35.699
+              "start": 41.693,
+              "end": 42.243
             },
             {
               "text": "to",
-              "start": 35.699,
-              "end": 35.856
+              "start": 42.243,
+              "end": 42.4
             },
             {
               "text": "follow",
-              "start": 35.856,
-              "end": 36.328
+              "start": 42.4,
+              "end": 42.872
             },
             {
               "text": "Tiny",
-              "start": 36.328,
-              "end": 36.643
+              "start": 42.872,
+              "end": 43.187
             },
             {
               "text": "Encounters",
-              "start": 36.643,
-              "end": 37.43
+              "start": 43.187,
+              "end": 43.974
             }
           ]
         },
         {
-          "start": 37.43,
-          "end": 39.221,
+          "start": 43.974,
+          "end": 45.765,
           "text": "for more big discoveries!",
           "words": [
             {
               "text": "for",
-              "start": 37.43,
-              "end": 37.665
+              "start": 43.974,
+              "end": 44.209
             },
             {
               "text": "more",
-              "start": 37.665,
-              "end": 37.98
+              "start": 44.209,
+              "end": 44.524
             },
             {
               "text": "big",
-              "start": 37.98,
-              "end": 38.216
+              "start": 44.524,
+              "end": 44.76
             },
             {
               "text": "discoveries!",
-              "start": 38.216,
-              "end": 39.191
+              "start": 44.76,
+              "end": 45.735
             }
           ]
         }
@@ -1720,8 +1978,8 @@
     {
       "id": "b_p1",
       "sceneId": "b02_prop",
-      "start": 16.962,
-      "end": 18.962,
+      "start": 20.33,
+      "end": 23.33,
       "prompt": "What does a propeller push backward?",
       "hint": "Pause and think!",
       "y": {
@@ -1737,11 +1995,11 @@
       },
       "b02_prop": {
         "start": 5.234,
-        "end": 32.232
+        "end": 38.776
       },
       "b03_outro": {
-        "start": 32.232,
-        "end": 39.521
+        "start": 38.776,
+        "end": 46.065
       }
     },
     "lines": {
@@ -1763,37 +2021,41 @@
       },
       "b_l5": {
         "start": 11.247,
-        "end": 16.602
+        "end": 16.751
+      },
+      "b_lq": {
+        "start": 17.111,
+        "end": 19.97
       },
       "b_l6": {
-        "start": 18.962,
-        "end": 20.647
+        "start": 23.33,
+        "end": 25.015
       },
       "b_l7": {
-        "start": 21.007,
-        "end": 24.783
+        "start": 25.375,
+        "end": 29.151
       },
       "b_l8": {
-        "start": 25.143,
-        "end": 28.727
+        "start": 29.511,
+        "end": 33.095
       },
       "b_l9": {
-        "start": 29.087,
-        "end": 31.882
+        "start": 33.455,
+        "end": 38.426
       },
       "b_l10": {
-        "start": 32.632,
-        "end": 34.424
+        "start": 39.176,
+        "end": 40.968
       },
       "b_l11": {
-        "start": 34.784,
-        "end": 39.221
+        "start": 41.328,
+        "end": 45.765
       }
     },
     "pauses": {
       "b_p1": {
-        "start": 16.962,
-        "end": 18.962
+        "start": 20.33,
+        "end": 23.33
       }
     }
   }

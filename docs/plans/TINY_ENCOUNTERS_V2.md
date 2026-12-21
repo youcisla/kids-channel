@@ -24,7 +24,7 @@ Turn the existing `kids-channel` prototype (Rainbow Fruit Dance, v1) into a prof
 - **New niche:** 4–8 educational adventures. Pillars: animals & dinosaurs · space & astronomy · science & everyday discoveries · machines, vehicles & engineering · nature, oceans & environment.
 - **Original universe:** Milo (red fox explorer), Tilly (tortoise scientist-inventor), Zuzu (hover-bot helper with a Zoom Lens), Captain Gale (albatross sky pilot). All original names, designs, rigs, voices, environments; no protected characters/scripts/visual identities copied.
 - **Formats:** A) 9:16 Shorts 30–60 s (one clear question/discovery) · B) 16:9 long-form 5–10 min (original narrative: beginning → challenge → discovery → resolution) · C) collections 20–40 min **later**, only once enough original episodes exist.
-- **Pilot:** "How Do Airplanes Fly? — The Case of the Wobbly Wing" (long-form 5:22) + two distinct vertical micro-adventures: **Lift** ("Why Don't Airplanes Fall?", 32 s) and **Thrust & Drag** ("What Pushes an Airplane Forward?", 40 s).
+- **Pilot:** "How Do Airplanes Fly? — The Case of the Wobbly Wing" (long-form 6:04) + two distinct vertical micro-adventures: **Lift** ("Why Don't Airplanes Fall?", 46 s) and **Thrust & Drag** ("What Pushes an Airplane Forward?", 46 s).
 
 ## 4. Architecture implemented
 
@@ -48,8 +48,8 @@ Turn the existing `kids-channel` prototype (Rainbow Fruit Dance, v1) into a prof
 | 7 | Audio v2 (multi-voice, stems, QA) | done | `out/airplanes-long/audio_report.json` passed |
 | 8 | Pilot specs (long + 2 shorts) | done | `episodes/airplanes/specs/*.json`, `docs/storyboard_*.md` |
 | 9 | Render engine + thumbnails + QA | done | `out/*/video.mp4`, `thumbnails/`, `qa/`, `preview/contact_sheet.jpg` |
-| 10 | Long-form pilot render | see `out/airplanes-long/reports/production_report.json` | `out/airplanes-long/` |
-| 11 | Independent reviews | see `docs/QUALITY_GATES.md` | reviewer reports in `episodes/airplanes/out/airplanes-long/qa/` |
+| 10 | Long-form pilot render | done (rebuilt after review) | `out/airplanes-long/reports/production_report.json` (10,928 frames, 822.6 s, 13.29 fps, 364.3 s, all gates passed) |
+| 11 | Independent reviews | round 1: educational FAIL / QA PASS WITH FIXES → all Majors + actionable Minors fixed, all three productions rebuilt → **round 2: educational PASS, QA & completeness PASS** (optional Notes only) | `episodes/airplanes/docs/reviews/` |
 | 12 | Dry-run distribution plans | done | `out/distribution_plan.dryrun.json` |
 | 13 | Publishing (approval gated) | **not executed — awaiting approval** | nothing uploaded/drafted/scheduled |
 
@@ -57,8 +57,8 @@ Turn the existing `kids-channel` prototype (Rainbow Fruit Dance, v1) into a prof
 
 - [x] Functioning upgraded production pipeline (`pipeline/studio_build.py`).
 - [x] Original animated universe (4 characters, 7 environments, rigs, brand bible).
-- [x] One complete long-form educational adventure (16:9, 5:22, "How Do Airplanes Fly?").
-- [x] Two distinct vertical Shorts (9:16, 32 s LIFT, 40 s THRUST & DRAG) — not cropped excerpts.
+- [x] One complete long-form educational adventure (16:9, 6:04, "How Do Airplanes Fly?").
+- [x] Two distinct vertical Shorts (9:16, 46 s LIFT, 46 s THRUST & DRAG) — not cropped excerpts.
 - [x] Dedicated thumbnails per format (1280×720 + 1920×1080 long; 1080×1920 shorts).
 - [x] Reproducible build commands (README + architecture).
 - [x] Independent QA evidence + limitations (`docs/QUALITY_GATES.md`).

@@ -17,9 +17,9 @@ Location: `episodes/airplanes/`
 
 | Production | Format | Length | Outputs |
 |---|---|---|---|
-| **The Case of the Wobbly Wing** (long-form) | 16:9 · 1920×1080 · 30 fps | 5:22 | `out/airplanes-long/video.mp4`, `poster.jpg`, `thumbnails/`, `preview/contact_sheet.jpg`, `qa/`, `reports/` |
-| **Why Don't Airplanes Fall?** (LIFT short) | 9:16 · 1080×1920 · 30 fps | 0:32 | `out/airplanes-short-lift/…` |
-| **What Pushes an Airplane Forward?** (THRUST & DRAG short) | 9:16 · 1080×1920 · 30 fps | 0:40 | `out/airplanes-short-thrust/…` |
+| **The Case of the Wobbly Wing** (long-form) | 16:9 · 1920×1080 · 30 fps | 6:04 | `out/airplanes-long/video.mp4`, `poster.jpg`, `thumbnails/`, `preview/contact_sheet.jpg`, `qa/`, `reports/` |
+| **Why Don't Airplanes Fall?** (LIFT short) | 9:16 · 1080×1920 · 30 fps | 0:46 | `out/airplanes-short-lift/…` |
+| **What Pushes an Airplane Forward?** (THRUST & DRAG short) | 9:16 · 1080×1920 · 30 fps | 0:46 | `out/airplanes-short-thrust/…` |
 
 Supporting artifacts: `episodes/airplanes/specs/*.json` (v2 production specs), `scripts/author_pilot_specs.py` (source of record for dialogue/scenes), `docs/storyboard_*.md`, `docs/scripts/script_*.md`, `research/airplanes_research.md` + `claims.json`, audio stems (`out/*/voice_lines/`, `voice_by_speaker/`, `music.wav`, `ambience.wav`, `sfx.wav`, `master.wav`), `timing.json`, `captions.srt`, `out/distribution_plan.dryrun.json`.
 
@@ -35,6 +35,9 @@ python pipeline/studio_build.py episodes/airplanes/specs/short-lift.json
 python pipeline/studio_build.py episodes/airplanes/specs/short-thrust.json
 # thumbnails (dedicated per format)
 node pipeline/shot.mjs "studio/renderer/thumb.html?data=/episodes/airplanes/thumbs/long.json" --out episodes/airplanes/out/airplanes-long/thumbnails/thumb_1280x720.jpg --w 1280 --h 720
+node pipeline/shot.mjs "studio/renderer/thumb.html?data=/episodes/airplanes/thumbs/long.json" --out episodes/airplanes/out/airplanes-long/thumbnails/thumb_1920x1080.jpg --w 1920 --h 1080
+node pipeline/shot.mjs "studio/renderer/thumb.html?data=/episodes/airplanes/thumbs/short-lift.json" --out episodes/airplanes/out/airplanes-short-lift/thumbnails/thumb_1080x1920.jpg --w 1080 --h 1920
+node pipeline/shot.mjs "studio/renderer/thumb.html?data=/episodes/airplanes/thumbs/short-thrust.json" --out episodes/airplanes/out/airplanes-short-thrust/thumbnails/thumb_1080x1920.jpg --w 1080 --h 1920
 # dry-run distribution plan (never uploads/schedules)
 python pipeline/plan_distribution.py episodes/airplanes/specs/long.json episodes/airplanes/specs/short-lift.json episodes/airplanes/specs/short-thrust.json
 # analytics feedback report (after publishing)

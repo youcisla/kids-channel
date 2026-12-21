@@ -591,23 +591,28 @@
       "cues": [
         {
           "kind": "lift",
-          "at": "line:l_f1"
+          "at": "line:l_f1",
+          "hideDuringPause": true
         },
         {
           "kind": "weight",
-          "at": "line:l_w1"
+          "at": "line:l_w1",
+          "hideDuringPause": true
         },
         {
           "kind": "thrust",
-          "at": "line:l_t1"
+          "at": "line:l_t1",
+          "hideDuringPause": true
         },
         {
           "kind": "drag",
-          "at": "line:l_d1"
+          "at": "line:l_d1",
+          "hideDuringPause": true
         },
         {
           "kind": "balance",
-          "at": "line:l_b1"
+          "at": "line:l_b1",
+          "hideDuringPause": true
         },
         {
           "kind": "steady",
@@ -651,7 +656,7 @@
           "kind": "say",
           "id": "l_t2",
           "speaker": "tilly",
-          "text": "That is THRUST. The engine pushes the airplane forward, into the air.",
+          "text": "That is THRUST. The engine pushes the airplane forward, through the air!",
           "emote": "explaining",
           "gesture": "explain"
         },
@@ -667,7 +672,7 @@
           "kind": "say",
           "id": "l_d2",
           "speaker": "tilly",
-          "text": "Air pushes back! That is DRAG. It pulls backward, like invisible wind.",
+          "text": "Air pushes back! That is DRAG. It pushes backward, like invisible wind.",
           "emote": "happy",
           "gesture": "explain"
         },
@@ -678,6 +683,14 @@
           "text": "When LIFT equals WEIGHT, the airplane stays at the same height. When THRUST equals DRAG, it keeps the same speed.",
           "emote": "explaining",
           "gesture": "explain"
+        },
+        {
+          "kind": "say",
+          "id": "l_pf",
+          "speaker": "zuzu",
+          "text": "Quick question! Which force pushes an airplane up?",
+          "emote": "curious",
+          "gesture": "think"
         },
         {
           "kind": "pause",
@@ -706,7 +719,7 @@
       ]
     },
     {
-      "id": "s05_wing_lab",
+      "id": "s05a_wing_lab",
       "type": "wing_cutaway",
       "environment": "winglab",
       "music": {
@@ -743,16 +756,12 @@
         },
         {
           "kind": "deflect",
-          "at": "line:l_wl5"
+          "at": "line:l_wl5",
+          "hideDuringPause": true
         },
         {
           "kind": "lift",
           "at": "line:l_wl6"
-        },
-        {
-          "kind": "stall",
-          "at": "line:l_wl10",
-          "dur": 1.5
         }
       ],
       "beats": [
@@ -797,6 +806,14 @@
           "gesture": "pointUp"
         },
         {
+          "kind": "say",
+          "id": "l_pw",
+          "speaker": "zuzu",
+          "text": "Quick question! Which way does the wing push the air?",
+          "emote": "curious",
+          "gesture": "think"
+        },
+        {
           "kind": "pause",
           "id": "p_wing1",
           "dur": 2.4,
@@ -827,7 +844,69 @@
           "text": "Exactly! Both ideas work together: push air down, and faster air on top gives lower pressure. That is lift.",
           "emote": "happy",
           "gesture": "explain"
+        }
+      ]
+    },
+    {
+      "id": "s05b_wing_more",
+      "type": "wing_cutaway",
+      "environment": "winglab",
+      "music": {
+        "mood": "curious"
+      },
+      "showSpeaker": true,
+      "aoa": 0.14,
+      "stallAoa": 0.34,
+      "wingAt": {
+        "16:9": [
+          960,
+          520,
+          1.12
+        ],
+        "9:16": [
+          520,
+          900,
+          0.8
+        ]
+      },
+      "cues": [
+        {
+          "kind": "airflow",
+          "at": "scene:start",
+          "dur": 0.6
         },
+        {
+          "kind": "pressureTop",
+          "at": "scene:start",
+          "dur": 0.6
+        },
+        {
+          "kind": "pressureBelow",
+          "at": "scene:start",
+          "dur": 0.6
+        },
+        {
+          "kind": "deflect",
+          "at": "scene:start",
+          "dur": 0.6
+        },
+        {
+          "kind": "lift",
+          "at": "scene:start",
+          "dur": 0.6
+        },
+        {
+          "kind": "stall",
+          "at": "line:l_wl10",
+          "dur": 1.5
+        },
+        {
+          "kind": "recover",
+          "at": "line:l_wl11b",
+          "dur": 1.0
+        }
+      ],
+      "beats": [
         {
           "kind": "say",
           "id": "l_wl8",
@@ -840,7 +919,7 @@
           "kind": "say",
           "id": "l_wl9",
           "speaker": "tilly",
-          "text": "Yes! Bigger wings, faster air, and a gentle tilt all make more lift.",
+          "text": "Yes! Bigger wings, going faster, and a gentle tilt all make more lift.",
           "emote": "explaining",
           "gesture": "pointUp"
         },
@@ -856,9 +935,17 @@
           "kind": "say",
           "id": "l_wl11",
           "speaker": "tilly",
-          "text": "Then the air swirls and stops flowing smoothly. That is called a stall, and the wing loses lift. Pilots tilt the wing just a little at a time.",
+          "text": "Then the air swirls and stops flowing smoothly. That is called a stall, and the wing loses lift.",
           "emote": "worried",
           "gesture": "explain"
+        },
+        {
+          "kind": "say",
+          "id": "l_wl11b",
+          "speaker": "tilly",
+          "text": "Pilots tilt the wing only a little. If it tilts too far, they level it out again!",
+          "emote": "happy",
+          "gesture": "pointUp"
         },
         {
           "kind": "say",
@@ -895,7 +982,8 @@
       "cues": [
         {
           "kind": "thrust",
-          "at": "line:l_tp1"
+          "at": "line:l_tp1",
+          "hideDuringPause": true
         },
         {
           "kind": "drag",
@@ -920,13 +1008,21 @@
           "gesture": "point"
         },
         {
+          "kind": "say",
+          "id": "l_pt",
+          "speaker": "zuzu",
+          "text": "Quick question! What does a propeller push backward?",
+          "emote": "curious",
+          "gesture": "think"
+        },
+        {
           "kind": "pause",
           "id": "p_thrust1",
           "dur": 2.4,
           "prompt": "What does a propeller push backward?",
           "hint": "Pause and think!",
           "y": {
-            "16:9": 520,
+            "16:9": 780,
             "9:16": 460
           }
         },
@@ -963,7 +1059,7 @@
           "kind": "say",
           "id": "l_tp6",
           "speaker": "tilly",
-          "text": "Big jet engines push hot air backward too, so the airplane is pushed forward!",
+          "text": "Big jet engines push hot gas backward too, so the airplane is pushed forward!",
           "emote": "explaining",
           "gesture": "point"
         },
@@ -1017,7 +1113,7 @@
           "kind": "say",
           "id": "l_j1",
           "speaker": "tilly",
-          "text": "Here is a jet engine up close. It sucks in air, squeezes it, and burns fuel to make hot gas.",
+          "text": "Here is a jet engine up close. It takes in air, squeezes it, and burns fuel to make hot gas.",
           "emote": "explaining",
           "gesture": "point"
         },
@@ -1095,7 +1191,23 @@
           1.08
         ]
       },
+      "safetyText": "Safety first: do this with a grown-up — never walk or run with paper at your mouth!",
+      "safetyY": {
+        "16:9": [
+          960,
+          150
+        ],
+        "9:16": [
+          540,
+          300
+        ]
+      },
       "cues": [
+        {
+          "kind": "safety",
+          "at": "line:l_safe1",
+          "dur": 0.4
+        },
         {
           "kind": "blow",
           "at": "line:l_ts2"
@@ -1107,6 +1219,14 @@
         }
       ],
       "beats": [
+        {
+          "kind": "say",
+          "id": "l_safe1",
+          "speaker": "tilly",
+          "text": "Safety first! Do this with a grown-up — blow away from people, and never walk or run with paper near your mouth!",
+          "emote": "explaining",
+          "gesture": "stop"
+        },
         {
           "kind": "say",
           "id": "l_ts1",
@@ -1135,9 +1255,17 @@
           "kind": "say",
           "id": "l_ts4",
           "speaker": "tilly",
-          "text": "Watch! The fast air hugs the curve of the paper. It pushes less on top, so the air underneath pushes the paper up! That's lift, just like a wing!",
+          "text": "Watch! The fast air hugs the curve of the paper. It pushes less on top.",
           "emote": "explaining",
           "gesture": "explain"
+        },
+        {
+          "kind": "say",
+          "id": "l_ts4b",
+          "speaker": "tilly",
+          "text": "So the air underneath pushes the paper up! That's lift, just like a wing!",
+          "emote": "excited",
+          "gesture": "pointUp"
         },
         {
           "kind": "say",
@@ -1205,7 +1333,28 @@
           1.5
         ]
       },
+      "safetyText": "Safety first: throw gently — never at people!",
+      "safetyY": {
+        "16:9": [
+          960,
+          110
+        ],
+        "9:16": [
+          540,
+          250
+        ]
+      },
       "cues": [
+        {
+          "kind": "safety",
+          "at": "line:l_safe2",
+          "dur": 0.4
+        },
+        {
+          "kind": "fix",
+          "at": "line:l_tpl1b",
+          "dur": 0.6
+        },
         {
           "kind": "throw",
           "at": "line:l_tpl2",
@@ -1219,9 +1368,25 @@
       "beats": [
         {
           "kind": "say",
+          "id": "l_safe2",
+          "speaker": "tilly",
+          "text": "Safety first! Throw gently, away from people — and never at faces or eyes!",
+          "emote": "explaining",
+          "gesture": "stop"
+        },
+        {
+          "kind": "say",
           "id": "l_tpl1",
           "speaker": "tilly",
-          "text": "Now let's fix your paper airplane. Smooth wings, tilted just a little.",
+          "text": "Found it! One wing is bent up, so the air pushes it sideways and it wobbles.",
+          "emote": "curious",
+          "gesture": "point"
+        },
+        {
+          "kind": "say",
+          "id": "l_tpl1b",
+          "speaker": "tilly",
+          "text": "Let's straighten both wings level, so the air flows smoothly on both sides!",
           "emote": "happy",
           "gesture": "explain"
         },
@@ -1456,6 +1621,7 @@
       },
       "cardsHeading": "Big Discoveries!",
       "quizHeading": "Quiz Time!",
+      "quizStartAt": "line:l_q1p",
       "cards": [
         {
           "title": "LIFT",
@@ -1512,6 +1678,14 @@
           "gesture": "point"
         },
         {
+          "kind": "say",
+          "id": "l_q1p",
+          "speaker": "zuzu",
+          "text": "Quiz time! Which force pushes an airplane up?",
+          "emote": "curious",
+          "gesture": "think"
+        },
+        {
           "kind": "pause",
           "id": "p_q1",
           "dur": 2.6,
@@ -1536,6 +1710,14 @@
           }
         },
         {
+          "kind": "say",
+          "id": "l_q2p",
+          "speaker": "zuzu",
+          "text": "Next! A propeller pushes air backward. Which way does the airplane go?",
+          "emote": "curious",
+          "gesture": "think"
+        },
+        {
           "kind": "pause",
           "id": "p_q2",
           "dur": 2.6,
@@ -1558,6 +1740,14 @@
             "16:9": 360,
             "9:16": 470
           }
+        },
+        {
+          "kind": "say",
+          "id": "l_q3p",
+          "speaker": "zuzu",
+          "text": "Last one! Lift equals weight, and thrust equals drag. What does the airplane do?",
+          "emote": "curious",
+          "gesture": "think"
         },
         {
           "kind": "pause",
@@ -1739,6 +1929,16 @@
     {
       "at": "pause:p_wing1.end",
       "sfx": "chime",
+      "gain": 0.4
+    },
+    {
+      "at": "pause:p_four.end",
+      "sfx": "pop",
+      "gain": 0.4
+    },
+    {
+      "at": "pause:p_thrust1.end",
+      "sfx": "pop",
       "gain": 0.4
     },
     {

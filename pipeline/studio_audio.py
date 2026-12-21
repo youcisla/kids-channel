@@ -117,6 +117,11 @@ def make_cues(line_id, text, caption, start, end, words, max_chars=58):
         if not ch:
             continue
         cues.append({"start": round(ch[0]["start"], 3), "end": round(min(end, ch[-1]["end"] + 0.05), 3), "text": " ".join(x["text"] for x in ch), "words": ch})
+    # never let consecutive cues overlap (keep a 10 ms gap; players may stack overlapping cues)
+    for i in range(len(cues) - 1):
+        cues[i]["end"] = round(min(cues[i]["end"], cues[i + 1]["start"] - 0.01), 3)
+        if cues[i]["end"] <= cues[i]["start"]:
+            cues[i]["end"] = round(cues[i + 1]["start"], 3)
     return cues
 
 
@@ -484,6 +489,7 @@ def main():
     # caption sync checks
     sync_issues = []
     prev_start = -1
+    prev_end = None
     n_cues = 0
     for l in t_lines:
         for c in l["cues"]:
@@ -492,19 +498,25 @@ def main():
                 sync_issues.append(f"cue outside line {l['id']}: '{c['text'][:30]}'")
             if c["start"] < prev_start - 0.01:
                 sync_issues.append(f"cue order regression at '{c['text'][:30]}'")
+            if prev_end is not None and c["start"] < prev_end - 0.005:
+                sync_issues.append(f"caption overlap at '{c['text'][:30]}' ({prev_end:.3f} > {c['start']:.3f})")
             prev_start = c["start"]
+            prev_end = c["end"]
             if c["words"] and abs(c["words"][0]["start"] - c["start"]) > 0.12:
                 sync_issues.append(f"first word misaligned in '{c['text'][:30]}'")
     # speech rate stats
     words_total = sum(len(l["words"]) for l in t_lines)
     speech_s = sum(l["dur"] for l in t_lines)
+    wpm = round(words_total / max(0.01, speech_s / 60.0), 1)
+    max_wpm = 190 if spec.get("format") == "long" else 200
     checks = [
         {"name": "tts_all_lines", "passed": all(os.path.exists(p) for p in job_paths.values()), "detail": f"{len(say_beats)} lines"},
         {"name": "loudness_-14lufs_tolerance", "passed": loud["integrated_lufs"] is not None and -15.5 <= loud["integrated_lufs"] <= -13.0, "detail": f"{loud['integrated_lufs']} LUFS"},
-        {"name": "true_peak_-1.5dbtp", "passed": loud["true_peak_dbfs"] is not None and loud["true_peak_dbfs"] <= -1.0, "detail": f"{loud['true_peak_dbfs']} dBFS"},
+        {"name": "true_peak_le_-1.0dbtp", "passed": loud["true_peak_dbfs"] is not None and loud["true_peak_dbfs"] <= -1.0, "detail": f"{loud['true_peak_dbfs']} dBFS"},
         {"name": "no_clipping", "passed": clip_pre == 0 and clip_master == 0, "detail": f"premaster={clip_pre} master={clip_master}"},
         {"name": "voice_above_music_when_speaking", "passed": (ratio_db is None) or audio_profile != "music_voice_sfx" or ratio_db >= 6.0, "detail": f"{ratio_db} dB"},
         {"name": "caption_sync", "passed": len(sync_issues) == 0, "detail": f"{n_cues} cues, issues={len(sync_issues)}"},
+        {"name": "speech_rate_guideline", "passed": wpm <= max_wpm, "detail": f"{wpm} wpm (guideline <= {max_wpm} wpm for {spec.get('format')})"},
         {"name": "no_unexpected_long_silence", "passed": len(long_silences) == 0, "detail": f"{len(long_silences)} gap(s) > 4s outside dialogue/pauses"},
     ]
     for c in checks:
@@ -517,7 +529,7 @@ def main():
         "loudness": loud,
         "clipping": {"premaster_samples": clip_pre, "master_samples": clip_master},
         "voice_over_music_db": ratio_db,
-        "speech": {"lines": len(t_lines), "words": words_total, "speech_seconds": round(speech_s, 2), "words_per_minute": round(words_total / max(0.01, speech_s / 60.0), 1), "cues": n_cues, "pauses": len(t_pauses)},
+        "speech": {"lines": len(t_lines), "words": words_total, "speech_seconds": round(speech_s, 2), "words_per_minute": wpm, "cues": n_cues, "pauses": len(t_pauses)},
         "long_silences": long_silences,
         "caption_sync_issues": sync_issues[:20],
         "stems": {"voice_full": "voice_full.wav", "voice_by_speaker": sorted(os.listdir(os.path.join(out_dir, "voice_by_speaker"))), "voice_lines_dir": "voice_lines/", "music": "music.wav", "ambience": "ambience.wav", "sfx": "sfx.wav", "master": "master.wav"},

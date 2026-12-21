@@ -98,12 +98,15 @@ function cueStart(sc, kind, t) {
   return anchorAbs(c.at, sc.id) + (c.offset || 0);
 }
 function cueOn(sc, kind, t) {
-  const s = cueStart(sc, kind, t);
-  return s != null && t >= s;
+  const c = findCue(sc, kind);
+  if (!c) return false;
+  if (c.hideDuringPause && currentPause(sc.id, t)) return false;
+  return t >= anchorAbs(c.at, sc.id) + (c.offset || 0);
 }
 function cueP(sc, kind, t, defDur = 0.5) {
   const c = findCue(sc, kind);
   if (!c) return 0;
+  if (c.hideDuringPause && currentPause(sc.id, t)) return 0;
   const s = anchorAbs(c.at, sc.id) + (c.offset || 0);
   return clamp((t - s) / (c.dur || defDur), 0, 1);
 }
@@ -416,7 +419,7 @@ function renderWingCutaway(sc, t, sT, sDur) {
   const Wx = P ? 520 : 960;
   const Wy = V(sc.wingAt || (P ? [520, 900, 0.8] : [960, 520, 1.12]))[1];
   const S = V(sc.wingAt || (P ? [520, 900, 0.8] : [960, 520, 1.12]))[2];
-  const stallP = cueP(sc, "stall", t, 1.4);
+  const stallP = cueP(sc, "stall", t, 1.4) * (1 - cueP(sc, "recover", t, 1.0));
   const aoa = lerp(sc.aoa ?? 0.14, sc.stallAoa ?? 0.34, Easing.inOutCubic(stallP));
   const flowP = cueP(sc, "airflow", t, 1.4);
   const airP = sc.airflowFromStart === false ? 1 : Math.max(flowP, 0);
@@ -469,14 +472,15 @@ function renderWingCutaway(sc, t, sT, sDur) {
     D.drawPressureArrows(ctx, { c, t, topAlpha: 0, botAlpha: botP * (1 - stallP * 0.8), bob: Math.sin(t * 2) * 0.5 });
     ctx.restore();
   }
-  // big LIFT arrow (world space, left/right of wing)
-  if (liftP > 0) {
+  // big LIFT arrow (world space, left/right of wing); fades out while the wing is stalled
+  const liftVis = liftP * (1 - stallP);
+  if (liftVis > 0.01) {
     const lx = P ? 905 : 330;
     const ly = P ? 1040 : 640;
     const len = P ? 190 : 175;
-    D.drawForceArrow(ctx, { x: lx, y: ly, len, angle: -Math.PI / 2, color: "#2EC4B6", width: P ? 28 : 26, progress: liftP, glow: 0.45 });
-    if (liftP > 0.4) {
-      const a = clamp((liftP - 0.4) / 0.3, 0, 1);
+    D.drawForceArrow(ctx, { x: lx, y: ly, len, angle: -Math.PI / 2, color: "#2EC4B6", width: P ? 28 : 26, progress: liftVis, glow: 0.45 });
+    if (liftVis > 0.4) {
+      const a = clamp((liftVis - 0.4) / 0.3, 0, 1);
       O.pill(ctx, st, "LIFT!", { x: lx, y: ly - len - (P ? 44 : 40), size: V(P ? 50 : 44), color: "#FFFFFF", bg: "#2EC4B6", border: "#FFFFFF", alpha: a, role: "diagram-label" });
     }
   }
@@ -588,7 +592,7 @@ function renderThrustDrag(sc, t, sT, sDur) {
         ctx.stroke();
         ctx.restore();
         D.drawJetEngine(ctx, { x: at[0] - 60, y: at[1] + 22, s: 0.68, t, power: 0.8 + 0.2 * thrustP, alpha: clamp(jp * 1.3, 0, 1) });
-        O.pill(ctx, st, "Jet engines push hot air back too!", { x: at[0], y: at[1] - 100, size: 30, color: "#FFE9A8", bg: "rgba(12,23,56,0.9)", border: "rgba(255,209,102,0.7)", alpha: clamp(jp * 1.3, 0, 1), maxWidth: 480, padX: 16, padY: 6, role: "diagram-label" });
+        O.pill(ctx, st, "Jet engines push hot gas back too!", { x: at[0], y: at[1] - 100, size: 30, color: "#FFE9A8", bg: "rgba(12,23,56,0.9)", border: "rgba(255,209,102,0.7)", alpha: clamp(jp * 1.3, 0, 1), maxWidth: 480, padX: 16, padY: 6, role: "diagram-label" });
       }
     }
   } else {
@@ -612,12 +616,12 @@ function renderThrustDrag(sc, t, sT, sDur) {
     }
     if (thrustP > 0.35) {
       const a = clamp((thrustP - 0.35) / 0.3, 0, 1);
-      O.pill(ctx, st, "Jet pushes hot air BACK", { x: P ? 785 : 1460, y: V(P ? 560 : 260), size: V(P ? 34 : 34), color: "#1B2A4A", bg: "#FFD166", border: "#FFFFFF", alpha: a, maxWidth: P ? 500 : 620, role: "diagram-label" });
+      O.pill(ctx, st, "Jet pushes hot gas BACK", { x: P ? 785 : 1460, y: V(P ? 560 : 260), size: V(P ? 34 : 34), color: "#1B2A4A", bg: "#FFD166", border: "#FFFFFF", alpha: a, maxWidth: P ? 500 : 620, role: "diagram-label" });
       O.pill(ctx, st, "Plane pushed FORWARD!", { x: P ? 295 : 420, y: V(P ? 560 : 700), size: V(P ? 34 : 34), color: "#FFFFFF", bg: "#E8503A", border: "#FFFFFF", alpha: a, maxWidth: P ? 480 : 560, role: "diagram-label" });
     }
     if (dragP > 0.35) {
       const a = clamp((dragP - 0.35) / 0.3, 0, 1);
-      O.pill(ctx, st, "DRAG  ←  slows it down", { x: P ? 540 : 1500, y: V(P ? 1170 : 690), size: V(P ? 38 : 34), color: "#1B2A4A", bg: "#FFD166", border: "#FFFFFF", alpha: a, maxWidth: P ? 700 : 600, role: "diagram-label" });
+      O.pill(ctx, st, "DRAG  →  slows it down", { x: P ? 540 : 1500, y: V(P ? 1170 : 690), size: V(P ? 38 : 34), color: "#1B2A4A", bg: "#FFD166", border: "#FFFFFF", alpha: a, maxWidth: P ? 700 : 600, role: "diagram-label" });
     }
   }
   if (steadyP > 0.05 && (sc.balanceAt !== false)) {
@@ -635,6 +639,10 @@ function renderTryIt(sc, t, sT, sDur) {
   drawEnvironment(ctx, sc.environment, { W, H, P, t, cam });
   const sl = slots(sc.environment);
   const exp = sc.experiment || "paper_strip";
+  if (sc.safetyText && cueOn(sc, "safety", t)) {
+    const sa = clamp(cueP(sc, "safety", t, 0.4) * 1.4, 0, 1);
+    O.pill(ctx, st, sc.safetyText, { x: P ? 540 : 960, y: sc.safetyY ? V(sc.safetyY)[1] : (P ? 300 : 150), size: V(P ? 34 : 32), color: "#1B2A4A", bg: "#FFE14D", border: "#E8503A", alpha: sa, padX: 26, padY: 12, maxWidth: P ? 900 : 1120, role: "diagram-label" });
+  }
 
   if (exp === "paper_strip") {
     const miloAt = V(sc.miloAt || (P ? [250, sl.G, 1.16] : [430, sl.G, 1.2]));
@@ -664,7 +672,7 @@ function renderTryIt(sc, t, sT, sDur) {
     });
     if (blowP > 0.1) {
       const a = clamp(blowP * 1.4, 0, 1) * (1 - smoothstep(0.1, 0.6, 0));
-      O.pill(ctx, st, "Fast air on top  →  lower pressure", { x: P ? 560 : 960, y: V(P ? 760 : 380), size: V(P ? 38 : 34), color: "#FFFFFF", bg: "#3E8FD6", border: "#FFFFFF", alpha: clamp(blowP * 1.4, 0, 1), maxWidth: P ? 860 : 700, role: "diagram-label" });
+      O.pill(ctx, st, "Fast air hugs the curve  →  pushes less on top", { x: P ? 560 : 960, y: V(P ? 760 : 380), size: V(P ? 38 : 34), color: "#FFFFFF", bg: "#3E8FD6", border: "#FFFFFF", alpha: clamp(blowP * 1.4, 0, 1), maxWidth: P ? 860 : 700, role: "diagram-label" });
     }
     if (liftP > 0.25) {
       const a = clamp((liftP - 0.25) / 0.35, 0, 1);
@@ -676,6 +684,7 @@ function renderTryIt(sc, t, sT, sDur) {
     const tillyAt = V(sc.tillyAt || (P ? [820, sl.G, 1.08] : [700, sl.G, 1.14]));
     const zuzuAt = V(sc.zuzuAt || (P ? [560, sl.G, 1.0] : [1150, sl.H * 0.52, 1.1]));
     const throwP = cueP(sc, "throw", t, 2.8);
+    const bent = 1 - cueP(sc, "fix", t, 0.6);
     const act = activeLine(sc.id, t);
     const hand = [miloAt[0] + 90 * miloAt[2], miloAt[1] - 168 * miloAt[2]];
     const end = V(sc.planeEnd || (P ? [640, 720, 1.5] : [1420, 330, 1.5]));
@@ -686,7 +695,7 @@ function renderTryIt(sc, t, sT, sDur) {
         const py = lerp(hand[1], end[1], e) + Math.sin(throwP * Math.PI) * -60 + Math.sin(t * 3) * 8 * (1 - e * 0.5);
         drawPaperPlane(ctx, px, py, V(0.85 + 0.5 * e), -0.25 * (1 - e) + 0.04 * Math.sin(t * 2.2), false, t);
       } else {
-        drawPaperPlane(ctx, hand[0] + 44, hand[1] - 6, 0.85, -0.1, false, t);
+        drawPaperPlane(ctx, hand[0] + 44, hand[1] - 6, 0.85, -0.1 + Math.sin(t * 9) * 0.24 * bent, false, t, "#FFFDF6", bent);
       }
       drawCharacter(ctx, "milo", {
         x: miloAt[0], y: miloAt[1], s: miloAt[2], t,
@@ -707,6 +716,10 @@ function renderTryIt(sc, t, sT, sDur) {
         pose: { armR: 120, waveR: 0.5, ...(act && act.speaker === "zuzu" ? gesturePose(act.gesture) : {}) },
       });
     });
+    if (bent > 0.05 && throwP <= 0) {
+      const a = clamp(bent * 1.4, 0, 1);
+      O.pill(ctx, st, "Bent wing  →  wobbly, crooked flight!", { x: P ? 540 : 960, y: V(P ? 600 : 180), size: V(P ? 38 : 34), color: "#FFFFFF", bg: "#E8503A", border: "#FFFFFF", alpha: a, maxWidth: P ? 900 : 900, role: "diagram-label" });
+    }
     if (cueOn(sc, "tip", t)) {
       const a = clamp(cueP(sc, "tip", t, 0.4) * 1.4, 0, 1);
       O.pill(ctx, st, "Level wings + a straight throw = smooth flight!", { x: P ? 540 : 960, y: V(P ? 610 : 190), size: V(P ? 38 : 34), color: "#1B2A4A", bg: "#FFD166", border: "#FFFFFF", alpha: a, maxWidth: P ? 900 : 900, role: "diagram-label" });
@@ -726,7 +739,7 @@ function renderRecapQuiz(sc, t, sT, sDur) {
     renderCast(sc, t);
   });
   const firstPause = (pausesByScene[sc.id] || [])[0];
-  const quizStart = firstPause ? firstPause.start : Infinity;
+  const quizStart = sc.quizStartAt ? anchorAbs(sc.quizStartAt, sc.id) : (firstPause ? firstPause.start : Infinity);
   const inQuiz = t >= quizStart - 0.3;
   const headText = inQuiz ? sc.quizHeading || "Quiz Time!" : sc.cardsHeading || "Big Discoveries!";
   O.heading(ctx, st, headText, { x: P ? 540 : 960, y: V(P ? 250 : 150), size: V(P ? 86 : 76), color: "#FFFFFF", strokeColor: O.PAL.ink, strokeWidth: 12, maxWidth: P ? 900 : 1400 });
@@ -840,8 +853,12 @@ st.start((t) => {
   const fn = RENDERERS[sc.type] || renderStory;
   fn(sc, t, sT, sDur);
 
-  // scene-start soft fade from cream
-  const fadeIn = 1 - clamp(sT / 0.28, 0, 1);
+  // scene-start soft fade from cream (skip when the previous scene shares this environment:
+  // a cream flash between two dark lab scenes would read as a luminance reversal)
+  const scIdx = timing.scenes.findIndex((s) => s.id === sct.id);
+  const prevSc = scIdx > 0 ? timing.scenes[scIdx - 1] : null;
+  const sameEnv = !!(prevSc && prevSc.environment && prevSc.environment === sct.environment);
+  const fadeIn = sameEnv ? 0 : 1 - clamp(sT / 0.28, 0, 1);
   if (fadeIn > 0.01) {
     ctx.fillStyle = withAlpha("#FFF6E5", fadeIn * 0.85);
     ctx.fillRect(0, 0, W, H);

@@ -32,16 +32,16 @@ Topic selection rules (from the research): the query must appear in autocomplete
 ## 4. Format playbooks
 
 ### A. Long-form (16:9, 1920×1080, 30 fps, 4:30–6:30 first season)
-Structure used in the pilot (12 scenes, 5:22):
-`title_card (≤3 s)` → `story hook/problem` → `story briefing/mentor` → `four_forces diagram` → `wing cutaway (Zoom Lens)` → `propeller thrust/drag` → `jet lab` → `try_it paper strip` → `try_it paper plane` → `story sky show` → `recap_quiz (4 cards + 3 think pauses)` → `outro (Wonder On! + brand + safe CTA)`.
+Structure used in the pilot (13 scenes, 6:04):
+`title_card (≤3 s)` → `story hook/problem` → `story briefing/mentor` → `four_forces diagram` → `wing cutaway (Zoom Lens)` → `wing lab: more lift, stall & recovery` → `propeller thrust/drag` → `jet lab` → `try_it paper strip (with safety rule)` → `try_it paper plane (diagnose bent wing → straighten → throw, with safety rule)` → `story sky show` → `recap_quiz (4 cards + 3 voiced think pauses)` → `outro (Wonder On! + brand + safe CTA)`.
 - Open on a concrete problem + question, never a channel intro.
-- One question per 60–90 s; a "Pause and think!" every 2–3 minutes; answer revealed by a character.
+- One question per 60–90 s; a voiced "Pause and think!" every 2–3 minutes; answer labels are hidden during the pause and revealed by a character.
 - 2 distinct experiments; callbacks to the opening problem; resolution.
 - Full settings, cast, camera rules → `BRAND_BIBLE.md`.
 
 ### B. Shorts (9:16, 1080×1920, 30 fps, 30–55 s)
-Pilot A — **LIFT**: hook question (Zuzu: "Why doesn't that giant airplane fall?") → zoom inside wing: curved top/faster air/lower pressure, slower air below → wing pushes air down, air pushes wing up = LIFT → think pause → answer → outro. 32 s.
-Pilot B — **THRUST & DRAG**: hook ("This airplane is really heavy! What pushes it forward?") → propeller pushes air backward → air pushes plane forward = THRUST → think pause → answer → drag + streamlining → thrust = drag → steady speed → outro. 40 s.
+Pilot A — **LIFT**: hook question (Zuzu: "Why doesn't that giant airplane fall?") → zoom inside wing: curved top/faster air/lower pressure, slower air below → wing pushes air down, air pushes wing up = LIFT → voiced think pause (answers hidden) → answer → outro. 46 s, 167.9 wpm (Milo slowed to 0.78 for ages 4–8; lines split for one idea at a time).
+Pilot B — **THRUST & DRAG**: hook ("This airplane is really heavy! What pushes it forward?") → propeller pushes air backward → air pushes plane forward = THRUST → voiced think pause (answers hidden) → answer → drag + streamlining → thrust = drag → steady speed → outro. 46 s, 175.9 wpm.
 Shorts are **not** cropped excerpts: each has its own hook, dialogue, diagram beats, pause and outro, built from the same research & assets.
 
 ## 5. Titles & thumbnails
