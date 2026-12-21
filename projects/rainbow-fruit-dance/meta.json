@@ -1,0 +1,71 @@
+{
+  "id": "rainbow-fruit-dance",
+  "series": "Tiny Tunes",
+  "channel": "Tiny Encounters",
+  "format": "baby-sensory-color-cartoon",
+  "durationSec": 32,
+  "video": {
+    "9:16": "out/rainbow-fruit-dance-9x16.mp4",
+    "16:9": "out/rainbow-fruit-dance-16x9.mp4"
+  },
+  "thumbnail": "out/thumbnail-9x16.jpg",
+  "title": "Rainbow Fruit Dance Party! 🍎🍌🍊🍇🍐 Learn Colors | Baby & Toddler Cartoon",
+  "description": "🍎 Red apple! 🍌 Yellow banana! 🍊 Orange orange! 🍇 Purple grapes! 🍐 Green pear!\n\nDance and sing along with our happy fruit friends and learn five colors in this bright, gentle sensory cartoon for babies and toddlers. 🎶\n\n⏱ Timestamps\n0:00 Fruit Dance Party!\n0:04 Red apple\n0:08 Yellow banana\n0:12 Orange orange\n0:16 Purple grapes\n0:20 Green pear\n0:24 Everybody dance!\n0:28 Bye-bye!\n\n👶 Made for little ones: high-contrast colors, a gentle bouncing beat, a warm friendly voice and a happy sing-along tune.\n🔔 Follow Tiny Encounters — Sing • Dance • Learn!\n\n#LearnColors #BabySensory #ToddlerLearning #KidsSongs #NurseryRhymes #CartoonForKids",
+  "shortCaption": "🍎 Red apple! 🍌 Yellow banana! 🍊 Orange! 🍇 Purple grapes! 🍐 Green pear! Dance and learn colors with the happy fruit friends! 🎶 #LearnColors #BabySensory #ToddlerLearning #KidsSongs #NurseryRhymes #CartoonForBabies #TinyEncounters",
+  "tags": [
+    "learn colors", "colors for kids", "colors for babies", "baby sensory", "baby sensory video",
+    "toddler learning", "kids songs", "nursery rhymes", "fruit dance", "dancing fruit",
+    "cartoon for babies", "cartoon for kids", "educational video for toddlers", "learn english for kids",
+    "high contrast baby video", "Tiny Encounters", "Tiny Tunes"
+  ],
+  "youtube": {
+    "accountId": "f6fc4ff0-4936-48a6-987a-6bac32af2682",
+    "handle": "Tiny Encounters",
+    "categoryId": "27",
+    "privacyStatus": "public",
+    "madeForKids": true,
+    "containsSyntheticMedia": false
+  },
+  "perPlatform": {
+    "tiktok": {
+      "caption": "🍎 Red apple! 🍌 Yellow banana! 🍊 Orange! 🍇 Purple grapes! 🍐 Green pear! Learn colors with the dancing fruit friends! 🎶 #learncolors #babysensory #toddlerlearning #kidssongs #nurseryrhymes #cartoonforkids",
+      "options": {
+        "tiktok": {
+          "privacyLevel": "PUBLIC_TO_EVERYONE",
+          "allowComment": true,
+          "allowDuet": false,
+          "allowStitch": false,
+          "disclose": true,
+          "brandOrganic": false,
+          "brandContent": false,
+          "aiGenerated": false,
+          "autoAddMusic": false
+        }
+      }
+    },
+    "instagram": {
+      "caption": "🍎 Red apple! 🍌 Yellow banana! 🍊 Orange! 🍇 Purple grapes! 🍐 Green pear! Dance and learn colors with our happy fruit friends 🎶\n\nSave this for a bright little sing-along with your baby! 👶\n\n#LearnColors #BabySensory #ToddlerLearning #KidsSongs #NurseryRhymes #CartoonForBabies #TinyEncounters",
+      "options": { "instagram": { "publishAs": "feed", "aiGenerated": false } }
+    },
+    "facebook": {
+      "caption": "🍎 Red apple! 🍌 Yellow banana! 🍊 Orange! 🍇 Purple grapes! 🍐 Green pear! Dance and learn colors with our happy fruit friends 🎶 A gentle sensory sing-along for babies and toddlers.",
+      "options": { "facebook": { "publishAs": "reel", "aiGenerated": false } }
+    }
+  },
+  "targets": {
+    "youtube": ["f6fc4ff0-4936-48a6-987a-6bac32af2682"]
+  },
+  "candidateTargets": {
+    "tiktok": [
+      { "accountId": "da871129-3fcc-4920-847c-a012d1a4a43c", "handle": "baby🐥", "note": "likely the kids account" },
+      { "accountId": "bb79d3e5-ecf6-4977-b133-11271819b48f", "handle": "JC SHOP", "note": "looks like a shop account" }
+    ],
+    "instagram": [
+      { "accountId": "9b7923a6-8531-4895-979a-ac4d88bcfe07", "handle": "cute.baby_family", "note": "existing baby/family page" }
+    ],
+    "facebook": [
+      { "accountId": "a026961f-27b7-437d-8c81-bff69887fe76", "handle": "Jarche", "note": "enable only if this is the kids page" },
+      { "accountId": "b7b8793e-8d41-447b-a188-9f12ac440460", "handle": "Mixelc", "note": "enable only if this is the kids page" }
+    ]
+  }
+}

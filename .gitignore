@@ -1,0 +1,12 @@
+# large / generated / external
+engine/
+tmp/
+node_modules/
+**/node_modules/
+**/out/
+**/*.wav
+**/*.mp4
+**/*.webp
+**/*.ttf
+research/raw/
+*.log

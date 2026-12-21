@@ -1,0 +1,20 @@
+{
+  "id": "rainbow-fruit-dance",
+  "series": "Tiny Tunes",
+  "channel": "Tiny Encounters",
+  "duration": 32,
+  "bpm": 120,
+  "voice": "en-US-JennyNeural",
+  "rate": "+25%",
+  "pitch": "+6Hz",
+  "lines": [
+    { "id": "intro",  "start": 0.55, "text": "It's the Fruit Dance Party!",                  "caption": "It's the Fruit Dance Party!" },
+    { "id": "red",    "start": 4.20, "text": "Red apple! Munch, munch, munch!",              "caption": "Munch, munch, munch!" },
+    { "id": "yellow", "start": 8.20, "text": "Yellow banana! Peel, peel, peel!",              "caption": "Peel, peel, peel!" },
+    { "id": "orange", "start": 12.20, "text": "Orange orange! Roll, roll, roll!",            "caption": "Roll, roll, roll!" },
+    { "id": "purple", "start": 16.20, "text": "Purple grapes! Bounce, bounce, bounce!",      "caption": "Bounce, bounce, bounce!" },
+    { "id": "green",  "start": 20.20, "text": "Green pear! Wiggle, wiggle, wiggle!",         "caption": "Wiggle, wiggle, wiggle!" },
+    { "id": "finale", "start": 24.20, "text": "Now dance together! Wiggle, wiggle, hooray!", "caption": "Wiggle, wiggle, hooray!" },
+    { "id": "bye",    "start": 28.20, "text": "Bye-bye, friends! See you soon!",             "caption": "See you soon!" }
+  ]
+}

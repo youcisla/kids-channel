@@ -1,0 +1,919 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rainbow Fruit Dance Party · Tiny Encounters</title>
+  <style>
+    @font-face { font-family: "Fredoka"; src: url("./Fredoka.ttf") format("truetype"); font-weight: 300 700; font-display: block; }
+    html, body { margin: 0; background: #070716; overflow: hidden; }
+  </style>
+  <script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+</head>
+<body>
+<script type="module">
+  import { ExplainerStage } from "/core/runtime/stage.js";
+  import { TAU, lerp, clamp, smoothstep, Easing, withAlpha, lerpColor, createRng } from "/core/runtime/motion.js";
+
+  const DURATION = 32;
+  const BPM = 120;
+  const BEAT = 60 / BPM;
+  const FOOT = 235; // local y of the characters' shoe soles
+  const FONT = "Fredoka, 'Comic Sans MS', 'Segoe UI', sans-serif";
+
+  // Fredoka must be ready before Canvas draws the first frame
+  await Promise.all([
+    document.fonts.load("700 120px Fredoka"),
+    document.fonts.load("600 60px Fredoka"),
+  ]).catch(() => {});
+
+  // ---- narration timing produced by pipeline/make_voice.py
+  let TIMING = {
+    duration: DURATION,
+    lines: [
+      { id: "intro", start: 0.55, end: 2.45, caption: "It's the Fruit Dance Party!" },
+      { id: "red", start: 4.2, end: 7.54, caption: "Munch, munch, munch!" },
+      { id: "yellow", start: 8.2, end: 11.66, caption: "Peel, peel, peel!" },
+      { id: "orange", start: 12.2, end: 15.68, caption: "Roll, roll, roll!" },
+      { id: "purple", start: 16.2, end: 19.7, caption: "Bounce, bounce, bounce!" },
+      { id: "green", start: 20.2, end: 23.66, caption: "Wiggle, wiggle, wiggle!" },
+      { id: "finale", start: 24.2, end: 27.87, caption: "Wiggle, wiggle, hooray!" },
+      { id: "bye", start: 28.2, end: 31.37, caption: "See you soon!" },
+    ],
+  };
+  try {
+    const r = await fetch("./out/timing.json", { cache: "no-store" });
+    if (r.ok) TIMING = await r.json();
+  } catch (e) { /* fall back to baked timings for standalone previews */ }
+  const lineOf = (id) => (TIMING.lines || []).find((l) => l.id === id) || null;
+
+  const FRUITS = [
+    { id: "apple",  word: "RED",    name: "apple",  color: "#FF4757", colorTop: "#FF8E98", glow: "#FF2D46", start: 4,  end: 8 },
+    { id: "banana", word: "YELLOW", name: "banana", color: "#FFE14D", colorTop: "#FFF7B8", glow: "#FFD21F", start: 8,  end: 12 },
+    { id: "orange", word: "ORANGE", name: "orange", color: "#FF9E2C", colorTop: "#FFC46B", glow: "#FF8A00", start: 12, end: 16 },
+    { id: "grapes", word: "PURPLE", name: "grapes", color: "#B07CFF", colorTop: "#D3B6FF", glow: "#9B5CFF", start: 16, end: 20 },
+    { id: "pear",   word: "GREEN",  name: "pear",   color: "#7BE04A", colorTop: "#C6F59B", glow: "#58D62B", start: 20, end: 24 },
+  ];
+  const PALETTE = FRUITS.map((f) => f.color).concat(["#FFE14D", "#FFFFFF", "#FF8FA8"]);
+
+  const st = new ExplainerStage({
+    id: "rainbow-fruit-dance",
+    title: "Rainbow Fruit Dance Party!",
+    fps: 30,
+    duration: DURATION,
+    bg: "#070716",
+    chapters: [
+      { title: "Intro", start: 0, end: 4 },
+      { title: "Red", start: 4, end: 8 },
+      { title: "Yellow", start: 8, end: 12 },
+      { title: "Orange", start: 12, end: 16 },
+      { title: "Purple", start: 16, end: 20 },
+      { title: "Green", start: 20, end: 24 },
+      { title: "Dance Party", start: 24, end: 28 },
+      { title: "Bye-bye", start: 28, end: 32 },
+    ],
+    captions: (TIMING.lines || []).map((l) => ({ start: l.start, end: l.end, text: l.caption })),
+    events: [],
+  });
+  st.meta.bgm = "none";
+
+  const ctx = st.ctx;
+  const { sin, cos, PI, abs, min, max, exp } = Math;
+
+  // ------------------------------------------------------------------
+  // Deterministic decorations
+  // ------------------------------------------------------------------
+  const rng = createRng("tiny-encounters-rainbow-fruit-v1");
+  const stars = Array.from({ length: 86 }, () => ({
+    x: rng(), y: rng(), r: 1.2 + rng() * 3.6, sp: 0.6 + rng() * 2.2, ph: rng() * TAU, warm: rng() > 0.7,
+  }));
+  const bigStars = Array.from({ length: 12 }, () => ({
+    x: 0.04 + rng() * 0.92, y: 0.04 + rng() * 0.92, r: 10 + rng() * 12, ph: rng() * TAU, sp: 1.2 + rng() * 1.4,
+  }));
+  const floaters = Array.from({ length: 22 }, (_, i) => ({
+    x: rng(), off: rng(), sp: 0.028 + rng() * 0.034, size: 16 + rng() * 26, kind: i % 3, ph: rng() * TAU, sway: 18 + rng() * 38,
+  }));
+  const confetti = Array.from({ length: 64 }, () => ({
+    x: rng(), off: rng(), sp: 0.09 + rng() * 0.1, w: 12 + rng() * 10, h: 22 + rng() * 16, rot: rng() * TAU, spin: (rng() - 0.5) * 4, ph: rng() * TAU,
+  }));
+  const orangeDots = Array.from({ length: 16 }, () => {
+    const a = rng() * TAU, d = 30 + rng() * 120;
+    return { x: cos(a) * d, y: sin(a) * d, r: 4 + rng() * 5 };
+  });
+  const SPOT_KEYS = [
+    [0, "#FFD349"], [4, "#FF2D46"], [8, "#FFD21F"], [12, "#FF8A00"],
+    [16, "#9B5CFF"], [20, "#58D62B"], [24, "#FFE14D"], [28, "#FF8FA8"], [32, "#FF8FA8"],
+  ];
+  function spotColor(t) {
+    for (let i = 0; i < SPOT_KEYS.length - 1; i++) {
+      const [t0, c0] = SPOT_KEYS[i];
+      const [t1, c1] = SPOT_KEYS[i + 1];
+      if (t >= t0 && t <= t1) {
+        if (i === 0) return c0;
+        return lerpColor(c0, c1, smoothstep(t0 - 0.15, t0 + 0.5, t));
+      }
+    }
+    return "#FFE14D";
+  }
+
+  // ------------------------------------------------------------------
+  // Canvas helpers
+  // ------------------------------------------------------------------
+  function sparkle(x, y, r, color, rot = 0, alpha = 1) {
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.rotate(rot);
+    ctx.globalAlpha *= alpha;
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    for (let i = 0; i < 8; i++) {
+      const a = (i * PI) / 4;
+      const rr = i % 2 === 0 ? r : r * 0.3;
+      ctx.lineTo(cos(a) * rr, sin(a) * rr);
+    }
+    ctx.closePath();
+    ctx.fill();
+    ctx.restore();
+  }
+
+  function musicNote(x, y, s, color, alpha, rot) {
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.rotate(rot);
+    ctx.globalAlpha *= alpha;
+    ctx.fillStyle = color;
+    ctx.strokeStyle = color;
+    ctx.beginPath();
+    ctx.ellipse(-s * 0.35, s * 0.72, s * 0.42, s * 0.3, -0.4, 0, TAU);
+    ctx.fill();
+    ctx.lineWidth = s * 0.16;
+    ctx.lineCap = "round";
+    ctx.beginPath();
+    ctx.moveTo(s * 0.02, s * 0.68);
+    ctx.lineTo(s * 0.02, -s * 0.55);
+    ctx.quadraticCurveTo(s * 0.36, -s * 0.44, s * 0.46, -s * 0.14);
+    ctx.stroke();
+    ctx.restore();
+  }
+
+  function blinkAt(t, period = 3.1, offset = 0) {
+    const w = (((t + offset) % period) + period) % period;
+    const d = (w - period * 0.62) / 0.04;
+    return 1 - 0.93 * exp(-d * d);
+  }
+
+  function eyeAt(x, y, rx, ry, blink) {
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.scale(1, max(0.07, blink));
+    const g = ctx.createRadialGradient(-rx * 0.3, -ry * 0.35, rx * 0.1, 0, 0, rx * 1.25);
+    g.addColorStop(0, "#4A3A7A");
+    g.addColorStop(0.5, "#1E1440");
+    g.addColorStop(1, "#0B0720");
+    ctx.fillStyle = g;
+    ctx.beginPath();
+    ctx.ellipse(0, 0, rx, ry, 0, 0, TAU);
+    ctx.fill();
+    ctx.fillStyle = "rgba(255,255,255,0.96)";
+    ctx.beginPath();
+    ctx.ellipse(-rx * 0.32, -ry * 0.36, rx * 0.3, ry * 0.27, -0.5, 0, TAU);
+    ctx.fill();
+    ctx.beginPath();
+    ctx.arc(rx * 0.34, ry * 0.34, rx * 0.15, 0, TAU);
+    ctx.fill();
+    ctx.restore();
+  }
+
+  function eyesAt(x1, x2, y, rx, ry, blink) {
+    eyeAt(x1, y, rx, ry, blink);
+    eyeAt(x2, y, rx, ry, blink);
+  }
+
+  function cheeksAt(x1, x2, y, r) {
+    ctx.fillStyle = "rgba(255,110,145,0.55)";
+    for (const x of [x1, x2]) {
+      ctx.beginPath();
+      ctx.ellipse(x, y, r, r * 0.7, 0, 0, TAU);
+      ctx.fill();
+    }
+  }
+
+  function mouthAt(x, y, w, d) {
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.fillStyle = "#3A1030";
+    ctx.beginPath();
+    ctx.moveTo(-w / 2, 0);
+    ctx.quadraticCurveTo(0, w * 0.09, w / 2, 0);
+    ctx.quadraticCurveTo(w * 0.34, d, 0, d);
+    ctx.quadraticCurveTo(-w * 0.34, d, -w / 2, 0);
+    ctx.closePath();
+    ctx.fill();
+    ctx.fillStyle = "#FF6B8B";
+    ctx.beginPath();
+    ctx.ellipse(0, d * 0.74, w * 0.22, d * 0.28, 0, 0, TAU);
+    ctx.fill();
+    ctx.restore();
+  }
+
+  function arm(sx, sy, dir, color, handColor, swing, wave, len = 58) {
+    // dir = -1 left, +1 right; hands rise as `wave` goes 0 -> 1
+    const hy = lerp(sy + 64, sy - 82, wave) - 22 * swing * dir;
+    const hx = sx + dir * (len * 0.7 + 26 * wave);
+    ctx.strokeStyle = color;
+    ctx.lineWidth = 24;
+    ctx.lineCap = "round";
+    ctx.beginPath();
+    ctx.moveTo(sx, sy);
+    ctx.quadraticCurveTo(sx + dir * len * 0.85, sy + (hy - sy) * 0.35, hx, hy);
+    ctx.stroke();
+    ctx.fillStyle = handColor;
+    ctx.beginPath();
+    ctx.arc(hx, hy, 22, 0, TAU);
+    ctx.fill();
+    ctx.fillStyle = "rgba(255,255,255,0.28)";
+    ctx.beginPath();
+    ctx.arc(hx - 6, hy - 7, 7, 0, TAU);
+    ctx.fill();
+  }
+
+  function legs(lx, rx, hipY, legLen, legColor, shoeColor) {
+    for (const pair of [[lx, -1], [rx, 1]]) {
+      const x = pair[0];
+      const dir = pair[1];
+      ctx.strokeStyle = legColor;
+      ctx.lineWidth = 26;
+      ctx.lineCap = "round";
+      ctx.beginPath();
+      ctx.moveTo(x, hipY);
+      ctx.lineTo(x, hipY + legLen);
+      ctx.stroke();
+      ctx.fillStyle = shoeColor;
+      ctx.beginPath();
+      ctx.ellipse(x + dir * 16, hipY + legLen + 10, 36, 22, 0, 0, TAU);
+      ctx.fill();
+      ctx.fillStyle = "rgba(255,255,255,0.4)";
+      ctx.beginPath();
+      ctx.ellipse(x + dir * 22, hipY + legLen + 3, 12, 6, -0.3, 0, TAU);
+      ctx.fill();
+    }
+  }
+
+  function leaf(x, y, rot, size = 1, t = 0) {
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.rotate(rot + 0.07 * sin(t * 4));
+    ctx.scale(size, size);
+    const g = ctx.createLinearGradient(0, -30, 70, 20);
+    g.addColorStop(0, "#9BF566");
+    g.addColorStop(1, "#2FA84A");
+    ctx.fillStyle = g;
+    ctx.beginPath();
+    ctx.moveTo(0, 0);
+    ctx.bezierCurveTo(24, -42, 76, -34, 92, 0);
+    ctx.bezierCurveTo(66, 34, 22, 30, 0, 0);
+    ctx.closePath();
+    ctx.fill();
+    ctx.strokeStyle = "rgba(18,84,38,0.5)";
+    ctx.lineWidth = 5;
+    ctx.lineCap = "round";
+    ctx.beginPath();
+    ctx.moveTo(6, 0);
+    ctx.quadraticCurveTo(48, -4, 82, 0);
+    ctx.stroke();
+    ctx.restore();
+  }
+
+  // ------------------------------------------------------------------
+  // Fruit characters (local origin = body center, soles at y = +FOOT)
+  // ------------------------------------------------------------------
+  function drawApple(t, blink, swing, wave) {
+    legs(-70, 70, 150, 46, "#B8122A", "#FFD349");
+    const body = ctx.createRadialGradient(-70, -90, 20, 0, 0, 240);
+    body.addColorStop(0, "#FF9AA3");
+    body.addColorStop(0.42, "#FF4757");
+    body.addColorStop(1, "#C4102A");
+    ctx.fillStyle = body;
+    ctx.beginPath();
+    ctx.moveTo(0, -128);
+    ctx.bezierCurveTo(92, -200, 212, -128, 198, 6);
+    ctx.bezierCurveTo(186, 118, 96, 182, 0, 160);
+    ctx.bezierCurveTo(-96, 182, -186, 118, -198, 6);
+    ctx.bezierCurveTo(-212, -128, -92, -200, 0, -128);
+    ctx.closePath();
+    ctx.fill();
+    ctx.fillStyle = "rgba(120,8,30,0.28)";
+    ctx.beginPath();
+    ctx.ellipse(-86, 128, 58, 18, 0.5, 0, TAU);
+    ctx.fill();
+    ctx.save();
+    ctx.translate(-104, -78);
+    ctx.rotate(-0.55);
+    ctx.fillStyle = "rgba(255,255,255,0.55)";
+    ctx.beginPath();
+    ctx.ellipse(0, 0, 48, 20, 0, 0, TAU);
+    ctx.fill();
+    ctx.fillStyle = "rgba(255,255,255,0.35)";
+    ctx.beginPath();
+    ctx.ellipse(16, 36, 12, 8, 0.1, 0, TAU);
+    ctx.fill();
+    ctx.restore();
+    ctx.strokeStyle = "#7A4A22";
+    ctx.lineWidth = 18;
+    ctx.lineCap = "round";
+    ctx.beginPath();
+    ctx.moveTo(0, -128);
+    ctx.quadraticCurveTo(6, -176, 22, -204);
+    ctx.stroke();
+    leaf(66, -190, 0.42, 1, t);
+    eyesAt(-66, 66, 6, 27, 35, blink);
+    cheeksAt(-124, 124, 64, 23);
+    mouthAt(0, 54, 64, 42);
+    arm(186, 22, 1, "#D81E3C", "#FF5E6E", swing, wave);
+    arm(-186, 22, -1, "#D81E3C", "#FF5E6E", swing, wave);
+  }
+
+  function drawBanana(t, blink, swing, wave) {
+    legs(-48, 26, 152, 44, "#C99200", "#FF4757");
+    // crescent body: thick round-capped arc
+    ctx.save();
+    ctx.lineCap = "round";
+    ctx.lineWidth = 136;
+    const g = ctx.createLinearGradient(-150, 150, 40, -170);
+    g.addColorStop(0, "#F2A900");
+    g.addColorStop(0.45, "#FFD21F");
+    g.addColorStop(1, "#FFF176");
+    ctx.strokeStyle = g;
+    ctx.beginPath();
+    ctx.arc(96, 0, 168, (121 * PI) / 180, (239 * PI) / 180);
+    ctx.stroke();
+    // shade along the outer curve
+    ctx.strokeStyle = "rgba(190,120,0,0.30)";
+    ctx.lineWidth = 20;
+    ctx.beginPath();
+    ctx.arc(96, 0, 214, (132 * PI) / 180, (228 * PI) / 180);
+    ctx.stroke();
+    // glossy inner highlight
+    ctx.strokeStyle = "rgba(255,255,255,0.55)";
+    ctx.lineWidth = 16;
+    ctx.beginPath();
+    ctx.arc(96, 0, 128, (148 * PI) / 180, (205 * PI) / 180);
+    ctx.stroke();
+    ctx.restore();
+    // brown tips at the very ends of the crescent
+    ctx.fillStyle = "#8A5A1E";
+    ctx.beginPath();
+    ctx.ellipse(-6, -170, 24, 15, 0.45, 0, TAU);
+    ctx.fill();
+    ctx.beginPath();
+    ctx.ellipse(-6, 170, 24, 15, -0.45, 0, TAU);
+    ctx.fill();
+    // stem knob on top
+    ctx.save();
+    ctx.translate(-24, -186);
+    ctx.rotate(-0.35);
+    ctx.fillStyle = "#6E451A";
+    ctx.beginPath();
+    ctx.roundRect(-13, -32, 26, 42, 10);
+    ctx.fill();
+    ctx.restore();
+    eyesAt(-74, -8, -6, 24, 31, blink);
+    cheeksAt(-112, 26, 44, 20);
+    mouthAt(-42, 36, 56, 38);
+    arm(-8, 26, 1, "#E0A800", "#FFE14D", swing, wave);
+    arm(-132, 26, -1, "#E0A800", "#FFE14D", swing, wave);
+  }
+
+  function drawOrange(t, blink, swing, wave) {
+    legs(-66, 66, 152, 46, "#C25B00", "#FFFFFF");
+    const body = ctx.createRadialGradient(-66, -76, 18, 0, -10, 228);
+    body.addColorStop(0, "#FFD987");
+    body.addColorStop(0.42, "#FF9E2C");
+    body.addColorStop(1, "#E06A00");
+    ctx.fillStyle = body;
+    ctx.beginPath();
+    ctx.arc(0, -10, 186, 0, TAU);
+    ctx.fill();
+    // peel dimples
+    ctx.fillStyle = "rgba(170,80,0,0.16)";
+    for (const d of orangeDots) {
+      ctx.beginPath();
+      ctx.arc(d.x, d.y - 10, d.r, 0, TAU);
+      ctx.fill();
+    }
+    ctx.save();
+    ctx.translate(-92, -96);
+    ctx.rotate(-0.55);
+    ctx.fillStyle = "rgba(255,255,255,0.5)";
+    ctx.beginPath();
+    ctx.ellipse(0, 0, 42, 18, 0, 0, TAU);
+    ctx.fill();
+    ctx.restore();
+    ctx.strokeStyle = "#7A4A22";
+    ctx.lineWidth = 16;
+    ctx.lineCap = "round";
+    ctx.beginPath();
+    ctx.moveTo(0, -190);
+    ctx.lineTo(4, -216);
+    ctx.stroke();
+    leaf(42, -204, 0.25, 0.86, t);
+    eyesAt(-64, 64, -4, 27, 35, blink);
+    cheeksAt(-122, 122, 54, 23);
+    mouthAt(0, 46, 62, 42);
+    arm(180, 6, 1, "#D86A00", "#FFB04A", swing, wave);
+    arm(-180, 6, -1, "#D86A00", "#FFB04A", swing, wave);
+  }
+
+  function drawGrapes(t, blink, swing, wave, phase) {
+    legs(-44, 40, 154, 46, "#5A22C8", "#FFE14D");
+    ctx.strokeStyle = "#7A4A22";
+    ctx.lineWidth = 16;
+    ctx.lineCap = "round";
+    ctx.beginPath();
+    ctx.moveTo(0, -190);
+    ctx.quadraticCurveTo(4, -216, 16, -226);
+    ctx.stroke();
+    leaf(22, -212, 0.2, 0.8, t);
+    const pts = [
+      [-48, -150], [48, -150],
+      [-94, -84], [0, -84], [94, -84],
+      [-94, -16], [0, -16], [94, -16],
+      [-46, 52], [46, 52],
+      [0, 114],
+    ];
+    pts.forEach(([gx, gy], i) => {
+      const jx = sin(t * 6 + i * 0.9 + phase) * 5;
+      const jy = cos(t * 5 + i * 1.3 + phase) * 4;
+      const x = gx + jx;
+      const y = gy + jy;
+      const r = 62;
+      const g = ctx.createRadialGradient(x - 20, y - 22, 6, x, y, r * 1.15);
+      g.addColorStop(0, "#E7D1FF");
+      g.addColorStop(0.4, "#A366FF");
+      g.addColorStop(1, "#6B2FE0");
+      ctx.fillStyle = g;
+      ctx.beginPath();
+      ctx.arc(x, y, r, 0, TAU);
+      ctx.fill();
+      ctx.fillStyle = "rgba(255,255,255,0.42)";
+      ctx.beginPath();
+      ctx.ellipse(x - 22, y - 26, 15, 9, -0.6, 0, TAU);
+      ctx.fill();
+    });
+    eyesAt(-38, 38, -18, 23, 30, blink);
+    cheeksAt(-90, 90, 34, 20);
+    mouthAt(0, 24, 54, 38);
+    arm(142, 0, 1, "#6B2FE0", "#C9A6FF", swing, wave);
+    arm(-142, 0, -1, "#6B2FE0", "#C9A6FF", swing, wave);
+  }
+
+  function drawPear(t, blink, swing, wave) {
+    legs(-62, 62, 162, 44, "#2F8A1A", "#FF8FA8");
+    const body = ctx.createRadialGradient(-70, -70, 20, 0, 20, 270);
+    body.addColorStop(0, "#D9F79B");
+    body.addColorStop(0.45, "#8AE85C");
+    body.addColorStop(1, "#3FA51F");
+    ctx.fillStyle = body;
+    ctx.beginPath();
+    ctx.moveTo(0, -205);
+    ctx.bezierCurveTo(58, -205, 92, -150, 88, -80);
+    ctx.bezierCurveTo(85, -28, 165, 30, 165, 108);
+    ctx.bezierCurveTo(165, 182, 92, 210, 0, 210);
+    ctx.bezierCurveTo(-92, 210, -165, 182, -165, 108);
+    ctx.bezierCurveTo(-165, 30, -85, -28, -88, -80);
+    ctx.bezierCurveTo(-92, -150, -58, -205, 0, -205);
+    ctx.closePath();
+    ctx.fill();
+    ctx.save();
+    ctx.translate(-86, -70);
+    ctx.rotate(-0.6);
+    ctx.fillStyle = "rgba(255,255,255,0.5)";
+    ctx.beginPath();
+    ctx.ellipse(0, 0, 34, 15, 0, 0, TAU);
+    ctx.fill();
+    ctx.restore();
+    ctx.strokeStyle = "#7A4A22";
+    ctx.lineWidth = 18;
+    ctx.lineCap = "round";
+    ctx.beginPath();
+    ctx.moveTo(0, -198);
+    ctx.quadraticCurveTo(4, -222, 14, -234);
+    ctx.stroke();
+    leaf(42, -218, 0.35, 0.76, t);
+    eyesAt(-56, 56, 30, 26, 34, blink);
+    cheeksAt(-110, 110, 88, 22);
+    mouthAt(0, 78, 60, 42);
+    arm(160, 60, 1, "#3FA51F", "#9BF566", swing, wave);
+    arm(-160, 60, -1, "#3FA51F", "#9BF566", swing, wave);
+  }
+
+  const FRUIT_DRAW = { apple: drawApple, banana: drawBanana, orange: drawOrange, grapes: drawGrapes, pear: drawPear };
+  const JUMP_K = { apple: 1.0, banana: 0.6, orange: 0.82, grapes: 0.95, pear: 0.86 };
+  const SOLO_S = { apple: 1.46, banana: 1.4, orange: 1.42, grapes: 1.36, pear: 1.34 };
+  const SOLO_S_LAND = { apple: 1.42, banana: 1.36, orange: 1.38, grapes: 1.32, pear: 1.3 };
+  const ROT_FN = {
+    apple: (bp) => 0.09 * sin(PI * bp),
+    banana: (bp) => 0.16 * sin(PI * bp * 0.5),
+    orange: (bp) => 0.24 * sin(PI * bp),
+    grapes: (bp) => 0.05 * sin(TAU * bp),
+    pear: (bp) => 0.13 * sin(TAU * bp * 0.75),
+  };
+
+  function drawDancer(id, cx, baseY, S, t, opts = {}) {
+    const { phase = 0, jumpH = 70, xOff = 0, alpha = 1, wave = 0.15, still = false, enter = 1 } = opts;
+    const bp = t / BEAT + phase;
+    const b = still ? 0 : Math.pow(abs(sin(PI * bp)), 0.85);
+    const bf = bp - Math.floor(bp);
+    const land = still ? 0 : exp(-((min(bf, 1 - bf) * 8) ** 2));
+    const lift = b * jumpH * (JUMP_K[id] ?? 1);
+    const sy = 1 + 0.07 * b - 0.11 * land;
+    const sx = 1 - 0.045 * b + 0.09 * land;
+    const rot = still ? 0 : ROT_FN[id](bp);
+    const blink = blinkAt(t, 3.1, phase * 1.7 + id.length);
+    const swing = still ? 0 : sin(PI * bp) * 0.5;
+    ctx.save();
+    ctx.globalAlpha *= alpha;
+    ctx.translate(cx + xOff, baseY - lift);
+    ctx.scale(S * enter * sx, S * enter * sy);
+    ctx.rotate(rot);
+    FRUIT_DRAW[id](t, blink, swing, wave, phase);
+    ctx.restore();
+  }
+
+  function drawFloorGlow(cx, floorY, color, P, beatFrac) {
+    const pulse = 1 + 0.05 * sin(PI * beatFrac);
+    const R = P ? 420 : 380;
+    const g = ctx.createRadialGradient(cx, floorY, 0, cx, floorY, R);
+    g.addColorStop(0, withAlpha(color, 0.5));
+    g.addColorStop(0.5, withAlpha(color, 0.16));
+    g.addColorStop(1, withAlpha(color, 0));
+    ctx.save();
+    ctx.fillStyle = g;
+    ctx.beginPath();
+    ctx.ellipse(cx, floorY, R * pulse, (P ? 100 : 84) * pulse, 0, 0, TAU);
+    ctx.fill();
+    ctx.restore();
+  }
+
+  // ------------------------------------------------------------------
+  // Background, particles, captions, titles
+  // ------------------------------------------------------------------
+  function drawBackground(t, spot, P, beatFrac) {
+    const g = ctx.createLinearGradient(0, 0, 0, st.H);
+    g.addColorStop(0, "#05040F");
+    g.addColorStop(0.55, "#0A0824");
+    g.addColorStop(1, "#070716");
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, st.W, st.H);
+
+    for (const s of stars) {
+      const tw = 0.3 + 0.7 * (0.5 + 0.5 * sin(t * s.sp + s.ph));
+      ctx.globalAlpha = tw * 0.85;
+      ctx.fillStyle = s.warm ? "#FFF3C4" : "#FFFFFF";
+      ctx.beginPath();
+      ctx.arc(s.x * st.W, s.y * st.H, s.r, 0, TAU);
+      ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+
+    for (const s of bigStars) {
+      const tw = 0.5 + 0.5 * sin(t * s.sp + s.ph);
+      sparkle(s.x * st.W, s.y * st.H, s.r * (0.65 + 0.35 * tw), tw > 0.55 ? spot : "#FFFFFF", t * 0.3 + s.ph, 0.55 * tw + 0.15);
+    }
+
+    const sx = P ? 540 : 1400;
+    const sy = P ? 1010 : 560;
+    const R = P ? 780 : 660;
+    const glow = ctx.createRadialGradient(sx, sy, 0, sx, sy, R);
+    glow.addColorStop(0, withAlpha(spot, 0.36));
+    glow.addColorStop(0.45, withAlpha(spot, 0.15 + 0.03 * sin(PI * beatFrac)));
+    glow.addColorStop(1, withAlpha(spot, 0));
+    ctx.fillStyle = glow;
+    ctx.fillRect(0, 0, st.W, st.H);
+  }
+
+  function drawFloaters(t, spot) {
+    for (const f of floaters) {
+      const prog = ((t * f.sp + f.off) % 1 + 1) % 1;
+      const y = st.H + 100 - prog * (st.H + 200);
+      const x = f.x * st.W + sin(t * 0.8 + f.ph) * f.sway;
+      const edge = smoothstep(0, 140, y) * (1 - smoothstep(st.H - 180, st.H, y));
+      if (edge <= 0.01) continue;
+      if (f.kind === 0) sparkle(x, y, f.size * 0.8, f.ph > 3.1 ? "#FFFFFF" : spot, t * 0.6 + f.ph, 0.5 * edge);
+      else if (f.kind === 1) musicNote(x, y, f.size * 0.9, f.ph > 3.1 ? "#FFFFFF" : spot, 0.38 * edge, sin(t + f.ph) * 0.3);
+      else {
+        ctx.save();
+        ctx.globalAlpha = 0.2 * edge;
+        ctx.strokeStyle = f.ph > 3.1 ? "#FFFFFF" : spot;
+        ctx.lineWidth = 4;
+        ctx.beginPath();
+        ctx.arc(x, y, f.size, 0, TAU);
+        ctx.stroke();
+        ctx.restore();
+      }
+    }
+  }
+
+  function drawConfetti(t) {
+    if (t < 24) return;
+    const lt = t - 24;
+    const fadeIn = smoothstep(0, 0.6, lt);
+    for (let i = 0; i < confetti.length; i++) {
+      const c = confetti[i];
+      const prog = (c.off + lt * c.sp) % 1;
+      const y = prog * (st.H + 140) - 70;
+      const x = ((c.x * st.W + sin(t * 1.4 + c.ph) * 42) % st.W + st.W) % st.W;
+      ctx.save();
+      ctx.translate(x, y);
+      ctx.rotate(c.rot + t * c.spin);
+      ctx.globalAlpha = 0.88 * fadeIn;
+      ctx.fillStyle = PALETTE[i % PALETTE.length];
+      ctx.beginPath();
+      ctx.roundRect(-c.w / 2, -c.h / 2, c.w, c.h, 4);
+      ctx.fill();
+      ctx.restore();
+    }
+    ctx.globalAlpha = 1;
+  }
+
+  function drawWord(text, x, y, size, color, colorTop, t, t0, opts = {}) {
+    if (t < t0) return;
+    const { maxWidth = 920, strokeColor = "#FFFFFF", strokeWidth = 14, wobble = 0.02, pulse = 0, shadowColor = null, popDur = 0.42 } = opts;
+    const p = Easing.easeOutBack(clamp((t - t0) / popDur, 0, 1), 1.3);
+    const alpha = clamp((t - t0) / 0.14, 0, 1);
+    const sc = (0.45 + 0.55 * p) * (1 + pulse);
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.rotate(wobble * sin((t - t0) * 3.4 + text.length));
+    ctx.scale(sc, sc);
+    const grad = ctx.createLinearGradient(0, -size * 0.42, 0, size * 0.42);
+    grad.addColorStop(0, colorTop);
+    grad.addColorStop(1, color);
+    st.drawText(text, 0, 0, {
+      size,
+      weight: 700,
+      family: FONT,
+      align: "center",
+      baseline: "middle",
+      color: grad,
+      strokeColor,
+      strokeWidth,
+      shadowBlur: 26,
+      shadowColor: shadowColor || withAlpha(color, 0.55),
+      maxWidth,
+      alpha,
+      role: "headline",
+    });
+    ctx.restore();
+  }
+
+  function drawLabel(text, x, y, size, color, t, t0, opts = {}) {
+    if (t < t0) return;
+    const { strokeColor = "#1B1238", strokeWidth = 8, maxWidth = 800, rise = 16, role = "subhead" } = opts;
+    const p = Easing.easeOutCubic(clamp((t - t0) / 0.4, 0, 1));
+    ctx.save();
+    ctx.globalAlpha = p;
+    st.drawText(text, x, y + rise * (1 - p), {
+      size,
+      weight: 600,
+      family: FONT,
+      align: "center",
+      baseline: "middle",
+      color,
+      strokeColor,
+      strokeWidth,
+      maxWidth,
+      role,
+    });
+    ctx.restore();
+  }
+
+  function drawKidCaption(line, t, P) {
+    if (!line) return;
+    const s = line.start - 0.08;
+    const e = line.end + 0.28;
+    if (t < s || t > e) return;
+    const inP = Easing.easeOutBack(clamp((t - s) / 0.3, 0, 1), 1.6);
+    const outP = 1 - smoothstep(e - 0.2, e, t);
+    const alpha = clamp((t - s) / 0.14, 0, 1) * outP;
+    const y = P ? 1592 : 938;
+    const size = P ? 60 : 54;
+    const sc = 0.7 + 0.3 * inP;
+    ctx.save();
+    ctx.translate(P ? 540 : 960, y);
+    ctx.scale(sc, sc);
+    st.drawText(line.caption, 0, 0, {
+      size,
+      weight: 700,
+      family: FONT,
+      align: "center",
+      baseline: "middle",
+      color: "#FFFFFF",
+      strokeColor: "#1B1238",
+      strokeWidth: 12,
+      maxWidth: P ? 880 : 1200,
+      alpha,
+      role: "caption",
+    });
+    ctx.restore();
+  }
+
+  function drawDots(t, P, activeIdx, beatFrac) {
+    const x0 = P ? 540 : 560;
+    const y = P ? 1490 : 690;
+    const gap = P ? 78 : 70;
+    FRUITS.forEach((f, i) => {
+      const x = x0 + (i - 2) * gap;
+      const isActive = i === activeIdx;
+      const isDone = activeIdx > i || activeIdx === 5;
+      const r = isActive ? 24 + 3 * sin(PI * beatFrac) : 17;
+      ctx.save();
+      ctx.globalAlpha = isActive ? 1 : isDone ? 0.95 : 0.32;
+      if (isActive) {
+        ctx.shadowColor = f.color;
+        ctx.shadowBlur = 24;
+      }
+      ctx.fillStyle = f.color;
+      ctx.beginPath();
+      ctx.arc(x, y, r, 0, TAU);
+      ctx.fill();
+      ctx.restore();
+      if (isActive) {
+        ctx.strokeStyle = "rgba(255,255,255,0.92)";
+        ctx.lineWidth = 5;
+        ctx.beginPath();
+        ctx.arc(x, y, r + 9, 0, TAU);
+        ctx.stroke();
+      }
+    });
+  }
+
+  const LAYOUT_GROUP = (P) =>
+    P
+      ? [
+          ["apple", 230, 872, 0.78, 0.0],
+          ["banana", 540, 824, 0.74, 0.12],
+          ["orange", 850, 872, 0.78, 0.24],
+          ["grapes", 360, 1208, 0.76, 0.36],
+          ["pear", 720, 1208, 0.76, 0.48],
+        ]
+      : [
+          ["apple", 1120, 522, 0.78, 0.0],
+          ["banana", 1350, 482, 0.74, 0.12],
+          ["orange", 1580, 522, 0.78, 0.24],
+          ["grapes", 1210, 702, 0.66, 0.36],
+          ["pear", 1470, 702, 0.66, 0.48],
+        ];
+
+  const LAYOUT_END = (P) =>
+    P
+      ? [
+          ["apple", 235, 930, 0.66, 0.0],
+          ["banana", 540, 890, 0.62, 0.12],
+          ["orange", 845, 930, 0.66, 0.24],
+          ["grapes", 360, 1245, 0.62, 0.36],
+          ["pear", 720, 1245, 0.62, 0.48],
+        ]
+      : [
+          ["apple", 1090, 520, 0.66, 0.0],
+          ["banana", 1310, 485, 0.62, 0.12],
+          ["orange", 1540, 520, 0.66, 0.24],
+          ["grapes", 1170, 720, 0.60, 0.36],
+          ["pear", 1440, 720, 0.60, 0.48],
+        ];
+
+  // ------------------------------------------------------------------
+  // Master timeline
+  // ------------------------------------------------------------------
+  st.start((t) => {
+    const P = st.isPortrait;
+    const beatPos = t / BEAT;
+    const beatFrac = beatPos - Math.floor(beatPos);
+    const spot = spotColor(t);
+
+    drawBackground(t, spot, P, beatFrac);
+    drawFloaters(t, spot);
+    drawConfetti(t);
+
+    if (t < 4) {
+      // ---------------- INTRO ----------------
+      const cx = P ? 540 : 1400;
+      const floorY = P ? 1335 : 840;
+      const S = P ? 1.3 : 1.42;
+      const baseY = floorY - FOOT * S;
+      drawFloorGlow(cx, floorY, "#FFD349", P, beatFrac);
+      const en = Easing.easeOutBack(clamp((t - 0.12) / 0.6, 0, 1), 1.5);
+      drawDancer("apple", cx, baseY + (1 - en) * 420, S * (0.55 + 0.45 * en), t, {
+        jumpH: P ? 52 : 64,
+        alpha: clamp((t - 0.12) / 0.2, 0, 1),
+        wave: 0.3,
+      });
+      const wx = P ? 540 : 540;
+      drawWord("Fruit Dance", wx, P ? 302 : 312, P ? 136 : 128, "#FFFFFF", "#FFFFFF", t, 0.3, {
+        strokeColor: "#FF4757", strokeWidth: 13, maxWidth: 920, wobble: 0.02,
+      });
+      drawWord("Party!", wx, P ? 478 : 494, P ? 180 : 176, "#FFE14D", "#FFF7B8", t, 0.6, {
+        strokeColor: "#FFFFFF", strokeWidth: 14, maxWidth: 780, wobble: 0.024,
+      });
+      drawLabel("A Tiny Tunes sing-along", wx, P ? 626 : 636, P ? 54 : 50, "#FFFFFF", t, 1.0, {
+        strokeColor: "#1B1238", strokeWidth: 8, maxWidth: 800, role: "subhead",
+      });
+      drawKidCaption(lineOf("intro"), t, P);
+      return;
+    }
+
+    if (t < 24) {
+      // ---------------- COLOR PARADE (5 x 4 s) ----------------
+      const idx = Math.min(4, Math.floor((t - 4) / 4));
+      const F = FRUITS[idx];
+      const ts = F.start;
+      const lt = t - ts;
+      const cx = P ? 540 : 1400;
+      const floorY = P ? 1310 : 838;
+      const S = P ? SOLO_S[F.id] : SOLO_S_LAND[F.id];
+      const baseY = floorY - FOOT * S;
+      drawFloorGlow(cx, floorY, F.color, P, beatFrac);
+
+      const en = Easing.easeOutBack(clamp(lt / 0.55, 0, 1), 1.1);
+      const dir = idx % 2 === 0 ? -1 : 1;
+      const enterX = (1 - en) * dir * (P ? 760 : 820);
+      const enterY = (1 - en) * 140;
+      const popScale = 0.6 + 0.4 * clamp(en, 0, 1.25);
+      drawDancer(F.id, cx, baseY + enterY, S * popScale, t, {
+        jumpH: P ? 80 : 68,
+        xOff: enterX,
+        alpha: clamp(lt / 0.16, 0, 1),
+        wave: 0.25,
+      });
+
+      const wx = P ? 540 : 560;
+      const wordPulse = 0.028 * sin(PI * beatFrac);
+      drawWord(F.word, wx, P ? 352 : 302, P ? 198 : 186, F.color, F.colorTop, t, ts + 0.08, {
+        strokeColor: "#FFFFFF", strokeWidth: 16, maxWidth: 930, pulse: wordPulse, wobble: 0.022,
+      });
+      drawLabel(F.name, wx, P ? 518 : 468, P ? 74 : 66, "#FFFFFF", t, ts + 0.3, {
+        strokeColor: "#1B1238", strokeWidth: 10, maxWidth: 720, rise: 18, role: "subhead",
+      });
+      drawDots(t, P, idx, beatFrac);
+      drawKidCaption(lineOf(F.id), t, P);
+      return;
+    }
+
+    if (t < 28) {
+      // ---------------- DANCE PARTY FINALE ----------------
+      const lt = t - 24;
+      drawFloorGlow(P ? 540 : 1350, P ? 1300 : 760, "#FFD349", P, beatFrac);
+      const wx = P ? 540 : 520;
+      drawWord("Wiggle, wiggle,", wx, P ? 296 : 330, P ? 108 : 104, "#FFFFFF", "#FFFFFF", t, 24.15, {
+        strokeColor: "#FF4757", strokeWidth: 12, maxWidth: 920, wobble: 0.015,
+      });
+      drawWord("hooray!", wx, P ? 432 : 482, P ? 144 : 138, "#FFE14D", "#FFF7B8", t, 24.45, {
+        strokeColor: "#FFFFFF", strokeWidth: 14, maxWidth: 720, wobble: 0.024,
+      });
+      for (const [id, x, baseY, S, ph] of LAYOUT_GROUP(P)) {
+        const p = clamp(Easing.easeOutBack(clamp((lt - 0.05 - ph * 0.25) / 0.5, 0, 1), 1.25), 0, 1.2);
+        drawDancer(id, x, baseY, S * (0.4 + 0.6 * p), t, {
+          phase: ph, jumpH: P ? 46 : 40, alpha: clamp(p, 0, 1), wave: 0.7,
+        });
+      }
+      drawDots(t, P, 5, beatFrac);
+      drawKidCaption(lineOf("finale"), t, P);
+      return;
+    }
+
+    // ---------------- BYE-BYE END CARD ----------------
+    const lt = t - 28;
+    drawFloorGlow(P ? 540 : 1350, P ? 1300 : 760, "#FF8FA8", P, beatFrac);
+    const wx = P ? 540 : 520;
+    drawWord("Bye-bye,", wx, P ? 272 : 320, P ? 116 : 112, "#FFFFFF", "#FFFFFF", t, 28.06, {
+      strokeColor: "#FF4757", strokeWidth: 12, maxWidth: 900, wobble: 0.02,
+    });
+    drawWord("friends!", wx, P ? 398 : 448, P ? 142 : 138, "#FFE14D", "#FFF7B8", t, 28.34, {
+      strokeColor: "#FFFFFF", strokeWidth: 14, maxWidth: 820, wobble: 0.024,
+    });
+    drawLabel("Tiny Encounters", wx, P ? 528 : 588, P ? 76 : 70, "#FFFFFF", t, 28.75, {
+      strokeColor: "#3FA51F", strokeWidth: 9, maxWidth: 860, rise: 18, role: "brand",
+    });
+    drawLabel("Sing • Dance • Learn", wx, P ? 600 : 654, P ? 42 : 40, "#E9E6FF", t, 29.0, {
+      strokeColor: "#1B1238", strokeWidth: 7, maxWidth: 760, rise: 12, role: "tagline",
+    });
+    // rainbow stars under the brand tagline
+    const starP = clamp((t - 29.15) / 0.4, 0, 1);
+    if (starP > 0) {
+      FRUITS.forEach((f, i) => {
+        const x = wx + (i - 2) * (P ? 64 : 60);
+        const y = (P ? 656 : 706) + sin(t * 3.2 + i * 0.7) * 7;
+        sparkle(x, y, 15 * starP, f.color, t * 0.4 + i, clamp(starP, 0, 1));
+      });
+    }
+    for (const [id, x, baseY, S, ph] of LAYOUT_END(P)) {
+      drawDancer(id, x, baseY, S, t, {
+        phase: ph, jumpH: P ? 30 : 26, wave: 1.0,
+      });
+    }
+    drawDots(t, P, 5, beatFrac);
+    drawKidCaption(lineOf("bye"), t, P);
+  });
+</script>
+</body>
+</html>
