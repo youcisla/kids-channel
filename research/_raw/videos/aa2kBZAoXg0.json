@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "videoId": "aa2kBZAoXg0",
+  "status": 200,
+  "title": "Krzysztof Fidkowski | How Planes Fly",
+  "channel": "Michigan Engineering",
+  "channelId": "UCSvOdBJgMnTYsK-cZIGZSYQ",
+  "lengthSeconds": 1887,
+  "viewCount": 119082,
+  "publishDate": "2015-11-13T10:15:27-08:00",
+  "uploadDate": "2015-11-13T10:15:27-08:00",
+  "category": "Science & Technology",
+  "isFamilySafe": true,
+  "keywords": [
+    "Aerospace Engineering",
+    "Navier-Stokes equation",
+    "Bernoulli's Equation",
+    "Krzsztof Fidkowski",
+    "how do planes fly",
+    "Venturi theory",
+    "Laplace's equation"
+  ],
+  "description": "AEROSPACE PROFESSOR SEMINAR SERIES\n\nHow does an aircraft wing generate lift?  This talk covers common misconceptions, including equal transit-time theory and the Venturi effect, and presents some explanations that appeal to physical intuition, including flow turning and streamline curvature. \n\nKrzysztof Fidkowski is an associate professor in the Aerospace Engineering Department at the University o",
+  "playabilityStatus": "OK"
+}

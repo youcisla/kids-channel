@@ -1,0 +1,1 @@
+{"_note":"Tiny Encounters performance log — append-only. One JSON record per line per schema studio/config/analytics_schema.json. Ingest with: python pipeline/feedback_report.py --ingest <social_get_analytics.json> --production <productionId> --platform <platform> --handle <handle>"}

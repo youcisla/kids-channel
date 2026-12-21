@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Tiny Encounters · Character Sheet QA</title>
+  <style>
+    html, body { margin: 0; background: #FFF6E5; overflow: hidden; }
+  </style>
+</head>
+<body>
+<script type="module">
+  import { drawCharacter, CHARACTER_IDS } from "../lib/characters.js";
+
+  const params = new URLSearchParams(location.search);
+  const mode = params.get("mode") || "sheet"; // sheet | line
+  const t0 = Number(params.get("t") || 0.4);
+  const W = 1920, H = 1080;
+  const canvas = document.createElement("canvas");
+  canvas.width = W; canvas.height = H;
+  document.body.appendChild(canvas);
+  canvas.style.width = W + "px"; canvas.style.height = H + "px";
+  const ctx = canvas.getContext("2d");
+  window.DUR = 2; window.EXPLAINER_META = { duration: 2 };
+
+  function draw(t) {
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    const bg = ctx.createLinearGradient(0, 0, 0, H);
+    bg.addColorStop(0, "#BFE7FF"); bg.addColorStop(1, "#FFF6E5");
+    ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = "#8ED762"; ctx.fillRect(0, 880, W, 200);
+    ctx.fillStyle = "#6BB546"; ctx.fillRect(0, 880, W, 14);
+
+    if (mode === "line") {
+      CHARACTER_IDS.forEach((id, i) => {
+        drawCharacter(ctx, id, { x: 250 + i * 470, y: 900, s: 1.32, t, expr: "happy", talk: 0.0, pose: { armR: i === 1 ? 150 : 25, waveR: i === 1 ? 1 : 0 } });
+        ctx.fillStyle = "#1B2A4A"; ctx.font = "700 32px sans-serif"; ctx.textAlign = "center";
+        ctx.fillText(id.toUpperCase(), 250 + i * 470, 990);
+        ctx.textAlign = "left";
+      });
+      return;
+    }
+
+    if (mode === "fly") {
+      drawCharacter(ctx, "gale", { x: 420, y: 620, s: 1.5, t, expr: "excited", flying: true, pose: { wingSpread: 1 } });
+      drawCharacter(ctx, "milo", { x: 980, y: 820, s: 1.5, t, expr: "amazed", pose: { armR: 160, armL: 40 } });
+      drawCharacter(ctx, "tilly", { x: 1340, y: 820, s: 1.35, t, expr: "excited", pose: { armR: 150, armL: 30 } });
+      drawCharacter(ctx, "zuzu", { x: 1660, y: 760, s: 1.5, t, expr: "amazed", talk: 0.5 });
+      return;
+    }
+
+    const exprs = ["happy", "curious", "thinking", "excited", "worried", "amazed"];
+    const s = 0.62;
+    CHARACTER_IDS.forEach((id, r) => {
+      const y = 245 + r * 235;
+      ctx.fillStyle = "#1B2A4A"; ctx.font = "700 22px sans-serif";
+      ctx.fillText(id.toUpperCase(), 22, y - 140 * 0.62);
+      exprs.forEach((expr, c) => {
+        const x = 220 + c * 285;
+        drawCharacter(ctx, id, { x, y, s, t, expr, talk: c % 2 === 1 ? 0.7 : 0.0, pose: { armR: c === 3 ? 150 : 22, armL: 22 } });
+        ctx.fillStyle = "rgba(27,42,74,0.75)"; ctx.font = "600 17px sans-serif"; ctx.textAlign = "center";
+        ctx.fillText(expr, x, y + 22);
+        ctx.textAlign = "left";
+      });
+    });
+  }
+  window.seekTo = (sec) => draw(sec);
+  window.__EXPLAINER_READCHECK__ = () => ({ id: "test", time: t0, aspect: "16:9", width: W, height: H, safe: { x: 0, y: 0, w: W, h: H }, texts: [] });
+  draw(t0);
+  window.READY = true;
+</script>
+</body>
+</html>

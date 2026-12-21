@@ -1,0 +1,261 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tiny-encounters.local/schema/episode_v2.schema.json",
+  "title": "Tiny Encounters Episode Production Spec v2",
+  "description": "Narrative-driven production specification. Replaces v1 fixed 4-second bar scripts; timing is derived from measured TTS durations by pipeline/studio_audio.py.",
+  "type": "object",
+  "required": ["schemaVersion", "productionId", "format", "title", "language", "audience", "topic", "cast", "render", "audio", "scenes", "assets", "publication"],
+  "properties": {
+    "schemaVersion": { "const": "2.0" },
+    "productionId": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{2,60}$" },
+    "episodeId": { "type": "string", "pattern": "^[a-z0-9-]{2,40}$" },
+    "format": { "enum": ["long", "short", "collection"] },
+    "series": { "type": "string" },
+    "brand": { "const": "Tiny Encounters" },
+    "episodeNumber": { "type": "integer", "minimum": 1 },
+    "title": { "type": "string", "minLength": 3, "maxLength": 120 },
+    "language": { "type": "string", "pattern": "^[a-z]{2}(-[A-Z]{2})?$" },
+    "localization": {
+      "type": "object",
+      "properties": {
+        "default": { "type": "string" },
+        "supported": { "type": "array", "items": { "type": "string" } },
+        "ready": { "type": "array", "items": { "type": "string" } },
+        "note": { "type": "string" }
+      }
+    },
+    "audience": {
+      "type": "object",
+      "required": ["minAge", "maxAge", "madeForKids"],
+      "properties": {
+        "minAge": { "type": "integer", "minimum": 0, "maximum": 12 },
+        "maxAge": { "type": "integer", "minimum": 1, "maximum": 12 },
+        "madeForKids": { "type": "boolean" }
+      }
+    },
+    "topic": {
+      "type": "object",
+      "required": ["id", "pillar", "bigQuestion", "learningObjectives"],
+      "properties": {
+        "id": { "type": "string" },
+        "pillar": { "enum": ["animals-dinosaurs", "space-astronomy", "science-discoveries", "machines-engineering", "nature-oceans"] },
+        "bigQuestion": { "type": "string" },
+        "learningObjectives": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+        "vocabulary": {
+          "type": "array",
+          "items": { "type": "object", "required": ["term", "definition"], "properties": { "term": { "type": "string" }, "definition": { "type": "string" } } }
+        }
+      }
+    },
+    "research": {
+      "type": "object",
+      "properties": {
+        "briefFile": { "type": "string" },
+        "claimsFile": { "type": "string" },
+        "claimIds": { "type": "array", "items": { "type": "string" } },
+        "sourceFiles": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "cast": { "type": "array", "minItems": 1, "items": { "enum": ["milo", "tilly", "zuzu", "gale", "narrator"] } },
+    "render": {
+      "type": "object",
+      "required": ["aspect", "width", "height", "fps"],
+      "properties": {
+        "aspect": { "enum": ["16:9", "9:16"] },
+        "aspects": { "type": "array", "items": { "enum": ["16:9", "9:16"] } },
+        "width": { "type": "integer", "minimum": 720 },
+        "height": { "type": "integer", "minimum": 720 },
+        "fps": { "type": "integer", "minimum": 12, "maximum": 60 },
+        "captions": { "type": "string" },
+        "posterTime": { "type": "number", "minimum": 0 }
+      }
+    },
+    "audio": {
+      "type": "object",
+      "required": ["profile", "voices"],
+      "properties": {
+        "profile": { "enum": ["music_voice_sfx", "music_voice", "voice_only", "sfx_only"] },
+        "defaultMood": { "enum": ["adventure", "curious", "playful", "calm", "mystery", "celebrate", "quiz"] },
+        "voices": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "required": ["engine", "voice"],
+            "properties": {
+              "engine": { "enum": ["kokoro"] },
+              "voice": { "type": "string" },
+              "speed": { "type": "number", "minimum": 0.5, "maximum": 2.0 },
+              "pitch": { "type": "number", "minimum": 0.7, "maximum": 1.4 },
+              "license": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "sfxCues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["at", "sfx"],
+        "properties": {
+          "at": { "type": "string", "pattern": "^(line|pause|scene):" },
+          "offset": { "type": "number" },
+          "sfx": { "enum": ["paper_flip", "marker", "whoosh", "pop", "click", "keystroke", "riser", "sub_drop", "chime", "radar_ping", "data_tick", "glitch", "shutter", "stamp"] },
+          "gain": { "type": "number", "minimum": 0, "maximum": 2 },
+          "pan": { "type": "number", "minimum": -1, "maximum": 1 }
+        }
+      }
+    },
+    "scenes": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/scene" }
+    },
+    "assets": {
+      "type": "object",
+      "required": ["provenance"],
+      "properties": {
+        "provenance": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["id", "type", "source", "license", "commercialUse"],
+            "properties": {
+              "id": { "type": "string" },
+              "type": { "enum": ["code", "font", "voice-model", "original-audio", "original-art", "foley", "reference"] },
+              "source": { "type": "string" },
+              "license": { "type": "string" },
+              "commercialUse": { "type": "boolean" }
+            }
+          }
+        }
+      }
+    },
+    "qa": { "type": "object" },
+    "publication": {
+      "type": "object",
+      "required": ["approvalRequired", "targets", "youtube"],
+      "properties": {
+        "approvalRequired": { "const": true },
+        "targets": {
+          "type": "object",
+          "additionalProperties": { "type": "array", "items": { "type": "object", "required": ["accountId"], "properties": { "accountId": { "type": "string", "format": "uuid" }, "handle": { "type": "string" } } } }
+        },
+        "youtube": {
+          "type": "object",
+          "required": ["title", "description", "categoryId", "privacyStatus", "madeForKids"],
+          "properties": {
+            "title": { "type": "string", "maxLength": 100 },
+            "description": { "type": "string", "maxLength": 5000 },
+            "tags": { "type": "array", "items": { "type": "string", "maxLength": 500 }, "maxItems": 500 },
+            "categoryId": { "type": "string", "pattern": "^[0-9]{1,4}$" },
+            "privacyStatus": { "enum": ["public", "unlisted", "private"] },
+            "madeForKids": { "const": true },
+            "containsSyntheticMedia": { "type": "boolean" }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "pos": { "type": "array", "items": { "type": "number" }, "minItems": 3, "maxItems": 3 },
+    "aspectPos": {
+      "type": "object",
+      "properties": { "16:9": { "$ref": "#/$defs/pos" }, "9:16": { "$ref": "#/$defs/pos" } },
+      "additionalProperties": false
+    },
+    "numOrAspect": {
+      "oneOf": [
+        { "type": "number" },
+        { "type": "object", "properties": { "16:9": { "type": "number" }, "9:16": { "type": "number" } }, "additionalProperties": false }
+      ]
+    },
+    "beat": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": ["kind", "id", "speaker", "text"],
+          "properties": {
+            "kind": { "const": "say" },
+            "id": { "type": "string", "pattern": "^[A-Za-z0-9_]{2,24}$" },
+            "speaker": { "enum": ["milo", "tilly", "zuzu", "gale", "narrator"] },
+            "text": { "type": "string", "minLength": 1, "maxLength": 400 },
+            "caption": { "type": "string", "maxLength": 120 },
+            "emote": { "enum": ["happy", "curious", "thinking", "excited", "worried", "amazed", "explaining", "proud", "neutral"] },
+            "gesture": { "enum": ["wave", "waveBoth", "point", "pointUp", "armsUp", "think", "explain", "hold", "stop"] },
+            "gapAfter": { "type": "number", "minimum": 0, "maximum": 5 },
+            "answer": { "type": "string", "maxLength": 48 },
+            "answerY": { "$ref": "#/$defs/numOrAspect" },
+            "pose": { "type": "object" }
+          }
+        },
+        {
+          "type": "object",
+          "required": ["kind", "id", "dur", "prompt"],
+          "properties": {
+            "kind": { "const": "pause" },
+            "id": { "type": "string", "pattern": "^[A-Za-z0-9_]{2,24}$" },
+            "dur": { "type": "number", "minimum": 0.5, "maximum": 15 },
+            "prompt": { "type": "string", "minLength": 1, "maxLength": 140 },
+            "hint": { "type": "string", "maxLength": 80 },
+            "y": { "$ref": "#/$defs/numOrAspect" }
+          }
+        },
+        {
+          "type": "object",
+          "required": ["kind", "dur"],
+          "properties": { "kind": { "const": "beat" }, "dur": { "type": "number", "minimum": 0.1, "maximum": 15 } }
+        }
+      ]
+    },
+    "cue": {
+      "type": "object",
+      "required": ["kind", "at"],
+      "properties": {
+        "kind": { "type": "string" },
+        "at": { "type": "string", "pattern": "^(line|pause|scene):" },
+        "offset": { "type": "number" },
+        "dur": { "type": "number", "minimum": 0.1 }
+      }
+    },
+    "scene": {
+      "type": "object",
+      "required": ["id", "type", "environment", "beats"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9_]{2,24}$" },
+        "type": { "enum": ["title_card", "story", "four_forces", "wing_cutaway", "thrust_drag", "try_it", "recap_quiz", "outro"] },
+        "environment": { "enum": ["meadow", "hangar", "airfield", "coast", "cloudcanyon", "winglab", "windtunnel"] },
+        "music": { "type": "object", "properties": { "mood": { "enum": ["adventure", "curious", "playful", "calm", "mystery", "celebrate", "quiz"] } } },
+        "leadIn": { "type": "number", "minimum": 0, "maximum": 10 },
+        "tailGap": { "type": "number", "minimum": 0, "maximum": 10 },
+        "gapAfter": { "type": "number", "minimum": 0, "maximum": 5 },
+        "stage": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["char"],
+            "properties": {
+              "char": { "enum": ["milo", "tilly", "zuzu", "gale"] },
+              "slot": { "type": "string" },
+              "at": { "$ref": "#/$defs/aspectPos" },
+              "expr": { "type": "string" },
+              "pose": { "type": "object" },
+              "flip": { "type": "boolean" },
+              "flying": { "type": "boolean" },
+              "visible": { "type": "boolean" }
+            }
+          }
+        },
+        "props": { "type": "array", "items": { "type": "object", "required": ["kind"] } },
+        "labels": { "type": "array", "items": { "type": "object", "required": ["text", "at"] } },
+        "camera": { "type": "array", "items": { "type": "object", "required": ["at"], "properties": { "at": { "oneOf": [{ "type": "number" }, { "type": "string" }] }, "zoom": { "type": "number" }, "x": { "type": "number" }, "y": { "type": "number" } } } },
+        "cues": { "type": "array", "items": { "$ref": "#/$defs/cue" } },
+        "heading": { "type": "array" },
+        "pills": { "type": "array" },
+        "cards": { "type": "array" },
+        "beats": { "type": "array", "items": { "$ref": "#/$defs/beat" } }
+      }
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "query": "why do planes fly",
+  "url": "https://www.youtube.com/results?search_query=why%20do%20planes%20fly&hl=en&gl=US&sp=EgIIBQ%253D%253D",
+  "status": 200,
+  "htmlLength": 1130501,
+  "parsed": true,
+  "items": [
+    {
+      "videoId": "_2fmWdyRSQw",
+      "title": "How Do Planes Really Fly? The Famous Explanation Is Wrong",
+      "channel": "Atom & Light",
+      "channelId": "UC_KX41s8VSe1LZk2XNqZCZg",
+      "publishedText": "2w ago",
+      "lengthText": "5:20",
+      "viewsText": "677,985 views",
+      "viewsDetail": "677K",
+      "description": "You were probably taught that the air over the top of a wing has a longer path, so it speeds up to meet the air underneath at the ...",
+      "isLive": false
+    },
+    {
+      "videoId": "qr57Gm67jQY",
+      "title": "The Most Misunderstood Idea in Flight",
+      "channel": "Be Smart",
+      "channelId": "UCH4BNI0-FOK2dMXoFtViWHw",
+      "publishedText": "1mo ago",
+      "lengthText": "18:15",
+      "viewsText": "871,219 views",
+      "viewsDetail": "871K",
+      "description": "Learn more about AnyDesk here: https://anydesk.com/besmart Support us on Patreon ...",
+      "isLive": false
+    },
+    {
+      "videoId": "rOMNxJZ__fQ",
+      "title": "The Most Common Questions About Airplanes",
+      "channel": "ExhaustTV",
+      "channelId": "UCFsF0uMA-95-u-jPoEg7xsg",
+      "publishedText": "8mo ago",
+      "lengthText": "34:41",
+      "viewsText": "839,627 views",
+      "viewsDetail": "839K",
+      "description": "Have you ever wondered how airplanes actually work? In this video, we break down the biggest questions about aviation in a ...",
+      "isLive": false
+    },
+    {
+      "videoId": "1Qd-YJCxMP4",
+      "title": "How a Plane Works (3D Animation)",
+      "channel": "Exploded Works",
+      "channelId": "UCbtcMFuRIpCfgLI9rHwRCXw",
+      "publishedText": "2mo ago",
+      "lengthText": "10:27",
+      "viewsText": "800,094 views",
+      "viewsDetail": "800K",
+      "description": "See how airplane mechanics function through a 3D animation of critical aircraft design and flight systems..",
+      "isLive": false
+    },
+    {
+      "videoId": "ln0ftH1npaw",
+      "title": "Why Airlines Don't Fly Higher Than 40,000 Feet?",
+      "channel": "Simple Things - Surprising Histories",
+      "channelId": "UCHbQhoiP-819_MmVTohgcQQ",
+      "publishedText": "8mo ago",
+      "lengthText": "5:26",
+      "viewsText": "1,582,795 views",
+      "viewsDetail": "1.5M",
+      "description": "Commercial airplanes are incredible feats of engineering that transport millions of people every day. In this video, we explain why ...",
+      "isLive": false
+    },
+    {
+      "videoId": "CQl93OXB9l4",
+      "title": "Why Do Planes Fly Across the Atlantic at Night?",
+      "channel": "The Ordinary Mystery",
+      "channelId": "UCBYeZHy2QFX_to42uKps7DQ",
+      "publishedText": "5mo ago",
+      "lengthText": "11:07",
+      "viewsText": "1,833,579 views",
+      "viewsDetail": "1.8M",
+      "description": "Why Do Planes Fly Across the Atlantic at Night? | The Ordinary Mystery Every night, hundreds of transatlantic flights cross the ...",
+      "isLive": false
+    }
+  ],
+  "shorts": [
+    {
+      "videoId": "shorts-shelf-item-bK_nTxcbzig",
+      "title": "How Do Airplanes Fly?",
+      "views": ""
+    },
+    {
+      "videoId": "shorts-shelf-item--bK3VubYTlU",
+      "title": "The Secret Physics Creating Lift on Aircraft Wings | Bernoulli's Principle Explained",
+      "views": ""
+    },
+    {
+      "videoId": "shorts-shelf-item-2pHuIo29l_Q",
+      "title": "How Airplane Controls Work ✈️",
+      "views": ""
+    },
+    {
+      "videoId": "shorts-shelf-item-qbWJ1s1JU40",
+      "title": "The Physics of Landing an Airplane in 35 Seconds",
+      "views": ""
+    },
+    {
+      "videoId": "shorts-shelf-item-caTKtv7NFRs",
+      "title": "Bernoulli’s Principle Explained | How Airplanes Fly & Fluid Pressure Made Easy ⚙️😱",
+      "views": ""
+    }
+  ]
+}

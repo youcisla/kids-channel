@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "videoId": "edLnZgF9mUg",
+  "status": 200,
+  "title": "Lecture 2: Airplane Aerodynamics",
+  "channel": "MIT OpenCourseWare",
+  "channelId": "UCEBb1b_L6zDS3xTUrIALZOw",
+  "lengthSeconds": 4327,
+  "viewCount": 3857485,
+  "publishDate": "2020-04-27T08:52:27-07:00",
+  "uploadDate": "2020-04-27T08:52:27-07:00",
+  "category": "Education",
+  "isFamilySafe": true,
+  "keywords": [
+    "16-687-private-pilot-ground-school-january-iap-2019",
+    "angle of attack",
+    "bernoulli's principle",
+    "drag",
+    "ground effect",
+    "lift",
+    "static stability",
+    "thrust",
+    "weight"
+  ],
+  "description": "MIT 16.687 Private Pilot Ground School, IAP 2019\nInstructor: Philip Greenspun, Tina Srivastava\nView the complete course: https://ocw.mit.edu/16-687IAP19\nYouTube Playlist: https://www.youtube.com/playlist?list=PLUl4u3cNGP63cUdAG3v311Vl72ozOiK25\n\nThis lecture introduced the fundamental knowledge and basic principles of airplane aerodynamics.\n\nLicense: Creative Commons BY-NC-SA\nMore information at ht",
+  "playabilityStatus": "OK"
+}

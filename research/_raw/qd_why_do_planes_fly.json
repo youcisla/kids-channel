@@ -1,0 +1,364 @@
+{
+  "query": "why do planes fly",
+  "url": "https://www.youtube.com/results?search_query=why%20do%20planes%20fly&hl=en&gl=US&sp=CAI%253D",
+  "status": 200,
+  "htmlLength": 1643598,
+  "parsed": true,
+  "items": [
+    {
+      "videoId": "p4VHMsIuPmk",
+      "title": "How do airplanes actually fly? - Raymond Adkins",
+      "channel": "TED-Ed",
+      "channelId": "UCsooa4yRKGN_zEE8iknghZA",
+      "publishedText": "3y ago",
+      "lengthText": "5:03",
+      "viewsText": "2,598,637 views",
+      "viewsDetail": "2.5M",
+      "description": "Explore the physics of flight, and discover how aerodynamic lift generates the force needed for planes to fly. -- By 1917, Albert ...",
+      "isLive": false
+    },
+    {
+      "videoId": "VhReoAJZzpE",
+      "title": "How Do Airplanes Fly? | Neil deGrasse Tyson Explains...",
+      "channel": "StarTalk",
+      "channelId": "UCqoAEDirJPjEUFcF2FklnBA",
+      "publishedText": "4y ago",
+      "lengthText": "20:42",
+      "viewsText": "849,105 views",
+      "viewsDetail": "849K",
+      "description": "How do airplanes fly? On this explainer, Neil deGrasse Tyson and comic co-host Chuck Nice explore the Bernoulli Principle and ...",
+      "isLive": false
+    },
+    {
+      "videoId": "Gg0TXNXgz-w",
+      "title": "How Do Airplanes Fly?",
+      "channel": "minutephysics",
+      "channelId": "UCUHW94eEFW7hkUMVaZz4eDg",
+      "publishedText": "11y ago",
+      "lengthText": "3:11",
+      "viewsText": "2,493,484 views",
+      "viewsDetail": "2.4M",
+      "description": "How Airplanes Are Made: https://www.youtube.com/watch?v=7rMgpExA4kM Thanks to Airbus for supporting this video ...",
+      "isLive": false
+    },
+    {
+      "videoId": "aKNrX2d-who",
+      "title": "How Does An Airplane Fly? | Evolution Of Planes | The Dr Binocs Show | Peekaboo Kidz",
+      "channel": "Peekaboo Kidz",
+      "channelId": "UCxlJ45KjG4XVcQ_hd8j227A",
+      "publishedText": "5y ago",
+      "lengthText": "6:00",
+      "viewsText": "2,222,814 views",
+      "viewsDetail": "2.2M",
+      "description": "How Does An Airplane Fly? | Evolution Of Planes | Airplane Flying Reason | History Of Planes | Airplane Wings | Pressure On ...",
+      "isLive": false
+    },
+    {
+      "videoId": "aa2kBZAoXg0",
+      "title": "Krzysztof Fidkowski | How Planes Fly",
+      "channel": "Michigan Engineering",
+      "channelId": "UCSvOdBJgMnTYsK-cZIGZSYQ",
+      "publishedText": "11y ago",
+      "lengthText": "31:28",
+      "viewsText": "119,082 views",
+      "viewsDetail": "119K",
+      "description": "AEROSPACE PROFESSOR SEMINAR SERIES How does an aircraft wing generate lift? This talk covers common misconceptions ...",
+      "isLive": false
+    },
+    {
+      "videoId": "F077WDnB8P8",
+      "title": "How do Airplanes fly?",
+      "channel": "Sabin Civil Engineering",
+      "channelId": "UCqZQJ4600a9wIfMPbYc60OQ",
+      "publishedText": "8y ago",
+      "lengthText": "8:17",
+      "viewsText": "6,854,100 views",
+      "viewsDetail": "6.8M",
+      "description": "Create a free SimScale account to test the cloud-based simulation platform here: https://www.simscale.com/ To perform complex ...",
+      "isLive": false
+    },
+    {
+      "videoId": "YyeX6ArxCYI",
+      "title": "How do Airplanes fly?",
+      "channel": "Sabin Civil Engineering",
+      "channelId": "UCqZQJ4600a9wIfMPbYc60OQ",
+      "publishedText": "11y ago",
+      "lengthText": "6:23",
+      "viewsText": "7,125,127 views",
+      "viewsDetail": "7.1M",
+      "description": "This video demonstrates the airplane operation in a logical manner with help of animation. Please check the following video to ...",
+      "isLive": false
+    },
+    {
+      "videoId": "aFO4PBolwFg",
+      "title": "How Does A Wing Actually Work?",
+      "channel": "Veritasium",
+      "channelId": "UCHnyfMqiRRG1u-2MsSQLbXA",
+      "publishedText": "14y ago",
+      "lengthText": "2:51",
+      "viewsText": "1,669,405 views",
+      "viewsDetail": "1.6M",
+      "description": "Lift is an important concept, not only in flying but also in sailing. This week I'm talking to Olympic Sailor, Hunter Lowden. But before ...",
+      "isLive": false
+    },
+    {
+      "videoId": "CT5oMBN5W5M",
+      "title": "How Airplane Wings REALLY Generate Lift",
+      "channel": "Math and Science",
+      "channelId": "UCYgL81lc7DOLNhnel1_J6Vg",
+      "publishedText": "1y ago",
+      "lengthText": "57:24",
+      "viewsText": "2,061,421 views",
+      "viewsDetail": "2M",
+      "description": "Most people have heard that airplane wings generate lift because air moves faster over the top, creating lower pressure due to ...",
+      "isLive": false
+    },
+    {
+      "videoId": "g9oVFRG1PGQ",
+      "title": "How Airplanes Work: A Simple Explanation for Beginners",
+      "channel": "Science ABC",
+      "channelId": "UCcN3IuIAR6Fn74FWMQf6lFA",
+      "publishedText": "1y ago",
+      "lengthText": "4:08",
+      "viewsText": "130,204 views",
+      "viewsDetail": "130K",
+      "description": "How do airplanes fly? In this video, we explain how airplanes work in simple words — from the four forces of flight (lift, thrust, drag, ...",
+      "isLive": false
+    },
+    {
+      "videoId": "VLpSxHwfU04",
+      "title": "How Airplanes Fly! | Airplane Science | SciShow Kids",
+      "channel": "SciShow Kids",
+      "channelId": "UCRFIPG2u1DxKLNuE3y2SjHA",
+      "publishedText": "4y ago",
+      "lengthText": "4:31",
+      "viewsText": "1,782,583 views",
+      "viewsDetail": "1.7M",
+      "description": "As Squeaks continues to prepare for his big trip on a plane, he and Jessi learn the science behind how airplanes fly! Hosted by: ...",
+      "isLive": false
+    },
+    {
+      "videoId": "wuQW8NA47pM",
+      "title": "How Massive Airplanes Take Off And Stay In Midair",
+      "channel": "Insider Tech",
+      "channelId": "UCVLZmDKeT-mV4H3ToYXIFYg",
+      "publishedText": "9y ago",
+      "lengthText": "2:46",
+      "viewsText": "1,120,978 views",
+      "viewsDetail": "1.1M",
+      "description": "The Wright brothers successfully flew their first \"flying machine\" in 1903. Since then, technology has come a long way. This video ...",
+      "isLive": false
+    },
+    {
+      "videoId": "vjDYfvPW4mA",
+      "title": "What Everyone Gets Wrong About Planes",
+      "channel": "Veritasium and Mentour Pilot",
+      "channelId": "",
+      "publishedText": "2y ago",
+      "lengthText": "18:49",
+      "viewsText": "16,522,353 views",
+      "viewsDetail": "16M",
+      "description": "00:00 Can plane doors be opened mid-flight? 00:28 How high do planes fly? 02:31 How do jet engines work? 04:43 Airplanes ...",
+      "isLive": false
+    },
+    {
+      "videoId": "E3i_XHlVCeU",
+      "title": "Understanding Aerodynamic Lift",
+      "channel": "The Efficient Engineer",
+      "channelId": "UCXAS_Ekkq0iFJ9dSUIkcAkw",
+      "publishedText": "5y ago",
+      "lengthText": "14:19",
+      "viewsText": "2,143,724 views",
+      "viewsDetail": "2.1M",
+      "description": "The bundle with CuriosityStream is no longer available - sign up directly to Nebula with this link to get the 40% discount!",
+      "isLive": false
+    },
+    {
+      "videoId": "wFTHh-6jIT8",
+      "title": "How Do Planes Fly? | Best Learning Videos For Kids | Thinking Captain",
+      "channel": "Thinking Captain",
+      "channelId": "UCZQfzZxi35UTv79Ccf9BsDg",
+      "publishedText": "9y ago",
+      "lengthText": "2:15",
+      "viewsText": "422,985 views",
+      "viewsDetail": "422K",
+      "description": "For an object that can weigh up to 500 tons, how can a giant piece of metal fly and stay up in the sky? For a plane to stay in flight it ...",
+      "isLive": false
+    },
+    {
+      "videoId": "6V0WeETNIFY",
+      "title": "What Makes Airplanes Fly? Song ✈️ Ask the StoryBots | Netflix Jr",
+      "channel": "Netflix Jr.",
+      "channelId": "UCAJnyTWJPpKXuwgWQDdNWrQ",
+      "publishedText": "7y ago",
+      "lengthText": "2:33",
+      "viewsText": "1,001,384 views",
+      "viewsDetail": "1M",
+      "description": "Listen to the StoryBots' song and learn which 3 things make it possible for planes to fly through the sky! #AskTheStoryBots ...",
+      "isLive": false
+    },
+    {
+      "videoId": "ojHFu3R_JM0",
+      "title": "How Do Airplanes Fly? | Aerospace/Aeronautical Engineering - Basics - Chapter -1",
+      "channel": "SYG DESIGNWORKS",
+      "channelId": "UCPa-PwJv5rGp2bBl6jfcq_g",
+      "publishedText": "2y ago",
+      "lengthText": "22:28",
+      "viewsText": "596,977 views",
+      "viewsDetail": "596K",
+      "description": "Have you ever wondered \"how does an airplane fly?\" In this video, with the help of 3D Animation, we'll learn the complete basics ...",
+      "isLive": false
+    },
+    {
+      "videoId": "yKpvMPUKnQI",
+      "title": "How Does Lift Work? (How Airplanes Fly)",
+      "channel": "Hit Me With",
+      "channelId": "UC2BL1bEimOVPFIG0fvHlTYw",
+      "publishedText": "5y ago",
+      "lengthText": "6:53",
+      "viewsText": "1,672,910 views",
+      "viewsDetail": "1.6M",
+      "description": "How jet engines work (aircraft thrust): https://youtu.be/xKUPEQYYwPk Flight has a long and interesting history. At first, people ...",
+      "isLive": false
+    },
+    {
+      "videoId": "mdHABB59Ek8",
+      "title": "Why Planes are NOT as DEADLY as you think",
+      "channel": "Everything Explained",
+      "channelId": "UCTrSOXmzhZVaIrWenKzh-og",
+      "publishedText": "2y ago",
+      "lengthText": "11:46",
+      "viewsText": "104,698 views",
+      "viewsDetail": "104K",
+      "description": "Many people often experience some sort of anxiety when flying but not in other forms of transport, when in fact, flying is MUCH ...",
+      "isLive": false
+    }
+  ],
+  "shorts": [
+    {
+      "videoId": "shorts-shelf-item-syo0EwGLMns",
+      "title": "Why do airplanes fly?",
+      "views": ""
+    },
+    {
+      "videoId": "shorts-shelf-item-QYrWfQYDUU4",
+      "title": "No one knows how planes can fly",
+      "views": ""
+    },
+    {
+      "videoId": "shorts-shelf-item-SQJpsVOqO_E",
+      "title": "How Do Planes Fly? Lift Explained Simply",
+      "views": ""
+    },
+    {
+      "videoId": "shorts-shelf-item-LiKJOswJXUE",
+      "title": "Why Do Planes Fly? The Wing Is Not What You Think",
+      "views": ""
+    },
+    {
+      "videoId": "shorts-shelf-item-uyxPY58ZTjo",
+      "title": "How Airplanes Fly, Explained in 30 Seconds",
+      "views": ""
+    },
+    {
+      "videoId": "shorts-shelf-item-NJBTX7kTUwA",
+      "title": "How do airplanes fly?",
+      "views": ""
+    },
+    {
+      "videoId": "shorts-shelf-item-AqacNG4xOeQ",
+      "title": "How Do Airplanes Actually Fly? (The Popular Explanation Is Wrong!)",
+      "views": ""
+    },
+    {
+      "videoId": "shorts-shelf-item-WGm9OfRF1-U",
+      "title": "How Do Airplanes Fly? ✈️ | Why Dad?",
+      "views": ""
+    },
+    {
+      "videoId": "shorts-shelf-item--bK3VubYTlU",
+      "title": "The Secret Physics Creating Lift on Aircraft Wings | Bernoulli's Principle Explained",
+      "views": ""
+    },
+    {
+      "videoId": "shorts-shelf-item-pPYu8CiIp5I",
+      "title": "How Do Planes Fly? ✈️",
+      "views": ""
+    },
+    {
+      "videoId": "shorts-shelf-item-NkFEyv46cCc",
+      "title": "How Do Planes Fly? How Wings Create Lift ✈️ #Shorts",
+      "views": ""
+    },
+    {
+      "videoId": "shorts-shelf-item-D8Okm8afRj8",
+      "title": "How Does an Airplane Fly? ✈️🤯",
+      "views": ""
+    },
+    {
+      "videoId": "shorts-shelf-item-bgllDZcJScc",
+      "title": "Why do planes fly?",
+      "views": ""
+    },
+    {
+      "videoId": "shorts-shelf-item-UaVTVeKqW7U",
+      "title": "How does a plane...fly?",
+      "views": ""
+    },
+    {
+      "videoId": "shorts-shelf-item-IsOZWatgwy0",
+      "title": "How Do Planes Really Fly?",
+      "views": ""
+    },
+    {
+      "videoId": "shorts-shelf-item-mRq2SLWekJA",
+      "title": "Why do planes fly? ✈️",
+      "views": ""
+    },
+    {
+      "videoId": "shorts-shelf-item-Vz7ejvMGBXk",
+      "title": "What Makes an Airplane Fly | 3D Animation",
+      "views": ""
+    },
+    {
+      "videoId": "shorts-shelf-item-pCbS_NXSTvM",
+      "title": "How Do Planes Actually Fly?",
+      "views": ""
+    },
+    {
+      "videoId": "shorts-shelf-item-RokFX45pOt8",
+      "title": "Your teacher was wrong about how planes fly ✈️ #shorts #aviation #science",
+      "views": ""
+    },
+    {
+      "videoId": "shorts-shelf-item-w4rUZwCNH_8",
+      "title": "How do planes lift off?",
+      "views": ""
+    },
+    {
+      "videoId": "shorts-shelf-item-CMLUrfh85rU",
+      "title": "You don't know why planes fly (yet)",
+      "views": ""
+    },
+    {
+      "videoId": "shorts-shelf-item-PEWdsROJCs4",
+      "title": "How Planes Really Fly",
+      "views": ""
+    },
+    {
+      "videoId": "shorts-shelf-item-AToZNkeV5_o",
+      "title": "The Magic of Flight: How Airplanes Really Work!",
+      "views": ""
+    },
+    {
+      "videoId": "shorts-shelf-item-GU5zqVc2tnw",
+      "title": "How Airplanes ACTUALLY Fly (Your Textbook Lied!) #aviation #physics #science #airplanes #animation",
+      "views": ""
+    },
+    {
+      "videoId": "shorts-shelf-item-EMqFJemoDH8",
+      "title": "Nobody Agrees Why Planes Fly",
+      "views": ""
+    }
+  ]
+}

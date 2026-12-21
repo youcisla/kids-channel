@@ -1,0 +1,3144 @@
+{
+ "source": "https://api-platform.brightbean.xyz/api/v1/mcp",
+ "fetchedAt": "2026-12-21T19:07:36.697Z",
+ "toolCount": 38,
+ "tools": {
+  "list_references": {
+   "title": "List References",
+   "description": "List ready workspace and platform-authored built-in References. Use the returned canonical key to start a draft. This catalogue contains no original media or source copy.",
+   "inputSchema": {
+    "properties": {
+     "platform": {
+      "type": "string",
+      "enum": [
+       "facebook",
+       "instagram",
+       "threads",
+       "linkedin",
+       "tiktok",
+       "youtube",
+       "pinterest",
+       "bluesky",
+       "mastodon",
+       "google_business",
+       "devto"
+      ]
+     },
+     "search": {
+      "type": "string",
+      "maxLength": 100
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "workspace",
+       "built_in",
+       "all"
+      ],
+      "default": "all"
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "type": "object",
+    "additionalProperties": false
+   }
+  },
+  "create_post_from_reference": {
+   "title": "Draft from a Reference",
+   "description": "Start an asynchronous draft from a canonical Reference key returned by list_references. Only channels allowed for this connection can be selected; omit accountId and channel for automatic selection. Nothing is published. Track the returned statusUrl with the same credential. Paid footage requires confirmation in BrightBean. Pass `idempotencyKey` (any string you choose) so a retry never does the work twice.",
+   "inputSchema": {
+    "properties": {
+     "referenceKey": {
+      "type": "string",
+      "pattern": "^(?:ws:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}|bi:[a-z0-9][a-z0-9_-]{0,119})$",
+      "maxLength": 123,
+      "description": "The canonical ws: or bi: key returned by list_references. Pass it literally, without URL encoding."
+     },
+     "topicId": {
+      "anyOf": [
+       {
+        "type": "string",
+        "format": "uuid"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "default": null
+     },
+     "channel": {
+      "anyOf": [
+       {
+        "type": "string",
+        "enum": [
+         "facebook",
+         "instagram",
+         "threads",
+         "linkedin",
+         "tiktok",
+         "youtube",
+         "pinterest",
+         "bluesky",
+         "mastodon",
+         "google_business",
+         "devto"
+        ]
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "default": null
+     },
+     "accountId": {
+      "anyOf": [
+       {
+        "type": "string",
+        "format": "uuid"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "default": null
+     },
+     "note": {
+      "anyOf": [
+       {
+        "type": "string",
+        "maxLength": 2000
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "default": null
+     },
+     "slotSources": {
+      "type": "object",
+      "additionalProperties": {
+       "type": "string",
+       "enum": [
+        "brand_photo",
+        "generated",
+        "library",
+        "user_footage"
+       ]
+      },
+      "propertyNames": {
+       "minLength": 1,
+       "maxLength": 100
+      }
+     },
+     "mediaAssetIds": {
+      "type": "object",
+      "additionalProperties": {
+       "type": "string",
+       "format": "uuid"
+      },
+      "propertyNames": {
+       "minLength": 1,
+       "maxLength": 100
+      }
+     },
+     "pictureCeiling": {
+      "type": "object",
+      "properties": {
+       "quality": {
+        "type": "string",
+        "enum": [
+         "standard",
+         "high"
+        ]
+       },
+       "resolution": {
+        "type": "string",
+        "enum": [
+         "standard",
+         "large",
+         "max"
+        ]
+       }
+      },
+      "required": [
+       "quality",
+       "resolution"
+      ],
+      "additionalProperties": false
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "referenceKey"
+    ]
+   }
+  },
+  "list_templates": {
+   "title": "List Studio templates",
+   "description": "List this workspace's Studio templates and the built-ins, each with its slots: a text slot takes words within maxChars and maxLines, a media slot a picture or footage as `accepts` says (footage trimmed to lengthS). A template with a referenceKey is what a draft from that Reference fills; one with `fillable: true` is drafted slot by slot with create_post_from_template, and a slot's `basedOn` names the frame its picture is usually made from. The words a template holds now are not listed.",
+   "inputSchema": {
+    "properties": {
+     "network": {
+      "type": "string",
+      "enum": [
+       "facebook",
+       "instagram",
+       "threads",
+       "linkedin",
+       "tiktok",
+       "youtube",
+       "pinterest",
+       "bluesky",
+       "mastodon",
+       "google_business",
+       "devto"
+      ],
+      "description": "Only templates made for this network."
+     },
+     "q": {
+      "type": "string",
+      "maxLength": 120,
+      "description": "Only templates whose name contains this."
+     },
+     "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100,
+      "default": 50
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "type": "object",
+    "additionalProperties": false
+   }
+  },
+  "create_post_from_template": {
+   "title": "Draft from a Template",
+   "description": "Draft a post from a Template returned by list_templates with `fillable: true` (a template with a referenceKey is drafted through create_post_from_reference). Give one fill per slot: `text` for a text slot within its maxChars and maxLines; for a picture slot `media` (a workspace picture, optionally with a `crop` box) or `generate` (what the picture shows) with optional `quality`, `resolution` and `references` (another frame's slotId as `subject` makes the same person or product). Each channel gets the Template drawn for its network; the post is saved as a draft, never published. A generated picture is charged to the workspace. A fill the design refuses answers with every problem and the slots to fill, and nothing is saved. A call that generates pictures answers `state: \"running\"` with an idempotencyKey at once, and makes them in the background: send the same request with that idempotencyKey again after about 20 seconds for the answer (still running answers the same way). Nothing is made or charged twice. Pass `idempotencyKey` (any string you choose) so a retry never does the work twice.",
+   "inputSchema": {
+    "properties": {
+     "templateId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "A built-in Template's id, from list_templates."
+     },
+     "accounts": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "format": "uuid"
+      },
+      "minItems": 1,
+      "maxItems": 10,
+      "description": "The channels to draft for. Every one must be allowed for this credential."
+     },
+     "fills": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "slotId": {
+         "type": "string",
+         "minLength": 1,
+         "maxLength": 100
+        },
+        "text": {
+         "type": "string",
+         "maxLength": 4000
+        },
+        "media": {
+         "type": "object",
+         "properties": {
+          "mediaAssetId": {
+           "type": "string",
+           "format": "uuid"
+          },
+          "crop": {
+           "type": "object",
+           "properties": {
+            "x": {
+             "type": "number",
+             "minimum": 0,
+             "maximum": 1
+            },
+            "y": {
+             "type": "number",
+             "minimum": 0,
+             "maximum": 1
+            },
+            "w": {
+             "type": "number",
+             "minimum": 0,
+             "maximum": 1
+            },
+            "h": {
+             "type": "number",
+             "minimum": 0,
+             "maximum": 1
+            }
+           },
+           "required": [
+            "x",
+            "y",
+            "w",
+            "h"
+           ],
+           "additionalProperties": false,
+           "description": "With mediaAssetId: only this box of the picture (shares of its width and height from the top-left), as its own picture, with nothing generated."
+          }
+         },
+         "required": [
+          "mediaAssetId"
+         ],
+         "additionalProperties": false
+        },
+        "generate": {
+         "type": "string",
+         "minLength": 1,
+         "maxLength": 400,
+         "description": "Make the frame's picture: what it shows. Only when no workspace picture fits."
+        },
+        "quality": {
+         "type": "string",
+         "enum": [
+          "standard",
+          "high"
+         ]
+        },
+        "resolution": {
+         "type": "string",
+         "enum": [
+          "standard",
+          "large",
+          "max"
+         ]
+        },
+        "references": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "mediaAssetId": {
+            "type": "string",
+            "format": "uuid"
+           },
+           "slotId": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+           },
+           "role": {
+            "type": "string",
+            "enum": [
+             "subject",
+             "style"
+            ]
+           }
+          },
+          "required": [
+           "role"
+          ],
+          "additionalProperties": false
+         },
+         "maxItems": 4,
+         "description": "With generate: the pictures it is made from, a workspace picture or another frame of this Template by slotId (made first)."
+        },
+        "music": {
+         "type": "object",
+         "properties": {
+          "trackId": {
+           "type": "string",
+           "minLength": 1,
+           "maxLength": 100
+          }
+         },
+         "required": [
+          "trackId"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "required": [
+        "slotId"
+       ],
+       "additionalProperties": false
+      },
+      "minItems": 1,
+      "maxItems": 100,
+      "description": "One per slot of the Template, as list_templates lists them: words for a text slot, a picture (media, or generate) for a picture slot."
+     },
+     "caption": {
+      "type": "string",
+      "maxLength": 5000,
+      "description": "The post text."
+     },
+     "title": {
+      "type": "string",
+      "maxLength": 300
+     },
+     "pictureCeiling": {
+      "type": "object",
+      "properties": {
+       "quality": {
+        "type": "string",
+        "enum": [
+         "standard",
+         "high"
+        ]
+       },
+       "resolution": {
+        "type": "string",
+        "enum": [
+         "standard",
+         "large",
+         "max"
+        ]
+       }
+      },
+      "required": [
+       "quality",
+       "resolution"
+      ],
+      "additionalProperties": false,
+      "description": "How far this call's pictures may go. A picture asked above it is made at it, and the answer says so (madeAt). Absent: high quality, large resolution. A call makes only what fits its time: above that, a picture is made at lower resolution first, then standard quality."
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "type": "object",
+    "required": [
+     "templateId",
+     "accounts",
+     "fills",
+     "caption"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "social_generate_images": {
+   "title": "Generate pictures",
+   "description": "Generate a set of pictures in one call, each staged as a workspace media asset (`mediaAssetId`) to pass to social_create_draft. Each picture is charged to the workspace. Describe the subject and the scene; the style owns light, lens and colour. Use `quality` and `resolution` above standard only when the person asks for it or a picture needs it (a close-up, fine texture, small text): each step costs more, and `pictureCeiling` caps them. To show the same person, product or place again, give `references: [{ slot, role: \"subject\" }]` naming an earlier entry of this call (made first) or `{ mediaAssetId }` for a workspace picture, and describe only what changes. With `mediaAssetId` and a `crop` box, an entry uses that part of the picture, with nothing generated: a close-up the image model refused can be a crop of the wide picture. A call that generates pictures answers `state: \"running\"` with an idempotencyKey at once, and makes them in the background: send the same request with that idempotencyKey again after about 20 seconds for the answer (still running answers the same way). Nothing is made or charged twice. Pass `idempotencyKey` (any string you choose) so a retry never does the work twice.",
+   "inputSchema": {
+    "properties": {
+     "images": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "prompt": {
+         "type": "string",
+         "minLength": 1,
+         "maxLength": 4000,
+         "description": "What the picture shows: subject and scene."
+        },
+        "altText": {
+         "type": "string",
+         "maxLength": 1000
+        },
+        "literalText": {
+         "type": "string",
+         "maxLength": 500,
+         "description": "Words that must appear on the picture verbatim."
+        },
+        "stylePreset": {
+         "type": "string",
+         "maxLength": 64
+        },
+        "styleAsked": {
+         "type": "boolean",
+         "description": "The person's own words named the look: stylePreset wins over the channel's."
+        },
+        "accountId": {
+         "type": "string",
+         "format": "uuid",
+         "description": "The channel it is for: its shape and style."
+        },
+        "referenceImageIds": {
+         "type": "array",
+         "items": {
+          "type": "string",
+          "format": "uuid"
+         },
+         "maxItems": 8
+        },
+        "referenceEntityIds": {
+         "type": "array",
+         "items": {
+          "type": "string",
+          "format": "uuid"
+         },
+         "maxItems": 8
+        },
+        "mediaAssetId": {
+         "type": "string",
+         "format": "uuid",
+         "description": "Use this workspace picture instead of generating."
+        },
+        "crop": {
+         "type": "object",
+         "properties": {
+          "x": {
+           "type": "number",
+           "minimum": 0,
+           "maximum": 1
+          },
+          "y": {
+           "type": "number",
+           "minimum": 0,
+           "maximum": 1
+          },
+          "w": {
+           "type": "number",
+           "minimum": 0,
+           "maximum": 1
+          },
+          "h": {
+           "type": "number",
+           "minimum": 0,
+           "maximum": 1
+          }
+         },
+         "required": [
+          "x",
+          "y",
+          "w",
+          "h"
+         ],
+         "additionalProperties": false,
+         "description": "With mediaAssetId: only this box of the picture (shares of its width and height from the top-left), as its own picture, with nothing generated."
+        },
+        "slot": {
+         "type": "integer",
+         "minimum": 0,
+         "description": "The slide it is for; others name it."
+        },
+        "quality": {
+         "type": "string",
+         "enum": [
+          "standard",
+          "high"
+         ],
+         "description": "Standard unless it needs more."
+        },
+        "resolution": {
+         "type": "string",
+         "enum": [
+          "standard",
+          "large",
+          "max"
+         ],
+         "description": "Standard unless it needs more."
+        },
+        "references": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "mediaAssetId": {
+            "type": "string",
+            "format": "uuid"
+           },
+           "slot": {
+            "type": "integer",
+            "minimum": 0
+           },
+           "role": {
+            "type": "string",
+            "enum": [
+             "subject",
+             "style"
+            ]
+           }
+          },
+          "required": [
+           "role"
+          ],
+          "additionalProperties": false
+         },
+         "maxItems": 4,
+         "description": "Pictures this one is made from: a workspace picture by mediaAssetId, or an earlier entry of this call by its slot (made first). `subject`: the same person, product or place; `style`: only the look. With a subject, the prompt describes only what changes."
+        }
+       },
+       "required": [
+        "prompt"
+       ],
+       "additionalProperties": false
+      },
+      "minItems": 1,
+      "maxItems": 14
+     },
+     "pictureCeiling": {
+      "type": "object",
+      "properties": {
+       "quality": {
+        "type": "string",
+        "enum": [
+         "standard",
+         "high"
+        ]
+       },
+       "resolution": {
+        "type": "string",
+        "enum": [
+         "standard",
+         "large",
+         "max"
+        ]
+       }
+      },
+      "required": [
+       "quality",
+       "resolution"
+      ],
+      "additionalProperties": false,
+      "description": "How far this call's pictures may go. A picture asked above it is made at it, and the answer says so (madeAt). Absent: high quality, large resolution. A call makes only what fits its time: above that, a picture is made at lower resolution first, then standard quality."
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "type": "object",
+    "required": [
+     "images"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "inbox_list": {
+   "title": "List inbox items",
+   "description": "List this connection's inbox items, with filters and a cursor.",
+   "inputSchema": {
+    "properties": {
+     "tab": {
+      "type": "string",
+      "enum": [
+       "all",
+       "mine",
+       "unassigned"
+      ]
+     },
+     "statuses": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "enum": [
+        "unread",
+        "open",
+        "resolved",
+        "archived"
+       ]
+      },
+      "maxItems": 4
+     },
+     "platforms": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "enum": [
+        "facebook",
+        "instagram",
+        "threads",
+        "linkedin",
+        "tiktok",
+        "youtube",
+        "pinterest",
+        "bluesky",
+        "mastodon",
+        "google_business",
+        "devto",
+        "whatsapp",
+        "telegram"
+       ]
+      },
+      "maxItems": 13
+     },
+     "kinds": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "enum": [
+        "comment",
+        "mention",
+        "dm",
+        "social_dm",
+        "conversation"
+       ]
+      },
+      "maxItems": 5
+     },
+     "sentiments": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "enum": [
+        "positive",
+        "neutral",
+        "negative"
+       ]
+      },
+      "maxItems": 3
+     },
+     "assignee": {
+      "anyOf": [
+       {
+        "type": "string",
+        "format": "uuid"
+       },
+       {
+        "type": "string",
+        "const": "unassigned"
+       }
+      ]
+     },
+     "from": {
+      "type": "string",
+      "format": "date-time"
+     },
+     "to": {
+      "type": "string",
+      "format": "date-time"
+     },
+     "automation": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "enum": [
+        "opted_out",
+        "paused",
+        "needs_person",
+        "handled_by_flow"
+       ]
+      },
+      "maxItems": 4
+     },
+     "accountIds": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "format": "uuid"
+      },
+      "maxItems": 100
+     },
+     "labelIds": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "format": "uuid"
+      },
+      "maxItems": 50
+     },
+     "q": {
+      "type": "string",
+      "maxLength": 200
+     },
+     "cursor": {
+      "type": "string",
+      "maxLength": 200
+     },
+     "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100,
+      "default": 50
+     },
+     "includeArchived": {
+      "type": "boolean"
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "type": "object",
+    "additionalProperties": false
+   }
+  },
+  "inbox_get": {
+   "title": "Read an inbox item",
+   "description": "Read an inbox item, its public thread and safe post context. Internal notes and attachment URLs are excluded.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "itemId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "The inbox item's id, from inbox_list."
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "itemId"
+    ]
+   }
+  },
+  "inbox_reply": {
+   "title": "Reply to a comment",
+   "description": "Reply to a public comment. Set private to true to send a private reply. Pass `idempotencyKey` (any string you choose) so a retry never does the work twice.",
+   "inputSchema": {
+    "properties": {
+     "itemId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "The inbox item's id, from inbox_list."
+     },
+     "body": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 10000
+     },
+     "private": {
+      "type": "boolean",
+      "default": false
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "type": "object",
+    "required": [
+     "itemId",
+     "body"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "conversation_send": {
+   "title": "Send a conversation message",
+   "description": "Send text, library media or a WhatsApp template in a conversation. Pass `idempotencyKey` (any string you choose) so a retry never does the work twice.",
+   "inputSchema": {
+    "properties": {
+     "conversationId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "The conversation's id."
+     },
+     "message": {
+      "type": "object",
+      "properties": {
+       "blocks": {
+        "type": "array",
+        "items": {
+         "anyOf": [
+          {
+           "type": "object",
+           "properties": {
+            "type": {
+             "type": "string",
+             "const": "text"
+            },
+            "text": {
+             "type": "string",
+             "minLength": 1,
+             "maxLength": 10000
+            }
+           },
+           "required": [
+            "type",
+            "text"
+           ],
+           "additionalProperties": false
+          },
+          {
+           "type": "object",
+           "properties": {
+            "type": {
+             "type": "string",
+             "enum": [
+              "image",
+              "audio",
+              "video",
+              "file"
+             ]
+            },
+            "mediaId": {
+             "type": "string",
+             "format": "uuid"
+            },
+            "caption": {
+             "type": "string",
+             "maxLength": 1000
+            }
+           },
+           "required": [
+            "type",
+            "mediaId"
+           ],
+           "additionalProperties": false
+          }
+         ]
+        },
+        "maxItems": 10
+       },
+       "tag": {
+        "anyOf": [
+         {
+          "type": "string",
+          "enum": [
+           "HUMAN_AGENT",
+           "CONFIRMED_EVENT_UPDATE",
+           "POST_PURCHASE_UPDATE",
+           "ACCOUNT_UPDATE"
+          ]
+         },
+         {
+          "type": "null"
+         }
+        ]
+       },
+       "whatsappTemplate": {
+        "anyOf": [
+         {
+          "type": "object",
+          "properties": {
+           "templateId": {
+            "type": "string",
+            "format": "uuid"
+           },
+           "variables": {
+            "type": "object",
+            "additionalProperties": {
+             "type": "string",
+             "maxLength": 1024
+            },
+            "propertyNames": {
+             "maxLength": 64
+            }
+           }
+          },
+          "required": [
+           "templateId",
+           "variables"
+          ],
+          "additionalProperties": false
+         },
+         {
+          "type": "null"
+         }
+        ]
+       }
+      },
+      "required": [
+       "blocks"
+      ],
+      "additionalProperties": false
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "type": "object",
+    "required": [
+     "conversationId",
+     "message"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "inbox_update": {
+   "title": "Update an inbox item",
+   "description": "Assign an inbox item, change its status or take over/hand back a conversation. Requires Read inbox and Reply inbox. Pass `idempotencyKey` (any string you choose) so a retry never does the work twice.",
+   "inputSchema": {
+    "properties": {
+     "itemId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "The inbox item's id, from inbox_list."
+     },
+     "status": {
+      "type": "string",
+      "enum": [
+       "unread",
+       "open",
+       "resolved",
+       "archived"
+      ]
+     },
+     "assigneeUserId": {
+      "anyOf": [
+       {
+        "type": "string",
+        "format": "uuid"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     },
+     "takeover": {
+      "type": "boolean"
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "itemId"
+    ]
+   }
+  },
+  "contacts_list": {
+   "title": "List contacts",
+   "description": "List workspace contacts. Channel summaries include only this connection's allowed identities.",
+   "inputSchema": {
+    "properties": {
+     "q": {
+      "type": "string",
+      "maxLength": 500
+     },
+     "tagIds": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "format": "uuid"
+      },
+      "maxItems": 100
+     },
+     "channel": {
+      "type": "string",
+      "enum": [
+       "instagram",
+       "facebook",
+       "whatsapp",
+       "telegram"
+      ]
+     },
+     "segmentId": {
+      "type": "string",
+      "format": "uuid"
+     },
+     "cursor": {
+      "type": "string",
+      "maxLength": 2048
+     },
+     "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 200,
+      "default": 50
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "type": "object",
+    "additionalProperties": false
+   }
+  },
+  "contacts_get": {
+   "title": "Read a contact",
+   "description": "Read a workspace contact. Identities on restricted channels are omitted.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "contactId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "The contact's id."
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "contactId"
+    ]
+   }
+  },
+  "contacts_create": {
+   "title": "Create a contact",
+   "description": "Create a workspace contact; this does not grant messaging consent. Pass `idempotencyKey` (any string you choose) so a retry never does the work twice.",
+   "inputSchema": {
+    "properties": {
+     "firstName": {
+      "anyOf": [
+       {
+        "type": "string",
+        "maxLength": 1000
+       },
+       {
+        "type": "null"
+       }
+      ]
+     },
+     "lastName": {
+      "anyOf": [
+       {
+        "type": "string",
+        "maxLength": 1000
+       },
+       {
+        "type": "null"
+       }
+      ]
+     },
+     "email": {
+      "anyOf": [
+       {
+        "type": "string",
+        "maxLength": 1000
+       },
+       {
+        "type": "null"
+       }
+      ]
+     },
+     "phone": {
+      "anyOf": [
+       {
+        "type": "string",
+        "maxLength": 1000
+       },
+       {
+        "type": "null"
+       }
+      ]
+     },
+     "locale": {
+      "anyOf": [
+       {
+        "type": "string",
+        "maxLength": 1000
+       },
+       {
+        "type": "null"
+       }
+      ]
+     },
+     "timezone": {
+      "anyOf": [
+       {
+        "type": "string",
+        "maxLength": 1000
+       },
+       {
+        "type": "null"
+       }
+      ]
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "type": "object",
+    "additionalProperties": false
+   }
+  },
+  "contacts_update": {
+   "title": "Edit a contact",
+   "description": "Edit a contact's details. Omitted fields stay unchanged; null clears a field. Pass `idempotencyKey` (any string you choose) so a retry never does the work twice.",
+   "inputSchema": {
+    "properties": {
+     "contactId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "The contact's id."
+     },
+     "firstName": {
+      "anyOf": [
+       {
+        "type": "string",
+        "maxLength": 1000
+       },
+       {
+        "type": "null"
+       }
+      ]
+     },
+     "lastName": {
+      "anyOf": [
+       {
+        "type": "string",
+        "maxLength": 1000
+       },
+       {
+        "type": "null"
+       }
+      ]
+     },
+     "email": {
+      "anyOf": [
+       {
+        "type": "string",
+        "maxLength": 1000
+       },
+       {
+        "type": "null"
+       }
+      ]
+     },
+     "phone": {
+      "anyOf": [
+       {
+        "type": "string",
+        "maxLength": 1000
+       },
+       {
+        "type": "null"
+       }
+      ]
+     },
+     "locale": {
+      "anyOf": [
+       {
+        "type": "string",
+        "maxLength": 1000
+       },
+       {
+        "type": "null"
+       }
+      ]
+     },
+     "timezone": {
+      "anyOf": [
+       {
+        "type": "string",
+        "maxLength": 1000
+       },
+       {
+        "type": "null"
+       }
+      ]
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "contactId"
+    ]
+   }
+  },
+  "contacts_add_tag": {
+   "title": "Tag a contact",
+   "description": "Tag a contact, by tagId or name. Pass `idempotencyKey` (any string you choose) so a retry never does the work twice.",
+   "inputSchema": {
+    "properties": {
+     "contactId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "The contact's id."
+     },
+     "tagId": {
+      "type": "string",
+      "format": "uuid"
+     },
+     "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "contactId"
+    ]
+   }
+  },
+  "contacts_remove_tag": {
+   "title": "Untag a contact",
+   "description": "Remove a tag from a contact. Pass `idempotencyKey` (any string you choose) so a retry never does the work twice.",
+   "inputSchema": {
+    "properties": {
+     "contactId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "The contact's id."
+     },
+     "tagId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "The tag's id."
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "contactId",
+     "tagId"
+    ]
+   }
+  },
+  "flow_start": {
+   "title": "Start a flow or sequence",
+   "description": "Start a live flow with an API trigger (optional key), or enroll in an active sequence. Supply exactly one of flowId and sequenceId. Requires all workspace channels. Pass `idempotencyKey` (any string you choose) so a retry never does the work twice.",
+   "inputSchema": {
+    "properties": {
+     "contactId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "The contact's id."
+     },
+     "flowId": {
+      "type": "string",
+      "format": "uuid"
+     },
+     "sequenceId": {
+      "type": "string",
+      "format": "uuid"
+     },
+     "key": {
+      "type": "string",
+      "maxLength": 200
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "contactId"
+    ]
+   }
+  },
+  "automations_list": {
+   "title": "List automations",
+   "description": "List workspace flows, sequences and inbox rules with their status. Broadcast mini-flows are excluded.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  "social_list_accounts": {
+   "title": "List channels",
+   "description": "List the workspace's connected social accounts: over this connection, only the channels it may post to, each with its platform, handle, status, what it can take (character limit, title, first comment, link, board) and the JSON Schema of its per-channel `options`.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  "social_list_boards": {
+   "title": "List Pinterest boards",
+   "description": "List a Pinterest channel's boards. A pin needs `perAccount[<accountId>].boardId`. A video pin's cover is optional: `perAccount[<accountId>].options.pinterest.cover` is `{ atMs }` (a moment in the video; Pinterest uses whole seconds) or `{ assetId }` (an uploaded JPG or PNG). Without one, the video's first good frame is used.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "accountId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "The channel's id, from social_list_accounts."
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "accountId"
+    ]
+   }
+  },
+  "social_get_tiktok_creator_info": {
+   "title": "Read TikTok settings",
+   "description": "Read what a TikTok channel allows right now: its privacy levels, whether comments, duets and stitches can be turned on, and its longest video. TikTok requires this read before each post; set `perAccount[<accountId>].options.tiktok.privacyLevel` to one of the levels. A TikTok post is one video or a photo carousel of up to 35 images. Duets, stitches and the cover frame apply to a video; `autoAddMusic` applies to a photo carousel.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "accountId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "The channel's id, from social_list_accounts."
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "accountId"
+    ]
+   }
+  },
+  "social_list_youtube_categories": {
+   "title": "List YouTube categories",
+   "description": "List a YouTube channel's video categories, for `options.youtube.categoryId`.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "accountId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "The channel's id, from social_list_accounts."
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "accountId"
+    ]
+   }
+  },
+  "social_list_posts": {
+   "title": "List posts",
+   "description": "List posts on this connection's channels, newest first, with each channel's status, time, live URL and error. To check for changes, pass `updatedSince` = the previous answer's `serverTime`: an unchanged workspace answers at once. Changes can take up to a minute to show.",
+   "inputSchema": {
+    "properties": {
+     "status": {
+      "type": "string",
+      "description": "Comma-separated statuses: draft, pending_approval, approved, changes_requested, rejected, queued, scheduled, publishing, published, partially_published, failed, on_hold."
+     },
+     "accountId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "Only posts on this channel."
+     },
+     "updatedSince": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Only posts changed after this time: pass the previous response's `serverTime`. Changes can take up to a minute to show."
+     },
+     "cursor": {
+      "type": "string",
+      "format": "uuid",
+      "description": "The previous page's `nextCursor`."
+     },
+     "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100,
+      "default": 50
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "type": "object",
+    "additionalProperties": false
+   }
+  },
+  "social_get_post": {
+   "title": "Read a post",
+   "description": "Read a post with its per-account children (status, queue position, schedule) and media.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "postId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "The post's id."
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "postId"
+    ]
+   }
+  },
+  "social_create_draft": {
+   "title": "Create a post",
+   "description": "Create a social post draft on one or more of this connection's channels (ids from social_list_accounts — never invent them). Optionally pass a `delivery` (queue | prioritise | now | at) to send it on in the same call. With publish rights the delivery is carried out: scheduled, queued or published. Without them, or when the workspace requires approval, the post goes to BrightBean Review, where a person approves it; approving carries the delivery out. The result says which happened. A time must carry its offset (2026-10-06T09:00:00+02:00). `linkUrl` is where the post points (an http(s) address). Only Pinterest acts on it today — every other channel ignores it — so set it when a pin should send the reader somewhere, and leave it out otherwise rather than repeating a link that is already in the caption. `perAccount[<accountId>]` overrides one channel: `caption`, `title`, and `mediaAssetIds`, that channel's OWN pictures, which it publishes instead of the shared `mediaAssetIds`. Pass a channel's full list to change its pictures, `null` to put it back on the shared pictures, or leave the key out to keep what it has. A `firstComment` on a channel that can't take one is refused, never dropped. `perAccount[<accountId>].options` sets that network's own settings (TikTok privacy, YouTube visibility and tags, a Facebook Reel and its AI label, a Pinterest video cover, …); its schema is on the channel in social_list_accounts. `publishAs: \"story\"` on Instagram or Facebook publishes a Story when the post is one image or one video (a video 3 to 60 s): a Story takes no caption and no first comment, so neither is published on that channel. Pass `idempotencyKey` (any string you choose) so a retry never does the work twice.",
+   "inputSchema": {
+    "properties": {
+     "accounts": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "format": "uuid"
+      },
+      "minItems": 1,
+      "maxItems": 20,
+      "description": "The channels to post to. Every one must be allowed for this key."
+     },
+     "caption": {
+      "type": "string",
+      "description": "The post text."
+     },
+     "title": {
+      "type": "string",
+      "description": "A title, for channels that take one."
+     },
+     "firstComment": {
+      "type": "string",
+      "description": "Posted as the first comment. Refused (422) for a channel that can't take one."
+     },
+     "linkUrl": {
+      "type": "string",
+      "maxLength": 2048,
+      "description": "Where the post points (a Pinterest pin's link)."
+     },
+     "perAccount": {
+      "type": "object",
+      "additionalProperties": {
+       "type": "object",
+       "properties": {
+        "caption": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "firstComment": {
+         "type": "string"
+        },
+        "boardId": {
+         "type": "string",
+         "maxLength": 128
+        },
+        "options": {
+         "anyOf": [
+          {
+           "type": "object",
+           "properties": {
+            "instagram": {
+             "type": "object",
+             "properties": {
+              "aiGenerated": {
+               "type": "boolean"
+              },
+              "publishAs": {
+               "type": "string",
+               "enum": [
+                "feed",
+                "story"
+               ]
+              },
+              "publishAsFrom": {
+               "type": "string",
+               "const": "design"
+              }
+             },
+             "additionalProperties": false
+            },
+            "tiktok": {
+             "type": "object",
+             "properties": {
+              "privacyLevel": {
+               "type": "string",
+               "enum": [
+                "PUBLIC_TO_EVERYONE",
+                "MUTUAL_FOLLOW_FRIENDS",
+                "FOLLOWER_OF_CREATOR",
+                "SELF_ONLY"
+               ]
+              },
+              "allowComment": {
+               "type": "boolean"
+              },
+              "allowDuet": {
+               "type": "boolean"
+              },
+              "allowStitch": {
+               "type": "boolean"
+              },
+              "disclose": {
+               "type": "boolean"
+              },
+              "brandOrganic": {
+               "type": "boolean"
+              },
+              "brandContent": {
+               "type": "boolean"
+              },
+              "aiGenerated": {
+               "type": "boolean"
+              },
+              "coverMs": {
+               "type": "integer",
+               "minimum": 0
+              },
+              "autoAddMusic": {
+               "type": "boolean"
+              }
+             },
+             "additionalProperties": false
+            },
+            "devto": {
+             "type": "object",
+             "properties": {
+              "tags": {
+               "type": "array",
+               "items": {
+                "type": "string",
+                "maxLength": 100
+               },
+               "maxItems": 20
+              },
+              "canonicalUrl": {
+               "type": "string",
+               "maxLength": 2048
+              }
+             },
+             "additionalProperties": false
+            },
+            "youtube": {
+             "type": "object",
+             "properties": {
+              "privacyStatus": {
+               "type": "string",
+               "enum": [
+                "public",
+                "unlisted",
+                "private"
+               ]
+              },
+              "madeForKids": {
+               "type": "boolean"
+              },
+              "containsSyntheticMedia": {
+               "type": "boolean"
+              },
+              "tags": {
+               "type": "array",
+               "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 500
+               },
+               "maxItems": 500
+              },
+              "categoryId": {
+               "type": "string",
+               "pattern": "^\\d{1,4}$"
+              },
+              "thumbnail": {
+               "anyOf": [
+                {
+                 "type": "object",
+                 "properties": {
+                  "assetId": {
+                   "type": "string",
+                   "format": "uuid"
+                  }
+                 },
+                 "required": [
+                  "assetId"
+                 ],
+                 "additionalProperties": false
+                },
+                {
+                 "type": "object",
+                 "properties": {
+                  "coverFrame": {
+                   "type": "boolean",
+                   "const": true
+                  }
+                 },
+                 "required": [
+                  "coverFrame"
+                 ],
+                 "additionalProperties": false
+                }
+               ]
+              }
+             },
+             "additionalProperties": false
+            },
+            "facebook": {
+             "type": "object",
+             "properties": {
+              "publishAs": {
+               "type": "string",
+               "enum": [
+                "video",
+                "reel",
+                "story"
+               ]
+              },
+              "aiGenerated": {
+               "type": "boolean",
+               "description": "Facebook's AI info label. Sent only when the post goes out as a Reel (publishAs: \"reel\"). Ignored while the workspace's automatic AI labelling is on: the media decides then."
+              }
+             },
+             "additionalProperties": false
+            },
+            "pinterest": {
+             "type": "object",
+             "properties": {
+              "cover": {
+               "anyOf": [
+                {
+                 "type": "object",
+                 "properties": {
+                  "assetId": {
+                   "type": "string",
+                   "format": "uuid"
+                  }
+                 },
+                 "required": [
+                  "assetId"
+                 ],
+                 "additionalProperties": false
+                },
+                {
+                 "type": "object",
+                 "properties": {
+                  "atMs": {
+                   "type": "integer",
+                   "minimum": 0
+                  }
+                 },
+                 "required": [
+                  "atMs"
+                 ],
+                 "additionalProperties": false
+                }
+               ]
+              }
+             },
+             "additionalProperties": false
+            }
+           },
+           "additionalProperties": false
+          },
+          {
+           "type": "null"
+          }
+         ]
+        },
+        "mediaAssetIds": {
+         "anyOf": [
+          {
+           "type": "array",
+           "items": {
+            "type": "string",
+            "format": "uuid"
+           },
+           "maxItems": 100
+          },
+          {
+           "type": "null"
+          }
+         ]
+        }
+       },
+       "additionalProperties": false
+      },
+      "propertyNames": {
+       "format": "uuid"
+      },
+      "description": "Per-channel overrides, keyed by channel id."
+     },
+     "mediaAssetIds": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "format": "uuid"
+      },
+      "maxItems": 35,
+      "description": "Uploaded media, in display order."
+     },
+     "proposedPublishAt": {
+      "anyOf": [
+       {
+        "type": "string",
+        "format": "date-time"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "description": "A proposed publish time for the draft (ISO 8601 with an offset). A note only: nothing is queued, scheduled or published because of it, and scheduling, queueing or publishing the post clears it. A `delivery` in the same call wins: carried out directly, the proposal ends up empty; sent to Review with a time, the proposal becomes that time. `null` means none."
+     },
+     "delivery": {
+      "anyOf": [
+       {
+        "type": "object",
+        "properties": {
+         "mode": {
+          "type": "string",
+          "enum": [
+           "queue",
+           "prioritise"
+          ]
+         },
+         "queueIds": {
+          "type": "object",
+          "additionalProperties": {
+           "anyOf": [
+            {
+             "type": "string",
+             "format": "uuid"
+            },
+            {
+             "type": "null"
+            }
+           ]
+          },
+          "propertyNames": {
+           "format": "uuid"
+          },
+          "description": "Which queue each channel's post joins: social account id → queue id, or null for the channel's Main queue. A channel left out goes to its queue for the post's category, else Main."
+         },
+         "timezone": {
+          "type": "string"
+         }
+        },
+        "required": [
+         "mode"
+        ],
+        "additionalProperties": false
+       },
+       {
+        "type": "object",
+        "properties": {
+         "mode": {
+          "type": "string",
+          "const": "now"
+         },
+         "timezone": {
+          "type": "string"
+         }
+        },
+        "required": [
+         "mode"
+        ],
+        "additionalProperties": false
+       },
+       {
+        "type": "object",
+        "properties": {
+         "mode": {
+          "type": "string",
+          "const": "at"
+         },
+         "at": {
+          "type": "string",
+          "format": "date-time"
+         },
+         "timezone": {
+          "type": "string"
+         }
+        },
+        "required": [
+         "mode",
+         "at"
+        ],
+        "additionalProperties": false
+       }
+      ],
+      "description": "Schedule, queue or publish in the same call. Without publish rights, or when the workspace requires approval, this sends the post to Review, labelled with this key; approving it carries the request out."
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "type": "object",
+    "required": [
+     "accounts",
+     "caption"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "social_update_draft": {
+   "title": "Edit a draft",
+   "description": "Edit a draft. Fields you leave out keep their value; `null` clears one. A post waiting for approval must be withdrawn first (social_withdraw_post).",
+   "inputSchema": {
+    "properties": {
+     "postId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "The post's id."
+     },
+     "accounts": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "format": "uuid"
+      },
+      "minItems": 1,
+      "maxItems": 20
+     },
+     "caption": {
+      "type": "string"
+     },
+     "title": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "firstComment": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "linkUrl": {
+      "anyOf": [
+       {
+        "type": "string",
+        "maxLength": 2048
+       },
+       {
+        "type": "null"
+       }
+      ]
+     },
+     "perAccount": {
+      "type": "object",
+      "additionalProperties": {
+       "type": "object",
+       "properties": {
+        "caption": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "title": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "firstComment": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "boardId": {
+         "anyOf": [
+          {
+           "type": "string",
+           "maxLength": 128
+          },
+          {
+           "type": "null"
+          }
+         ]
+        },
+        "options": {
+         "anyOf": [
+          {
+           "type": "object",
+           "properties": {
+            "instagram": {
+             "anyOf": [
+              {
+               "type": "object",
+               "properties": {
+                "aiGenerated": {
+                 "anyOf": [
+                  {
+                   "anyOf": [
+                    {
+                     "not": {}
+                    },
+                    {
+                     "type": "boolean"
+                    }
+                   ]
+                  },
+                  {
+                   "type": "null"
+                  }
+                 ]
+                },
+                "publishAs": {
+                 "anyOf": [
+                  {
+                   "anyOf": [
+                    {
+                     "not": {}
+                    },
+                    {
+                     "type": "string",
+                     "enum": [
+                      "feed",
+                      "story"
+                     ]
+                    }
+                   ]
+                  },
+                  {
+                   "type": "null"
+                  }
+                 ]
+                },
+                "publishAsFrom": {
+                 "anyOf": [
+                  {
+                   "anyOf": [
+                    {
+                     "not": {}
+                    },
+                    {
+                     "type": "string",
+                     "const": "design"
+                    }
+                   ]
+                  },
+                  {
+                   "type": "null"
+                  }
+                 ]
+                }
+               },
+               "additionalProperties": false
+              },
+              {
+               "type": "null"
+              }
+             ]
+            },
+            "tiktok": {
+             "anyOf": [
+              {
+               "type": "object",
+               "properties": {
+                "privacyLevel": {
+                 "anyOf": [
+                  {
+                   "anyOf": [
+                    {
+                     "not": {}
+                    },
+                    {
+                     "type": "string",
+                     "enum": [
+                      "PUBLIC_TO_EVERYONE",
+                      "MUTUAL_FOLLOW_FRIENDS",
+                      "FOLLOWER_OF_CREATOR",
+                      "SELF_ONLY"
+                     ]
+                    }
+                   ]
+                  },
+                  {
+                   "type": "null"
+                  }
+                 ]
+                },
+                "allowComment": {
+                 "anyOf": [
+                  {
+                   "anyOf": [
+                    {
+                     "not": {}
+                    },
+                    {
+                     "type": "boolean"
+                    }
+                   ]
+                  },
+                  {
+                   "type": "null"
+                  }
+                 ]
+                },
+                "allowDuet": {
+                 "anyOf": [
+                  {
+                   "anyOf": [
+                    {
+                     "not": {}
+                    },
+                    {
+                     "type": "boolean"
+                    }
+                   ]
+                  },
+                  {
+                   "type": "null"
+                  }
+                 ]
+                },
+                "allowStitch": {
+                 "anyOf": [
+                  {
+                   "anyOf": [
+                    {
+                     "not": {}
+                    },
+                    {
+                     "type": "boolean"
+                    }
+                   ]
+                  },
+                  {
+                   "type": "null"
+                  }
+                 ]
+                },
+                "disclose": {
+                 "anyOf": [
+                  {
+                   "anyOf": [
+                    {
+                     "not": {}
+                    },
+                    {
+                     "type": "boolean"
+                    }
+                   ]
+                  },
+                  {
+                   "type": "null"
+                  }
+                 ]
+                },
+                "brandOrganic": {
+                 "anyOf": [
+                  {
+                   "anyOf": [
+                    {
+                     "not": {}
+                    },
+                    {
+                     "type": "boolean"
+                    }
+                   ]
+                  },
+                  {
+                   "type": "null"
+                  }
+                 ]
+                },
+                "brandContent": {
+                 "anyOf": [
+                  {
+                   "anyOf": [
+                    {
+                     "not": {}
+                    },
+                    {
+                     "type": "boolean"
+                    }
+                   ]
+                  },
+                  {
+                   "type": "null"
+                  }
+                 ]
+                },
+                "aiGenerated": {
+                 "anyOf": [
+                  {
+                   "anyOf": [
+                    {
+                     "not": {}
+                    },
+                    {
+                     "type": "boolean"
+                    }
+                   ]
+                  },
+                  {
+                   "type": "null"
+                  }
+                 ]
+                },
+                "coverMs": {
+                 "anyOf": [
+                  {
+                   "anyOf": [
+                    {
+                     "not": {}
+                    },
+                    {
+                     "type": "integer",
+                     "minimum": 0
+                    }
+                   ]
+                  },
+                  {
+                   "type": "null"
+                  }
+                 ]
+                },
+                "autoAddMusic": {
+                 "anyOf": [
+                  {
+                   "anyOf": [
+                    {
+                     "not": {}
+                    },
+                    {
+                     "type": "boolean"
+                    }
+                   ]
+                  },
+                  {
+                   "type": "null"
+                  }
+                 ]
+                }
+               },
+               "additionalProperties": false
+              },
+              {
+               "type": "null"
+              }
+             ]
+            },
+            "devto": {
+             "anyOf": [
+              {
+               "type": "object",
+               "properties": {
+                "tags": {
+                 "anyOf": [
+                  {
+                   "anyOf": [
+                    {
+                     "not": {}
+                    },
+                    {
+                     "type": "array",
+                     "items": {
+                      "type": "string",
+                      "maxLength": 100
+                     },
+                     "maxItems": 20
+                    }
+                   ]
+                  },
+                  {
+                   "type": "null"
+                  }
+                 ]
+                },
+                "canonicalUrl": {
+                 "anyOf": [
+                  {
+                   "anyOf": [
+                    {
+                     "not": {}
+                    },
+                    {
+                     "type": "string",
+                     "maxLength": 2048
+                    }
+                   ]
+                  },
+                  {
+                   "type": "null"
+                  }
+                 ]
+                }
+               },
+               "additionalProperties": false
+              },
+              {
+               "type": "null"
+              }
+             ]
+            },
+            "youtube": {
+             "anyOf": [
+              {
+               "type": "object",
+               "properties": {
+                "privacyStatus": {
+                 "anyOf": [
+                  {
+                   "anyOf": [
+                    {
+                     "not": {}
+                    },
+                    {
+                     "type": "string",
+                     "enum": [
+                      "public",
+                      "unlisted",
+                      "private"
+                     ]
+                    }
+                   ]
+                  },
+                  {
+                   "type": "null"
+                  }
+                 ]
+                },
+                "madeForKids": {
+                 "anyOf": [
+                  {
+                   "anyOf": [
+                    {
+                     "not": {}
+                    },
+                    {
+                     "type": "boolean"
+                    }
+                   ]
+                  },
+                  {
+                   "type": "null"
+                  }
+                 ]
+                },
+                "containsSyntheticMedia": {
+                 "anyOf": [
+                  {
+                   "anyOf": [
+                    {
+                     "not": {}
+                    },
+                    {
+                     "type": "boolean"
+                    }
+                   ]
+                  },
+                  {
+                   "type": "null"
+                  }
+                 ]
+                },
+                "tags": {
+                 "anyOf": [
+                  {
+                   "anyOf": [
+                    {
+                     "not": {}
+                    },
+                    {
+                     "type": "array",
+                     "items": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 500
+                     },
+                     "maxItems": 500
+                    }
+                   ]
+                  },
+                  {
+                   "type": "null"
+                  }
+                 ]
+                },
+                "categoryId": {
+                 "anyOf": [
+                  {
+                   "anyOf": [
+                    {
+                     "not": {}
+                    },
+                    {
+                     "type": "string",
+                     "pattern": "^\\d{1,4}$"
+                    }
+                   ]
+                  },
+                  {
+                   "type": "null"
+                  }
+                 ]
+                },
+                "thumbnail": {
+                 "anyOf": [
+                  {
+                   "anyOf": [
+                    {
+                     "not": {}
+                    },
+                    {
+                     "anyOf": [
+                      {
+                       "type": "object",
+                       "properties": {
+                        "assetId": {
+                         "type": "string",
+                         "format": "uuid"
+                        }
+                       },
+                       "required": [
+                        "assetId"
+                       ],
+                       "additionalProperties": false
+                      },
+                      {
+                       "type": "object",
+                       "properties": {
+                        "coverFrame": {
+                         "type": "boolean",
+                         "const": true
+                        }
+                       },
+                       "required": [
+                        "coverFrame"
+                       ],
+                       "additionalProperties": false
+                      }
+                     ]
+                    }
+                   ]
+                  },
+                  {
+                   "type": "null"
+                  }
+                 ]
+                }
+               },
+               "additionalProperties": false
+              },
+              {
+               "type": "null"
+              }
+             ]
+            },
+            "facebook": {
+             "anyOf": [
+              {
+               "type": "object",
+               "properties": {
+                "publishAs": {
+                 "anyOf": [
+                  {
+                   "anyOf": [
+                    {
+                     "not": {}
+                    },
+                    {
+                     "type": "string",
+                     "enum": [
+                      "video",
+                      "reel",
+                      "story"
+                     ]
+                    }
+                   ]
+                  },
+                  {
+                   "type": "null"
+                  }
+                 ]
+                },
+                "aiGenerated": {
+                 "anyOf": [
+                  {
+                   "anyOf": [
+                    {
+                     "not": {}
+                    },
+                    {
+                     "type": "boolean"
+                    }
+                   ],
+                   "description": "Facebook's AI info label. Sent only when the post goes out as a Reel (publishAs: \"reel\"). Ignored while the workspace's automatic AI labelling is on: the media decides then."
+                  },
+                  {
+                   "type": "null"
+                  }
+                 ],
+                 "description": "Facebook's AI info label. Sent only when the post goes out as a Reel (publishAs: \"reel\"). Ignored while the workspace's automatic AI labelling is on: the media decides then."
+                }
+               },
+               "additionalProperties": false
+              },
+              {
+               "type": "null"
+              }
+             ]
+            },
+            "pinterest": {
+             "anyOf": [
+              {
+               "type": "object",
+               "properties": {
+                "cover": {
+                 "anyOf": [
+                  {
+                   "anyOf": [
+                    {
+                     "not": {}
+                    },
+                    {
+                     "anyOf": [
+                      {
+                       "type": "object",
+                       "properties": {
+                        "assetId": {
+                         "type": "string",
+                         "format": "uuid"
+                        }
+                       },
+                       "required": [
+                        "assetId"
+                       ],
+                       "additionalProperties": false
+                      },
+                      {
+                       "type": "object",
+                       "properties": {
+                        "atMs": {
+                         "type": "integer",
+                         "minimum": 0
+                        }
+                       },
+                       "required": [
+                        "atMs"
+                       ],
+                       "additionalProperties": false
+                      }
+                     ]
+                    }
+                   ]
+                  },
+                  {
+                   "type": "null"
+                  }
+                 ]
+                }
+               },
+               "additionalProperties": false
+              },
+              {
+               "type": "null"
+              }
+             ]
+            }
+           },
+           "additionalProperties": false
+          },
+          {
+           "type": "null"
+          }
+         ],
+         "description": "Merged field by field: a field left out stays, `null` clears it, and `null` for the whole object clears every option."
+        }
+       },
+       "additionalProperties": false
+      },
+      "propertyNames": {
+       "format": "uuid"
+      }
+     },
+     "mediaAssetIds": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "format": "uuid"
+      },
+      "maxItems": 35
+     },
+     "proposedPublishAt": {
+      "anyOf": [
+       {
+        "type": "string",
+        "format": "date-time"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "description": "A proposed publish time for the draft (ISO 8601 with an offset). A note only: nothing is queued, scheduled or published because of it, and scheduling, queueing or publishing the post clears it. A `delivery` in the same call wins: carried out directly, the proposal ends up empty; sent to Review with a time, the proposal becomes that time. `null` clears it."
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "postId"
+    ]
+   }
+  },
+  "social_duplicate_post": {
+   "title": "Duplicate a post",
+   "description": "Copy a post, in any state (published, failed and rejected included), into a new draft: same words, media, channels and per-channel settings, no schedule and no approval. The original is not changed. Channels that can no longer be posted to are left out and named; a partially published post keeps only the channels that didn't go out. TikTok settings are not copied (TikTok requires them to be chosen for every post). It never schedules or publishes: send the copy on with social_submit_post. Pass `idempotencyKey` (any string you choose) so a retry never does the work twice.",
+   "inputSchema": {
+    "properties": {
+     "postId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "The post's id."
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "postId"
+    ]
+   }
+  },
+  "social_submit_post": {
+   "title": "Send a draft on",
+   "description": "Send a draft on with a `delivery`. With publish rights the delivery is carried out: scheduled, queued or published. Without them, or when the workspace requires approval, the post goes to BrightBean Review, where a person approves it; approving carries the delivery out. The result says which happened. A time must carry its offset (2026-10-06T09:00:00+02:00). Pass `idempotencyKey` (any string you choose) so a retry never does the work twice.",
+   "inputSchema": {
+    "properties": {
+     "postId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "The post's id."
+     },
+     "delivery": {
+      "anyOf": [
+       {
+        "type": "object",
+        "properties": {
+         "mode": {
+          "type": "string",
+          "enum": [
+           "queue",
+           "prioritise"
+          ]
+         },
+         "queueIds": {
+          "type": "object",
+          "additionalProperties": {
+           "anyOf": [
+            {
+             "type": "string",
+             "format": "uuid"
+            },
+            {
+             "type": "null"
+            }
+           ]
+          },
+          "propertyNames": {
+           "format": "uuid"
+          },
+          "description": "Which queue each channel's post joins: social account id → queue id, or null for the channel's Main queue. A channel left out goes to its queue for the post's category, else Main."
+         },
+         "timezone": {
+          "type": "string"
+         }
+        },
+        "required": [
+         "mode"
+        ],
+        "additionalProperties": false
+       },
+       {
+        "type": "object",
+        "properties": {
+         "mode": {
+          "type": "string",
+          "const": "now"
+         },
+         "timezone": {
+          "type": "string"
+         }
+        },
+        "required": [
+         "mode"
+        ],
+        "additionalProperties": false
+       },
+       {
+        "type": "object",
+        "properties": {
+         "mode": {
+          "type": "string",
+          "const": "at"
+         },
+         "at": {
+          "type": "string",
+          "format": "date-time"
+         },
+         "timezone": {
+          "type": "string"
+         }
+        },
+        "required": [
+         "mode",
+         "at"
+        ],
+        "additionalProperties": false
+       }
+      ]
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "type": "object",
+    "required": [
+     "postId",
+     "delivery"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "social_withdraw_post": {
+   "title": "Withdraw from Review",
+   "description": "Take a post that is waiting for approval back to a draft.",
+   "inputSchema": {
+    "properties": {
+     "postId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "The post's id."
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "postId"
+    ]
+   }
+  },
+  "social_delete_draft": {
+   "title": "Delete a post",
+   "description": "Delete a post that isn't live. Deleting a scheduled or queued one needs publish rights.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "postId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "The post's id."
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "postId"
+    ]
+   }
+  },
+  "social_schedule_post": {
+   "title": "Schedule a post",
+   "description": "Schedule a post for a time (`mode: at`, `at` with its offset), or add it to its channels' queue (`queue`, or `prioritise` for the front). Re-times a post that is already scheduled. Pass `idempotencyKey` (any string you choose) so a retry never does the work twice.",
+   "inputSchema": {
+    "properties": {
+     "postId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "The post's id."
+     },
+     "at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When to publish, with an offset (2026-10-06T09:00:00+02:00)."
+     },
+     "mode": {
+      "type": "string",
+      "enum": [
+       "at",
+       "queue",
+       "prioritise"
+      ],
+      "default": "at",
+      "description": "`at` a time, or add to the channel's queue (`prioritise` puts it first)."
+     },
+     "queueIds": {
+      "type": "object",
+      "additionalProperties": {
+       "anyOf": [
+        {
+         "type": "string",
+         "format": "uuid"
+        },
+        {
+         "type": "null"
+        }
+       ]
+      },
+      "propertyNames": {
+       "format": "uuid"
+      },
+      "description": "Which queue each channel's post joins: social account id → queue id, or null for the channel's Main queue. A channel left out goes to its queue for the post's category, else Main."
+     },
+     "timezone": {
+      "type": "string"
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "postId"
+    ]
+   }
+  },
+  "social_publish_now": {
+   "title": "Publish now",
+   "description": "Publish a post now, on every channel it targets. Pass `idempotencyKey` (any string you choose) so a retry never does the work twice.",
+   "inputSchema": {
+    "properties": {
+     "postId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "The post's id."
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "postId"
+    ]
+   }
+  },
+  "social_cancel_post": {
+   "title": "Unschedule a post",
+   "description": "Unschedule a scheduled, queued or failed post back to a draft.",
+   "inputSchema": {
+    "properties": {
+     "postId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "The post's id."
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "postId"
+    ]
+   }
+  },
+  "social_upload_media": {
+   "title": "Upload a small file",
+   "description": "Upload a media file (base64) to the workspace media library for use in drafts. For a small file. Returns `mediaAssetId`: pass it in social_create_draft's `mediaAssetIds`. For a large video, use social_request_media_upload.",
+   "inputSchema": {
+    "properties": {
+     "mediaType": {
+      "type": "string",
+      "enum": [
+       "image",
+       "video",
+       "gif",
+       "document"
+      ]
+     },
+     "bytesBase64": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 27962028,
+      "description": "The file, base64-encoded: up to 20 MB. Larger files use the presigned upload."
+     },
+     "altText": {
+      "type": "string",
+      "maxLength": 1000
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "type": "object",
+    "required": [
+     "mediaType",
+     "bytesBase64"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "social_request_media_upload": {
+   "title": "Start a large upload",
+   "description": "Start uploading a large file: returns `partCount` and presigned URLs to PUT the first parts to (up to 8). Get the rest with social_sign_upload_parts, then call social_finalize_media_upload with each part's ETag. Pass `idempotencyKey` (any string you choose) so a retry never does the work twice.",
+   "inputSchema": {
+    "properties": {
+     "mediaType": {
+      "type": "string",
+      "enum": [
+       "image",
+       "video",
+       "gif"
+      ]
+     },
+     "sizeBytes": {
+      "type": "integer",
+      "exclusiveMinimum": 0,
+      "description": "The file's size; checked again at complete."
+     },
+     "altText": {
+      "type": "string",
+      "maxLength": 1000
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "type": "object",
+    "required": [
+     "mediaType",
+     "sizeBytes"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "social_sign_upload_parts": {
+   "title": "Get more upload URLs",
+   "description": "Presigned URLs for more parts of a large upload, up to 16 at a time from `fromPart`. URLs expire, so ask for them as you go.",
+   "inputSchema": {
+    "properties": {
+     "uploadId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "The `mediaAssetId` social_request_media_upload returned."
+     },
+     "fromPart": {
+      "type": "integer",
+      "exclusiveMinimum": 0,
+      "description": "The first part number to sign."
+     },
+     "count": {
+      "type": "integer",
+      "exclusiveMinimum": 0,
+      "maximum": 16,
+      "description": "How many parts, at most 16."
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "type": "object",
+    "required": [
+     "uploadId",
+     "fromPart",
+     "count"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "social_finalize_media_upload": {
+   "title": "Finish a large upload",
+   "description": "Finish an upload once every part is in. Returns the media asset.",
+   "inputSchema": {
+    "properties": {
+     "uploadId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "The `mediaAssetId` social_request_media_upload returned."
+     },
+     "parts": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "partNumber": {
+         "type": "integer",
+         "exclusiveMinimum": 0
+        },
+        "etag": {
+         "type": "string",
+         "minLength": 1
+        }
+       },
+       "required": [
+        "partNumber",
+        "etag"
+       ],
+       "additionalProperties": false
+      },
+      "minItems": 1,
+      "description": "Each uploaded part's number and the ETag R2 returned for it."
+     },
+     "durationSec": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 86400
+     },
+     "width": {
+      "type": "integer",
+      "exclusiveMinimum": 0,
+      "maximum": 16384
+     },
+     "height": {
+      "type": "integer",
+      "exclusiveMinimum": 0,
+      "maximum": 16384
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "type": "object",
+    "required": [
+     "uploadId",
+     "parts"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "social_get_analytics": {
+   "title": "Read analytics",
+   "description": "Read analytics snapshots: per-post (platformPostId) or per-account (accountId). Metrics use the canonical keys; a missing key means the network doesn't expose it. Over this connection also by `postId` (every channel of the post). Refreshed hourly.",
+   "inputSchema": {
+    "properties": {
+     "postId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "A post: every channel it went out on."
+     },
+     "platformPostId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "One channel's copy of a post."
+     },
+     "accountId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "A channel."
+     },
+     "windowDays": {
+      "type": "integer",
+      "minimum": 30,
+      "maximum": 30,
+      "description": "Channel analytics only. Snapshots are collected for a 30-day window only, so this takes 30 (the default) and nothing else."
+     },
+     "idempotencyKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Retry key. A write returns the first result for 24 hours."
+     }
+    },
+    "type": "object",
+    "additionalProperties": false
+   }
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+  "size": [1920, 1080],
+  "environment": "cloudcanyon",
+  "props": [
+    { "kind": "skyhopper", "at": [1450, 640, 1.32], "flip": false, "angle": -0.06, "wheels": false },
+    { "kind": "sparkles", "at": [1450, 640, 300] }
+  ],
+  "cast": [
+    { "char": "milo", "at": [250, 1075, 1.42], "expr": "excited", "pose": { "armR": 152, "waveR": 0.5, "armL": 26 } },
+    { "char": "zuzu", "at": [585, 895, 1.05], "expr": "amazed", "pose": { "armR": 120, "waveR": 0.5 } }
+  ],
+  "text": [
+    { "text": "HOW DO", "x": 0, "y": 150, "size": 108, "color": "#FFFFFF", "stroke": "#1B2A4A", "strokeWidth": 16 },
+    { "text": "AIRPLANES", "x": 0, "y": 305, "size": 186, "color": "#FFE14D", "stroke": "#1B2A4A", "strokeWidth": 18 },
+    { "text": "FLY?", "x": 0, "y": 492, "size": 196, "color": "#FFFFFF", "stroke": "#1B2A4A", "strokeWidth": 18 }
+  ],
+  "textX": 600,
+  "badge": { "text": "The Tiny Encounters", "x": 1630, "y": 1032, "size": 34, "bg": "#FFD166", "color": "#1B2A4A" }
+}

@@ -1,0 +1,95 @@
+{
+  "policyVersion": "1.0",
+  "brand": "Tiny Encounters",
+  "dryRunOnly": true,
+  "ownerApprovalRequired": true,
+  "accountIsolation": {
+    "note": "Only children's-brand accounts of Tiny Encounters may ever be allowlisted. The financial-content business is a separate project with separate credentials and must never be referenced here.",
+    "allowlist": {
+      "youtube": [
+        { "accountId": "f6fc4ff0-4936-48a6-987a-6bac32af2682", "handle": "Tiny Encounters", "label": "Tiny Encounters (YouTube)" }
+      ],
+      "tiktok": [],
+      "instagram": [],
+      "facebook": []
+    },
+    "candidatesPendingOwnerConfirmation": {
+      "tiktok": [
+        { "accountId": "da871129-3fcc-4920-847c-a012d1a4a43c", "handle": "baby🐥" },
+        { "accountId": "bb79d3e5-ecf6-4977-b133-11271819b48f", "handle": "JC SHOP", "warning": "shop-style handle — blocked by pattern until owner proves otherwise" }
+      ],
+      "instagram": [
+        { "accountId": "9b7923a6-8531-4895-979a-ac4d88bcfe07", "handle": "cute.baby_family" }
+      ],
+      "facebook": [
+        { "accountId": "a026961f-27b7-437d-8c81-bff69887fe76", "handle": "Jarche" },
+        { "accountId": "b7b8793e-8d41-447b-a188-9f12ac440460", "handle": "Mixelc" }
+      ]
+    },
+    "blockedHandlePatterns": ["jetc", "jc shop", "jc_shop", "jcshop", "shop", "store", "finance", "financial", "forex", "trader", "trading", "crypto", "invest"]
+  },
+  "platformRules": {
+    "youtube": {
+      "aspects": ["16:9", "9:16"],
+      "madeForKidsRequired": true,
+      "maxTitleChars": 100,
+      "maxDescriptionChars": 5000,
+      "maxTagChars": 500,
+      "long": { "minSec": 240, "maxSec": 660, "contentType": "youtube_long" },
+      "short": { "minSec": 15, "maxSec": 60, "contentType": "youtube_short" },
+      "options": { "privacyStatus": ["public", "unlisted", "private"] }
+    },
+    "tiktok": {
+      "aspects": ["9:16"],
+      "preflight": ["social_get_tiktok_creator_info"],
+      "short": { "minSec": 15, "maxSec": 60 },
+      "long": { "enabled": false },
+      "privacyLevels": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "FOLLOWER_OF_CREATOR", "SELF_ONLY"],
+      "note": "Privacy level must be one of those returned by social_get_tiktok_creator_info for the target account immediately before posting. Note that TikTok's own kids-audience setting for children's content must be verified in-app."
+    },
+    "instagram": {
+      "aspects": ["9:16"],
+      "short": { "minSec": 15, "maxSec": 60 },
+      "long": { "enabled": false },
+      "publishAsAllowed": ["feed", "story"],
+      "note": "Brightbean exposes no explicit 'reel' enum for Instagram. A 9:16 feed video is normally treated as a Reel by Instagram, but this must be verified before enabling automatic Instagram distribution.",
+      "enabled": false
+    },
+    "facebook": {
+      "aspects": ["9:16"],
+      "publishAs": "reel",
+      "short": { "minSec": 15, "maxSec": 60 },
+      "long": { "enabled": false },
+      "note": "Requires the owner to confirm which Facebook page is the children's page before allowlisting.",
+      "enabled": false
+    }
+  },
+  "phases": {
+    "P1": {
+      "label": "Weeks 1-4 — validate quality & reach (default)",
+      "long_per_week": 2,
+      "short_per_week": 2,
+      "long_days": ["Tue", "Sat"],
+      "short_days": ["Mon", "Thu"],
+      "time_local": "17:30",
+      "timezone": "Europe/Paris",
+      "cross_post": false,
+      "note": "Slots are placeholders to rotate once real analytics exist. Evidence suggests long-form first; switch to P2 only if the validation gate is met."
+    },
+    "P2": {
+      "label": "Scale — only after validation",
+      "long_per_week": 3,
+      "short_per_week": 7,
+      "long_days": ["Mon", "Wed", "Sat"],
+      "short_days": ["Tue", "Wed", "Thu", "Fri", "Sat", "Sun", "Mon"],
+      "time_local": "17:30",
+      "timezone": "Europe/Paris",
+      "cross_post": true,
+      "note": "Do not exceed 2-3 Shorts per day per platform; do not sacrifice originality or educational quality for volume."
+    }
+  },
+  "activePhase": "P1",
+  "retry": { "uploadMaxAttempts": 4, "backoffSeconds": [2, 5, 10], "scheduleMaxAttempts": 3, "publishMaxAttempts": 2 },
+  "idempotency": { "keyPrefix": "te-v2", "scope": "productionId + sha256(video)[:12] + platform + accountId" },
+  "approval": { "required": true, "humanReviewedFlags": ["audio_auditioned", "visual_reviewed", "educational_reviewed", "account_confirmed"] }
+}

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Tiny Encounters · Thumbnail Studio</title>
+  <style>
+    html, body { margin: 0; background: #FFF6E5; overflow: hidden; }
+  </style>
+</head>
+<body>
+<script type="module">
+  // Data-driven thumbnail renderer: ?data=/episodes/airplanes/thumbs/long.json
+  import { TAU, clamp, lerp, Easing, withAlpha, roundRect, sparkle4 } from "../lib/tiny.js";
+  import { drawCharacter } from "../lib/characters.js";
+  import { drawEnvironment, ENV_GROUND } from "../lib/environments.js";
+  import { drawSkyhopper } from "../lib/props.js";
+  import * as D from "../lib/diagrams.js";
+
+  const q = new URLSearchParams(location.search);
+  const data = await (await fetch(q.get("data"), { cache: "no-store" })).json();
+  const [Wd, Hd] = data.size || [1920, 1080];
+  const P = Hd > Wd;
+  const VW = window.innerWidth, VH = window.innerHeight;
+  const K = VW / Wd;
+  const W = Wd, H = Hd;
+  await Promise.all([document.fonts.load("700 80px Fredoka"), document.fonts.load("600 40px Fredoka")]).catch(() => {});
+  const canvas = document.createElement("canvas");
+  canvas.width = VW; canvas.height = VH;
+  Object.assign(canvas.style, { width: VW + "px", height: VH + "px" });
+  document.body.appendChild(canvas);
+  const ctx = canvas.getContext("2d");
+
+  function draw(t = 0.6) {
+    ctx.setTransform(K, 0, 0, K, 0, 0);
+    drawEnvironment(ctx, data.environment || "cloudcanyon", { W, H, P, t, cam: { x: 0, y: 0 } });
+    const G = ENV_GROUND(data.environment || "cloudcanyon", P, H);
+    // props
+    for (const pr of data.props || []) {
+      if (pr.kind === "skyhopper") {
+        drawSkyhopper(ctx, { x: pr.at[0], y: pr.at[1], s: pr.at[2], flip: !!pr.flip, angle: pr.angle || 0, t, propSpin: 1, wheels: pr.wheels !== false });
+      } else if (pr.kind === "airfoil") {
+        ctx.save();
+        ctx.translate(pr.at[0], pr.at[1]);
+        ctx.scale(pr.at[2], pr.at[2]);
+        ctx.rotate(pr.aoa || 0.16);
+        D.drawAirfoil(ctx, { c: 560, glow: 0.3 + (pr.arrows ? 0.25 : 0) });
+        D.drawAirflow(ctx, { c: 560, t, reveal: 1 });
+        if (pr.arrows) D.drawPressureArrows(ctx, { c: 560, t, topAlpha: 1, botAlpha: 1 });
+        ctx.restore();
+      } else if (pr.kind === "forceArrow") {
+        D.drawForceArrow(ctx, { x: pr.at[0], y: pr.at[1], len: pr.at[2], angle: pr.angle != null ? pr.angle : -Math.PI / 2, color: pr.color || "#2EC4B6", width: pr.width || 34, glow: 0.45 });
+      } else if (pr.kind === "sparkles") {
+        for (let i = 0; i < 14; i++) {
+          const a = (i / 14) * TAU + 0.3;
+          sparkle4(ctx, pr.at[0] + Math.cos(a) * pr.at[2] * (0.75 + 0.25 * Math.sin(i * 2.3)), pr.at[1] + Math.sin(a) * pr.at[2] * 0.8, 14 + (i % 3) * 8, i % 2 ? "#FFE14D" : "#FFFFFF", i, 0.9);
+        }
+      }
+    }
+    // cast
+    for (const c of data.cast || []) {
+      drawCharacter(ctx, c.char, { x: c.at[0], y: c.at[1], s: c.at[2], flip: !!c.flip, t, expr: c.expr || "excited", talk: c.talk || 0, pose: c.pose || {}, flying: !!c.flying });
+    }
+    // text block
+    const tx = data.textX != null ? data.textX : 960;
+    for (const ln of data.text || []) {
+      const size = ln.size || 130;
+      ctx.save();
+      ctx.translate(tx, ln.y);
+      ctx.rotate((ln.rot || 0));
+      ctx.font = `700 ${size}px Fredoka, sans-serif`;
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.lineJoin = "round";
+      ctx.shadowColor = "rgba(8,14,34,0.5)";
+      ctx.shadowBlur = 22;
+      ctx.shadowOffsetY = 10;
+      ctx.lineWidth = (ln.strokeWidth || 16);
+      ctx.strokeStyle = ln.stroke || "#1B2A4A";
+      ctx.strokeText(ln.text, 0, 0);
+      ctx.shadowColor = "transparent";
+      ctx.fillStyle = ln.color || "#FFFFFF";
+      ctx.fillText(ln.text, 0, 0);
+      ctx.restore();
+    }
+    if (data.badge) {
+      const b = data.badge;
+      ctx.save();
+      ctx.font = `700 ${b.size || 38}px Fredoka, sans-serif`;
+      const tw = ctx.measureText(b.text).width;
+      const w = tw + 64, h = (b.size || 38) * 1.45 + 14;
+      ctx.fillStyle = b.bg || "#FFD166";
+      roundRect(ctx, b.x - w / 2, b.y - h / 2, w, h, h * 0.42);
+      ctx.fill();
+      ctx.strokeStyle = "#FFFFFF"; ctx.lineWidth = 6; ctx.stroke();
+      ctx.fillStyle = b.color || "#1B2A4A";
+      ctx.textAlign = "center"; ctx.textBaseline = "middle";
+      ctx.fillText(b.text, b.x, b.y + 2);
+      ctx.restore();
+    }
+  }
+  window.DUR = 1; window.EXPLAINER_META = { duration: 1 };
+  window.seekTo = draw;
+  draw(0.6);
+  window.READY = true;
+</script>
+</body>
+</html>

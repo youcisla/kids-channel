@@ -1,0 +1,485 @@
+{
+  "schemaVersion": "2.0",
+  "productionId": "airplanes-short-lift",
+  "episodeId": "airplanes",
+  "format": "short",
+  "series": "The Tiny Encounters",
+  "brand": "Tiny Encounters",
+  "episodeNumber": 1,
+  "title": "Why Don't Airplanes Fall? ✈️ The Secret of Lift | Tiny Encounters",
+  "language": "en",
+  "localization": {
+    "default": "en",
+    "supported": [
+      "en"
+    ],
+    "ready": [
+      "en"
+    ],
+    "note": "All dialogue lives in spec beat.text / caption; duplicate the spec per locale and provide matching voice profiles."
+  },
+  "audience": {
+    "minAge": 4,
+    "maxAge": 8,
+    "madeForKids": true
+  },
+  "topic": {
+    "id": "how-do-airplanes-fly",
+    "pillar": "machines-engineering",
+    "bigQuestion": "What keeps an airplane up in the sky?",
+    "learningObjectives": [
+      "Explain lift: faster air over a curved wing makes lower pressure, and the wing pushes air down so air pushes the wing up."
+    ],
+    "vocabulary": [
+      {
+        "term": "lift",
+        "definition": "The upward push that a wing gets from moving through the air."
+      },
+      {
+        "term": "wing",
+        "definition": "The shaped surface that makes lift by pushing air down."
+      }
+    ]
+  },
+  "cast": [
+    "milo",
+    "tilly",
+    "zuzu",
+    "gale"
+  ],
+  "render": {
+    "aspect": "9:16",
+    "aspects": [
+      "9:16"
+    ],
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "captions": "burned_in+srt"
+  },
+  "audio": {
+    "profile": "music_voice_sfx",
+    "defaultMood": "adventure",
+    "voices": {
+      "milo": {
+        "engine": "kokoro",
+        "voice": "am_puck",
+        "speed": 1.07,
+        "pitch": 1.0
+      },
+      "tilly": {
+        "engine": "kokoro",
+        "voice": "af_bella",
+        "speed": 0.96,
+        "pitch": 1.0
+      },
+      "zuzu": {
+        "engine": "kokoro",
+        "voice": "af_sky",
+        "speed": 1.1,
+        "pitch": 1.06
+      },
+      "gale": {
+        "engine": "kokoro",
+        "voice": "bm_george",
+        "speed": 0.9,
+        "pitch": 0.94
+      }
+    }
+  },
+  "assets": {
+    "provenance": [
+      {
+        "id": "engine",
+        "type": "code",
+        "source": "doorlessai/explainer-video (MIT)",
+        "license": "MIT",
+        "commercialUse": true
+      },
+      {
+        "id": "font-fredoka",
+        "type": "font",
+        "source": "Google Fonts — Fredoka",
+        "license": "SIL OFL 1.1",
+        "commercialUse": true
+      },
+      {
+        "id": "tts-kokoro",
+        "type": "voice-model",
+        "source": "hexgrad/Kokoro-82M via kokoro-onnx",
+        "license": "Apache-2.0",
+        "commercialUse": true
+      },
+      {
+        "id": "music",
+        "type": "original-audio",
+        "source": "procedural synthesis (pipeline/studio_music.py, pipeline/kids_music.py)",
+        "license": "original work — Tiny Encounters",
+        "commercialUse": true
+      },
+      {
+        "id": "artwork",
+        "type": "original-art",
+        "source": "Canvas 2D vector rigs & environments (studio/lib)",
+        "license": "original work — Tiny Encounters",
+        "commercialUse": true
+      },
+      {
+        "id": "foley",
+        "type": "original-audio",
+        "source": "procedural Foley from explainer-video core/audio/synth_audio.py",
+        "license": "MIT",
+        "commercialUse": true
+      },
+      {
+        "id": "research",
+        "type": "reference",
+        "source": "NASA Glenn Beginner's Guide to Aeronautics & other public sources (see research/claims.json)",
+        "license": "facts cited, no text copied",
+        "commercialUse": true
+      }
+    ]
+  },
+  "qa": {
+    "status": "pending"
+  },
+  "research": {
+    "briefFile": "../research/airplanes_research.md",
+    "claimsFile": "../research/claims.json",
+    "sourceFiles": [
+      "../research/airplanes_research.md"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "a01_hook",
+      "type": "story",
+      "environment": "cloudcanyon",
+      "music": {
+        "mood": "playful"
+      },
+      "leadIn": 0.45,
+      "tailGap": 0.35,
+      "stage": [
+        {
+          "char": "milo",
+          "expr": "curious",
+          "at": {
+            "16:9": [
+              300,
+              886,
+              1.1
+            ],
+            "9:16": [
+              250,
+              1470,
+              1.14
+            ]
+          },
+          "pose": {
+            "armR": 130
+          }
+        },
+        {
+          "char": "zuzu",
+          "expr": "amazed",
+          "at": {
+            "16:9": [
+              1500,
+              780,
+              1.0
+            ],
+            "9:16": [
+              800,
+              930,
+              1.05
+            ]
+          },
+          "pose": {
+            "armR": 100
+          }
+        }
+      ],
+      "props": [
+        {
+          "kind": "skyhopper",
+          "at": {
+            "16:9": [
+              1300,
+              360,
+              0.85
+            ],
+            "9:16": [
+              540,
+              640,
+              0.72
+            ]
+          },
+          "propSpin": 1,
+          "wheels": false,
+          "float": true,
+          "bob": 10
+        }
+      ],
+      "beats": [
+        {
+          "kind": "say",
+          "id": "a_l1",
+          "speaker": "zuzu",
+          "text": "Milo! Why doesn't that giant airplane fall out of the sky?",
+          "emote": "amazed",
+          "gesture": "point"
+        },
+        {
+          "kind": "say",
+          "id": "a_l2",
+          "speaker": "milo",
+          "text": "Great question! Let's zoom in on the wing and find out!",
+          "emote": "curious",
+          "gesture": "think"
+        }
+      ]
+    },
+    {
+      "id": "a02_wing",
+      "type": "wing_cutaway",
+      "environment": "winglab",
+      "music": {
+        "mood": "curious"
+      },
+      "leadIn": 0.45,
+      "tailGap": 0.35,
+      "aoa": 0.14,
+      "stallAoa": 0.34,
+      "wingAt": {
+        "16:9": [
+          960,
+          520,
+          1.12
+        ],
+        "9:16": [
+          520,
+          900,
+          0.8
+        ]
+      },
+      "cues": [
+        {
+          "kind": "airflow",
+          "at": "line:a_l3",
+          "dur": 1.3
+        },
+        {
+          "kind": "pressureTop",
+          "at": "line:a_l4"
+        },
+        {
+          "kind": "pressureBelow",
+          "at": "line:a_l5"
+        },
+        {
+          "kind": "deflect",
+          "at": "line:a_l6"
+        },
+        {
+          "kind": "lift",
+          "at": "line:a_l6",
+          "offset": 0.35
+        }
+      ],
+      "beats": [
+        {
+          "kind": "say",
+          "id": "a_l3",
+          "speaker": "milo",
+          "text": "Look! A wing is curved on top and flatter underneath.",
+          "emote": "excited",
+          "gesture": "point"
+        },
+        {
+          "kind": "say",
+          "id": "a_l4",
+          "speaker": "milo",
+          "text": "Air over the top moves faster, so the pressure up there gets lower.",
+          "emote": "explaining",
+          "gesture": "point"
+        },
+        {
+          "kind": "say",
+          "id": "a_l5",
+          "speaker": "milo",
+          "text": "Under the wing, slower air pushes with higher pressure.",
+          "emote": "explaining",
+          "gesture": "point"
+        },
+        {
+          "kind": "say",
+          "id": "a_l6",
+          "speaker": "milo",
+          "text": "The wing pushes air down, and the air pushes the wing up. That's LIFT!",
+          "emote": "excited",
+          "gesture": "pointUp"
+        },
+        {
+          "kind": "pause",
+          "id": "a_p1",
+          "dur": 2.0,
+          "prompt": "Which way does a wing push the air?",
+          "hint": "Pause and think!",
+          "y": {
+            "9:16": 380
+          }
+        },
+        {
+          "kind": "say",
+          "id": "a_l7",
+          "speaker": "milo",
+          "text": "Down! Push air down, and lift goes up!",
+          "emote": "excited",
+          "gesture": "armsUp",
+          "answer": "DOWN!",
+          "answerY": {
+            "9:16": 380
+          }
+        }
+      ]
+    },
+    {
+      "id": "a03_outro",
+      "type": "outro",
+      "environment": "cloudcanyon",
+      "music": {
+        "mood": "celebrate"
+      },
+      "leadIn": 0.4,
+      "tailGap": 0.3,
+      "headingText": "You did it!",
+      "headingAt": 0.15,
+      "questionLines": [
+        "Now you know why",
+        "airplanes stay up!"
+      ],
+      "questionAt": "line:a_l8",
+      "brandAt": "line:a_l9",
+      "brandText": "Tiny Encounters",
+      "tagline": "Little adventures, big discoveries.",
+      "cta": "Ask a grown-up to follow us!",
+      "stage": [
+        {
+          "char": "milo",
+          "expr": "excited",
+          "at": {
+            "16:9": [
+              300,
+              886,
+              1.1
+            ],
+            "9:16": [
+              250,
+              1470,
+              1.1
+            ]
+          },
+          "pose": {
+            "armR": 150,
+            "waveR": 1,
+            "armL": 150,
+            "waveL": 1
+          }
+        },
+        {
+          "char": "zuzu",
+          "expr": "excited",
+          "at": {
+            "16:9": [
+              1500,
+              780,
+              1.0
+            ],
+            "9:16": [
+              800,
+              1400,
+              1.05
+            ]
+          },
+          "pose": {
+            "armR": 120,
+            "waveR": 0.6
+          }
+        }
+      ],
+      "beats": [
+        {
+          "kind": "say",
+          "id": "a_l8",
+          "speaker": "milo",
+          "text": "Now you know the secret of lift!",
+          "emote": "excited",
+          "gesture": "wave"
+        },
+        {
+          "kind": "say",
+          "id": "a_l9",
+          "speaker": "zuzu",
+          "text": "Ask a grown-up to follow Tiny Encounters for more big discoveries!",
+          "emote": "excited",
+          "gesture": "wave"
+        }
+      ]
+    }
+  ],
+  "sfxCues": [
+    {
+      "at": "line:a_l1",
+      "sfx": "pop",
+      "gain": 0.45
+    },
+    {
+      "at": "line:a_l3",
+      "sfx": "pop",
+      "gain": 0.45
+    },
+    {
+      "at": "line:a_l6",
+      "sfx": "chime",
+      "gain": 0.45
+    },
+    {
+      "at": "pause:a_p1.end",
+      "sfx": "chime",
+      "gain": 0.4
+    },
+    {
+      "at": "line:a_l8",
+      "sfx": "chime",
+      "gain": 0.45
+    }
+  ],
+  "publication": {
+    "approvalRequired": true,
+    "targets": {
+      "youtube": [
+        {
+          "accountId": "f6fc4ff0-4936-48a6-987a-6bac32af2682",
+          "handle": "Tiny Encounters"
+        }
+      ]
+    },
+    "youtube": {
+      "title": "Why Don't Airplanes Fall? ✈️ The Secret of Lift | Tiny Encounters #Shorts",
+      "description": "Why doesn't a giant airplane fall out of the sky? Zoom inside a wing with Milo and Zuzu and discover LIFT! A 45-second science adventure for curious kids aged 4 to 8.\n\nTiny Encounters — Little adventures, big discoveries.\n#Shorts #ScienceForKids #HowDoAirplanesFly #Lift #KidsLearning",
+      "tags": [
+        "why don't airplanes fall",
+        "lift for kids",
+        "how do airplanes fly",
+        "science shorts",
+        "kids science",
+        "Tiny Encounters"
+      ],
+      "categoryId": "27",
+      "privacyStatus": "public",
+      "madeForKids": true,
+      "containsSyntheticMedia": false
+    }
+  }
+}

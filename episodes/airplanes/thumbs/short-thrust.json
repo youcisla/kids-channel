@@ -1,0 +1,19 @@
+{
+  "size": [1080, 1920],
+  "environment": "airfield",
+  "props": [
+    { "kind": "skyhopper", "at": [590, 905, 1.08], "flip": true, "angle": 0.0, "wheels": true },
+    { "kind": "sparkles", "at": [820, 900, 220] }
+  ],
+  "cast": [
+    { "char": "milo", "at": [215, 1830, 1.22], "expr": "excited", "pose": { "armR": 152, "waveR": 0.5, "armL": 24 } },
+    { "char": "tilly", "at": [850, 1830, 1.12], "expr": "happy", "pose": { "armR": 40, "armL": 28 } }
+  ],
+  "text": [
+    { "text": "WHAT PUSHES", "x": 0, "y": 200, "size": 106, "color": "#FFFFFF", "stroke": "#1B2A4A", "strokeWidth": 15 },
+    { "text": "A PLANE", "x": 0, "y": 342, "size": 168, "color": "#FFE14D", "stroke": "#1B2A4A", "strokeWidth": 17 },
+    { "text": "FORWARD?", "x": 0, "y": 518, "size": 168, "color": "#FFFFFF", "stroke": "#1B2A4A", "strokeWidth": 17 }
+  ],
+  "textX": 540,
+  "badge": { "text": "THRUST & DRAG", "x": 540, "y": 700, "size": 52, "bg": "#E8503A", "color": "#FFFFFF" }
+}

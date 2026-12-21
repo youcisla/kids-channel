@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "1.0",
+  "description": "Performance record schema for Tiny Encounters feedback system (one JSON object per line in studio/analytics/performance_log.jsonl).",
+  "record": {
+    "required": ["logged_at", "productionId", "platform", "account_handle"],
+    "fields": {
+      "logged_at": "ISO-8601 timestamp of the snapshot",
+      "productionId": "e.g. airplanes-long / airplanes-short-lift / airplanes-short-thrust",
+      "episodeId": "e.g. airplanes",
+      "pillar": "animals-dinosaurs | space-astronomy | science-discoveries | machines-engineering | nature-oceans",
+      "format": "long | short | collection",
+      "platform": "youtube | tiktok | instagram | facebook",
+      "account_handle": "string",
+      "post_url": "string|null",
+      "published_at": "ISO-8601|null",
+      "views": "number|null",
+      "impressions": "number|null (YouTube long-form only)",
+      "ctr": "number|null (0-1, YouTube long-form) ",
+      "retention_first_30s": "number|null (0-1, YouTube long-form)",
+      "average_percentage_viewed": "number|null (0-1)",
+      "shorts_engaged_views": "number|null (YouTube Shorts)",
+      "returning_viewers": "number|null",
+      "subscribers_gained": "number|null",
+      "audience_geography_top": "array<{country:string, share:number}>|null",
+      "rpm_usd": "number|null (actual RPM when platform reports it)",
+      "revenue_usd": "number|null",
+      "production_cost_usd": "number (paid API + direct costs; local compute may be 0)",
+      "production_hours": "number|null (human + machine wall hours)",
+      "render_wall_s": "number|null",
+      "source": "manual | brightbean_social_get_analytics | youtube_analytics | tiktok_creator | other"
+    }
+  },
+  "derived_metrics": {
+    "revenue_per_finished_video": "revenue_usd / 1",
+    "revenue_per_production_hour": "revenue_usd / production_hours",
+    "production_cost_per_minute": "production_cost_usd / finished_minutes",
+    "views_per_day": "views / max(1, days_since_publish)"
+  }
+}

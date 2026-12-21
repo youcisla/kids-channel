@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Tiny Encounters · Diagram QA</title>
+  <style>
+    @font-face { font-family: "Fredoka"; src: url("../../assets/fonts/Fredoka.ttf") format("truetype"); font-weight: 300 700; }
+    html, body { margin: 0; background: #0C1738; overflow: hidden; }
+  </style>
+</head>
+<body>
+<script type="module">
+  import { drawEnvironment } from "../lib/environments.js";
+  import { drawSkyhopper } from "../lib/props.js";
+  import { drawAirfoil, drawAirflow, drawPressureArrows, drawDeflectionArrow, drawForceArrow, drawJetEngine, drawPaperStrip, drawSpinArrows } from "../lib/diagrams.js";
+  import { TAU } from "../lib/tiny.js";
+
+  const q = new URLSearchParams(location.search);
+  const mode = q.get("mode") || "wing";
+  const W = 1920, H = 1080;
+  const canvas = document.createElement("canvas");
+  canvas.width = W; canvas.height = H;
+  Object.assign(canvas.style, { width: W + "px", height: H + "px" });
+  document.body.appendChild(canvas);
+  const ctx = canvas.getContext("2d");
+  await Promise.all([document.fonts.load("700 40px Fredoka"), document.fonts.load("600 30px Fredoka")]).catch(() => {});
+  window.EXPLAINER_META = { duration: 8 };
+
+  function draw(t) {
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    if (mode === "wing") {
+      drawEnvironment(ctx, "winglab", { W, H, P: false, t, cam: { x: 0, y: 0 } });
+      ctx.save();
+      ctx.translate(960, 560);
+      ctx.scale(1.25, 1.25);
+      ctx.rotate(0.16);
+      drawAirfoil(ctx, { x: 0, y: 0, s: 1, c: 560, aoa: 0, glow: 0.25 });
+      drawAirflow(ctx, { c: 560, t, reveal: 1, particleAlpha: 1 });
+      drawPressureArrows(ctx, { c: 560, t, topAlpha: 0.95, botAlpha: 1 });
+      drawDeflectionArrow(ctx, { c: 560, t, alpha: 0.95 });
+      ctx.restore();
+    } else if (mode === "forces") {
+      drawEnvironment(ctx, "cloudcanyon", { W, H, P: false, t, cam: { x: 0, y: 0 } });
+      drawSkyhopper(ctx, { x: 900, y: 500, s: 1.05, angle: -0.04, t, propSpin: 1 });
+      // arrows around plane (world)
+      drawForceArrow(ctx, { x: 900, y: 330, len: 170, angle: -Math.PI / 2, color: "#2EC4B6", width: 26 });
+      drawForceArrow(ctx, { x: 900, y: 650, len: 150, angle: Math.PI / 2, color: "#6B4E9B", width: 26 });
+      drawForceArrow(ctx, { x: 660, y: 500, len: 180, angle: Math.PI, color: "#E8503A", width: 26 });
+      drawForceArrow(ctx, { x: 1140, y: 500, len: 160, angle: 0, color: "#F2A900", width: 26 });
+    } else if (mode === "jet") {
+      drawEnvironment(ctx, "windtunnel", { W, H, P: false, t, cam: { x: 0, y: 0 } });
+      drawJetEngine(ctx, { x: 900, y: 480, s: 1.35, t });
+      drawSpinArrows(ctx, { x: 960, y: 480, r: 120, t });
+    } else if (mode === "strip") {
+      drawEnvironment(ctx, "meadow", { W, H, P: false, t, cam: { x: 0, y: 0 } });
+      ctx.save();
+      ctx.translate(760, 560);
+      drawPaperStrip(ctx, { x: 0, y: 0, s: 1.2, t, curl: 0.85, blowing: 1 });
+      ctx.fillStyle = "#F07E1E"; ctx.beginPath(); ctx.arc(0, 0, 36, 0, TAU); ctx.fill();
+      ctx.restore();
+    }
+  }
+  window.DUR = 8;
+  window.seekTo = draw;
+  window.__EXPLAINER_READCHECK__ = () => ({ id: "diagram", time: 0, aspect: "16:9", width: W, height: H, safe: { x: 0, y: 0, w: W, h: H }, texts: [] });
+  draw(1.4);
+  window.READY = true;
+</script>
+</body>
+</html>

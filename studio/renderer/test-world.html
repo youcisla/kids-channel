@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Tiny Encounters · World QA</title>
+  <style>
+    @font-face { font-family: "Fredoka"; src: url("../../assets/fonts/Fredoka.ttf") format("truetype"); font-weight: 300 700; }
+    html, body { margin: 0; background: #FFF6E5; overflow: hidden; }
+  </style>
+</head>
+<body>
+<script type="module">
+  import { drawEnvironment, ENV_GROUND } from "../lib/environments.js";
+  import { drawSkyhopper, drawPaperPlane } from "../lib/props.js";
+  import { drawCharacter } from "../lib/characters.js";
+  import { Easing, TAU } from "../lib/tiny.js";
+
+  const q = new URLSearchParams(location.search);
+  const env = q.get("env") || "meadow";
+  const aspect = q.get("aspect") || "16:9";
+  const P = aspect === "9:16";
+  const W = P ? 1080 : 1920, H = P ? 1920 : 1080;
+  const canvas = document.createElement("canvas");
+  canvas.width = W; canvas.height = H;
+  Object.assign(canvas.style, { width: W + "px", height: H + "px" });
+  document.body.appendChild(canvas);
+  const ctx = canvas.getContext("2d");
+  await document.fonts.load("700 40px Fredoka").catch(() => {});
+  window.EXPLAINER_META = { duration: 4 };
+
+  function draw(t) {
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    drawEnvironment(ctx, env, { W, H, P, t, cam: { x: 0, y: 0, zoom: 1 } });
+    const G = ENV_GROUND(env, P, H);
+    if (env === "meadow" || env === "hangar" || env === "airfield" || env === "coast" || env === "windtunnel") {
+      drawCharacter(ctx, "milo", { x: P ? W * 0.3 : W * 0.36, y: G + 6, s: P ? 1.35 : 1.3, t, expr: "happy", pose: { armR: 40 } });
+      drawCharacter(ctx, "tilly", { x: P ? W * 0.68 : W * 0.56, y: G + 6, s: P ? 1.15 : 1.1, t, expr: "curious" });
+      drawCharacter(ctx, "zuzu", { x: P ? W * 0.78 : W * 0.72, y: G - (P ? 60 : 20), s: P ? 1.3 : 1.2, t, expr: "happy" });
+    }
+    if (env === "cloudcanyon") {
+      drawSkyhopper(ctx, { x: P ? W * 0.5 : W * 0.44, y: H * (P ? 0.42 : 0.46), s: P ? 0.95 : 1.05, angle: -0.06 + Math.sin(t) * 0.03, t, propSpin: 1 });
+      drawCharacter(ctx, "gale", { x: P ? W * 0.72 : W * 0.78, y: H * (P ? 0.62 : 0.42), s: P ? 1.0 : 1.05, t, expr: "excited", flying: true, pose: { wingSpread: 1 } });
+      drawCharacter(ctx, "milo", { x: P ? W * 0.3 : W * 0.3, y: H * (P ? 0.62 : 0.66), s: P ? 1.25 : 1.2, t, expr: "amazed", pose: { armR: 150 } });
+    }
+    if (env === "winglab") {
+      drawCharacter(ctx, "zuzu", { x: W * 0.5, y: H * (P ? 0.76 : 0.86), s: P ? 1.4 : 1.3, t, expr: "excited", talk: 0.4 });
+    }
+  }
+  window.DUR = 4;
+  window.seekTo = draw;
+  window.__EXPLAINER_READCHECK__ = () => ({ id: "world", time: 0, aspect, width: W, height: H, safe: { x: 0, y: 0, w: W, h: H }, texts: [] });
+  draw(1.2);
+  window.READY = true;
+</script>
+</body>
+</html>

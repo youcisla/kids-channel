@@ -1,0 +1,2823 @@
+{
+  "SciShow Kids": {
+    "name": "SciShow Kids",
+    "channelId": "UCRFIPG2u1DxKLNuE3y2SjHA",
+    "url": "https://www.youtube.com/channel/UCRFIPG2u1DxKLNuE3y2SjHA",
+    "pageStatus": 200,
+    "title": "SciShow Kids",
+    "handle": "@SciShowKids",
+    "subsVideosLabel": "1.76 million subscribers, 614 videos",
+    "description": "From the team behind the YouTube series SciShow comes SciShow Kids! Join host Jessi, her robot rat friend Squeaks, and all their friends at the Fort as they explain fun, complex science concepts for young, curious minds. Whether conducting experiments, researching new questions, or talking with experts, there’s always something new to discover with SciShow Kids, no matter what your age! SciShow Ki",
+    "keywords": "science scienceforkids education scishow \"hank green\" kids elementary NGSS cartoon animation puppet biology chemistry physics engineering stem steam",
+    "isFamilySafe": true,
+    "tabs": [
+      "Home",
+      "Videos",
+      "Shorts",
+      "Live",
+      "Playlists"
+    ],
+    "hasShortsTab": true,
+    "rssStatus": 200,
+    "recentUploads": [
+      {
+        "videoId": "4VinwOQkHGg",
+        "title": "The Yuckiest Animals | SciShow Kids Compilation",
+        "published": "2025-05-27T10:00:16+00:00",
+        "views": "901730",
+        "link": "https://www.youtube.com/watch?v=4VinwOQkHGg"
+      },
+      {
+        "videoId": "WX_E1CAZjaQ",
+        "title": "KABOOM! All About Volcanoes! | SciShow Kids Compilation",
+        "published": "2025-05-19T10:01:01+00:00",
+        "views": "418113",
+        "link": "https://www.youtube.com/watch?v=WX_E1CAZjaQ"
+      },
+      {
+        "videoId": "0jKoOUZ1GBM",
+        "title": "Every Kind of Volcano | SciShow Kids",
+        "published": "2025-05-12T14:42:19+00:00",
+        "views": "258024",
+        "link": "https://www.youtube.com/watch?v=0jKoOUZ1GBM"
+      },
+      {
+        "videoId": "GJuO4MzYrtI",
+        "title": "Thank You Teachers! | SciShow Kids",
+        "published": "2025-05-04T09:00:18+00:00",
+        "views": "125228",
+        "link": "https://www.youtube.com/shorts/GJuO4MzYrtI"
+      },
+      {
+        "videoId": "8qdYCpSW2eY",
+        "title": "The Biggest Volcano Ever is in Space! | SciShow Kids",
+        "published": "2025-04-28T10:00:21+00:00",
+        "views": "167044",
+        "link": "https://www.youtube.com/watch?v=8qdYCpSW2eY"
+      },
+      {
+        "videoId": "YR4wtGWK7eE",
+        "title": "Hawai’i: Land of Volcanoes | SciShow Kids",
+        "published": "2025-04-14T10:01:01+00:00",
+        "views": "127842",
+        "link": "https://www.youtube.com/watch?v=YR4wtGWK7eE"
+      },
+      {
+        "videoId": "RvRU_4XWPlw",
+        "title": "Solving Problems Around the Fort! | SciShow Kids",
+        "published": "2025-03-31T10:00:57+00:00",
+        "views": "249794",
+        "link": "https://www.youtube.com/watch?v=RvRU_4XWPlw"
+      },
+      {
+        "videoId": "v8cDsAf0nN0",
+        "title": "Squeaks' Adventure Around The World! | SciShow Kids",
+        "published": "2025-03-24T10:01:12+00:00",
+        "views": "109923",
+        "link": "https://www.youtube.com/watch?v=v8cDsAf0nN0"
+      },
+      {
+        "videoId": "kKqd0_cydZM",
+        "title": "Iceland: A Land of Ice AND Fire! | SciShow Kids",
+        "published": "2025-03-17T10:00:57+00:00",
+        "views": "122965",
+        "link": "https://www.youtube.com/watch?v=kKqd0_cydZM"
+      },
+      {
+        "videoId": "HhXnRfyUbeQ",
+        "title": "The Fiordlands of New Zealand! | SciShow Kids",
+        "published": "2025-03-03T11:00:20+00:00",
+        "views": "68318",
+        "link": "https://www.youtube.com/watch?v=HhXnRfyUbeQ"
+      },
+      {
+        "videoId": "0U4lOGo593k",
+        "title": "Yellowstone: The World’s First National Park! | SciShow Kids",
+        "published": "2025-02-24T17:00:02+00:00",
+        "views": "127467",
+        "link": "https://www.youtube.com/watch?v=0U4lOGo593k"
+      },
+      {
+        "videoId": "annJ7XUxMjk",
+        "title": "Going to the Doctor! | SciShow Kids Compilation",
+        "published": "2025-02-13T11:00:04+00:00",
+        "views": "545504",
+        "link": "https://www.youtube.com/watch?v=annJ7XUxMjk"
+      },
+      {
+        "videoId": "XtSq1wcFSEI",
+        "title": "Your Body's Senses | SciShow Kids Compilation",
+        "published": "2025-02-03T19:30:02+00:00",
+        "views": "336828",
+        "link": "https://www.youtube.com/watch?v=XtSq1wcFSEI"
+      },
+      {
+        "videoId": "vKxpbmdPSyk",
+        "title": "Senses You Didn’t Know You Have | SciShow Kids",
+        "published": "2025-01-27T11:01:13+00:00",
+        "views": "146165",
+        "link": "https://www.youtube.com/watch?v=vKxpbmdPSyk"
+      },
+      {
+        "videoId": "6WNHyAXIN8c",
+        "title": "How Ears Let Us Hear the World! | SciShow Kids",
+        "published": "2025-01-13T11:00:12+00:00",
+        "views": "164065",
+        "link": "https://www.youtube.com/watch?v=6WNHyAXIN8c"
+      }
+    ]
+  },
+  "Peekaboo Kidz": {
+    "name": "Peekaboo Kidz",
+    "channelId": "UCxlJ45KjG4XVcQ_hd8j227A",
+    "url": "https://www.youtube.com/channel/UCxlJ45KjG4XVcQ_hd8j227A",
+    "pageStatus": 200,
+    "title": "Peekaboo Kidz",
+    "handle": "@Peekaboo_Kidz",
+    "subsVideosLabel": "8 million subscribers, 1.1K videos",
+    "description": "Dive into a world of curiosity and discovery with Peekaboo Kidz! Our channel offers engaging and educational content designed to spark young minds. Join our beloved character, Dr. Binocs, as he explores fascinating topics in science, nature, and the world around us. From understanding natural resources to the importance of measurements, our videos make complex concepts accessible and entertaining ",
+    "keywords": "\"Peekaboo Kidz\" \"best science videos\" \"dr binocs\" \"best animated learning videos\" \"dr binocs show\" \"the Dr. Binocs show\" \"videos for kids\" \"human body parts\" \"best science learning videos\" \"best learn",
+    "isFamilySafe": true,
+    "tabs": [
+      "Home",
+      "Videos",
+      "Shorts",
+      "Live",
+      "Shows",
+      "Courses",
+      "Playlists"
+    ],
+    "hasShortsTab": true,
+    "rssStatus": 200,
+    "recentUploads": [
+      {
+        "videoId": "Z5-vrnjPjaw",
+        "title": "How to Survive Hypothermia? | What Happens When Your Body Gets Too Cold? | Dr. Binocs Show",
+        "published": "2026-12-18T12:30:26+00:00",
+        "views": "106891",
+        "link": "https://www.youtube.com/watch?v=Z5-vrnjPjaw"
+      },
+      {
+        "videoId": "DHvozO_n_b0",
+        "title": "Dangers of Eating Snow | What If You Ate Snow? ❄️ | Is It Safe To Eat Snow? | Dr. Binocs Show",
+        "published": "2026-12-15T12:30:20+00:00",
+        "views": "451407",
+        "link": "https://www.youtube.com/watch?v=DHvozO_n_b0"
+      },
+      {
+        "videoId": "42tjLk6QN5A",
+        "title": "Why Does Your Tongue Stick to a Frozen Pole? 🥶 | How to Unstick Safely? | Dr. Binocs Show",
+        "published": "2026-12-11T12:30:13+00:00",
+        "views": "837543",
+        "link": "https://www.youtube.com/watch?v=42tjLk6QN5A"
+      },
+      {
+        "videoId": "I8JsO1K9oh8",
+        "title": "What Happens If You Never Clean Your Nose? 😱 | Why Is Nose Cleaning Important? | Dr. Binocs Show",
+        "published": "2026-12-08T12:28:53+00:00",
+        "views": "631064",
+        "link": "https://www.youtube.com/watch?v=I8JsO1K9oh8"
+      },
+      {
+        "videoId": "Au7BadsQKug",
+        "title": "Why We Need Dung Beetles? | Amazing Facts About Incredible Creatures | Dr. Binocs Show",
+        "published": "2026-12-04T12:30:02+00:00",
+        "views": "254255",
+        "link": "https://www.youtube.com/watch?v=Au7BadsQKug"
+      },
+      {
+        "videoId": "Q-cngszNqKk",
+        "title": "What If Earth Had Two Moons? 🌕| What Would Happen to Earth? | Science Explained | Dr. Binocs Show",
+        "published": "2026-12-01T12:30:27+00:00",
+        "views": "501230",
+        "link": "https://www.youtube.com/watch?v=Q-cngszNqKk"
+      },
+      {
+        "videoId": "AjXd2ZRRENQ",
+        "title": "What Are Platelets?🩸| How Do Platelets Help Stop Bleeding? | Human Blood Explained | Dr. Binocs",
+        "published": "2026-11-27T12:30:03+00:00",
+        "views": "257931",
+        "link": "https://www.youtube.com/watch?v=AjXd2ZRRENQ"
+      },
+      {
+        "videoId": "ZGkzy1MMHFM",
+        "title": "Winter Related Facts for Kids | How to Survive Winter? | Snowflakes, Winter Storms & more",
+        "published": "2026-11-24T12:30:15+00:00",
+        "views": "114748",
+        "link": "https://www.youtube.com/watch?v=ZGkzy1MMHFM"
+      },
+      {
+        "videoId": "tZjeV76BI2s",
+        "title": "Rice Weevil Infestation & Life Cycle | How Rice Weevils Get into the Rice? | Dr. Binocs Show",
+        "published": "2026-11-20T12:41:29+00:00",
+        "views": "527568",
+        "link": "https://www.youtube.com/watch?v=tZjeV76BI2s"
+      },
+      {
+        "videoId": "GrXmMe_dFXY",
+        "title": "What to Do if Your Ears are Blocked up? | What if You Never Remove Your Earwax? | Dr. Binocs Show",
+        "published": "2026-11-17T12:56:54+00:00",
+        "views": "967321",
+        "link": "https://www.youtube.com/watch?v=GrXmMe_dFXY"
+      },
+      {
+        "videoId": "7-SNaUdrXCY",
+        "title": "How Shots Work? | Science of Vaccination | Types and Uses | Dr. Binocs Show",
+        "published": "2026-11-13T12:30:16+00:00",
+        "views": "931730",
+        "link": "https://www.youtube.com/watch?v=7-SNaUdrXCY"
+      },
+      {
+        "videoId": "Xg95tKe6v9k",
+        "title": "Deadliest Parasite Loa Loa 🪱 What if You Caught an Eye infection Worm? | African Eye Worm | Binocs",
+        "published": "2026-11-10T12:30:05+00:00",
+        "views": "874163",
+        "link": "https://www.youtube.com/watch?v=Xg95tKe6v9k"
+      },
+      {
+        "videoId": "voPoWkJ2y3k",
+        "title": "Shooting Stars Explained | What Causes Leonid's Meteor Shower? | Comet 55P/Tempel-Tuttle | Dr Binocs",
+        "published": "2026-11-06T12:27:51+00:00",
+        "views": "267423",
+        "link": "https://www.youtube.com/watch?v=voPoWkJ2y3k"
+      },
+      {
+        "videoId": "6s99xHikMPo",
+        "title": "Is Puddle Water Safe to Drink? | What Happens if You Drink Water From a Puddle? | Dr. Binocs Show",
+        "published": "2026-11-03T12:30:13+00:00",
+        "views": "1413079",
+        "link": "https://www.youtube.com/watch?v=6s99xHikMPo"
+      },
+      {
+        "videoId": "ll8_wPmXtRE",
+        "title": "Are Souls Real? | Science of Souls | Mystery of the Soul | Dr. Binocs Show",
+        "published": "2026-10-30T12:30:18+00:00",
+        "views": "379307",
+        "link": "https://www.youtube.com/watch?v=ll8_wPmXtRE"
+      }
+    ]
+  },
+  "Smile and Learn - English": {
+    "name": "Smile and Learn - English",
+    "channelId": "UCxoDMG0tvaYO5Xobvtqw5nw",
+    "url": "https://www.youtube.com/channel/UCxoDMG0tvaYO5Xobvtqw5nw",
+    "pageStatus": 200,
+    "title": "Smile and Learn - English",
+    "handle": "@SmileandLearnEnglish",
+    "subsVideosLabel": "2.45 million subscribers, 1.8K videos",
+    "description": "Welcome to Smile and Learn, the best educational platform for kids aged 3-12 years. If you are looking for interesting and fun content for children this is your channel. Subscribe! You will discover unique educational material designed by lead educational experts. Our channel features didactic stories and videos about values, Geography, History, Literacy, Science, Modern Languages, emotions, yoga.",
+    "keywords": "games stories education kids values multiple intelligences",
+    "isFamilySafe": true,
+    "tabs": [
+      "Home",
+      "Videos",
+      "Shorts",
+      "Live",
+      "Podcasts",
+      "Courses",
+      "Playlists"
+    ],
+    "hasShortsTab": true,
+    "rssStatus": 200,
+    "recentUploads": [
+      {
+        "videoId": "4eYb5pG0xPQ",
+        "title": "ABC Song for Kids 🎶🔤 Letters, Sounds, and Words from A to Z",
+        "published": "2026-12-21T16:30:11+00:00",
+        "views": "198",
+        "link": "https://www.youtube.com/watch?v=4eYb5pG0xPQ"
+      },
+      {
+        "videoId": "pDor6rMyWQk",
+        "title": "Letter J 🐆🎵 The New ABCs from Smile and Learn",
+        "published": "2026-12-17T16:30:19+00:00",
+        "views": "4973",
+        "link": "https://www.youtube.com/watch?v=pDor6rMyWQk"
+      },
+      {
+        "videoId": "39RpbBvlMxo",
+        "title": "A Day on the Farm 🐄🐶 Song, Sounds, and Farm Vocabulary for Kids",
+        "published": "2026-12-15T16:30:00+00:00",
+        "views": "51133",
+        "link": "https://www.youtube.com/watch?v=39RpbBvlMxo"
+      },
+      {
+        "videoId": "qC3nI0OlJ90",
+        "title": "Good Manners for Kids 😇",
+        "published": "2026-12-14T16:30:10+00:00",
+        "views": "3073",
+        "link": "https://www.youtube.com/watch?v=qC3nI0OlJ90"
+      },
+      {
+        "videoId": "srY-gjqmekI",
+        "title": "Jingle Bells 🎄 | Christmas Song for Kids (Full Version)",
+        "published": "2026-12-11T12:57:58+00:00",
+        "views": "4756",
+        "link": "https://www.youtube.com/shorts/srY-gjqmekI"
+      },
+      {
+        "videoId": "o0iEAPLjp9A",
+        "title": "Who Eats Who? 🌿🦁 Living Things, Trophic Levels, and Food Relationships 🐊",
+        "published": "2026-12-10T16:30:32+00:00",
+        "views": "15516",
+        "link": "https://www.youtube.com/watch?v=o0iEAPLjp9A"
+      },
+      {
+        "videoId": "6qpY0-Ks0yU",
+        "title": "How to CALM NERVOUSNESS in Kids 😖🧘 Understanding Nervousness and Relaxation Methods for Kids",
+        "published": "2026-12-08T16:30:24+00:00",
+        "views": "5422",
+        "link": "https://www.youtube.com/watch?v=6qpY0-Ks0yU"
+      },
+      {
+        "videoId": "OAdTVn1rd_w",
+        "title": "Friendship and Respect for Kids 💛 Humor and Assertive Communication",
+        "published": "2026-12-07T16:30:10+00:00",
+        "views": "18569",
+        "link": "https://www.youtube.com/watch?v=OAdTVn1rd_w"
+      },
+      {
+        "videoId": "gqUKpXTSaNw",
+        "title": "Words with the VOWELS 🐘 A E I O U 🐝 Vowels for Kids",
+        "published": "2026-12-03T16:30:06+00:00",
+        "views": "9108",
+        "link": "https://www.youtube.com/watch?v=gqUKpXTSaNw"
+      },
+      {
+        "videoId": "CnMo25ZgPt8",
+        "title": "VOWEL Sounds 🗣️ A E I O U 🗣️ Vowels for Kids",
+        "published": "2026-12-01T16:30:23+00:00",
+        "views": "11946",
+        "link": "https://www.youtube.com/watch?v=CnMo25ZgPt8"
+      },
+      {
+        "videoId": "nZLt1hi3tQs",
+        "title": "Jingle Bells 🎄 Where Is Santa Claus? 🎅 Christmas Carols for Kids",
+        "published": "2026-11-30T16:30:10+00:00",
+        "views": "3059",
+        "link": "https://www.youtube.com/watch?v=nZLt1hi3tQs"
+      },
+      {
+        "videoId": "eLPNi6D_ZZo",
+        "title": "Friendship in the Digital Age for Kids 📱💛 Contacts or Friends?",
+        "published": "2026-11-26T15:30:09+00:00",
+        "views": "1700",
+        "link": "https://www.youtube.com/watch?v=eLPNi6D_ZZo"
+      },
+      {
+        "videoId": "hBryWubdsj4",
+        "title": "Writing the Vowels ✏️ A E I O U ✏️ Uppercase and Lowercase Vowels for Kids",
+        "published": "2026-11-24T16:30:06+00:00",
+        "views": "13031",
+        "link": "https://www.youtube.com/watch?v=hBryWubdsj4"
+      },
+      {
+        "videoId": "cJhICijXEh4",
+        "title": "1️⃣🌈🅰️🎸 Alphabet, Numbers and Colors 🎵 Educational Songs for Children.",
+        "published": "2026-11-19T11:37:31+00:00",
+        "views": "82563",
+        "link": "https://www.youtube.com/watch?v=cJhICijXEh4"
+      },
+      {
+        "videoId": "MFnvl9pL60g",
+        "title": "The VOWEL SONGS 🎵 A E I O U 🎸 Vowels for Kids",
+        "published": "2026-11-23T16:45:39+00:00",
+        "views": "18152",
+        "link": "https://www.youtube.com/watch?v=MFnvl9pL60g"
+      }
+    ]
+  },
+  "Happy Learning English": {
+    "name": "Happy Learning English",
+    "channelId": "UC8eJxPzmvTb12v7LlZUJcLQ",
+    "url": "https://www.youtube.com/channel/UC8eJxPzmvTb12v7LlZUJcLQ",
+    "pageStatus": 200,
+    "title": "Happy Learning English",
+    "handle": "@HappyLearningENG",
+    "subsVideosLabel": "513 thousand subscribers, 985 videos",
+    "description": "Happy Learning is a new channel with educational videos for kids of all ages, in which parents, teachers and students can find complementary contents to their own curricular ones. We educate by entertaining, we teach in a fun way and open the gates for our children to discover the wonderful world of knowledge, helping them grow their curiosity and desire to learn.",
+    "keywords": "kids children babys family \"kids education\" \"kids songs\" \"kids stories\" \"kids videos\" \"songs for kids\" \"happy learning\" happy learning \"educational for children\" \"kids animation\" school learn \"animals",
+    "isFamilySafe": true,
+    "tabs": [
+      "Home",
+      "Videos",
+      "Shorts",
+      "Live",
+      "Playlists"
+    ],
+    "hasShortsTab": true,
+    "rssStatus": 200,
+    "recentUploads": [
+      {
+        "videoId": "EI4rjI9IHTQ",
+        "title": "🎄🎶 WE WISH YOU A MERRY CHRISTMAS | Celebrate CHRISTMAS singing | @HappyLearningEN",
+        "published": "2026-12-21T15:00:53+00:00",
+        "views": "6",
+        "link": "https://www.youtube.com/watch?v=EI4rjI9IHTQ"
+      },
+      {
+        "videoId": "pEbcHFKLQ-o",
+        "title": "🎄 3 Amazing Christmas Facts You Didn’t Know! | Educational Videos for Children | @HappyLearningEN",
+        "published": "2026-12-21T11:51:45+00:00",
+        "views": "0",
+        "link": "https://www.youtube.com/watch?v=pEbcHFKLQ-o"
+      },
+      {
+        "videoId": "_4JRI7CW_wk",
+        "title": "🎶 CHRISTMAS CAROLS | Learn, Sing & Have Fun! | Educational Videos for Children | @HappyLearningEN",
+        "published": "2026-12-18T14:00:32+00:00",
+        "views": "102",
+        "link": "https://www.youtube.com/watch?v=_4JRI7CW_wk"
+      },
+      {
+        "videoId": "q_uPmzIbgWQ",
+        "title": "🔴 LIVE | 🕷️ THE AMAZING WORLD of ARTHROPODS | Educational Videos for Children | @HappyLearningEN",
+        "published": "2026-12-17T14:39:24+00:00",
+        "views": "274",
+        "link": "https://www.youtube.com/watch?v=q_uPmzIbgWQ"
+      },
+      {
+        "videoId": "ILg9wDMKAqY",
+        "title": "🔴 LIVE | ⭐ HAPPY LEARNING'S MOST POPULAR VIDEOS | Educational Videos for Children | @HappyLearningEN",
+        "published": "2026-12-17T04:16:40+00:00",
+        "views": "61",
+        "link": "https://www.youtube.com/watch?v=ILg9wDMKAqY"
+      },
+      {
+        "videoId": "yjQcAIFHQ4o",
+        "title": "🎄 JINGLE BELLS | A MUST-SING CHRISTMAS CAROL | Educational Videos for Children | @HappyLearningEN",
+        "published": "2026-12-14T15:00:17+00:00",
+        "views": "449",
+        "link": "https://www.youtube.com/watch?v=yjQcAIFHQ4o"
+      },
+      {
+        "videoId": "yZd99p8kpuI",
+        "title": "🎄 Christmas Around the World | Educational Videos for Children | @HappyLearningEN",
+        "published": "2026-12-13T17:00:24+00:00",
+        "views": "307",
+        "link": "https://www.youtube.com/shorts/yZd99p8kpuI"
+      },
+      {
+        "videoId": "Z1pSxkr8aI0",
+        "title": "🦖 The Terrifying Tyrannosaurus Rex | Educational Videos for Children | @HappyLearningEN",
+        "published": "2026-12-12T17:00:22+00:00",
+        "views": "1054",
+        "link": "https://www.youtube.com/shorts/Z1pSxkr8aI0"
+      },
+      {
+        "videoId": "1vAK-W5Y8zY",
+        "title": "🔴 LIVE | 🌍 ALL ABOUT PLANET EARTH & UNIVERSE | LAYERS, MOVEMENTS & AMAZING FACTS | @HappyLearningEN",
+        "published": "2026-12-11T03:59:31+00:00",
+        "views": "291",
+        "link": "https://www.youtube.com/watch?v=1vAK-W5Y8zY"
+      },
+      {
+        "videoId": "yd0faSat9RE",
+        "title": "🎄 Did You Know It's SUMMER at CHRISTMAS in AUSTRALIA? | Educational Videos | @HappyLearningEN",
+        "published": "2026-12-07T14:00:27+00:00",
+        "views": "2083",
+        "link": "https://www.youtube.com/watch?v=yd0faSat9RE"
+      },
+      {
+        "videoId": "jvIDX_OZks8",
+        "title": "🎄 Why Do We Set Up Nativity Scenes? | Educational Videos for Children | @HappyLearningEN",
+        "published": "2026-12-06T17:30:38+00:00",
+        "views": "141",
+        "link": "https://www.youtube.com/shorts/jvIDX_OZks8"
+      },
+      {
+        "videoId": "l37qf45QbkY",
+        "title": "👶 Why Do Babies Cry Without Tears? | Educational Videos for Children | @HappyLearningEN",
+        "published": "2026-12-05T17:30:09+00:00",
+        "views": "247",
+        "link": "https://www.youtube.com/shorts/l37qf45QbkY"
+      },
+      {
+        "videoId": "YHIfJSiqixQ",
+        "title": "🌍 WHERE is EARTH in the UNIVERSE? | GALAXIES, STARS & PLANETS | Educational Videos @HappyLearningEN",
+        "published": "2026-12-04T13:42:53+00:00",
+        "views": "704",
+        "link": "https://www.youtube.com/watch?v=YHIfJSiqixQ"
+      },
+      {
+        "videoId": "4KHFdPZ-6Bo",
+        "title": "🔴 LIVE | 🐋 The AMAZING WORLD of OCEAN ANIMALS | Educational Videos for Children | @HappyLearningEN",
+        "published": "2026-12-04T05:00:33+00:00",
+        "views": "671",
+        "link": "https://www.youtube.com/watch?v=4KHFdPZ-6Bo"
+      },
+      {
+        "videoId": "c47JItGHucs",
+        "title": "🎄 The origin of the word Christmas| Educational Videos for Children | @HappyLearningEN",
+        "published": "2026-11-28T18:00:23+00:00",
+        "views": "517",
+        "link": "https://www.youtube.com/shorts/c47JItGHucs"
+      }
+    ]
+  },
+  "Homeschool Pop": {
+    "name": "Homeschool Pop",
+    "channelId": "UCfPyVJEBD7Di1YYjTdS2v8g",
+    "url": "https://www.youtube.com/channel/UCfPyVJEBD7Di1YYjTdS2v8g",
+    "pageStatus": 200,
+    "title": "Homeschool Pop",
+    "handle": "@HomeschoolPop",
+    "subsVideosLabel": "1.78 million subscribers, 533 videos",
+    "description": "Homeschool Pop is a fun elementary learning channel by a real homeschool dad named Daniel. (The word \"Pop\" is another way of saying \"dad\".) The goal of this channel is to create engaging, unique learning videos for elementary children. I hope this channel is a blessing to you and your student(s), and that you find this to be a cool place to learn! ",
+    "keywords": "Elementary Learning Videos \"kids learning videos\" \"kids learning\" \"homeschool videos\" \"kids educational videos\" \"education for kids\" \"learning for kids\" \"homeschool pop\" homeschoolpop \"elementary educ",
+    "isFamilySafe": true,
+    "tabs": [
+      "Home",
+      "Videos",
+      "Live",
+      "Courses",
+      "Playlists"
+    ],
+    "hasShortsTab": false,
+    "rssStatus": 200,
+    "recentUploads": [
+      {
+        "videoId": "psQhnDWmiyE",
+        "title": "When Will Winter Begin?",
+        "published": "2026-12-04T14:15:06+00:00",
+        "views": "5409",
+        "link": "https://www.youtube.com/watch?v=psQhnDWmiyE"
+      },
+      {
+        "videoId": "jgf_vCeeb8Y",
+        "title": "My Favorite Thanksgiving Side Dish Is…",
+        "published": "2026-11-20T14:19:40+00:00",
+        "views": "4556",
+        "link": "https://www.youtube.com/watch?v=jgf_vCeeb8Y"
+      },
+      {
+        "videoId": "lDvnid95zLU",
+        "title": "Inches, Feet, and Yards for Kids | Standard Measurements Lesson",
+        "published": "2026-11-19T14:30:37+00:00",
+        "views": "22759",
+        "link": "https://www.youtube.com/watch?v=lDvnid95zLU"
+      },
+      {
+        "videoId": "vERaeO11ioE",
+        "title": "My Favorite...Gas Station?!",
+        "published": "2026-11-13T14:13:03+00:00",
+        "views": "4938",
+        "link": "https://www.youtube.com/watch?v=vERaeO11ioE"
+      },
+      {
+        "videoId": "OCLto5d9DLw",
+        "title": "Why We Thank Our Veterans!",
+        "published": "2026-11-06T14:24:35+00:00",
+        "views": "7722",
+        "link": "https://www.youtube.com/watch?v=OCLto5d9DLw"
+      },
+      {
+        "videoId": "ujFVBY41_nE",
+        "title": "I Did Early Voting This Week!",
+        "published": "2026-10-30T13:15:07+00:00",
+        "views": "5120",
+        "link": "https://www.youtube.com/watch?v=ujFVBY41_nE"
+      },
+      {
+        "videoId": "_0e4Obl6BbU",
+        "title": "Fun Social Studies Lessons | Election Day, the Constitution & More!",
+        "published": "2026-10-29T05:46:39+00:00",
+        "views": "6094",
+        "link": "https://www.youtube.com/watch?v=_0e4Obl6BbU"
+      },
+      {
+        "videoId": "YPdfBOMP5Ng",
+        "title": "A Tasty Snack That Hides Inside Pumpkins!",
+        "published": "2026-10-16T13:15:22+00:00",
+        "views": "8288",
+        "link": "https://www.youtube.com/watch?v=YPdfBOMP5Ng"
+      },
+      {
+        "videoId": "g6OAQx1ynLo",
+        "title": "Fun Science Lessons for Kids | Rocks, Space and More!",
+        "published": "2026-10-15T04:42:29+00:00",
+        "views": "14498",
+        "link": "https://www.youtube.com/watch?v=g6OAQx1ynLo"
+      },
+      {
+        "videoId": "HIABLFc7EXA",
+        "title": "What Is an Acorn's Cap Called?",
+        "published": "2026-10-09T13:13:56+00:00",
+        "views": "4869",
+        "link": "https://www.youtube.com/watch?v=HIABLFc7EXA"
+      },
+      {
+        "videoId": "nXshD8Bz7Ac",
+        "title": "How Do Pine Cones Help Grow New Trees?",
+        "published": "2026-10-02T13:13:59+00:00",
+        "views": "5972",
+        "link": "https://www.youtube.com/watch?v=nXshD8Bz7Ac"
+      },
+      {
+        "videoId": "zmAmDi_leqg",
+        "title": "Fall Lessons for Kids | Learn About Autumn and Fall Animals",
+        "published": "2026-10-01T04:25:25+00:00",
+        "views": "31394",
+        "link": "https://www.youtube.com/watch?v=zmAmDi_leqg"
+      },
+      {
+        "videoId": "dN0rdptUfas",
+        "title": "How Do Leaves Change Color in Fall?",
+        "published": "2026-09-25T13:14:29+00:00",
+        "views": "9803",
+        "link": "https://www.youtube.com/watch?v=dN0rdptUfas"
+      },
+      {
+        "videoId": "KRK3BmXvIR8",
+        "title": "What Day Will Fall Begin?",
+        "published": "2026-09-18T13:14:24+00:00",
+        "views": "6300",
+        "link": "https://www.youtube.com/watch?v=KRK3BmXvIR8"
+      },
+      {
+        "videoId": "OllsJCAeVN8",
+        "title": "Exciting Social Studies Lessons | The Constitution, Landmarks, & More",
+        "published": "2026-09-17T04:36:26+00:00",
+        "views": "14075",
+        "link": "https://www.youtube.com/watch?v=OllsJCAeVN8"
+      }
+    ]
+  },
+  "Learn Bright": {
+    "name": "Learn Bright",
+    "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
+    "url": "https://www.youtube.com/channel/UCKCsVSA5THlkHbnkZTPm6-g",
+    "pageStatus": 200,
+    "title": "Learn Bright",
+    "handle": "@LearnBright",
+    "subsVideosLabel": "1.02 million subscribers, 1.1K videos",
+    "description": "Thank you for visiting the Learn Bright YouTube page. Learn Bright is focused on providing educational videos for kids that are fun and engaging but that also teach the topic properly and accurately. We are passionate about education and helping kids learn! Our channel is designed to support parents who homeschool their kids as well as teachers who are looking for resources in a traditional classr",
+    "keywords": "\"Elementary Education\" \"Science Videos for Kids\" \"History Videos for Kids\" \"Clarendon Learning\" \"Learn Bright\"",
+    "isFamilySafe": true,
+    "tabs": [
+      "Home",
+      "Videos",
+      "Shorts",
+      "Playlists"
+    ],
+    "hasShortsTab": true,
+    "rssStatus": 200,
+    "recentUploads": [
+      {
+        "videoId": "v5sQ1NtWJR0",
+        "title": "Nitrogen Cycle for Kids | STEM | Learn about the importance of nitrogen to the survival of life",
+        "published": "2026-12-15T16:00:38+00:00",
+        "views": "1375",
+        "link": "https://www.youtube.com/watch?v=v5sQ1NtWJR0"
+      },
+      {
+        "videoId": "h84dh_mThkQ",
+        "title": "ASL September 11",
+        "published": "2026-12-11T17:50:11+00:00",
+        "views": "910",
+        "link": "https://www.youtube.com/watch?v=h84dh_mThkQ"
+      },
+      {
+        "videoId": "xOpGakWZaVY",
+        "title": "ASL Ramadan for Kids",
+        "published": "2026-12-11T17:50:08+00:00",
+        "views": "1015",
+        "link": "https://www.youtube.com/watch?v=xOpGakWZaVY"
+      },
+      {
+        "videoId": "bO9KRns4i2k",
+        "title": "ASL Mosquitoes for Kids",
+        "published": "2026-12-11T17:50:05+00:00",
+        "views": "1415",
+        "link": "https://www.youtube.com/watch?v=bO9KRns4i2k"
+      },
+      {
+        "videoId": "LAdYBEc61AA",
+        "title": "ASL Historical Events in February",
+        "published": "2026-12-11T17:50:02+00:00",
+        "views": "567",
+        "link": "https://www.youtube.com/watch?v=LAdYBEc61AA"
+      },
+      {
+        "videoId": "xF-vKX2wE7s",
+        "title": "ASL Groundhog Day Fun Facts",
+        "published": "2026-12-11T17:49:59+00:00",
+        "views": "770",
+        "link": "https://www.youtube.com/watch?v=xF-vKX2wE7s"
+      },
+      {
+        "videoId": "ZD_DCzbtDOc",
+        "title": "ASL Food Web for Kids",
+        "published": "2026-12-11T17:49:56+00:00",
+        "views": "810",
+        "link": "https://www.youtube.com/watch?v=ZD_DCzbtDOc"
+      },
+      {
+        "videoId": "PM2HOSKi7Qo",
+        "title": "ASL Dinos A to Z: Velociraptor",
+        "published": "2026-12-11T17:49:54+00:00",
+        "views": "1411",
+        "link": "https://www.youtube.com/watch?v=PM2HOSKi7Qo"
+      },
+      {
+        "videoId": "cJFTw6o4knE",
+        "title": "ASL Dinos A to Z: Oviraptor",
+        "published": "2026-12-11T17:49:51+00:00",
+        "views": "490",
+        "link": "https://www.youtube.com/watch?v=cJFTw6o4knE"
+      },
+      {
+        "videoId": "t7SHusDrZSY",
+        "title": "ASL Dinos A to Z: Nedoceratops",
+        "published": "2026-12-11T17:48:01+00:00",
+        "views": "1132",
+        "link": "https://www.youtube.com/watch?v=t7SHusDrZSY"
+      },
+      {
+        "videoId": "xrq9s-zHhCg",
+        "title": "ASL Dinos A to Z: Mosasaur",
+        "published": "2026-12-11T17:47:59+00:00",
+        "views": "2490",
+        "link": "https://www.youtube.com/watch?v=xrq9s-zHhCg"
+      },
+      {
+        "videoId": "FUljhr4TAs0",
+        "title": "ASL Dinos A to Z: Leptoceratops",
+        "published": "2026-12-11T17:47:53+00:00",
+        "views": "1079",
+        "link": "https://www.youtube.com/watch?v=FUljhr4TAs0"
+      },
+      {
+        "videoId": "GodwLzN0URo",
+        "title": "ASL Dinos A to Z: Hadrosaurus",
+        "published": "2026-12-11T17:47:50+00:00",
+        "views": "1255",
+        "link": "https://www.youtube.com/watch?v=GodwLzN0URo"
+      },
+      {
+        "videoId": "8AVCeuTwD4M",
+        "title": "ASL Dinos A to Z: Giganotosaurus",
+        "published": "2026-12-11T17:47:48+00:00",
+        "views": "1646",
+        "link": "https://www.youtube.com/watch?v=8AVCeuTwD4M"
+      },
+      {
+        "videoId": "SvJE2uBSV80",
+        "title": "ASL Dinos A to Z: Fukuisaurus",
+        "published": "2026-12-11T17:47:46+00:00",
+        "views": "864",
+        "link": "https://www.youtube.com/watch?v=SvJE2uBSV80"
+      }
+    ]
+  },
+  "Crash Course Kids": {
+    "name": "Crash Course Kids",
+    "channelId": "UCONtPx56PSebXJOxbFv-2jQ",
+    "url": "https://www.youtube.com/channel/UCONtPx56PSebXJOxbFv-2jQ",
+    "pageStatus": 200,
+    "title": "Crash Course Kids",
+    "handle": "@crashcoursekids",
+    "subsVideosLabel": "981 thousand subscribers, 113 videos",
+    "description": "Welcome to Crash Course Kids! From the creators of Crash Course, this channel for 3rd- to 5th-graders engages learners’ curiosity with STEM and humanities subjects. We dig deep into stories, poems, and fairy tales and explore the universe, from outer space to life on Earth. Join us for standards-matched videos to support any classroom or homeschool space. ",
+    "keywords": "",
+    "isFamilySafe": true,
+    "tabs": [
+      "Home",
+      "Videos",
+      "Courses",
+      "Playlists"
+    ],
+    "hasShortsTab": false,
+    "rssStatus": 200,
+    "recentUploads": [
+      {
+        "videoId": "3WWm929hbTw",
+        "title": "Crash Course Kids Literature • Full Series",
+        "published": "2026-10-08T16:00:13+00:00",
+        "views": "18102",
+        "link": "https://www.youtube.com/watch?v=3WWm929hbTw"
+      },
+      {
+        "videoId": "PkWU-lMdnJg",
+        "title": "How to compare and contrast (Little Red Riding Hood): Crash Course Kids Literature #6",
+        "published": "2025-09-10T16:00:44+00:00",
+        "views": "151930",
+        "link": "https://www.youtube.com/watch?v=PkWU-lMdnJg"
+      },
+      {
+        "videoId": "klu7TNy-7qw",
+        "title": "Poetry explained (Inside Out & Back Again by Thanhhà Lại): Crash Course Kids Literature #5",
+        "published": "2025-09-03T16:01:19+00:00",
+        "views": "47074",
+        "link": "https://www.youtube.com/watch?v=klu7TNy-7qw"
+      },
+      {
+        "videoId": "ML2oX207Mwc",
+        "title": "Understanding nonfiction: Crash Course Kids Literature #4",
+        "published": "2025-08-27T16:00:42+00:00",
+        "views": "50325",
+        "link": "https://www.youtube.com/watch?v=ML2oX207Mwc"
+      },
+      {
+        "videoId": "QVw521JjRjA",
+        "title": "How to find themes (A Wrinkle in Time): Crash Course Kids Literature #3",
+        "published": "2025-08-20T16:00:42+00:00",
+        "views": "95587",
+        "link": "https://www.youtube.com/watch?v=QVw521JjRjA"
+      },
+      {
+        "videoId": "WrUX6j9MwUY",
+        "title": "Character Traits Explained (King and the Dragonflies): Crash Course Kids Literature #2",
+        "published": "2025-08-13T16:00:54+00:00",
+        "views": "70750",
+        "link": "https://www.youtube.com/watch?v=WrUX6j9MwUY"
+      },
+      {
+        "videoId": "XjR2B3YJH9U",
+        "title": "What is an inference? (Charlotte’s Web): Crash Course Kids Literature #1",
+        "published": "2025-08-06T16:01:05+00:00",
+        "views": "61254",
+        "link": "https://www.youtube.com/watch?v=XjR2B3YJH9U"
+      },
+      {
+        "videoId": "ui86G8Q5GhQ",
+        "title": "Crash Course Kids Literature Preview",
+        "published": "2025-07-30T16:01:37+00:00",
+        "views": "99448",
+        "link": "https://www.youtube.com/watch?v=ui86G8Q5GhQ"
+      },
+      {
+        "videoId": "JcxTM7knO80",
+        "title": "Welcome to Crash Course Kids!",
+        "published": "2025-07-23T16:00:41+00:00",
+        "views": "152449",
+        "link": "https://www.youtube.com/watch?v=JcxTM7knO80"
+      },
+      {
+        "videoId": "EwY6p-r_hyU",
+        "title": "Gravity Compilation: Crash Course Kids",
+        "published": "2016-06-10T20:30:01+00:00",
+        "views": "3328500",
+        "link": "https://www.youtube.com/watch?v=EwY6p-r_hyU"
+      },
+      {
+        "videoId": "wyRy8kowyM8",
+        "title": "Matter Compilation: Crash Course Kids",
+        "published": "2016-06-02T20:27:43+00:00",
+        "views": "5549739",
+        "link": "https://www.youtube.com/watch?v=wyRy8kowyM8"
+      },
+      {
+        "videoId": "CZhE2p46vJk",
+        "title": "Food Chains Compilation: Crash Course Kids",
+        "published": "2016-05-26T19:41:25+00:00",
+        "views": "3309069",
+        "link": "https://www.youtube.com/watch?v=CZhE2p46vJk"
+      },
+      {
+        "videoId": "Td_A9H69eE8",
+        "title": "Space Compilation: Crash Course Kids",
+        "published": "2016-05-19T17:51:00+00:00",
+        "views": "1831447",
+        "link": "https://www.youtube.com/watch?v=Td_A9H69eE8"
+      },
+      {
+        "videoId": "qDcMq1SjR_I",
+        "title": "Engineering Compilation: Crash Course Kids",
+        "published": "2016-05-12T21:07:56+00:00",
+        "views": "539510",
+        "link": "https://www.youtube.com/watch?v=qDcMq1SjR_I"
+      },
+      {
+        "videoId": "s__sgOHWNIA",
+        "title": "The End Is Only The Beginning: Crash Course Kids #48.2",
+        "published": "2016-03-16T21:17:44+00:00",
+        "views": "181754",
+        "link": "https://www.youtube.com/watch?v=s__sgOHWNIA"
+      }
+    ]
+  },
+  "Netflix Jr.": {
+    "name": "Netflix Jr.",
+    "channelId": "UCAJnyTWJPpKXuwgWQDdNWrQ",
+    "url": "https://www.youtube.com/channel/UCAJnyTWJPpKXuwgWQDdNWrQ",
+    "pageStatus": 200,
+    "title": "Netflix Jr.",
+    "handle": "@NetflixJr",
+    "subsVideosLabel": "26.7 million subscribers, 3.4K videos",
+    "description": "Welcome to the official Netflix Jr. channel! Where kids can learn, sing and play with their favorite Netflix characters - from StoryBots to Super Monsters and everyone in between. About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages. Members can play, pause and resume watching",
+    "keywords": "\"children's music\" \"kids songs\" \"children's songs\" \"abc song\" \"nursery rhymes\" toddlers lesson alphabet storybots \"coloring book\" \"the alphabet song\" animation learning educational letters music kids",
+    "isFamilySafe": true,
+    "tabs": [
+      "Home",
+      "Videos",
+      "Shorts",
+      "Live",
+      "Shows",
+      "Podcasts",
+      "Playlists"
+    ],
+    "hasShortsTab": true,
+    "rssStatus": 200,
+    "recentUploads": [
+      {
+        "videoId": "m9r_W9yZsiI",
+        "title": "RUN, SANTA, RUN! 🎅💨 A Go! Go! Cory Carson Christmas",
+        "published": "2026-12-20T15:00:00+00:00",
+        "views": "10904",
+        "link": "https://www.youtube.com/shorts/m9r_W9yZsiI"
+      },
+      {
+        "videoId": "VO4FtU8XTGI",
+        "title": "Decorate a Holiday Tree! 🎄 Gabby's Dollhouse: Makers and Bakers Holiday | Netflix Playground",
+        "published": "2026-12-19T14:00:00+00:00",
+        "views": "17018",
+        "link": "https://www.youtube.com/watch?v=VO4FtU8XTGI"
+      },
+      {
+        "videoId": "AWskK7cAFTk",
+        "title": "\"Make a MEOW-gical gingerbread house 😻 Gabby's Dollhouse: Makers and Bakers on Netflix Playground!",
+        "published": "2026-12-18T15:00:00+00:00",
+        "views": "15029",
+        "link": "https://www.youtube.com/shorts/AWskK7cAFTk"
+      },
+      {
+        "videoId": "RTKx5_bLmf8",
+        "title": "All Songs From CoComelon Lane Season 8! 🎶 CoComelon Lane | Netflix Jr",
+        "published": "2026-12-18T14:00:00+00:00",
+        "views": "78768",
+        "link": "https://www.youtube.com/watch?v=RTKx5_bLmf8"
+      },
+      {
+        "videoId": "W-td2quStD4",
+        "title": "JJ and Cody's Dinosaur Game Song 🦖🎶 CoComelon Lane | Netflix Jr",
+        "published": "2026-12-17T15:00:00+00:00",
+        "views": "155422",
+        "link": "https://www.youtube.com/watch?v=W-td2quStD4"
+      },
+      {
+        "videoId": "0JtSMutdesU",
+        "title": "Hank & Santa's Christmas Mission 🎁 A Trash Truck Christmas | Netflix Jr",
+        "published": "2026-12-16T14:00:00+00:00",
+        "views": "23790",
+        "link": "https://www.youtube.com/watch?v=0JtSMutdesU"
+      },
+      {
+        "videoId": "wLMAfb2E3M4",
+        "title": "Sing Apples and Bananas with JJ! 🍎🍌 CoComelon Lane",
+        "published": "2026-12-15T15:00:01+00:00",
+        "views": "83132",
+        "link": "https://www.youtube.com/shorts/wLMAfb2E3M4"
+      },
+      {
+        "videoId": "R7SXZgc5T38",
+        "title": "JJ's Baa Baa Black Sheep Sleepover Song 🐑🎶 CoComelon Lane | Netflix Jr",
+        "published": "2026-12-15T14:00:00+00:00",
+        "views": "198842",
+        "link": "https://www.youtube.com/watch?v=R7SXZgc5T38"
+      },
+      {
+        "videoId": "Mtrv2Ppt624",
+        "title": "Who's ready for a dance party?! 🎶 Danny Go! Music Mix-Up Boombox",
+        "published": "2026-12-14T15:00:00+00:00",
+        "views": "47628",
+        "link": "https://www.youtube.com/shorts/Mtrv2Ppt624"
+      },
+      {
+        "videoId": "SqE5G075F-c",
+        "title": "Mystery Wheel of Family Fun 🏠🎉 CoComelon Lane | Netfilx Jr.",
+        "published": "2026-12-14T14:00:00+00:00",
+        "views": "252938",
+        "link": "https://www.youtube.com/watch?v=SqE5G075F-c"
+      },
+      {
+        "videoId": "S956JM3zQfk",
+        "title": "Ms. Rachel has a special gift just for you! 🎁 Ms. Rachel is now playing on Netflix!",
+        "published": "2026-12-13T15:00:00+00:00",
+        "views": "470380",
+        "link": "https://www.youtube.com/shorts/S956JM3zQfk"
+      },
+      {
+        "videoId": "soMzQHcoJqs",
+        "title": "Drumroll, please! 🥁 Danny Go! Color Beat Drumsticks",
+        "published": "2026-12-12T15:00:00+00:00",
+        "views": "82030",
+        "link": "https://www.youtube.com/shorts/soMzQHcoJqs"
+      },
+      {
+        "videoId": "i3BipXpdEcY",
+        "title": "Help George and friends have a party! 🎉 World of Peppa Pig, now on Netflix Games!",
+        "published": "2026-12-11T17:00:00+00:00",
+        "views": "68228",
+        "link": "https://www.youtube.com/shorts/i3BipXpdEcY"
+      },
+      {
+        "videoId": "7Y2Sz0UxLOw",
+        "title": "Sam & Kit's Sneaky Snowmobile Plan ❄️ The Creature Cases | Netflix Jr",
+        "published": "2026-12-11T14:00:06+00:00",
+        "views": "49476",
+        "link": "https://www.youtube.com/watch?v=7Y2Sz0UxLOw"
+      },
+      {
+        "videoId": "_RiY7CI7cnA",
+        "title": "It's time for a DANCE PARTY! 🤖 Danny Go! Dancing Robot",
+        "published": "2026-12-10T15:00:00+00:00",
+        "views": "77332",
+        "link": "https://www.youtube.com/shorts/_RiY7CI7cnA"
+      }
+    ]
+  },
+  "Numberblocks": {
+    "name": "Numberblocks",
+    "channelId": "UCPlwvN0w4qFSP1FllALB92w",
+    "url": "https://www.youtube.com/channel/UCPlwvN0w4qFSP1FllALB92w",
+    "pageStatus": 200,
+    "title": "Numberblocks",
+    "handle": "@Numberblocks",
+    "subsVideosLabel": "15.8 million subscribers, 2.8K videos",
+    "description": "We are the Numberblocks! Little blocks with big ideas, having a ton of number fun. Learn how to add, subtract and count the fun and educational way! For more, download the official Numberblocks apps; https://www.learningblocks.tv/numberblocks/apps Visit the Numberblocks on; Twitter: @numberblocks Facebook: facebook.com/numberblocks/ Instagram: @numberblocks © 2022 Alphablocks Ltd. All Rights Reser",
+    "keywords": "numberblocks \"numberblocks full episodes\" \"numberblocks episodes\" cbeebies \"learn to count\" \"learn maths\" \"maths for kids\" \"learning cartoons for kids\" \"cartoons for kids\" \"basic maths\" \"sums for kids",
+    "isFamilySafe": true,
+    "tabs": [
+      "Home",
+      "Videos",
+      "Shorts",
+      "Live",
+      "Shows",
+      "Courses",
+      "Playlists"
+    ],
+    "hasShortsTab": true,
+    "rssStatus": 200,
+    "recentUploads": [
+      {
+        "videoId": "Tg1pqY2sFZs",
+        "title": "Band Together for Christmas | Numberblocks #shorts",
+        "published": "2026-12-21T11:00:11+00:00",
+        "views": "10564",
+        "link": "https://www.youtube.com/shorts/Tg1pqY2sFZs"
+      },
+      {
+        "videoId": "wjJv_mWhGAk",
+        "title": "The Twelve Days of Christmas Numberblocks Special | Learn to Count | Number Cartoon | Numberblocks",
+        "published": "2026-12-20T11:00:28+00:00",
+        "views": "63140",
+        "link": "https://www.youtube.com/watch?v=wjJv_mWhGAk"
+      },
+      {
+        "videoId": "UCNkdmv_Jbo",
+        "title": "How Many Sleeps 'til Christmas - Full Song | Learn to Count for Kids | Numberblocks",
+        "published": "2026-12-19T11:00:11+00:00",
+        "views": "88358",
+        "link": "https://www.youtube.com/watch?v=UCNkdmv_Jbo"
+      },
+      {
+        "videoId": "uS88qlA8Ai4",
+        "title": "Play the Blocks Universe Advent Calendar Game | Numberblocks World App | Christmas Counting for Kids",
+        "published": "2026-12-18T18:00:23+00:00",
+        "views": "28342",
+        "link": "https://www.youtube.com/shorts/uS88qlA8Ai4"
+      },
+      {
+        "videoId": "-80aVf7fEfE",
+        "title": "Play the Fun Advent Calendar Game! | Numberblocks World App Teaser | Christmas Counting for Kids",
+        "published": "2026-12-18T16:00:36+00:00",
+        "views": "26710",
+        "link": "https://www.youtube.com/shorts/-80aVf7fEfE"
+      },
+      {
+        "videoId": "yDoCg_creF8",
+        "title": "The Snowy Adventures of Numberblock 4  | Learn to Count for Kids | Number Cartoon | Numberblocks",
+        "published": "2026-12-18T11:00:09+00:00",
+        "views": "78424",
+        "link": "https://www.youtube.com/watch?v=yDoCg_creF8"
+      },
+      {
+        "videoId": "o7woavNWOEI",
+        "title": "Christmas Counting Songs for Kids | Learn to Count Compilation | Number Cartoon | Numberblocks",
+        "published": "2026-12-17T11:00:28+00:00",
+        "views": "106646",
+        "link": "https://www.youtube.com/watch?v=o7woavNWOEI"
+      },
+      {
+        "videoId": "2XwZPoBNkyI",
+        "title": "High Five!  | Numberblocks #shorts",
+        "published": "2026-12-16T11:00:07+00:00",
+        "views": "115469",
+        "link": "https://www.youtube.com/shorts/2XwZPoBNkyI"
+      },
+      {
+        "videoId": "iNNdgnAAePQ",
+        "title": "Ten's Top Ten! | Numberblocks COURSE - Level 2, Orange (S5 E3)",
+        "published": "2026-12-15T11:00:15+00:00",
+        "views": "77360",
+        "link": "https://www.youtube.com/shorts/iNNdgnAAePQ"
+      },
+      {
+        "videoId": "Urus5vb2Dp0",
+        "title": "🎅 Christmas Counting Fun, Colourful Numbers ⛄❄️ Numberblocks LIVE!  Learning Adventures for Kids!",
+        "published": "2026-12-14T14:58:42+00:00",
+        "views": "281492",
+        "link": "https://www.youtube.com/watch?v=Urus5vb2Dp0"
+      },
+      {
+        "videoId": "X_jvrH6khls",
+        "title": "HOW Many Sleeps Until Christmas? | Numberblocks #shorts",
+        "published": "2026-12-14T11:00:30+00:00",
+        "views": "1274321",
+        "link": "https://www.youtube.com/shorts/X_jvrH6khls"
+      },
+      {
+        "videoId": "pwKf-RcIJ2o",
+        "title": "Number Quests for the Christmas Treasure | Learn to Count for Kids Compilation | Numberblocks",
+        "published": "2026-12-13T12:00:19+00:00",
+        "views": "510733",
+        "link": "https://www.youtube.com/watch?v=pwKf-RcIJ2o"
+      },
+      {
+        "videoId": "-Kot3ZNWhrs",
+        "title": "Happy Hanukkah from the Numberblocks Mega Marathon! | 123 Learn to Count for Kids | Numberblocks",
+        "published": "2026-12-12T12:00:06+00:00",
+        "views": "328708",
+        "link": "https://www.youtube.com/watch?v=-Kot3ZNWhrs"
+      },
+      {
+        "videoId": "VWMINlOKbl0",
+        "title": "The Snowy Legend of Big Tum | Numberblocks #shorts",
+        "published": "2026-12-12T11:00:36+00:00",
+        "views": "196312",
+        "link": "https://www.youtube.com/shorts/VWMINlOKbl0"
+      },
+      {
+        "videoId": "VMZ4r0Zr1O0",
+        "title": "How to Count to 50 for Kids | Learn to Count for Kids Compilation | Number Cartoon | Numberblocks",
+        "published": "2026-12-11T11:00:08+00:00",
+        "views": "306381",
+        "link": "https://www.youtube.com/watch?v=VMZ4r0Zr1O0"
+      }
+    ]
+  },
+  "Alphablocks": {
+    "name": "Alphablocks",
+    "channelId": "UC_qs3c0ehDvZkbiEbOj6Drg",
+    "url": "https://www.youtube.com/channel/UC_qs3c0ehDvZkbiEbOj6Drg",
+    "pageStatus": 200,
+    "title": "Alphablocks",
+    "handle": "@officialalphablocks",
+    "subsVideosLabel": "4.27 million subscribers, 2.1K videos",
+    "description": "The Alphablocks are 26 living letters who discover that whenever they hold hands and make a word, something magical happens. With adventures, songs and silliness, it’s tons of fun with words – all built on a firm foundation of key phonics skills. Alphablocks is the hit CBeebies TV show that’s already helped hundreds of thousands of children to learn to read, and will bring phonics to life for anyo",
+    "keywords": "Alphablocks \"Alphablocks CBeebies\" Alphabet \"learn to read\" \"learn the alphabet\" \"learn to spell\" phonics education \"kids tv\" \"cartoons for kids\" \"kids shows\" spelling \"A is for apple\" \"learn phonics\"",
+    "isFamilySafe": true,
+    "tabs": [
+      "Home",
+      "Videos",
+      "Shorts",
+      "Live",
+      "Shows",
+      "Courses",
+      "Playlists"
+    ],
+    "hasShortsTab": true,
+    "rssStatus": 200,
+    "recentUploads": [
+      {
+        "videoId": "kvqjjfS7D1c",
+        "title": "The Quest of Stan the Elf | Learn to Read and Spell for Kids Compilation | Alphablocks",
+        "published": "2026-12-20T12:00:30+00:00",
+        "views": "19869",
+        "link": "https://www.youtube.com/watch?v=kvqjjfS7D1c"
+      },
+      {
+        "videoId": "MDMvg2vGI8U",
+        "title": "Holiday Homework Help - Level 2 Orange | Learn to Read and Spell for Kids Compilation | Alphablocks",
+        "published": "2026-12-19T12:00:14+00:00",
+        "views": "35885",
+        "link": "https://www.youtube.com/watch?v=MDMvg2vGI8U"
+      },
+      {
+        "videoId": "10YN6BAF3Xs",
+        "title": "It's Christmas in Alphablocks World | World App Trailer | Spelling for Kids",
+        "published": "2026-12-18T16:00:34+00:00",
+        "views": "8785",
+        "link": "https://www.youtube.com/shorts/10YN6BAF3Xs"
+      },
+      {
+        "videoId": "soTY7CZvk7I",
+        "title": "We're Making Christmas Magical ft Fifty Fifty & the Blocks | Learn to Read for Kids | Alphablocks",
+        "published": "2026-12-18T12:00:14+00:00",
+        "views": "115086",
+        "link": "https://www.youtube.com/watch?v=soTY7CZvk7I"
+      },
+      {
+        "videoId": "rQiYGyV5spA",
+        "title": "A Flying Snail in Alphaland? | Alphablocks #shorts",
+        "published": "2026-12-17T12:00:35+00:00",
+        "views": "11531",
+        "link": "https://www.youtube.com/shorts/rQiYGyV5spA"
+      },
+      {
+        "videoId": "rfX3O_1SouU",
+        "title": "🔴 The Alphablocks Christmas Spectacular | Learn to Read and Write with the Alphablocks!",
+        "published": "2026-12-09T12:56:08+00:00",
+        "views": "63836",
+        "link": "https://www.youtube.com/watch?v=rfX3O_1SouU"
+      },
+      {
+        "videoId": "8VViwwmkpAE",
+        "title": "Christmas Spelling Songs to Help You Read | Learn to Read & Spell for Kids Compilation | Alphablocks",
+        "published": "2026-12-13T11:00:17+00:00",
+        "views": "84760",
+        "link": "https://www.youtube.com/watch?v=8VViwwmkpAE"
+      },
+      {
+        "videoId": "qDaBMSYJqFA",
+        "title": "A Happy Hanukkah from the Alphablocks | Learn to Read and Spell for Kids Compilation | Alphablocks",
+        "published": "2026-12-12T12:00:23+00:00",
+        "views": "58416",
+        "link": "https://www.youtube.com/watch?v=qDaBMSYJqFA"
+      },
+      {
+        "videoId": "JmOIYxr-Z5I",
+        "title": "Let's Make Christmas Gifts | Learn to Read and Spell for Kids Compilation | Alphablocks",
+        "published": "2026-12-11T11:00:38+00:00",
+        "views": "49709",
+        "link": "https://www.youtube.com/watch?v=JmOIYxr-Z5I"
+      },
+      {
+        "videoId": "tGU-cbVCarQ",
+        "title": "Do You Want to Build A Snowman? | Alphablocks #shorts",
+        "published": "2026-12-10T12:00:30+00:00",
+        "views": "33481",
+        "link": "https://www.youtube.com/shorts/tGU-cbVCarQ"
+      },
+      {
+        "videoId": "pgwYlZSHA-A",
+        "title": "Frosty Day Reading for Kids | Learn to Read and Spell for Kids Compilation | Alphablocks",
+        "published": "2026-12-06T12:00:04+00:00",
+        "views": "354427",
+        "link": "https://www.youtube.com/watch?v=pgwYlZSHA-A"
+      },
+      {
+        "videoId": "2X7K01GSN6A",
+        "title": "How to Spell Christmas Themed Words! | Learn to Read and Spell for Kids Compilation | Alphablocks",
+        "published": "2026-12-05T12:00:07+00:00",
+        "views": "207236",
+        "link": "https://www.youtube.com/watch?v=2X7K01GSN6A"
+      },
+      {
+        "videoId": "jxNe2VYqfeQ",
+        "title": "Alphablock F and the Frosty Snowman | Learn to Read and Spell for Kids Compilation | Alphablocks",
+        "published": "2026-12-04T12:00:05+00:00",
+        "views": "204433",
+        "link": "https://www.youtube.com/watch?v=jxNe2VYqfeQ"
+      },
+      {
+        "videoId": "axvJenBYNy8",
+        "title": "The Alphablocks are Making Christmas Magical! | Alphablocks #shorts",
+        "published": "2026-12-03T12:00:28+00:00",
+        "views": "242923",
+        "link": "https://www.youtube.com/shorts/axvJenBYNy8"
+      },
+      {
+        "videoId": "1J2FsgEyl8M",
+        "title": "Who is Coming to Visit Alphaland? 🎅 | Learn to Read and Spell for Kids Compilation | Alphablocks",
+        "published": "2026-11-29T12:00:20+00:00",
+        "views": "235351",
+        "link": "https://www.youtube.com/watch?v=1J2FsgEyl8M"
+      }
+    ]
+  },
+  "Octonauts": {
+    "name": "Octonauts",
+    "channelId": "UCXLLQkbYE-G9jYrra7R4Qsw",
+    "url": "https://www.youtube.com/channel/UCXLLQkbYE-G9jYrra7R4Qsw",
+    "pageStatus": 200,
+    "title": "Octonauts",
+    "handle": "@Octonauts",
+    "subsVideosLabel": "2.12 million subscribers, 2K videos",
+    "description": "The Octonauts are a dynamic eight-member team of quirky and courageous adventure heroes who dive into action whenever there is trouble under the sea. Their mission: to explore new underwater worlds, rescue amazing sea creatures and protect the ocean.Equipped with a fleet of aquatic vehicles, called Gups their mission is to explore new underwater worlds, rescue amazing sea creatures and protect the",
+    "keywords": "\"The Octonauts (TV Program)\" \"Octonauts Shark\" educational \"cartoons for kids\" \"learn about fish\" octonauts kwazii \"kids tv\" \"tv for kids\" \"kids cartoons\" \"the octonauts\" \"animated series\" cartoons ca",
+    "isFamilySafe": true,
+    "tabs": [
+      "Home",
+      "Videos",
+      "Shorts",
+      "Live",
+      "Shows",
+      "Playlists"
+    ],
+    "hasShortsTab": true,
+    "rssStatus": 200,
+    "recentUploads": [
+      {
+        "videoId": "rLHK6CbFbqk",
+        "title": "Undersea Rockslide 😱🪨 Octonauts Winter Holiday Cartoon for Kids",
+        "published": "2026-12-20T17:00:02+00:00",
+        "views": "2023",
+        "link": "https://www.youtube.com/shorts/rLHK6CbFbqk"
+      },
+      {
+        "videoId": "NvNyTnXT5dM",
+        "title": "Adelie Penguins Song 🎵 Octonauts Creature Report 🐧 Educational Kids Music",
+        "published": "2026-12-20T00:00:08+00:00",
+        "views": "8982",
+        "link": "https://www.youtube.com/shorts/NvNyTnXT5dM"
+      },
+      {
+        "videoId": "vRCo7xV4FCw",
+        "title": "🎅 Merry Ocean Adventures with the Octonauts 🌊 Full Episodes for Christmas",
+        "published": "2026-12-18T22:00:15+00:00",
+        "views": "43347",
+        "link": "https://www.youtube.com/watch?v=vRCo7xV4FCw"
+      },
+      {
+        "videoId": "ePrvMI6A6pI",
+        "title": "LIVE 🔴 Octonauts 🐙 Meet Amazing Animals 🐢 Livestream 🌊 Educational Full Episodes for Kids",
+        "published": "2026-12-18T05:10:13+00:00",
+        "views": "15304",
+        "link": "https://www.youtube.com/watch?v=ePrvMI6A6pI"
+      },
+      {
+        "videoId": "iSedFgTLww0",
+        "title": "بث مباشر 🔴 أوكتونوتس 🐙 اكتشفوا حيوانات مذهلة 🐢 على مدار الساعة 🌊 حلقات تعليمية للأطفال",
+        "published": "2026-12-17T17:40:00+00:00",
+        "views": "0",
+        "link": "https://www.youtube.com/watch?v=iSedFgTLww0"
+      },
+      {
+        "videoId": "T5CrrfbC7Go",
+        "title": "LIVE 🔴 Holiday Adventures 🎄🐧 Octonauts Full Episodes ❄️ 24/7 Cartoons for Kids",
+        "published": "2026-12-17T15:11:38+00:00",
+        "views": "44849",
+        "link": "https://www.youtube.com/watch?v=T5CrrfbC7Go"
+      },
+      {
+        "videoId": "u7QwlArgB7Y",
+        "title": "Octonauts 🎅 The Great Christmas Rescue 🎄 Season 1 Special Full Episode 🐙 Cartoon for Kids",
+        "published": "2026-12-16T22:00:20+00:00",
+        "views": "231541",
+        "link": "https://www.youtube.com/watch?v=u7QwlArgB7Y"
+      },
+      {
+        "videoId": "JQY0H4l1dkg",
+        "title": "What's in the Box? 🎁🐧 Octonauts Adelie Penguins Episode Clip 🧊 Kids Cartoon",
+        "published": "2026-12-15T22:00:32+00:00",
+        "views": "6131",
+        "link": "https://www.youtube.com/shorts/JQY0H4l1dkg"
+      },
+      {
+        "videoId": "v1iHVZ_1W04",
+        "title": "Octonauts 🧊 Cool Sea Creatures 🐙 Full Episodes Marathon",
+        "published": "2026-12-14T22:00:39+00:00",
+        "views": "166129",
+        "link": "https://www.youtube.com/watch?v=v1iHVZ_1W04"
+      },
+      {
+        "videoId": "D8dg-EIHbjA",
+        "title": "Christmas is Coming! ❄️🎄 Octonauts Winter Holiday Cartoon for Kids",
+        "published": "2026-12-13T17:00:14+00:00",
+        "views": "10041",
+        "link": "https://www.youtube.com/shorts/D8dg-EIHbjA"
+      },
+      {
+        "videoId": "6c7Akb4vBaQ",
+        "title": "Manatees Song 🎵 Octonauts Creature Report 🦭 Christmas Kids Music",
+        "published": "2026-12-12T17:00:00+00:00",
+        "views": "26467",
+        "link": "https://www.youtube.com/shorts/6c7Akb4vBaQ"
+      },
+      {
+        "videoId": "lMl_v2g822I",
+        "title": "Octonauts ❄️ Winter Ocean Explorations 🐧 1H Full Episodes for Kids",
+        "published": "2026-12-11T22:00:07+00:00",
+        "views": "256092",
+        "link": "https://www.youtube.com/watch?v=lMl_v2g822I"
+      },
+      {
+        "videoId": "vylVBt2aWl4",
+        "title": "LIVE 🔴❄️ The Octonauts and the Winter Adventures 🎄 Full Episodes 🐧 Cartoons for Kids",
+        "published": "2026-12-11T12:40:20+00:00",
+        "views": "26583",
+        "link": "https://www.youtube.com/watch?v=vylVBt2aWl4"
+      },
+      {
+        "videoId": "jN6XiyK40BI",
+        "title": "Octonauts 🎄🥕 A Very Vegimals Christmas Special 🎁 Season 2 Full Episode 🐙 Cartoon for Kids",
+        "published": "2026-12-09T22:00:23+00:00",
+        "views": "575765",
+        "link": "https://www.youtube.com/watch?v=jN6XiyK40BI"
+      },
+      {
+        "videoId": "n-GxGDCralI",
+        "title": "Is it Christmas Yet? 🎄 Octonauts Winter Holiday Cartoon for Kids",
+        "published": "2026-12-08T23:26:39+00:00",
+        "views": "14658",
+        "link": "https://www.youtube.com/shorts/n-GxGDCralI"
+      }
+    ]
+  },
+  "Wild Kratts": {
+    "name": "Wild Kratts",
+    "channelId": "UCxEmDFo1yUbbxjEb9RjitVA",
+    "url": "https://www.youtube.com/channel/UCxEmDFo1yUbbxjEb9RjitVA",
+    "pageStatus": 200,
+    "title": "Wild Kratts",
+    "handle": "@WildKratts",
+    "subsVideosLabel": "3.05 million subscribers, 1.2K videos",
+    "description": "@WildKratts #WildKratts The Kratt Brothers leap into animated action in Wild Kratts, a new half-hour adventure comedy from the creators of the hit show Kratts’ Creatures and Zoboomafoo. In each episode, Chris and Martin Kratt travel to a different corner of the world to meet amazing new animals. Join the Wild Kratts for a laugh-out-loud adventure, as Martin and Chris activate their creature power ",
+    "keywords": "Kratts wild \"wild kratts\" \"wild kratts episodes\" \"the wild kratts\" \"kratts TV show\" \"kratt brothers\" \"zoboomafoo animated\" \"wild kratt\" \"wild krat\" \"wild krats\" \"krat brothers\" \"martin kratt\" \"chris k",
+    "isFamilySafe": true,
+    "tabs": [
+      "Home",
+      "Videos",
+      "Shorts",
+      "Live",
+      "Playlists"
+    ],
+    "hasShortsTab": true,
+    "rssStatus": 200,
+    "recentUploads": [
+      {
+        "videoId": "9jeGd-nqdlI",
+        "title": "Halloween Creatures | Animals for Kids | Wild Kratts",
+        "published": "2026-10-30T22:00:19+00:00",
+        "views": "94303",
+        "link": "https://www.youtube.com/watch?v=9jeGd-nqdlI"
+      },
+      {
+        "videoId": "NvU5NbO_F8A",
+        "title": "Wild Kratts SCARIEST Creatures 🎃 Halloween FULL EPISODE MARATHON 🦒",
+        "published": "2026-10-20T17:08:08+00:00",
+        "views": "36970",
+        "link": "https://www.youtube.com/watch?v=NvU5NbO_F8A"
+      },
+      {
+        "videoId": "SxephKrRftA",
+        "title": "All Creature Rescues Part 3 | Animals for Kids | Wild Kratts",
+        "published": "2026-10-09T15:00:20+00:00",
+        "views": "303183",
+        "link": "https://www.youtube.com/watch?v=SxephKrRftA"
+      },
+      {
+        "videoId": "67x3GqVwR4w",
+        "title": "All Creature Rescues Part 2 | Animals for Kids | Wild Kratts",
+        "published": "2026-09-25T15:00:23+00:00",
+        "views": "420861",
+        "link": "https://www.youtube.com/watch?v=67x3GqVwR4w"
+      },
+      {
+        "videoId": "nu8Zx6jtsp8",
+        "title": "All Creature Rescues Part 1 | Animals for Kids | Wild Kratts",
+        "published": "2026-09-18T15:00:07+00:00",
+        "views": "680475",
+        "link": "https://www.youtube.com/watch?v=nu8Zx6jtsp8"
+      },
+      {
+        "videoId": "w_7OjkGLoxY",
+        "title": "All Creature Battles Part 4 | Animals for Kids | Wild Kratts",
+        "published": "2026-09-11T15:00:38+00:00",
+        "views": "338517",
+        "link": "https://www.youtube.com/watch?v=w_7OjkGLoxY"
+      },
+      {
+        "videoId": "8WS8SHWqooo",
+        "title": "All Creature Battles Part 3 | Animals for Kids | Wild Kratts",
+        "published": "2026-09-04T15:00:12+00:00",
+        "views": "216306",
+        "link": "https://www.youtube.com/watch?v=8WS8SHWqooo"
+      },
+      {
+        "videoId": "XQglDsXGQQo",
+        "title": "All Creature Battles Part 2 | Animals for Kids | Wild Kratts",
+        "published": "2026-08-28T15:00:03+00:00",
+        "views": "281918",
+        "link": "https://www.youtube.com/watch?v=XQglDsXGQQo"
+      },
+      {
+        "videoId": "DCE9HQZ7ah4",
+        "title": "All Creature Battles Part 1 | Animals for Kids | Wild Kratts",
+        "published": "2026-08-14T15:00:08+00:00",
+        "views": "262884",
+        "link": "https://www.youtube.com/watch?v=DCE9HQZ7ah4"
+      },
+      {
+        "videoId": "fUUBCajm2vQ",
+        "title": "All Creature Transformations Part 4 | Animals for Kids | Wild Kratts",
+        "published": "2026-08-07T15:00:10+00:00",
+        "views": "432430",
+        "link": "https://www.youtube.com/watch?v=fUUBCajm2vQ"
+      },
+      {
+        "videoId": "M_94ORjE-YY",
+        "title": "All Creature Transformations Part 3 | Animals for Kids | Wild Kratts",
+        "published": "2026-07-31T15:00:37+00:00",
+        "views": "482735",
+        "link": "https://www.youtube.com/watch?v=M_94ORjE-YY"
+      },
+      {
+        "videoId": "DJITchKJJUU",
+        "title": "All Creature Transformations Part 2 | Animals for Kids | Wild Kratts",
+        "published": "2026-07-24T15:00:06+00:00",
+        "views": "204406",
+        "link": "https://www.youtube.com/watch?v=DJITchKJJUU"
+      },
+      {
+        "videoId": "50ZLL_yCQE4",
+        "title": "African Honey Bee | Tougher than a Lion? | Animals for Kids | Wild Kratts",
+        "published": "2026-07-10T13:00:36+00:00",
+        "views": "167745",
+        "link": "https://www.youtube.com/watch?v=50ZLL_yCQE4"
+      },
+      {
+        "videoId": "3ONVflcZlyQ",
+        "title": "Lizard Walks on Water | Basilisk Lizard | Animals for Kids | Wild Kratts",
+        "published": "2026-07-03T13:00:31+00:00",
+        "views": "178821",
+        "link": "https://www.youtube.com/watch?v=3ONVflcZlyQ"
+      },
+      {
+        "videoId": "ySAvJKox0PA",
+        "title": "Peregrine Falcons | Fastest Animal in the World | Animals for Kids | Wild Kratts",
+        "published": "2026-06-26T13:00:13+00:00",
+        "views": "145864",
+        "link": "https://www.youtube.com/watch?v=ySAvJKox0PA"
+      }
+    ]
+  },
+  "Kurzgesagt - In a Nutshell": {
+    "name": "Kurzgesagt - In a Nutshell",
+    "channelId": "UCsXVk37bltHxD1rDPwtNM8Q",
+    "url": "https://www.youtube.com/channel/UCsXVk37bltHxD1rDPwtNM8Q",
+    "pageStatus": 200,
+    "title": "Kurzgesagt – In a Nutshell",
+    "handle": "@kurzgesagt",
+    "subsVideosLabel": "25.9 million subscribers, 407 videos",
+    "description": "Animation videos explaining things with optimistic nihilism since 12,013. We’re a team of illustrators, animators, number crunchers and one dog who aim to spark curiosity about science and the world we live in. To us nothing is boring if you tell a good story. For updates on our videos and other news from the kurzgesagt universe follow us on Twitter, Facebook, Instagram and LinkedIn. ",
+    "keywords": "Science universe space \"black hole\" life virus climate history education evolution biology humanism",
+    "isFamilySafe": true,
+    "tabs": [
+      "Home",
+      "Videos",
+      "Shorts",
+      "Shows",
+      "Playlists",
+      "Posts",
+      "Store"
+    ],
+    "hasShortsTab": true,
+    "rssStatus": 200,
+    "recentUploads": [
+      {
+        "videoId": "h_eoe--f5Jk",
+        "title": "The Most Terrifying Virus on Earth",
+        "published": "2026-12-15T15:00:07+00:00",
+        "views": "8743713",
+        "link": "https://www.youtube.com/watch?v=h_eoe--f5Jk"
+      },
+      {
+        "videoId": "_ak28Nr7JAU",
+        "title": "Could You Have Two Hearts?",
+        "published": "2026-12-07T15:00:03+00:00",
+        "views": "1400598",
+        "link": "https://www.youtube.com/shorts/_ak28Nr7JAU"
+      },
+      {
+        "videoId": "Lz9FwIaCNIE",
+        "title": "There Is a Secret World Beneath Your Feet!",
+        "published": "2026-12-05T15:00:14+00:00",
+        "views": "294756",
+        "link": "https://www.youtube.com/shorts/Lz9FwIaCNIE"
+      },
+      {
+        "videoId": "_Jm620Z6wyo",
+        "title": "This AI Company Has No Shame",
+        "published": "2026-12-03T15:00:01+00:00",
+        "views": "11458370",
+        "link": "https://www.youtube.com/watch?v=_Jm620Z6wyo"
+      },
+      {
+        "videoId": "or7HNFrK3Lg",
+        "title": "Something Is Very Wrong Inside Neptune",
+        "published": "2026-12-01T15:11:25+00:00",
+        "views": "8526127",
+        "link": "https://www.youtube.com/watch?v=or7HNFrK3Lg"
+      },
+      {
+        "videoId": "3X0UcSRQOY4",
+        "title": "Something in Your Kitchen Could Save Millions of Lives!",
+        "published": "2026-11-26T15:00:16+00:00",
+        "views": "348582",
+        "link": "https://www.youtube.com/shorts/3X0UcSRQOY4"
+      },
+      {
+        "videoId": "hCkyIuXEGGk",
+        "title": "What Happens If We Spin the Earth Twice as Fast?",
+        "published": "2026-11-24T16:00:24+00:00",
+        "views": "400402",
+        "link": "https://www.youtube.com/shorts/hCkyIuXEGGk"
+      },
+      {
+        "videoId": "39Hc0MZtE4w",
+        "title": "How Many People Can You Feed with a Dollar?",
+        "published": "2026-11-19T15:00:34+00:00",
+        "views": "475436",
+        "link": "https://www.youtube.com/shorts/39Hc0MZtE4w"
+      },
+      {
+        "videoId": "NKeZ_HRk_O8",
+        "title": "Cool Down Your Room... With a FRIDGE?",
+        "published": "2026-11-14T15:00:11+00:00",
+        "views": "506623",
+        "link": "https://www.youtube.com/shorts/NKeZ_HRk_O8"
+      },
+      {
+        "videoId": "Y1vEGsnNYek",
+        "title": "What Is Food Fortification?",
+        "published": "2026-11-12T16:00:37+00:00",
+        "views": "580921",
+        "link": "https://www.youtube.com/shorts/Y1vEGsnNYek"
+      },
+      {
+        "videoId": "fEjvSbI_PT4",
+        "title": "Dying Is Complicated",
+        "published": "2026-11-10T15:00:01+00:00",
+        "views": "7476942",
+        "link": "https://www.youtube.com/watch?v=fEjvSbI_PT4"
+      },
+      {
+        "videoId": "KBfIo9sZbC4",
+        "title": "How Does Ketamine Work?",
+        "published": "2026-10-29T15:30:29+00:00",
+        "views": "1085096",
+        "link": "https://www.youtube.com/shorts/KBfIo9sZbC4"
+      },
+      {
+        "videoId": "5_Fayfx2NUM",
+        "title": "How I Survived Late-Stage Cancer (A Fun Story)",
+        "published": "2026-10-27T15:00:01+00:00",
+        "views": "9328220",
+        "link": "https://www.youtube.com/watch?v=5_Fayfx2NUM"
+      },
+      {
+        "videoId": "35No369rmq0",
+        "title": "What If We Cool Down the Sun?",
+        "published": "2026-10-24T14:00:15+00:00",
+        "views": "1158789",
+        "link": "https://www.youtube.com/shorts/35No369rmq0"
+      },
+      {
+        "videoId": "PXbVn-f_wuM",
+        "title": "You Will Only Like Half of This Video",
+        "published": "2026-10-20T14:00:11+00:00",
+        "views": "6048734",
+        "link": "https://www.youtube.com/watch?v=PXbVn-f_wuM"
+      }
+    ]
+  },
+  "Mystery Science (Mystery Doug)": {
+    "name": "Mystery Science (Mystery Doug)",
+    "channelId": "UCPRCRM3JKm3sw55lB_427qg",
+    "url": "https://www.youtube.com/channel/UCPRCRM3JKm3sw55lB_427qg",
+    "pageStatus": 200,
+    "title": "Mystery Science",
+    "handle": "@MysterySci",
+    "subsVideosLabel": "1.05 million subscribers, 278 videos",
+    "description": "Teachers and homeschoolers: start a Free Trial of 300+ Lessons and Activities at bit.ly/mysci-yt-about Mystery Science turns kids’ real questions into K–5 science lessons that are ready to teach in minutes. Each lesson starts with a question a student actually asked, like “Why is the sky blue?”, and ends with a hands-on activity that uses simple supplies. The videos on this channel are a small sam",
+    "keywords": "science \"brain breaks\" \"elementary science\" teachers students \"kids questions\" \"mystery science\" mystery \"kids science\" education stem steam curiosity mini-lesson \"science lesson\" \"first grade\" \"secon",
+    "isFamilySafe": true,
+    "tabs": [
+      "Home",
+      "Videos",
+      "Live",
+      "Playlists"
+    ],
+    "hasShortsTab": false,
+    "rssStatus": 200,
+    "recentUploads": [
+      {
+        "videoId": "KVjfiTMeXYU",
+        "title": "Why Do You Feel Sleepy After a Big Meal? | K–5 Human Body Science Lesson",
+        "published": "2026-11-16T17:38:07+00:00",
+        "views": "125879",
+        "link": "https://www.youtube.com/watch?v=KVjfiTMeXYU"
+      },
+      {
+        "videoId": "6u7mF8HGASI",
+        "title": "Have Scientists Found Life in Outer Space? | K–5 Space Science Lesson",
+        "published": "2026-11-09T05:00:18+00:00",
+        "views": "34231",
+        "link": "https://www.youtube.com/watch?v=6u7mF8HGASI"
+      },
+      {
+        "videoId": "OmdqFJPILRA",
+        "title": "Is the Loch Ness Monster Real? | K–5 Animals and Evidence Science Lesson",
+        "published": "2026-10-26T11:32:14+00:00",
+        "views": "342472",
+        "link": "https://www.youtube.com/watch?v=OmdqFJPILRA"
+      },
+      {
+        "videoId": "D8aLGMdwwDs",
+        "title": "What’s the Slimiest Animal? | K–5 Animal Adaptations Science Lesson",
+        "published": "2026-10-19T04:00:11+00:00",
+        "views": "57563",
+        "link": "https://www.youtube.com/watch?v=D8aLGMdwwDs"
+      },
+      {
+        "videoId": "_3tDtiAu2yM",
+        "title": "What’s the Deadliest Cat? | K–5 Animal Adaptations Science Lesson",
+        "published": "2026-10-05T04:00:02+00:00",
+        "views": "255974",
+        "link": "https://www.youtube.com/watch?v=_3tDtiAu2yM"
+      },
+      {
+        "videoId": "08-yucOHkZc",
+        "title": "What was the biggest dinosaur?",
+        "published": "2026-09-28T04:00:01+00:00",
+        "views": "104907",
+        "link": "https://www.youtube.com/watch?v=08-yucOHkZc"
+      },
+      {
+        "videoId": "UneFsgh7x7o",
+        "title": "Why do thunder and lightning go together?",
+        "published": "2026-09-14T04:00:14+00:00",
+        "views": "120778",
+        "link": "https://www.youtube.com/watch?v=UneFsgh7x7o"
+      },
+      {
+        "videoId": "SYap_6dLaFI",
+        "title": "How many questions have kids sent to Mystery Science?",
+        "published": "2026-08-31T16:42:52+00:00",
+        "views": "64477",
+        "link": "https://www.youtube.com/watch?v=SYap_6dLaFI"
+      },
+      {
+        "videoId": "7SlmpORpCNw",
+        "title": "How would you describe a sea monster? (Mystery Writing -- Similes)",
+        "published": "2026-05-13T19:37:55+00:00",
+        "views": "166499",
+        "link": "https://www.youtube.com/watch?v=7SlmpORpCNw"
+      },
+      {
+        "videoId": "7nTCmXGxeEg",
+        "title": "Could you walk around the world?",
+        "published": "2026-05-11T15:31:10+00:00",
+        "views": "275021",
+        "link": "https://www.youtube.com/watch?v=7nTCmXGxeEg"
+      },
+      {
+        "videoId": "fH-UlbMbeR0",
+        "title": "Mystery Writing -- Free Access for YouTube Subscribers (Grades 2/3 Sample)",
+        "published": "2026-05-06T00:15:04+00:00",
+        "views": "42575",
+        "link": "https://www.youtube.com/watch?v=fH-UlbMbeR0"
+      },
+      {
+        "videoId": "2CgFSp4Fm0k",
+        "title": "How many extinct animals are there?",
+        "published": "2026-04-27T16:00:04+00:00",
+        "views": "335059",
+        "link": "https://www.youtube.com/watch?v=2CgFSp4Fm0k"
+      },
+      {
+        "videoId": "bqBmk_rPhfI",
+        "title": "How long does it take a forest to grow?",
+        "published": "2026-04-20T16:00:56+00:00",
+        "views": "65361",
+        "link": "https://www.youtube.com/watch?v=bqBmk_rPhfI"
+      },
+      {
+        "videoId": "c0XGYvpLEWM",
+        "title": "Why do pandas eat bamboo?",
+        "published": "2026-04-06T16:00:56+00:00",
+        "views": "83833",
+        "link": "https://www.youtube.com/watch?v=c0XGYvpLEWM"
+      },
+      {
+        "videoId": "e--YPxNdjkI",
+        "title": "Why is it called a funny bone?",
+        "published": "2026-03-30T16:00:50+00:00",
+        "views": "153952",
+        "link": "https://www.youtube.com/watch?v=e--YPxNdjkI"
+      }
+    ]
+  },
+  "It's AumSum Time": {
+    "name": "It's AumSum Time",
+    "channelId": "UCobgOt3poNKlml3Y5TnVU8Q",
+    "url": "https://www.youtube.com/channel/UCobgOt3poNKlml3Y5TnVU8Q",
+    "pageStatus": 200,
+    "title": "It's AumSum Time",
+    "handle": "@AumSum",
+    "subsVideosLabel": "4.81 million subscribers, 1.9K videos",
+    "description": "It's AumSum Time - Educational Videos for Kids! ",
+    "keywords": "\"smart learning\" \"smart learning for all\" smartlearning animation teacher student school lesson education science maths physics biology chemistry kids children aumsum aum \"aum sum\" \"it's aumsum time\" ",
+    "isFamilySafe": true,
+    "tabs": [
+      "Home",
+      "Videos",
+      "Shorts",
+      "Shows",
+      "Playlists"
+    ],
+    "hasShortsTab": true,
+    "rssStatus": 200,
+    "recentUploads": [
+      {
+        "videoId": "tro5ySUqo7k",
+        "title": "What if we had extremely Long Tongues? | #aumsum #kids #whatif",
+        "published": "2026-12-19T03:30:35+00:00",
+        "views": "22791",
+        "link": "https://www.youtube.com/watch?v=tro5ySUqo7k"
+      },
+      {
+        "videoId": "gyBHFIehYiE",
+        "title": "What if our Hands became extremely Long? | #aumsum #kids #whatif",
+        "published": "2026-12-17T10:30:34+00:00",
+        "views": "11205",
+        "link": "https://www.youtube.com/watch?v=gyBHFIehYiE"
+      },
+      {
+        "videoId": "znd9p1ld9gU",
+        "title": "What if Gold Color Disappeared? | #aumsum #kids #whatif",
+        "published": "2026-12-16T10:30:10+00:00",
+        "views": "39361",
+        "link": "https://www.youtube.com/watch?v=znd9p1ld9gU"
+      },
+      {
+        "videoId": "KIDQOUg-rrk",
+        "title": "What if Acid Ate Saturn’s Rings? | #aumsum #kids #science",
+        "published": "2026-12-12T06:48:38+00:00",
+        "views": "24252",
+        "link": "https://www.youtube.com/watch?v=KIDQOUg-rrk"
+      },
+      {
+        "videoId": "L3Dp8QHebo0",
+        "title": "What if Shadows Disappeared? | #aumsum #kids #whatif",
+        "published": "2026-12-11T10:30:07+00:00",
+        "views": "39244",
+        "link": "https://www.youtube.com/watch?v=L3Dp8QHebo0"
+      },
+      {
+        "videoId": "NCEmu7_2Iyw",
+        "title": "If our Legs became extremely Long, what would happen? | #aumsum #kids #shorts",
+        "published": "2026-12-10T10:33:36+00:00",
+        "views": "13813",
+        "link": "https://www.youtube.com/shorts/NCEmu7_2Iyw"
+      },
+      {
+        "videoId": "-rvKWrHk5Rs",
+        "title": "What if our Legs became extremely Long? | #aumsum #kids #whatif",
+        "published": "2026-12-09T12:05:34+00:00",
+        "views": "40592",
+        "link": "https://www.youtube.com/watch?v=-rvKWrHk5Rs"
+      },
+      {
+        "videoId": "OORa5TtcU-8",
+        "title": "What if a Machine Ate Saturn’s Rings? | #aumsum #kids #science",
+        "published": "2026-12-08T10:30:13+00:00",
+        "views": "39281",
+        "link": "https://www.youtube.com/watch?v=OORa5TtcU-8"
+      },
+      {
+        "videoId": "J0i91On1QMw",
+        "title": "What if Paper Wrapped Mercury? | #aumsum #kids #science",
+        "published": "2026-12-05T10:30:26+00:00",
+        "views": "10225",
+        "link": "https://www.youtube.com/watch?v=J0i91On1QMw"
+      },
+      {
+        "videoId": "iYCz1G_wKw0",
+        "title": "What if a Giant Rock Hung Above Venus? | #aumsum #kids #science",
+        "published": "2026-12-04T10:30:30+00:00",
+        "views": "4685",
+        "link": "https://www.youtube.com/watch?v=iYCz1G_wKw0"
+      },
+      {
+        "videoId": "2qEeU99Mz8M",
+        "title": "What if Jupiter Got Trapped in Slime? | #aumsum #kids #science",
+        "published": "2026-12-03T10:30:02+00:00",
+        "views": "10912",
+        "link": "https://www.youtube.com/watch?v=2qEeU99Mz8M"
+      },
+      {
+        "videoId": "Y3_ClZ-u9vI",
+        "title": "What if an Asteroid Drifted toward Saturn? | #aumsum #kids #shorts",
+        "published": "2026-12-02T10:30:08+00:00",
+        "views": "10446",
+        "link": "https://www.youtube.com/shorts/Y3_ClZ-u9vI"
+      },
+      {
+        "videoId": "0pf69jXWYW4",
+        "title": "What if an Asteroid Drifted toward Saturn? | #aumsum #kids #science",
+        "published": "2026-12-01T10:30:03+00:00",
+        "views": "12656",
+        "link": "https://www.youtube.com/watch?v=0pf69jXWYW4"
+      },
+      {
+        "videoId": "31inNm4Fziw",
+        "title": "What if Saturn Was Attacked by Lightning? | #aumsum #kids #shorts",
+        "published": "2026-11-29T10:30:16+00:00",
+        "views": "8792",
+        "link": "https://www.youtube.com/shorts/31inNm4Fziw"
+      },
+      {
+        "videoId": "B2xm40vutDA",
+        "title": "What if Lightning Bolts Surrounded Saturn? | #aumsum #kids #science",
+        "published": "2026-11-28T10:30:15+00:00",
+        "views": "8834",
+        "link": "https://www.youtube.com/watch?v=B2xm40vutDA"
+      }
+    ]
+  },
+  "Brain Candy TV": {
+    "name": "Brain Candy TV",
+    "channelId": "UCC-o1DSa6pJjLqlmr9s3w8A",
+    "url": "https://www.youtube.com/channel/UCC-o1DSa6pJjLqlmr9s3w8A",
+    "pageStatus": 200,
+    "title": "Brain Candy TV",
+    "handle": "@braincandytv",
+    "subsVideosLabel": "1.39 million subscribers, 95 videos",
+    "description": "Early learning for a brighter future! That’s the goal behind every educational video produced here at Brain Candy TV. Your children will love learning their ABCs, numbers, colors and more with the help of our fun, action-packed vehicles, plus our cute dog Lizzy. I'm Michael Moore, creator, animator and narrator of Brain Candy TV (nice to meet you). I work tirelessly to create high quality educatio",
+    "keywords": "kids children educational trucks trains cars science abc colors numbers alphabet shapes vehicles \"english for children\" \"Brain Candy TV\" \"Lizzy the Dog\" \"monster trucks\" \"educational videos for kids\"",
+    "isFamilySafe": true,
+    "tabs": [
+      "Home",
+      "Videos",
+      "Shorts",
+      "Playlists"
+    ],
+    "hasShortsTab": true,
+    "rssStatus": 200,
+    "recentUploads": [
+      {
+        "videoId": "QxIuhwdxFUs",
+        "title": "Learn Colors with Monster Trucks at the Carnival | 4K Enhanced",
+        "published": "2026-11-08T12:00:05+00:00",
+        "views": "165513",
+        "link": "https://www.youtube.com/watch?v=QxIuhwdxFUs"
+      },
+      {
+        "videoId": "Jo_Higfi-z8",
+        "title": "Learn Animal Names and Sounds with Monster Trucks at the Carnival | Enhanced 4K Version",
+        "published": "2026-08-19T19:57:53+00:00",
+        "views": "237580",
+        "link": "https://www.youtube.com/watch?v=Jo_Higfi-z8"
+      },
+      {
+        "videoId": "ezAHJrbmrcg",
+        "title": "Learn Shapes with Monster Trucks and Carnival Game for Kids | Enhanced Version",
+        "published": "2026-08-08T12:00:08+00:00",
+        "views": "239717",
+        "link": "https://www.youtube.com/watch?v=ezAHJrbmrcg"
+      },
+      {
+        "videoId": "BSccQiJRmzE",
+        "title": "Reading Compilation | ABCs and Sight Words with Vehicles and Lizzy the Dog",
+        "published": "2026-05-18T12:30:19+00:00",
+        "views": "1147968",
+        "link": "https://www.youtube.com/watch?v=BSccQiJRmzE"
+      },
+      {
+        "videoId": "B5kNimELOAg",
+        "title": "Learn Sight Words Pt 2 | Dinosaur Monster Truck Adventure",
+        "published": "2026-03-21T12:00:06+00:00",
+        "views": "1704214",
+        "link": "https://www.youtube.com/watch?v=B5kNimELOAg"
+      },
+      {
+        "videoId": "TkkwRj5xVkU",
+        "title": "How big were dinosaurs compared to your favourite vehicles?",
+        "published": "2026-03-19T12:00:54+00:00",
+        "views": "25680",
+        "link": "https://www.youtube.com/shorts/TkkwRj5xVkU"
+      },
+      {
+        "videoId": "NyAEl0HvYL8",
+        "title": "Amazing Dinosaur Facts for Kids - How Long Ago Did Dinosaurs Live?",
+        "published": "2026-02-28T13:39:37+00:00",
+        "views": "36533",
+        "link": "https://www.youtube.com/shorts/NyAEl0HvYL8"
+      },
+      {
+        "videoId": "PT-oluHzCUs",
+        "title": "Happy Holidays and Dinosaur Sight Words Sneak Preview",
+        "published": "2025-12-24T01:12:02+00:00",
+        "views": "348682",
+        "link": "https://www.youtube.com/shorts/PT-oluHzCUs"
+      },
+      {
+        "videoId": "nJEAdfV1EZA",
+        "title": "Sight Words Adventure | Learn to read with 40 Pre-K Dolch Sight Words",
+        "published": "2025-09-07T12:01:21+00:00",
+        "views": "3870647",
+        "link": "https://www.youtube.com/watch?v=nJEAdfV1EZA"
+      },
+      {
+        "videoId": "eWyZb7teXgM",
+        "title": "World's Biggest Animal - The Blue Whale - Sea Creatures for Kids",
+        "published": "2025-02-23T21:51:29+00:00",
+        "views": "3672157",
+        "link": "https://www.youtube.com/watch?v=eWyZb7teXgM"
+      },
+      {
+        "videoId": "joNOM5HBQgQ",
+        "title": "Learning Collection for Kids | Vol 5 | Science, Alphabet, Vehicles and More!",
+        "published": "2024-09-20T11:00:47+00:00",
+        "views": "3476783",
+        "link": "https://www.youtube.com/watch?v=joNOM5HBQgQ"
+      },
+      {
+        "videoId": "9VSGqlR3v9E",
+        "title": "Learn About Helicopters and Newton's Laws of Motion | Science for Kids",
+        "published": "2024-09-02T12:00:17+00:00",
+        "views": "4333855",
+        "link": "https://www.youtube.com/watch?v=9VSGqlR3v9E"
+      },
+      {
+        "videoId": "L7SmmAPToyY",
+        "title": "Monster Truck ABCs - Learn the Alphabet for Kids",
+        "published": "2024-04-23T12:00:17+00:00",
+        "views": "26590900",
+        "link": "https://www.youtube.com/watch?v=L7SmmAPToyY"
+      },
+      {
+        "videoId": "FkXEOQ4p7HA",
+        "title": "1 Million Subscribers! | What Does 1 Million Look Like? #shorts",
+        "published": "2024-02-05T23:34:55+00:00",
+        "views": "795305",
+        "link": "https://www.youtube.com/shorts/FkXEOQ4p7HA"
+      },
+      {
+        "videoId": "FrEqeMeC4ho",
+        "title": "How Do Stars Work PT2 | Learn About Neutron Stars, Black Holes, and More | Science for Kids",
+        "published": "2023-12-04T12:14:41+00:00",
+        "views": "1287057",
+        "link": "https://www.youtube.com/watch?v=FrEqeMeC4ho"
+      }
+    ]
+  },
+  "TED-Ed": {
+    "name": "TED-Ed",
+    "channelId": "UCsooa4yRKGN_zEE8iknghZA",
+    "url": "https://www.youtube.com/channel/UCsooa4yRKGN_zEE8iknghZA",
+    "pageStatus": 200,
+    "title": "TED-Ed",
+    "handle": "@TEDEd",
+    "subsVideosLabel": "23.1 million subscribers, 2.4K videos",
+    "description": "TED-Ed’s mission is to create lessons worth sharing. Feed and expand your curiosity with our award-winning animated shorts - published on YouTube and available with supplemental learning materials on ed.ted.com. Want to suggest an idea for a TED-Ed animation, nominate an educator or animator? Visit our website at: http://ed.ted.com/get_involved. Consider backing us on Patreon. By doing so, you dir",
+    "keywords": "TED TED-Ed TEDEd \"TED Education\" animation \"animated videos\" history math science myths riddles literature poetry psychology education \"mental health\" health space biology physics brain animals music ",
+    "isFamilySafe": true,
+    "tabs": [
+      "Home",
+      "Videos",
+      "Shorts",
+      "Playables",
+      "Courses",
+      "Playlists",
+      "Posts",
+      "Store"
+    ],
+    "hasShortsTab": true,
+    "rssStatus": 200,
+    "recentUploads": [
+      {
+        "videoId": "Jt-18xu2hGg",
+        "title": "Why is it so hard to solve world hunger? - Stephanie H. Smith",
+        "published": "2026-12-17T16:00:08+00:00",
+        "views": "703342",
+        "link": "https://www.youtube.com/watch?v=Jt-18xu2hGg"
+      },
+      {
+        "videoId": "j2IWjZe09q8",
+        "title": "Why does a microphone go eeeEEEeeeeEE? - Shannon Odell",
+        "published": "2026-12-15T16:00:06+00:00",
+        "views": "184204",
+        "link": "https://www.youtube.com/watch?v=j2IWjZe09q8"
+      },
+      {
+        "videoId": "hrISPUpa3sc",
+        "title": "How to walk correctly - Allegra Pearl",
+        "published": "2026-12-08T16:00:56+00:00",
+        "views": "991093",
+        "link": "https://www.youtube.com/watch?v=hrISPUpa3sc"
+      },
+      {
+        "videoId": "y5uNG-0_HpA",
+        "title": "The mystery behind one of the world’s deadliest diseases - Cella Wright",
+        "published": "2026-12-03T16:01:10+00:00",
+        "views": "1419863",
+        "link": "https://www.youtube.com/watch?v=y5uNG-0_HpA"
+      },
+      {
+        "videoId": "o5S5YWSfoK4",
+        "title": "What is borderline personality disorder? - Anees Bahji",
+        "published": "2026-12-01T16:00:54+00:00",
+        "views": "689801",
+        "link": "https://www.youtube.com/watch?v=o5S5YWSfoK4"
+      },
+      {
+        "videoId": "1IVlILdETAw",
+        "title": "What happens if you accidentally eat moldy food? - Josephine Wee",
+        "published": "2026-11-24T16:01:11+00:00",
+        "views": "6083367",
+        "link": "https://www.youtube.com/watch?v=1IVlILdETAw"
+      },
+      {
+        "videoId": "fqL9dt6QHWg",
+        "title": "5 of the most dangerous scientific discoveries - Shannon Odell",
+        "published": "2026-11-19T15:59:54+00:00",
+        "views": "723110",
+        "link": "https://www.youtube.com/watch?v=fqL9dt6QHWg"
+      },
+      {
+        "videoId": "dkocGur84i8",
+        "title": "The three words that power every device you own - Lane Gunderman",
+        "published": "2026-11-17T16:00:59+00:00",
+        "views": "317931",
+        "link": "https://www.youtube.com/watch?v=dkocGur84i8"
+      },
+      {
+        "videoId": "aDblEBU41nA",
+        "title": "Why is pepper such a popular spice? - Carolyn Beans",
+        "published": "2026-11-12T16:01:11+00:00",
+        "views": "589767",
+        "link": "https://www.youtube.com/watch?v=aDblEBU41nA"
+      },
+      {
+        "videoId": "nBVuemyrMgE",
+        "title": "Is salt the most important ingredient in history? - Carolyn Beans",
+        "published": "2026-11-10T16:01:00+00:00",
+        "views": "701838",
+        "link": "https://www.youtube.com/watch?v=nBVuemyrMgE"
+      },
+      {
+        "videoId": "bw5tzcoEG88",
+        "title": "How to effectively use visuals in your presentation",
+        "published": "2026-11-05T16:00:41+00:00",
+        "views": "207920",
+        "link": "https://www.youtube.com/watch?v=bw5tzcoEG88"
+      },
+      {
+        "videoId": "8EtdC9Bjubk",
+        "title": "Can you solve the Billy Bonka riddle? - Edwin F. Meyer",
+        "published": "2026-11-03T16:00:34+00:00",
+        "views": "1236543",
+        "link": "https://www.youtube.com/watch?v=8EtdC9Bjubk"
+      },
+      {
+        "videoId": "8RPK5KwYhgA",
+        "title": "What if you didn’t brush your teeth for a year? - Justin Merritt",
+        "published": "2026-10-29T15:00:29+00:00",
+        "views": "1434212",
+        "link": "https://www.youtube.com/watch?v=8RPK5KwYhgA"
+      },
+      {
+        "videoId": "nXvKDYRvTno",
+        "title": "Scary stories to watch in the dark (if you dare…)",
+        "published": "2026-10-27T15:00:17+00:00",
+        "views": "550493",
+        "link": "https://www.youtube.com/watch?v=nXvKDYRvTno"
+      },
+      {
+        "videoId": "a_4eFB8pPwI",
+        "title": "5 sneaky ways stores get you to spend more",
+        "published": "2026-10-22T15:01:05+00:00",
+        "views": "615607",
+        "link": "https://www.youtube.com/watch?v=a_4eFB8pPwI"
+      }
+    ]
+  },
+  "Free School": {
+    "name": "Free School",
+    "channelId": "UCebMFnw6WxozGmqGekJHOJg",
+    "url": "https://www.youtube.com/channel/UCebMFnw6WxozGmqGekJHOJg",
+    "pageStatus": 200,
+    "title": "Free School",
+    "handle": "@freeschool",
+    "subsVideosLabel": "912 thousand subscribers, 336 videos",
+    "description": "FreeSchool is a safe and friendly place to expose children to famous art, classical music, children's literature, and natural science in an age-appropriate and kid-accessible way. FreeSchool is educational, enriching, and entertaining! Subscribe here and never miss an update - or, if you prefer, visit us on Facebook! https://www.facebook.com/watchFreeSchool",
+    "keywords": "education educational homeschool homeschooling kids children learning biography artists music birds",
+    "isFamilySafe": true,
+    "tabs": [
+      "Home",
+      "Videos",
+      "Shorts",
+      "Playlists"
+    ],
+    "hasShortsTab": true,
+    "rssStatus": 200,
+    "recentUploads": [
+      {
+        "videoId": "TaqsdQADC6s",
+        "title": "Exploring Our Solar System - A FreeSchool Reader Read-Aloud Book For Kids (Solar System Book 1)",
+        "published": "2025-03-10T12:00:41+00:00",
+        "views": "124983",
+        "link": "https://www.youtube.com/watch?v=TaqsdQADC6s"
+      },
+      {
+        "videoId": "sm7O4R1uN9s",
+        "title": "All About the Mayflower for Children: Learn  Facts About the Mayflower for Kids - FreeSchool",
+        "published": "2024-11-25T13:01:05+00:00",
+        "views": "138486",
+        "link": "https://www.youtube.com/watch?v=sm7O4R1uN9s"
+      },
+      {
+        "videoId": "LE8agcLlma8",
+        "title": "What is Snow for Children: How Do Snowflakes Form and Why Does it Snow for Kids - FreeSchool",
+        "published": "2024-11-22T12:30:16+00:00",
+        "views": "233342",
+        "link": "https://www.youtube.com/watch?v=LE8agcLlma8"
+      },
+      {
+        "videoId": "PmFP4K8-3NA",
+        "title": "10 Interesting Facts About Polar Bears for Children: Learn About Polar Bears for Kids - FreeSchool",
+        "published": "2024-11-18T16:31:03+00:00",
+        "views": "103831",
+        "link": "https://www.youtube.com/watch?v=PmFP4K8-3NA"
+      },
+      {
+        "videoId": "TCCP4MCy0Ck",
+        "title": "The Louisiana Purchase for Kids: Facts About the Louisiana Purchase for Children - FreeSchool",
+        "published": "2024-11-15T16:48:54+00:00",
+        "views": "79231",
+        "link": "https://www.youtube.com/watch?v=TCCP4MCy0Ck"
+      },
+      {
+        "videoId": "ul0O3qYXSRQ",
+        "title": "All About Reindeer or Caribou for Kids: Reindeer Facts and Information for Children - FreeSchool",
+        "published": "2024-11-13T13:01:10+00:00",
+        "views": "285117",
+        "link": "https://www.youtube.com/watch?v=ul0O3qYXSRQ"
+      },
+      {
+        "videoId": "zta2y7cAMDk",
+        "title": "Exploring the Grand Canyon for Children: Learn How the Grand Canyon was Formed for Kids - FreeSchool",
+        "published": "2024-11-08T14:01:05+00:00",
+        "views": "130978",
+        "link": "https://www.youtube.com/watch?v=zta2y7cAMDk"
+      },
+      {
+        "videoId": "K-34rankRkw",
+        "title": "10 Interesting Facts About Penguins for Children: Learn About Penguins for Kids - FreeSchool",
+        "published": "2024-11-05T12:53:46+00:00",
+        "views": "150864",
+        "link": "https://www.youtube.com/watch?v=K-34rankRkw"
+      },
+      {
+        "videoId": "1JUtviuiDMg",
+        "title": "\"The Legend of Sleepy Hollow\" by Washington Irving: FreeSchool Abridged Classic - COMPLETE Audiobook",
+        "published": "2024-10-28T18:21:25+00:00",
+        "views": "15974",
+        "link": "https://www.youtube.com/watch?v=1JUtviuiDMg"
+      },
+      {
+        "videoId": "0tpY3sH4YTU",
+        "title": "Lions: Life in the Pride - the Social Structure of the Lion Family - FreeSchool",
+        "published": "2024-10-11T12:00:01+00:00",
+        "views": "45332",
+        "link": "https://www.youtube.com/watch?v=0tpY3sH4YTU"
+      },
+      {
+        "videoId": "qmd6Izx2ZkA",
+        "title": "Egyptian Hieroglyphs and the Rosetta Stone: the Discovery of the Rosetta Stone for Kids - FreeSchool",
+        "published": "2024-10-09T12:01:04+00:00",
+        "views": "115802",
+        "link": "https://www.youtube.com/watch?v=qmd6Izx2ZkA"
+      },
+      {
+        "videoId": "Fu_8KkQagAk",
+        "title": "5 Characteristics of Living Organisms: Qualities of Living Things for Kids - FreeSchool",
+        "published": "2024-10-07T12:00:17+00:00",
+        "views": "58520",
+        "link": "https://www.youtube.com/watch?v=Fu_8KkQagAk"
+      },
+      {
+        "videoId": "HuPGX8ycxlo",
+        "title": "The Ancient Greek Creation Myth: The Origin of the Greek Gods - FreeSchool",
+        "published": "2024-09-28T18:10:15+00:00",
+        "views": "10051",
+        "link": "https://www.youtube.com/watch?v=HuPGX8ycxlo"
+      },
+      {
+        "videoId": "DV8RcGtVP9U",
+        "title": "A FreeSchool Simplified Classic: Jane Eyre by Charlotte Brontë (Sample Chapter) - FreeSchool",
+        "published": "2024-02-10T22:27:53+00:00",
+        "views": "18286",
+        "link": "https://www.youtube.com/watch?v=DV8RcGtVP9U"
+      },
+      {
+        "videoId": "jZlral-M38w",
+        "title": "All About Sea Lions for Kids: Sea Lion Facts and Information for Children - FreeSchool",
+        "published": "2023-03-20T12:00:27+00:00",
+        "views": "350858",
+        "link": "https://www.youtube.com/watch?v=jZlral-M38w"
+      }
+    ]
+  },
+  "Learning Junction": {
+    "name": "Learning Junction",
+    "channelId": "UCkuJJrqFRjR_8VD_fpX7L6g",
+    "url": "https://www.youtube.com/channel/UCkuJJrqFRjR_8VD_fpX7L6g",
+    "pageStatus": 200,
+    "title": "learning junction",
+    "handle": "@learningjunction",
+    "subsVideosLabel": "476 thousand subscribers, 318 videos",
+    "description": "Welcome to the LEARNING JUNCTION on YouTube. This is a channel for everyone who wants to enjoy a wide range of animated videos. Your child however has multiple options to learn short stories, nursery rhymes, science lessons and jokes too....And everything in a fun and easy way. Please support us by subscribing to our channel and don't forget to share the videos. For videos go to: https://www.youtu",
+    "keywords": "\"Learning Junction\" Kids Cartoon Children \"Primary Education\" School \"School Topics\" \"School Education\" \"Kids Education\" \"Video for Kids\" \"Study Materials\" \"Easy Kids Study Videos\" \"Video for School K",
+    "isFamilySafe": true,
+    "tabs": [
+      "Home",
+      "Videos",
+      "Shorts",
+      "Playlists"
+    ],
+    "hasShortsTab": true,
+    "rssStatus": 200,
+    "recentUploads": [
+      {
+        "videoId": "hBKruPGcKUE",
+        "title": "Formation of Earth - How Our Planet Was Born! - The Incredible Story",
+        "published": "2026-11-22T12:45:12+00:00",
+        "views": "4303",
+        "link": "https://www.youtube.com/watch?v=hBKruPGcKUE"
+      },
+      {
+        "videoId": "yiaiPVIBYrY",
+        "title": "What Is Artificial Intelligence (AI)? - AI Explained for Kids - How Does AI Work?",
+        "published": "2026-10-30T11:26:03+00:00",
+        "views": "3465",
+        "link": "https://www.youtube.com/watch?v=yiaiPVIBYrY"
+      },
+      {
+        "videoId": "0GI1_iDnAPU",
+        "title": "Dragonfly Life Cycle for Kids - From Egg to Dragonfly + Fun Facts and more...! - Learning Junction",
+        "published": "2026-09-30T11:18:21+00:00",
+        "views": "4796",
+        "link": "https://www.youtube.com/watch?v=0GI1_iDnAPU"
+      },
+      {
+        "videoId": "L2TsuZY3vYs",
+        "title": "Why Do Animals Glow? - Bioluminescence Explained for Kids - Learning Junction #animals #kids",
+        "published": "2026-08-26T07:38:31+00:00",
+        "views": "5311",
+        "link": "https://www.youtube.com/watch?v=L2TsuZY3vYs"
+      },
+      {
+        "videoId": "JGRggEvG_Zk",
+        "title": "What If Earth Lost All Its FUEL? - The Day Everything Stopped! - What Happens Next Will Surprise You",
+        "published": "2026-07-12T08:24:04+00:00",
+        "views": "4844",
+        "link": "https://www.youtube.com/watch?v=JGRggEvG_Zk"
+      },
+      {
+        "videoId": "qNxMDEbAIBA",
+        "title": "What Are Microbes? | The Hidden World Inside You! |Fun Microbes Facts Kids Will Love #youtube #kids",
+        "published": "2026-04-23T13:47:29+00:00",
+        "views": "8947",
+        "link": "https://www.youtube.com/watch?v=qNxMDEbAIBA"
+      },
+      {
+        "videoId": "jFv4nDETvLM",
+        "title": "Amazing Vultures! Why Do They Eat Dead Animals? | Fun Animal Facts for Kids #vultures #youtube",
+        "published": "2026-04-07T18:00:39+00:00",
+        "views": "4739",
+        "link": "https://www.youtube.com/watch?v=jFv4nDETvLM"
+      },
+      {
+        "videoId": "LgV8A0jRvY4",
+        "title": "Types of Rainbows | You’ve Seen ONE… But There Are SIX?! | Learning Junction",
+        "published": "2026-03-19T07:50:57+00:00",
+        "views": "6726",
+        "link": "https://www.youtube.com/watch?v=LgV8A0jRvY4"
+      },
+      {
+        "videoId": "iD-m4wrrrV4",
+        "title": "Types of Beaks & What They Do? - How Bird Beaks Work! - Amazing Adaptations in Birds",
+        "published": "2026-02-28T16:21:53+00:00",
+        "views": "15211",
+        "link": "https://www.youtube.com/watch?v=iD-m4wrrrV4"
+      },
+      {
+        "videoId": "qs7QsH04cX0",
+        "title": "What is Decomposition? | Process, Types & Importance | Decomposition Explained | Learning Junction",
+        "published": "2026-02-16T12:07:39+00:00",
+        "views": "20319",
+        "link": "https://www.youtube.com/watch?v=qs7QsH04cX0"
+      },
+      {
+        "videoId": "Wrix9YFXdTI",
+        "title": "Types of Soil Fauna - Animals that live in the soil - What is Soil? - Importance of Soil and more...",
+        "published": "2026-01-30T18:21:06+00:00",
+        "views": "9218",
+        "link": "https://www.youtube.com/watch?v=Wrix9YFXdTI"
+      },
+      {
+        "videoId": "SUHDJtTKskI",
+        "title": "Why Are Leaves Green? - Nature’s Biggest Secret Revealed! - Learning Junction #youtube",
+        "published": "2026-01-16T10:57:05+00:00",
+        "views": "8175",
+        "link": "https://www.youtube.com/watch?v=SUHDJtTKskI"
+      },
+      {
+        "videoId": "DAPQIb3DHxE",
+        "title": "Why Is Winter Cold? - Why do we feel cold in winter? - Why does it get so cold in winter? #youtube",
+        "published": "2025-12-16T12:21:08+00:00",
+        "views": "7345",
+        "link": "https://www.youtube.com/watch?v=DAPQIb3DHxE"
+      },
+      {
+        "videoId": "kSxE1mPTr5s",
+        "title": "How do Chameleons Change Color? - Why Chameleons are so Cool? - The Amazing Science of Chameleons",
+        "published": "2025-11-27T08:01:58+00:00",
+        "views": "6813",
+        "link": "https://www.youtube.com/watch?v=kSxE1mPTr5s"
+      },
+      {
+        "videoId": "FzQzzfKUr58",
+        "title": "Basic Needs of Animals - What do Animals Need? - What Animals Need - Video for Kids #youtube",
+        "published": "2025-10-31T11:44:35+00:00",
+        "views": "18864",
+        "link": "https://www.youtube.com/watch?v=FzQzzfKUr58"
+      }
+    ]
+  },
+  "Kiddopedia": {
+    "name": "Kiddopedia",
+    "channelId": "UCFU1IubzLAHnoPA8uRt-SMA",
+    "url": "https://www.youtube.com/channel/UCFU1IubzLAHnoPA8uRt-SMA",
+    "pageStatus": 200,
+    "title": "Kiddopedia",
+    "handle": "@kiddopedia",
+    "subsVideosLabel": "1.39 million subscribers, 414 videos",
+    "description": "Kiddopedia is a YouTube channel to find family-friendly educational videos. Our videos are intended for children as well as for adults to help them learn about different subjects such as animals, countries, flags, famous artworks, and English vocabulary. We are using lists of video clips and photographs and talk over them to bring the best educational value for our audience. In some of the videos,",
+    "keywords": "\"educational videos for kids\" \"animal videos for kids\" \"children learn animals\" \"children learn objects\" \"learn animals\" \"animal videos\" \"animal sounds\" \"vehicle sounds\" vocabulary \"learn english\" cou",
+    "isFamilySafe": true,
+    "tabs": [
+      "Home",
+      "Videos",
+      "Shorts",
+      "Playlists",
+      "Posts"
+    ],
+    "hasShortsTab": true,
+    "rssStatus": 200,
+    "recentUploads": [
+      {
+        "videoId": "OBBwi6ftdB4",
+        "title": "Farm Animals Names and Sounds for Kids to Learn | Farm Animals for Toddlers",
+        "published": "2026-11-09T22:15:34+00:00",
+        "views": "69516",
+        "link": "https://www.youtube.com/watch?v=OBBwi6ftdB4"
+      },
+      {
+        "videoId": "vLDosPJkF7I",
+        "title": "Learn 20 Amazing OCEAN ANIMALS for Kids - Fun & Interesting Facts for Toddlers & Kindergarten",
+        "published": "2025-04-30T11:01:35+00:00",
+        "views": "288959",
+        "link": "https://www.youtube.com/watch?v=vLDosPJkF7I"
+      },
+      {
+        "videoId": "jMY95EzJUh8",
+        "title": "Kiddopedia Channel Trailer | Family-friendly Educational Videos",
+        "published": "2023-10-11T12:00:41+00:00",
+        "views": "162085",
+        "link": "https://www.youtube.com/watch?v=jMY95EzJUh8"
+      },
+      {
+        "videoId": "3VLaBqz_DNo",
+        "title": "GRANIVOROUS ANIMALS Names and Sounds | Learn Granivore Animals",
+        "published": "2023-10-03T12:00:03+00:00",
+        "views": "426688",
+        "link": "https://www.youtube.com/watch?v=3VLaBqz_DNo"
+      },
+      {
+        "videoId": "nrtYkd-11tI",
+        "title": "Show me Aquatic Mammals Game for Kids - Where is the Animal?",
+        "published": "2023-09-30T12:00:45+00:00",
+        "views": "780981",
+        "link": "https://www.youtube.com/watch?v=nrtYkd-11tI"
+      },
+      {
+        "videoId": "JURBZBL5tb4",
+        "title": "TOP 10 Tallest Animals in The World | Which is The Tallest Animal in The World?",
+        "published": "2023-09-26T12:00:23+00:00",
+        "views": "406579",
+        "link": "https://www.youtube.com/watch?v=JURBZBL5tb4"
+      },
+      {
+        "videoId": "erYdb1GDQFg",
+        "title": "Show me the Hoofed Animals Game for Kids - Where is the Animal?",
+        "published": "2023-06-15T13:00:32+00:00",
+        "views": "580651",
+        "link": "https://www.youtube.com/watch?v=erYdb1GDQFg"
+      },
+      {
+        "videoId": "OkNtG3JAaj0",
+        "title": "Guess the AUSTRALIAN ANIMALS from Their Shadow | Quiz Game for Kids, Preschoolers and Kindergarten",
+        "published": "2023-06-13T13:00:18+00:00",
+        "views": "287315",
+        "link": "https://www.youtube.com/watch?v=OkNtG3JAaj0"
+      },
+      {
+        "videoId": "IsJn3ggP6A0",
+        "title": "SEASONS OF THE YEAR for Kids | Learn Spring, Summer, Autumn, and Winter",
+        "published": "2023-06-07T13:00:12+00:00",
+        "views": "251408",
+        "link": "https://www.youtube.com/watch?v=IsJn3ggP6A0"
+      },
+      {
+        "videoId": "x3xYQ-s3TG4",
+        "title": "Guess the Animal Footprints Game | Animal Tracks Quiz Game for Kids, Preschoolers, and Kindergarten",
+        "published": "2023-06-05T13:00:41+00:00",
+        "views": "322894",
+        "link": "https://www.youtube.com/watch?v=x3xYQ-s3TG4"
+      },
+      {
+        "videoId": "zEutNoVEZvs",
+        "title": "Guess the INSECTS from Their Shadow | Quiz Game for Kids, Preschoolers and Kindergarten",
+        "published": "2023-06-03T13:00:47+00:00",
+        "views": "658860",
+        "link": "https://www.youtube.com/watch?v=zEutNoVEZvs"
+      },
+      {
+        "videoId": "ax5GujB0XZM",
+        "title": "Guess the Animal from Close up Picture | Guess the Animal Game for Kids, Preschoolers and Toddlers",
+        "published": "2023-06-01T13:00:04+00:00",
+        "views": "220480",
+        "link": "https://www.youtube.com/watch?v=ax5GujB0XZM"
+      },
+      {
+        "videoId": "i8-rn_DVbP4",
+        "title": "Guess the Musical Instruments from Their Shadow | Quiz Game for Kids, Preschoolers, and Kindergarten",
+        "published": "2023-05-30T13:00:34+00:00",
+        "views": "1528482",
+        "link": "https://www.youtube.com/watch?v=i8-rn_DVbP4"
+      },
+      {
+        "videoId": "R-Jqo2gyM8I",
+        "title": "Invertebrate Animals | Learn Names and Sounds of Invertebrate Animals for Children",
+        "published": "2023-05-26T13:00:28+00:00",
+        "views": "344679",
+        "link": "https://www.youtube.com/watch?v=R-Jqo2gyM8I"
+      },
+      {
+        "videoId": "yEdAuw-pLg0",
+        "title": "Show me the Rodents and Reptiles Game for Kids - Where is the animal?",
+        "published": "2023-05-24T13:00:49+00:00",
+        "views": "422677",
+        "link": "https://www.youtube.com/watch?v=yEdAuw-pLg0"
+      }
+    ]
+  },
+  "Woohoo Storytime": {
+    "name": "Woohoo Storytime",
+    "channelId": "UCOqnAEejGqVwzTBOVz9DhZA",
+    "url": "https://www.youtube.com/channel/UCOqnAEejGqVwzTBOVz9DhZA",
+    "pageStatus": 200,
+    "title": "",
+    "handle": "",
+    "subsVideosLabel": "",
+    "description": "",
+    "keywords": "",
+    "tabs": [],
+    "hasShortsTab": false,
+    "rssStatus": 200,
+    "recentUploads": [
+      {
+        "videoId": "uiSrWAQ0hqU",
+        "title": "Hard Work Pays Off, Roys Bedoys! Everyone Finished Except HIM! 😳 - Read Aloud Children's Books",
+        "published": "2026-12-12T12:00:12+00:00",
+        "views": "122538",
+        "link": "https://www.youtube.com/watch?v=uiSrWAQ0hqU"
+      },
+      {
+        "videoId": "LAXhtxMJwJM",
+        "title": "PUT THE PHONE DOWN, ROYS BEDOYS! 📱 15 Mins of Screen Time, Social Media & Online Kindness",
+        "published": "2026-12-05T12:00:30+00:00",
+        "views": "132808",
+        "link": "https://www.youtube.com/watch?v=LAXhtxMJwJM"
+      },
+      {
+        "videoId": "M3gEqYTcGSU",
+        "title": "Be Thankful, Roys Bedoys! He Lost EVERYTHING?! 😳 | Faith Quest #13 | Read Aloud Children's Books",
+        "published": "2026-11-26T12:00:04+00:00",
+        "views": "283332",
+        "link": "https://www.youtube.com/watch?v=M3gEqYTcGSU"
+      },
+      {
+        "videoId": "NUb_HpqFp4w",
+        "title": "RESPECT NATURE & TRAVEL SAFE, ROYS BEDOYS! 🌲 15 Mins of Outdoor Rules & Road Trip Manners",
+        "published": "2026-11-21T20:30:07+00:00",
+        "views": "194450",
+        "link": "https://www.youtube.com/watch?v=NUb_HpqFp4w"
+      },
+      {
+        "videoId": "X43Aiu3Fsv8",
+        "title": "It's Just a Disagreement, Roys Bedoys! He Lost a Friend Over THIS?! 😳 - Read Aloud Children's Books",
+        "published": "2026-11-14T12:00:10+00:00",
+        "views": "411855",
+        "link": "https://www.youtube.com/watch?v=X43Aiu3Fsv8"
+      },
+      {
+        "videoId": "z3wTGKps6qk",
+        "title": "CELEBRATE & BE GRATEFUL, ROYS BEDOYS! 🎁 15 Mins of Holidays, Family Love & Gratitude",
+        "published": "2026-11-07T12:00:24+00:00",
+        "views": "144664",
+        "link": "https://www.youtube.com/watch?v=z3wTGKps6qk"
+      },
+      {
+        "videoId": "RYORKm8FDYA",
+        "title": "Be Mindful With Your Phone, Roys Bedoys! Everyone Got ANNOYED! 😤- Read Aloud Children's Books",
+        "published": "2026-10-31T11:00:21+00:00",
+        "views": "559887",
+        "link": "https://www.youtube.com/watch?v=RYORKm8FDYA"
+      },
+      {
+        "videoId": "m65dnTnRgrE",
+        "title": "Roys Bedoys Learns Good Sportsmanship! ⚽ 15 Minute Character Building Stories for Kids",
+        "published": "2026-10-24T11:00:36+00:00",
+        "views": "193171",
+        "link": "https://www.youtube.com/watch?v=m65dnTnRgrE"
+      },
+      {
+        "videoId": "fX1w5UdZvWA",
+        "title": "Roys Bedoys Learns Patience & Self-Reliance! 15 Minute Kids Character Building - Children's Books",
+        "published": "2026-10-17T11:00:34+00:00",
+        "views": "526303",
+        "link": "https://www.youtube.com/watch?v=fX1w5UdZvWA"
+      },
+      {
+        "videoId": "F6NFuLjOvA0",
+        "title": "Centers Have Rules, Roys Bedoys! He REFUSED to Switch! 😤 - Read Aloud Children's Books",
+        "published": "2026-10-10T11:00:36+00:00",
+        "views": "1603629",
+        "link": "https://www.youtube.com/watch?v=F6NFuLjOvA0"
+      },
+      {
+        "videoId": "FBEjXKnYipU",
+        "title": "BE A GOOD CITIZEN, ROYS BEDOYS! 🤝 Public Manners & Community Etiquette (14 Min Compilation)",
+        "published": "2026-10-03T11:00:35+00:00",
+        "views": "335293",
+        "link": "https://www.youtube.com/watch?v=FBEjXKnYipU"
+      },
+      {
+        "videoId": "X9xzfQSYrRc",
+        "title": "Words Can Hurt, Roys Bedoys! He Made Loys Cry 😢 - Read Aloud Children's Books",
+        "published": "2026-09-26T11:00:37+00:00",
+        "views": "1572417",
+        "link": "https://www.youtube.com/watch?v=X9xzfQSYrRc"
+      },
+      {
+        "videoId": "E0hwX1jCbEs",
+        "title": "Respecting Others' Things & Personal Boundaries - 14 Minutes Roys Bedoys Compilation",
+        "published": "2026-09-19T11:00:11+00:00",
+        "views": "568558",
+        "link": "https://www.youtube.com/watch?v=E0hwX1jCbEs"
+      },
+      {
+        "videoId": "2Gjz8IZ33dk",
+        "title": "What do you have there, Roys Bedoys?! - Playlist 11 & Compilation - Read Aloud Children's Books",
+        "published": "2026-09-12T11:00:12+00:00",
+        "views": "483370",
+        "link": "https://www.youtube.com/watch?v=2Gjz8IZ33dk"
+      },
+      {
+        "videoId": "fP_dUbjTyww",
+        "title": "That’s Not Food, Roys Bedoys! Don’t Eat That! | Kids Safety Story - Read Aloud Children's Books",
+        "published": "2026-09-05T11:00:39+00:00",
+        "views": "1348139",
+        "link": "https://www.youtube.com/watch?v=fP_dUbjTyww"
+      }
+    ]
+  },
+  "Kids Academy": {
+    "name": "Kids Academy",
+    "channelId": "UCqb89GqploCXgz4lsdR-_ww",
+    "url": "https://www.youtube.com/channel/UCqb89GqploCXgz4lsdR-_ww",
+    "pageStatus": 200,
+    "title": "Kids Academy",
+    "handle": "@KidsAcademyCom",
+    "subsVideosLabel": "1.37 million subscribers, 1K videos",
+    "description": "👋 Try FREE Month ➡️ http://surl.li/dwgkaw Learning Website for Pre-K to 3rd Grade. ",
+    "keywords": "\"Kids academy\" kidsacademy \"finger family\" \"daddy finger song\" \"hickory dickory dock\" \"counting numbers for kids\" \"learning numbers for toddlers\" \"learning numbers\" \"chess for kids\" \"videos for kids\" ",
+    "isFamilySafe": true,
+    "tabs": [
+      "Home",
+      "Videos",
+      "Shorts",
+      "Podcasts",
+      "Courses",
+      "Playlists",
+      "Posts"
+    ],
+    "hasShortsTab": true,
+    "rssStatus": 200,
+    "recentUploads": [
+      {
+        "videoId": "zS47APg3WQE",
+        "title": "3D Paper Snowflakes ❄️ Easy Winter Craft for Kids",
+        "published": "2026-12-21T17:00:01+00:00",
+        "views": "7",
+        "link": "https://www.youtube.com/shorts/zS47APg3WQE"
+      },
+      {
+        "videoId": "RAQlz1d9ufE",
+        "title": "How To Make a Paper Snowflake | Easy Christmas Crafts For Kids",
+        "published": "2026-12-21T14:00:24+00:00",
+        "views": "199",
+        "link": "https://www.youtube.com/watch?v=RAQlz1d9ufE"
+      },
+      {
+        "videoId": "BnulSBbpPJc",
+        "title": "Japanese Paper Dolls 🎎 Easy Paper Craft for Kids",
+        "published": "2026-12-20T17:00:29+00:00",
+        "views": "149",
+        "link": "https://www.youtube.com/shorts/BnulSBbpPJc"
+      },
+      {
+        "videoId": "IwbuHftoqFY",
+        "title": "3D Paper Snowflake | Easy Christmas Crafts For Kids",
+        "published": "2026-12-20T14:00:13+00:00",
+        "views": "586",
+        "link": "https://www.youtube.com/watch?v=IwbuHftoqFY"
+      },
+      {
+        "videoId": "9TVRh2JzL6Y",
+        "title": "3D Paper Christmas Tree 🎄 Easy Holiday Craft for Kids",
+        "published": "2026-12-19T18:00:07+00:00",
+        "views": "220",
+        "link": "https://www.youtube.com/shorts/9TVRh2JzL6Y"
+      },
+      {
+        "videoId": "BjWYoa4VeMA",
+        "title": "DIY Holiday Decor: How to Make a Cute Paper Angel ✨ Christmas DIY",
+        "published": "2026-12-19T15:00:15+00:00",
+        "views": "2003",
+        "link": "https://www.youtube.com/watch?v=BjWYoa4VeMA"
+      },
+      {
+        "videoId": "XVBwfg2ZMAE",
+        "title": "Merry Mistletoe Bells 🔔 Easy Paper Christmas Craft for Kids",
+        "published": "2026-12-19T14:00:11+00:00",
+        "views": "214",
+        "link": "https://www.youtube.com/shorts/XVBwfg2ZMAE"
+      },
+      {
+        "videoId": "A-9D92mba94",
+        "title": "DIY Paper Penguin 🐧 Easy Christmas Craft for Kids",
+        "published": "2026-12-18T17:00:01+00:00",
+        "views": "405",
+        "link": "https://www.youtube.com/shorts/A-9D92mba94"
+      },
+      {
+        "videoId": "53mCTSkUKB0",
+        "title": "How To Make A Cute Christmas Tree! | Christmas Paper Crafts For Kids",
+        "published": "2026-12-18T14:00:17+00:00",
+        "views": "815",
+        "link": "https://www.youtube.com/watch?v=53mCTSkUKB0"
+      },
+      {
+        "videoId": "5nStkSB_vpM",
+        "title": "Make a Cute Paper Gnome! 🎄 Easy Christmas Craft for Kids",
+        "published": "2026-12-17T17:00:32+00:00",
+        "views": "517",
+        "link": "https://www.youtube.com/shorts/5nStkSB_vpM"
+      },
+      {
+        "videoId": "f88xKjg7mow",
+        "title": "How To Make Easy Merry Bells For Kids | Simple DIY Christmas Projects",
+        "published": "2026-12-17T15:00:07+00:00",
+        "views": "568",
+        "link": "https://www.youtube.com/watch?v=f88xKjg7mow"
+      },
+      {
+        "videoId": "g6glxeQrDYc",
+        "title": "Christmas DIY  | Make Your Own Penguin Friend! 🐧 Fun & Simple Christmas Craft",
+        "published": "2026-12-16T14:00:11+00:00",
+        "views": "820",
+        "link": "https://www.youtube.com/watch?v=g6glxeQrDYc"
+      },
+      {
+        "videoId": "URtdeZHL0mE",
+        "title": "We Wish You a Merry Christmas! 🎄 Animated Holiday Songs for Toddlers",
+        "published": "2026-12-15T15:00:09+00:00",
+        "views": "14690",
+        "link": "https://www.youtube.com/watch?v=URtdeZHL0mE"
+      },
+      {
+        "videoId": "oi9lHIkQc1Y",
+        "title": "How to Make a Cute Christmas Elves with Paper! 🍄 Easy Christmas DIY",
+        "published": "2026-12-15T14:00:12+00:00",
+        "views": "1640",
+        "link": "https://www.youtube.com/watch?v=oi9lHIkQc1Y"
+      },
+      {
+        "videoId": "8m4bt6gVcno",
+        "title": "Learn the Letter T! | Fun Phonics for Kids",
+        "published": "2026-12-09T18:14:08+00:00",
+        "views": "4787",
+        "link": "https://www.youtube.com/watch?v=8m4bt6gVcno"
+      }
+    ]
+  }
+}
