@@ -1,0 +1,81 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Almost Got Me — Cast</title>
+<style>
+html,body{margin:0;background:#14121F;overflow:hidden}
+canvas{display:block}
+</style></head><body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+import { drawNora, drawSlick, AGM } from "../lib/cast.js";
+const c=document.getElementById("c"), x=c.getContext("2d");
+const W=1920,H=1080;
+// backdrop
+const bg=x.createLinearGradient(0,0,0,H); bg.addColorStop(0,"#1B1730"); bg.addColorStop(1,"#100E1A");
+x.fillStyle=bg; x.fillRect(0,0,W,H);
+// subtle halftone dots
+x.fillStyle="rgba(255,255,255,0.035)";
+for(let yy=20;yy<H;yy+=34)for(let xx=(Math.floor(yy/34)%2?17:0);xx<W;xx+=34){x.beginPath();x.arc(xx,yy,2,0,7);x.fill();}
+// header
+x.fillStyle="#FFF1D8"; x.font="900 64px 'Trebuchet MS',sans-serif"; x.textBaseline="alphabetic";
+x.fillText("ALMOST GOT ME", 70, 96);
+x.fillStyle="#FF5D47"; x.fillText("·", 700, 96);
+x.fillStyle="#9C93C4"; x.font="700 30px 'Trebuchet MS',sans-serif";
+x.fillText("ORIGINAL RECURRING CAST  /  NO EXISTING CARTOON COPIED", 740, 92);
+
+// accent bars under header
+x.fillStyle="#FF5D47"; x.fillRect(70,118,180,8);
+x.fillStyle="#F5B942"; x.fillRect(262,118,90,8);
+x.fillStyle="#1F9A96"; x.fillRect(364,118,60,8);
+x.fillStyle="#7A4CD8"; x.fillRect(436,118,40,8);
+
+// divider
+x.strokeStyle="rgba(255,255,255,0.14)"; x.lineWidth=2; x.beginPath(); x.moveTo(960,150); x.lineTo(960,1030); x.stroke();
+
+function label(txt, sub, cx, y, col){
+  x.textAlign="center";
+  x.fillStyle=col; x.font="900 30px 'Trebuchet MS',sans-serif"; x.fillText(txt,cx,y);
+  x.fillStyle="#AFA6D6"; x.font="600 20px 'Trebuchet MS',sans-serif"; x.fillText(sub,cx,y+28);
+  x.textAlign="left";
+}
+
+// ---- NORA (left) ----
+x.fillStyle="rgba(31,154,150,0.10)"; x.beginPath(); x.roundRect(40,150,900,900,28); x.fill();
+x.strokeStyle="rgba(31,154,150,0.55)"; x.lineWidth=3; x.stroke();
+x.fillStyle="#5FD6CF"; x.font="900 26px 'Trebuchet MS',sans-serif"; x.fillText("NORA", 72, 196);
+x.fillStyle="#CFC7EE"; x.font="600 21px 'Trebuchet MS',sans-serif"; x.fillText("THE TARGET — warm amber, teal glasses, gold scarf, coral tote", 160, 196);
+
+const nY=800, nS=0.80;
+drawNora(x,{x:160,y:nY,s:nS,expr:"neutral",pose:{armL:16,armR:22}});
+drawNora(x,{x:380,y:nY,s:nS,expr:"worried",pose:{armL:26,armR:118}});
+drawNora(x,{x:610,y:nY,s:nS,expr:"skeptical",pose:{armL:14,armR:58}});
+drawNora(x,{x:840,y:nY,s:nS,expr:"relieved",pose:{armL:22,armR:150}});
+label("NEUTRAL","default",160,880,"#FFF1D8");
+label("WORRIED","trap lands",380,880,"#FFF1D8");
+label("SKEPTICAL","the tell",610,880,"#FFF1D8");
+label("RELIEVED","she stopped",840,880,"#FFF1D8");
+
+// ---- SLICK (right) ----
+x.fillStyle="rgba(122,76,216,0.12)"; x.beginPath(); x.roundRect(1000,150,880,900,28); x.fill();
+x.strokeStyle="rgba(122,76,216,0.6)"; x.lineWidth=3; x.stroke();
+x.fillStyle="#B99BFF"; x.font="900 26px 'Trebuchet MS',sans-serif"; x.fillText("SLICK", 1032, 196);
+x.fillStyle="#CFC7EE"; x.font="600 21px 'Trebuchet MS',sans-serif"; x.fillText("THE SCAMMER — lanky violet, cream smile-mask, red string, gold pin", 1150, 196);
+
+const sY=810, sS=0.78;
+drawSlick(x,{x:1120,y:sY,s:sS,expr:"smooth",mask:1,pose:{armL:34,armR:68,armRExtend:44}});
+drawSlick(x,{x:1390,y:sY,s:sS,expr:"panic",mask:0.55,pose:{armL:64,armR:106,armRExtend:0}});
+drawSlick(x,{x:1670,y:sY,s:sS,expr:"busted",mask:0,pose:{armL:42,armR:140}});
+label("SMOOTH","mask on",1120,900,"#FFF1D8");
+label("PANIC","mask slips",1390,900,"#FFF1D8");
+label("BUSTED","mask off",1670,900,"#FFF1D8");
+
+// footer palette
+const sw=[["#F4B95B","Nora skin"],["#238A8E","Teal coat"],["#F5B942","Gold scarf"],["#FF5D47","Coral tote"],["#2B2238","Hair"],["#7A4CD8","Slick"],["#4D2C9C","Slick deep"],["#FFF1D8","Mask / cream"],["#E5483B","Red string"]];
+let px=70;
+for(const [col,name] of sw){
+  x.beginPath(); x.roundRect(px,1000,46,46,10); x.fillStyle=col; x.fill(); x.strokeStyle="rgba(255,255,255,0.35)"; x.lineWidth=2; x.stroke();
+  x.fillStyle="#BCB3DD"; x.font="600 17px 'Trebuchet MS',sans-serif"; x.fillText(name,px+56,1030);
+  px+=56+Math.max(90, x.measureText(name).width+26);
+}
+window.SHEET_READY=true;
+</script>
+</body></html>

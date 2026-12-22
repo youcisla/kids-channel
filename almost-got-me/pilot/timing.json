@@ -1,0 +1,2629 @@
+{
+  "schemaVersion": "2.0",
+  "productionId": "agm-pilot-boss-giftcards",
+  "duration": 69.082,
+  "fps": 30,
+  "sampleRate": 48000,
+  "scenes": [
+    {
+      "id": "s1_hook",
+      "start": 0.0,
+      "end": 5.249,
+      "environment": "phoneglow"
+    },
+    {
+      "id": "s2_chase",
+      "start": 5.249,
+      "end": 24.488,
+      "environment": "megastore"
+    },
+    {
+      "id": "s3_warning",
+      "start": 24.488,
+      "end": 43.539,
+      "environment": "megastore"
+    },
+    {
+      "id": "s4_one_thing",
+      "start": 43.539,
+      "end": 59.891,
+      "environment": "office"
+    },
+    {
+      "id": "s5_cta",
+      "start": 59.891,
+      "end": 69.082,
+      "environment": "storefront"
+    }
+  ],
+  "lines": [
+    {
+      "id": "n1",
+      "sceneId": "s1_hook",
+      "speaker": "nora",
+      "text": "Five gift cards? Right now? My boss says it's urgent!",
+      "start": 0.15,
+      "end": 3.499,
+      "dur": 3.349,
+      "words": [
+        {
+          "text": "Five",
+          "start": 0.2,
+          "end": 0.496
+        },
+        {
+          "text": "gift",
+          "start": 0.496,
+          "end": 0.792
+        },
+        {
+          "text": "cards?",
+          "start": 0.792,
+          "end": 1.265
+        },
+        {
+          "text": "Right",
+          "start": 1.265,
+          "end": 1.635
+        },
+        {
+          "text": "now?",
+          "start": 1.635,
+          "end": 1.96
+        },
+        {
+          "text": "My",
+          "start": 1.96,
+          "end": 2.108
+        },
+        {
+          "text": "boss",
+          "start": 2.108,
+          "end": 2.404
+        },
+        {
+          "text": "says",
+          "start": 2.404,
+          "end": 2.7
+        },
+        {
+          "text": "it's",
+          "start": 2.7,
+          "end": 2.922
+        },
+        {
+          "text": "urgent!",
+          "start": 2.922,
+          "end": 3.469
+        }
+      ],
+      "cues": [
+        {
+          "start": 0.2,
+          "end": 1.255,
+          "text": "Five gift cards?",
+          "words": [
+            {
+              "text": "Five",
+              "start": 0.2,
+              "end": 0.496
+            },
+            {
+              "text": "gift",
+              "start": 0.496,
+              "end": 0.792
+            },
+            {
+              "text": "cards?",
+              "start": 0.792,
+              "end": 1.265
+            }
+          ]
+        },
+        {
+          "start": 1.265,
+          "end": 1.95,
+          "text": "Right now?",
+          "words": [
+            {
+              "text": "Right",
+              "start": 1.265,
+              "end": 1.635
+            },
+            {
+              "text": "now?",
+              "start": 1.635,
+              "end": 1.96
+            }
+          ]
+        },
+        {
+          "start": 1.96,
+          "end": 3.499,
+          "text": "My boss says it's urgent!",
+          "words": [
+            {
+              "text": "My",
+              "start": 1.96,
+              "end": 2.108
+            },
+            {
+              "text": "boss",
+              "start": 2.108,
+              "end": 2.404
+            },
+            {
+              "text": "says",
+              "start": 2.404,
+              "end": 2.7
+            },
+            {
+              "text": "it's",
+              "start": 2.7,
+              "end": 2.922
+            },
+            {
+              "text": "urgent!",
+              "start": 2.922,
+              "end": 3.469
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.108,
+        0.865,
+        0.907,
+        1.0,
+        0.335,
+        0.949,
+        0.423,
+        0.35,
+        0.726,
+        0.729,
+        0.551,
+        0.514,
+        0.56,
+        0.519,
+        0.058,
+        0.108,
+        0.97,
+        0.684,
+        0.917,
+        0.745,
+        0.738,
+        0.187,
+        0.06,
+        0.045,
+        0.423,
+        1.0,
+        0.922,
+        1.0,
+        0.898,
+        0.673,
+        0.863,
+        0.709,
+        0.689,
+        0.612,
+        0.94,
+        0.647,
+        0.625,
+        0.397,
+        0.409,
+        0.11
+      ],
+      "timingMethod": "char-weight-estimate",
+      "emote": "worried",
+      "gesture": "phone"
+    },
+    {
+      "id": "s1",
+      "sceneId": "s2_chase",
+      "speaker": "slick",
+      "text": "It's me, your boss! Buy five gift cards and send me the numbers on the back. Fast! And don't tell anyone!",
+      "start": 5.599,
+      "end": 11.541,
+      "dur": 5.942,
+      "words": [
+        {
+          "text": "It's",
+          "start": 5.649,
+          "end": 5.856
+        },
+        {
+          "text": "me,",
+          "start": 5.856,
+          "end": 6.09
+        },
+        {
+          "text": "your",
+          "start": 6.09,
+          "end": 6.366
+        },
+        {
+          "text": "boss!",
+          "start": 6.366,
+          "end": 6.739
+        },
+        {
+          "text": "Buy",
+          "start": 6.739,
+          "end": 6.946
+        },
+        {
+          "text": "five",
+          "start": 6.946,
+          "end": 7.221
+        },
+        {
+          "text": "gift",
+          "start": 7.221,
+          "end": 7.497
+        },
+        {
+          "text": "cards",
+          "start": 7.497,
+          "end": 7.842
+        },
+        {
+          "text": "and",
+          "start": 7.842,
+          "end": 8.049
+        },
+        {
+          "text": "send",
+          "start": 8.049,
+          "end": 8.325
+        },
+        {
+          "text": "me",
+          "start": 8.325,
+          "end": 8.463
+        },
+        {
+          "text": "the",
+          "start": 8.463,
+          "end": 8.67
+        },
+        {
+          "text": "numbers",
+          "start": 8.67,
+          "end": 9.152
+        },
+        {
+          "text": "on",
+          "start": 9.152,
+          "end": 9.29
+        },
+        {
+          "text": "the",
+          "start": 9.29,
+          "end": 9.497
+        },
+        {
+          "text": "back.",
+          "start": 9.497,
+          "end": 9.87
+        },
+        {
+          "text": "Fast!",
+          "start": 9.87,
+          "end": 10.242
+        },
+        {
+          "text": "And",
+          "start": 10.242,
+          "end": 10.449
+        },
+        {
+          "text": "don't",
+          "start": 10.449,
+          "end": 10.725
+        },
+        {
+          "text": "tell",
+          "start": 10.725,
+          "end": 11.001
+        },
+        {
+          "text": "anyone!",
+          "start": 11.001,
+          "end": 11.511
+        }
+      ],
+      "cues": [
+        {
+          "start": 5.649,
+          "end": 6.729,
+          "text": "It's me, your boss!",
+          "words": [
+            {
+              "text": "It's",
+              "start": 5.649,
+              "end": 5.856
+            },
+            {
+              "text": "me,",
+              "start": 5.856,
+              "end": 6.09
+            },
+            {
+              "text": "your",
+              "start": 6.09,
+              "end": 6.366
+            },
+            {
+              "text": "boss!",
+              "start": 6.366,
+              "end": 6.739
+            }
+          ]
+        },
+        {
+          "start": 6.739,
+          "end": 8.66,
+          "text": "Buy five gift cards and send me the",
+          "words": [
+            {
+              "text": "Buy",
+              "start": 6.739,
+              "end": 6.946
+            },
+            {
+              "text": "five",
+              "start": 6.946,
+              "end": 7.221
+            },
+            {
+              "text": "gift",
+              "start": 7.221,
+              "end": 7.497
+            },
+            {
+              "text": "cards",
+              "start": 7.497,
+              "end": 7.842
+            },
+            {
+              "text": "and",
+              "start": 7.842,
+              "end": 8.049
+            },
+            {
+              "text": "send",
+              "start": 8.049,
+              "end": 8.325
+            },
+            {
+              "text": "me",
+              "start": 8.325,
+              "end": 8.463
+            },
+            {
+              "text": "the",
+              "start": 8.463,
+              "end": 8.67
+            }
+          ]
+        },
+        {
+          "start": 8.67,
+          "end": 9.86,
+          "text": "numbers on the back.",
+          "words": [
+            {
+              "text": "numbers",
+              "start": 8.67,
+              "end": 9.152
+            },
+            {
+              "text": "on",
+              "start": 9.152,
+              "end": 9.29
+            },
+            {
+              "text": "the",
+              "start": 9.29,
+              "end": 9.497
+            },
+            {
+              "text": "back.",
+              "start": 9.497,
+              "end": 9.87
+            }
+          ]
+        },
+        {
+          "start": 9.87,
+          "end": 10.232,
+          "text": "Fast!",
+          "words": [
+            {
+              "text": "Fast!",
+              "start": 9.87,
+              "end": 10.242
+            }
+          ]
+        },
+        {
+          "start": 10.242,
+          "end": 11.541,
+          "text": "And don't tell anyone!",
+          "words": [
+            {
+              "text": "And",
+              "start": 10.242,
+              "end": 10.449
+            },
+            {
+              "text": "don't",
+              "start": 10.449,
+              "end": 10.725
+            },
+            {
+              "text": "tell",
+              "start": 10.725,
+              "end": 11.001
+            },
+            {
+              "text": "anyone!",
+              "start": 11.001,
+              "end": 11.511
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.465,
+        0.656,
+        0.996,
+        1.0,
+        1.0,
+        0.865,
+        1.0,
+        1.0,
+        0.716,
+        0.516,
+        0.454,
+        0.601,
+        0.721,
+        0.467,
+        0.2,
+        0.9,
+        0.984,
+        0.902,
+        0.271,
+        0.909,
+        0.482,
+        0.161,
+        0.435,
+        0.695,
+        0.486,
+        0.419,
+        0.459,
+        0.511,
+        0.688,
+        0.798,
+        0.914,
+        0.94,
+        0.736,
+        0.88,
+        0.908,
+        0.873,
+        0.722,
+        0.638,
+        0.589,
+        0.662,
+        0.637,
+        0.588,
+        0.648,
+        0.356,
+        0.126,
+        0.11,
+        0.046,
+        0.041,
+        0.034,
+        0.119,
+        0.963,
+        0.916,
+        0.508,
+        0.58,
+        0.361,
+        0.084,
+        0.661,
+        0.772,
+        0.799,
+        0.456,
+        0.587,
+        0.78,
+        0.494,
+        0.745,
+        0.701,
+        0.413,
+        0.292,
+        0.251,
+        0.032,
+        0.031,
+        0.03
+      ],
+      "timingMethod": "char-weight-estimate",
+      "emote": "smooth",
+      "gesture": "smooth"
+    },
+    {
+      "id": "n2",
+      "sceneId": "s2_chase",
+      "speaker": "nora",
+      "text": "Wait. Why would a boss want gift card numbers?",
+      "start": 12.721,
+      "end": 15.196,
+      "dur": 2.475,
+      "words": [
+        {
+          "text": "Wait.",
+          "start": 12.771,
+          "end": 13.104
+        },
+        {
+          "text": "Why",
+          "start": 13.104,
+          "end": 13.289
+        },
+        {
+          "text": "would",
+          "start": 13.289,
+          "end": 13.598
+        },
+        {
+          "text": "a",
+          "start": 13.598,
+          "end": 13.66
+        },
+        {
+          "text": "boss",
+          "start": 13.66,
+          "end": 13.907
+        },
+        {
+          "text": "want",
+          "start": 13.907,
+          "end": 14.153
+        },
+        {
+          "text": "gift",
+          "start": 14.153,
+          "end": 14.4
+        },
+        {
+          "text": "card",
+          "start": 14.4,
+          "end": 14.647
+        },
+        {
+          "text": "numbers?",
+          "start": 14.647,
+          "end": 15.166
+        }
+      ],
+      "cues": [
+        {
+          "start": 12.771,
+          "end": 13.094,
+          "text": "Wait.",
+          "words": [
+            {
+              "text": "Wait.",
+              "start": 12.771,
+              "end": 13.104
+            }
+          ]
+        },
+        {
+          "start": 13.104,
+          "end": 15.196,
+          "text": "Why would a boss want gift card numbers?",
+          "words": [
+            {
+              "text": "Why",
+              "start": 13.104,
+              "end": 13.289
+            },
+            {
+              "text": "would",
+              "start": 13.289,
+              "end": 13.598
+            },
+            {
+              "text": "a",
+              "start": 13.598,
+              "end": 13.66
+            },
+            {
+              "text": "boss",
+              "start": 13.66,
+              "end": 13.907
+            },
+            {
+              "text": "want",
+              "start": 13.907,
+              "end": 14.153
+            },
+            {
+              "text": "gift",
+              "start": 14.153,
+              "end": 14.4
+            },
+            {
+              "text": "card",
+              "start": 14.4,
+              "end": 14.647
+            },
+            {
+              "text": "numbers?",
+              "start": 14.647,
+              "end": 15.166
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.549,
+        1.0,
+        0.908,
+        0.429,
+        0.308,
+        0.039,
+        0.538,
+        0.985,
+        0.941,
+        1.0,
+        0.79,
+        0.934,
+        0.8,
+        0.666,
+        0.551,
+        0.806,
+        0.585,
+        0.533,
+        0.798,
+        0.374,
+        0.286,
+        0.762,
+        0.735,
+        0.661,
+        0.608,
+        0.446,
+        0.343,
+        0.548,
+        0.484
+      ],
+      "timingMethod": "char-weight-estimate",
+      "emote": "worried",
+      "gesture": "phone"
+    },
+    {
+      "id": "s2",
+      "sceneId": "s2_chase",
+      "speaker": "slick",
+      "text": "New phone! Who's this? I mean, hurry! The cards!",
+      "start": 15.476,
+      "end": 18.503,
+      "dur": 3.027,
+      "words": [
+        {
+          "text": "New",
+          "start": 15.526,
+          "end": 15.742
+        },
+        {
+          "text": "phone!",
+          "start": 15.742,
+          "end": 16.202
+        },
+        {
+          "text": "Who's",
+          "start": 16.202,
+          "end": 16.489
+        },
+        {
+          "text": "this?",
+          "start": 16.489,
+          "end": 16.877
+        },
+        {
+          "text": "I",
+          "start": 16.877,
+          "end": 16.949
+        },
+        {
+          "text": "mean,",
+          "start": 16.949,
+          "end": 17.337
+        },
+        {
+          "text": "hurry!",
+          "start": 17.337,
+          "end": 17.797
+        },
+        {
+          "text": "The",
+          "start": 17.797,
+          "end": 18.013
+        },
+        {
+          "text": "cards!",
+          "start": 18.013,
+          "end": 18.473
+        }
+      ],
+      "cues": [
+        {
+          "start": 15.526,
+          "end": 16.192,
+          "text": "New phone!",
+          "words": [
+            {
+              "text": "New",
+              "start": 15.526,
+              "end": 15.742
+            },
+            {
+              "text": "phone!",
+              "start": 15.742,
+              "end": 16.202
+            }
+          ]
+        },
+        {
+          "start": 16.202,
+          "end": 16.867,
+          "text": "Who's this?",
+          "words": [
+            {
+              "text": "Who's",
+              "start": 16.202,
+              "end": 16.489
+            },
+            {
+              "text": "this?",
+              "start": 16.489,
+              "end": 16.877
+            }
+          ]
+        },
+        {
+          "start": 16.877,
+          "end": 17.787,
+          "text": "I mean, hurry!",
+          "words": [
+            {
+              "text": "I",
+              "start": 16.877,
+              "end": 16.949
+            },
+            {
+              "text": "mean,",
+              "start": 16.949,
+              "end": 17.337
+            },
+            {
+              "text": "hurry!",
+              "start": 17.337,
+              "end": 17.797
+            }
+          ]
+        },
+        {
+          "start": 17.797,
+          "end": 18.503,
+          "text": "The cards!",
+          "words": [
+            {
+              "text": "The",
+              "start": 17.797,
+              "end": 18.013
+            },
+            {
+              "text": "cards!",
+              "start": 18.013,
+              "end": 18.473
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.683,
+        0.985,
+        0.758,
+        0.215,
+        1.0,
+        1.0,
+        0.724,
+        0.551,
+        0.196,
+        0.738,
+        0.579,
+        0.312,
+        0.383,
+        0.436,
+        0.467,
+        0.188,
+        0.523,
+        0.727,
+        0.803,
+        0.77,
+        0.655,
+        0.48,
+        0.737,
+        0.6,
+        0.473,
+        0.374,
+        0.26,
+        0.701,
+        0.722,
+        0.374,
+        0.248,
+        0.386,
+        0.326,
+        0.045,
+        0.035,
+        0.033
+      ],
+      "timingMethod": "char-weight-estimate",
+      "emote": "panic",
+      "gesture": "flail"
+    },
+    {
+      "id": "n3",
+      "sceneId": "s2_chase",
+      "speaker": "nora",
+      "text": "Urgent. Secret. Gift cards...",
+      "start": 20.783,
+      "end": 22.938,
+      "dur": 2.155,
+      "words": [
+        {
+          "text": "Urgent.",
+          "start": 20.833,
+          "end": 21.442
+        },
+        {
+          "text": "Secret.",
+          "start": 21.442,
+          "end": 22.051
+        },
+        {
+          "text": "Gift",
+          "start": 22.051,
+          "end": 22.381
+        },
+        {
+          "text": "cards...",
+          "start": 22.381,
+          "end": 22.908
+        }
+      ],
+      "cues": [
+        {
+          "start": 20.833,
+          "end": 21.432,
+          "text": "Urgent.",
+          "words": [
+            {
+              "text": "Urgent.",
+              "start": 20.833,
+              "end": 21.442
+            }
+          ]
+        },
+        {
+          "start": 21.442,
+          "end": 22.041,
+          "text": "Secret.",
+          "words": [
+            {
+              "text": "Secret.",
+              "start": 21.442,
+              "end": 22.051
+            }
+          ]
+        },
+        {
+          "start": 22.051,
+          "end": 22.938,
+          "text": "Gift cards...",
+          "words": [
+            {
+              "text": "Gift",
+              "start": 22.051,
+              "end": 22.381
+            },
+            {
+              "text": "cards...",
+              "start": 22.381,
+              "end": 22.908
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.8,
+        1.0,
+        0.871,
+        0.853,
+        1.0,
+        0.63,
+        0.328,
+        0.59,
+        0.854,
+        0.434,
+        0.627,
+        0.606,
+        0.135,
+        0.038,
+        0.471,
+        0.992,
+        0.942,
+        0.411,
+        0.334,
+        0.922,
+        0.885,
+        0.574,
+        0.507,
+        0.537,
+        0.396
+      ],
+      "timingMethod": "char-weight-estimate",
+      "emote": "skeptical",
+      "gesture": "think"
+    },
+    {
+      "id": "n4",
+      "sceneId": "s3_warning",
+      "speaker": "nora",
+      "text": "Hold on. Urgent, secret, and gift cards? That's not a boss. That's a scam.",
+      "start": 24.838,
+      "end": 29.403,
+      "dur": 4.565,
+      "words": [
+        {
+          "text": "Hold",
+          "start": 24.888,
+          "end": 25.18
+        },
+        {
+          "text": "on.",
+          "start": 25.18,
+          "end": 25.429
+        },
+        {
+          "text": "Urgent,",
+          "start": 25.429,
+          "end": 25.969
+        },
+        {
+          "text": "secret,",
+          "start": 25.969,
+          "end": 26.51
+        },
+        {
+          "text": "and",
+          "start": 26.51,
+          "end": 26.729
+        },
+        {
+          "text": "gift",
+          "start": 26.729,
+          "end": 27.021
+        },
+        {
+          "text": "cards?",
+          "start": 27.021,
+          "end": 27.489
+        },
+        {
+          "text": "That's",
+          "start": 27.489,
+          "end": 27.854
+        },
+        {
+          "text": "not",
+          "start": 27.854,
+          "end": 28.073
+        },
+        {
+          "text": "a",
+          "start": 28.073,
+          "end": 28.146
+        },
+        {
+          "text": "boss.",
+          "start": 28.146,
+          "end": 28.541
+        },
+        {
+          "text": "That's",
+          "start": 28.541,
+          "end": 28.906
+        },
+        {
+          "text": "a",
+          "start": 28.906,
+          "end": 28.979
+        },
+        {
+          "text": "scam.",
+          "start": 28.979,
+          "end": 29.373
+        }
+      ],
+      "cues": [
+        {
+          "start": 24.888,
+          "end": 25.419,
+          "text": "Hold on.",
+          "words": [
+            {
+              "text": "Hold",
+              "start": 24.888,
+              "end": 25.18
+            },
+            {
+              "text": "on.",
+              "start": 25.18,
+              "end": 25.429
+            }
+          ]
+        },
+        {
+          "start": 25.429,
+          "end": 27.479,
+          "text": "Urgent, secret, and gift cards?",
+          "words": [
+            {
+              "text": "Urgent,",
+              "start": 25.429,
+              "end": 25.969
+            },
+            {
+              "text": "secret,",
+              "start": 25.969,
+              "end": 26.51
+            },
+            {
+              "text": "and",
+              "start": 26.51,
+              "end": 26.729
+            },
+            {
+              "text": "gift",
+              "start": 26.729,
+              "end": 27.021
+            },
+            {
+              "text": "cards?",
+              "start": 27.021,
+              "end": 27.489
+            }
+          ]
+        },
+        {
+          "start": 27.489,
+          "end": 28.531,
+          "text": "That's not a boss.",
+          "words": [
+            {
+              "text": "That's",
+              "start": 27.489,
+              "end": 27.854
+            },
+            {
+              "text": "not",
+              "start": 27.854,
+              "end": 28.073
+            },
+            {
+              "text": "a",
+              "start": 28.073,
+              "end": 28.146
+            },
+            {
+              "text": "boss.",
+              "start": 28.146,
+              "end": 28.541
+            }
+          ]
+        },
+        {
+          "start": 28.541,
+          "end": 29.403,
+          "text": "That's a scam.",
+          "words": [
+            {
+              "text": "That's",
+              "start": 28.541,
+              "end": 28.906
+            },
+            {
+              "text": "a",
+              "start": 28.906,
+              "end": 28.979
+            },
+            {
+              "text": "scam.",
+              "start": 28.979,
+              "end": 29.373
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.13,
+        1.0,
+        1.0,
+        0.998,
+        0.99,
+        0.909,
+        0.87,
+        0.314,
+        0.034,
+        0.712,
+        1.0,
+        0.811,
+        0.982,
+        0.956,
+        0.429,
+        0.578,
+        0.764,
+        0.456,
+        0.816,
+        0.54,
+        0.84,
+        0.801,
+        0.813,
+        0.314,
+        0.342,
+        0.743,
+        0.499,
+        0.419,
+        0.487,
+        0.07,
+        0.071,
+        0.046,
+        0.17,
+        0.986,
+        0.6,
+        0.751,
+        0.997,
+        0.826,
+        0.834,
+        0.722,
+        0.499,
+        0.443,
+        0.467,
+        0.138,
+        0.049,
+        0.796,
+        0.662,
+        0.68,
+        0.672,
+        0.458,
+        0.814,
+        0.537,
+        0.376,
+        0.309
+      ],
+      "timingMethod": "char-weight-estimate",
+      "emote": "skeptical",
+      "gesture": "point"
+    },
+    {
+      "id": "n5",
+      "sceneId": "s3_warning",
+      "speaker": "nora",
+      "text": "Only scammers ask for gift card numbers and a PIN. No real boss or business will ask you to pay with gift cards.",
+      "start": 32.803,
+      "end": 40.248,
+      "dur": 7.445,
+      "words": [
+        {
+          "text": "Only",
+          "start": 32.853,
+          "end": 33.177
+        },
+        {
+          "text": "scammers",
+          "start": 33.177,
+          "end": 33.826
+        },
+        {
+          "text": "ask",
+          "start": 33.826,
+          "end": 34.07
+        },
+        {
+          "text": "for",
+          "start": 34.07,
+          "end": 34.313
+        },
+        {
+          "text": "gift",
+          "start": 34.313,
+          "end": 34.638
+        },
+        {
+          "text": "card",
+          "start": 34.638,
+          "end": 34.962
+        },
+        {
+          "text": "numbers",
+          "start": 34.962,
+          "end": 35.53
+        },
+        {
+          "text": "and",
+          "start": 35.53,
+          "end": 35.773
+        },
+        {
+          "text": "a",
+          "start": 35.773,
+          "end": 35.854
+        },
+        {
+          "text": "PIN.",
+          "start": 35.854,
+          "end": 36.211
+        },
+        {
+          "text": "No",
+          "start": 36.211,
+          "end": 36.373
+        },
+        {
+          "text": "real",
+          "start": 36.373,
+          "end": 36.698
+        },
+        {
+          "text": "boss",
+          "start": 36.698,
+          "end": 37.022
+        },
+        {
+          "text": "or",
+          "start": 37.022,
+          "end": 37.185
+        },
+        {
+          "text": "business",
+          "start": 37.185,
+          "end": 37.834
+        },
+        {
+          "text": "will",
+          "start": 37.834,
+          "end": 38.158
+        },
+        {
+          "text": "ask",
+          "start": 38.158,
+          "end": 38.401
+        },
+        {
+          "text": "you",
+          "start": 38.401,
+          "end": 38.645
+        },
+        {
+          "text": "to",
+          "start": 38.645,
+          "end": 38.807
+        },
+        {
+          "text": "pay",
+          "start": 38.807,
+          "end": 39.05
+        },
+        {
+          "text": "with",
+          "start": 39.05,
+          "end": 39.375
+        },
+        {
+          "text": "gift",
+          "start": 39.375,
+          "end": 39.699
+        },
+        {
+          "text": "cards.",
+          "start": 39.699,
+          "end": 40.218
+        }
+      ],
+      "cues": [
+        {
+          "start": 32.853,
+          "end": 35.52,
+          "text": "Only scammers ask for gift card numbers",
+          "words": [
+            {
+              "text": "Only",
+              "start": 32.853,
+              "end": 33.177
+            },
+            {
+              "text": "scammers",
+              "start": 33.177,
+              "end": 33.826
+            },
+            {
+              "text": "ask",
+              "start": 33.826,
+              "end": 34.07
+            },
+            {
+              "text": "for",
+              "start": 34.07,
+              "end": 34.313
+            },
+            {
+              "text": "gift",
+              "start": 34.313,
+              "end": 34.638
+            },
+            {
+              "text": "card",
+              "start": 34.638,
+              "end": 34.962
+            },
+            {
+              "text": "numbers",
+              "start": 34.962,
+              "end": 35.53
+            }
+          ]
+        },
+        {
+          "start": 35.53,
+          "end": 36.201,
+          "text": "and a PIN.",
+          "words": [
+            {
+              "text": "and",
+              "start": 35.53,
+              "end": 35.773
+            },
+            {
+              "text": "a",
+              "start": 35.773,
+              "end": 35.854
+            },
+            {
+              "text": "PIN.",
+              "start": 35.854,
+              "end": 36.211
+            }
+          ]
+        },
+        {
+          "start": 36.211,
+          "end": 38.797,
+          "text": "No real boss or business will ask you to",
+          "words": [
+            {
+              "text": "No",
+              "start": 36.211,
+              "end": 36.373
+            },
+            {
+              "text": "real",
+              "start": 36.373,
+              "end": 36.698
+            },
+            {
+              "text": "boss",
+              "start": 36.698,
+              "end": 37.022
+            },
+            {
+              "text": "or",
+              "start": 37.022,
+              "end": 37.185
+            },
+            {
+              "text": "business",
+              "start": 37.185,
+              "end": 37.834
+            },
+            {
+              "text": "will",
+              "start": 37.834,
+              "end": 38.158
+            },
+            {
+              "text": "ask",
+              "start": 38.158,
+              "end": 38.401
+            },
+            {
+              "text": "you",
+              "start": 38.401,
+              "end": 38.645
+            },
+            {
+              "text": "to",
+              "start": 38.645,
+              "end": 38.807
+            }
+          ]
+        },
+        {
+          "start": 38.807,
+          "end": 40.248,
+          "text": "pay with gift cards.",
+          "words": [
+            {
+              "text": "pay",
+              "start": 38.807,
+              "end": 39.05
+            },
+            {
+              "text": "with",
+              "start": 39.05,
+              "end": 39.375
+            },
+            {
+              "text": "gift",
+              "start": 39.375,
+              "end": 39.699
+            },
+            {
+              "text": "cards.",
+              "start": 39.699,
+              "end": 40.218
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.944,
+        1.0,
+        1.0,
+        0.882,
+        0.639,
+        0.672,
+        0.857,
+        0.841,
+        0.847,
+        0.574,
+        0.758,
+        0.718,
+        0.558,
+        0.445,
+        0.206,
+        0.615,
+        0.714,
+        0.765,
+        0.249,
+        0.363,
+        0.743,
+        0.475,
+        0.63,
+        0.579,
+        0.63,
+        0.687,
+        0.538,
+        0.152,
+        0.095,
+        0.066,
+        0.101,
+        0.988,
+        0.769,
+        0.356,
+        0.7,
+        0.816,
+        0.735,
+        0.735,
+        0.617,
+        0.418,
+        0.347,
+        0.298,
+        0.025,
+        0.017,
+        0.016,
+        0.016,
+        0.014,
+        0.021,
+        0.996,
+        1.0,
+        1.0,
+        0.673,
+        0.881,
+        1.0,
+        0.94,
+        0.624,
+        0.922,
+        0.776,
+        0.543,
+        0.562,
+        0.627,
+        0.635,
+        0.751,
+        0.918,
+        0.646,
+        0.702,
+        0.532,
+        0.51,
+        0.656,
+        0.63,
+        0.884,
+        0.733,
+        0.476,
+        0.755,
+        0.676,
+        0.287,
+        0.673,
+        0.733,
+        0.629,
+        0.145,
+        0.754,
+        0.662,
+        0.277,
+        0.363,
+        0.691,
+        0.38,
+        0.294,
+        0.538,
+        0.356
+      ],
+      "timingMethod": "char-weight-estimate",
+      "emote": "determined",
+      "gesture": "stop"
+    },
+    {
+      "id": "s3",
+      "sceneId": "s3_warning",
+      "speaker": "slick",
+      "text": "Okay, fine. But don't tell anyone?",
+      "start": 40.548,
+      "end": 43.039,
+      "dur": 2.491,
+      "words": [
+        {
+          "text": "Okay,",
+          "start": 40.598,
+          "end": 41.044
+        },
+        {
+          "text": "fine.",
+          "start": 41.044,
+          "end": 41.49
+        },
+        {
+          "text": "But",
+          "start": 41.49,
+          "end": 41.737
+        },
+        {
+          "text": "don't",
+          "start": 41.737,
+          "end": 42.068
+        },
+        {
+          "text": "tell",
+          "start": 42.068,
+          "end": 42.398
+        },
+        {
+          "text": "anyone?",
+          "start": 42.398,
+          "end": 43.009
+        }
+      ],
+      "cues": [
+        {
+          "start": 40.598,
+          "end": 41.48,
+          "text": "Okay, fine.",
+          "words": [
+            {
+              "text": "Okay,",
+              "start": 40.598,
+              "end": 41.044
+            },
+            {
+              "text": "fine.",
+              "start": 41.044,
+              "end": 41.49
+            }
+          ]
+        },
+        {
+          "start": 41.49,
+          "end": 43.039,
+          "text": "But don't tell anyone?",
+          "words": [
+            {
+              "text": "But",
+              "start": 41.49,
+              "end": 41.737
+            },
+            {
+              "text": "don't",
+              "start": 41.737,
+              "end": 42.068
+            },
+            {
+              "text": "tell",
+              "start": 42.068,
+              "end": 42.398
+            },
+            {
+              "text": "anyone?",
+              "start": 42.398,
+              "end": 43.009
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.768,
+        1.0,
+        0.333,
+        0.88,
+        1.0,
+        0.877,
+        0.418,
+        0.25,
+        0.982,
+        0.941,
+        0.641,
+        0.428,
+        0.385,
+        0.592,
+        0.424,
+        0.872,
+        0.549,
+        0.652,
+        0.733,
+        0.812,
+        0.555,
+        0.794,
+        0.65,
+        0.453,
+        0.312,
+        0.257,
+        0.08,
+        0.039,
+        0.035
+      ],
+      "timingMethod": "char-weight-estimate",
+      "emote": "busted",
+      "gesture": "shrug"
+    },
+    {
+      "id": "n6",
+      "sceneId": "s4_one_thing",
+      "speaker": "nora",
+      "text": "So here's the one thing to do: stop!",
+      "start": 43.939,
+      "end": 46.243,
+      "dur": 2.304,
+      "words": [
+        {
+          "text": "So",
+          "start": 43.989,
+          "end": 44.143
+        },
+        {
+          "text": "here's",
+          "start": 44.143,
+          "end": 44.53
+        },
+        {
+          "text": "the",
+          "start": 44.53,
+          "end": 44.761
+        },
+        {
+          "text": "one",
+          "start": 44.761,
+          "end": 44.993
+        },
+        {
+          "text": "thing",
+          "start": 44.993,
+          "end": 45.379
+        },
+        {
+          "text": "to",
+          "start": 45.379,
+          "end": 45.533
+        },
+        {
+          "text": "do:",
+          "start": 45.533,
+          "end": 45.796
+        },
+        {
+          "text": "stop!",
+          "start": 45.796,
+          "end": 46.213
+        }
+      ],
+      "cues": [
+        {
+          "start": 43.989,
+          "end": 46.243,
+          "text": "So here's the one thing to do: stop!",
+          "words": [
+            {
+              "text": "So",
+              "start": 43.989,
+              "end": 44.143
+            },
+            {
+              "text": "here's",
+              "start": 44.143,
+              "end": 44.53
+            },
+            {
+              "text": "the",
+              "start": 44.53,
+              "end": 44.761
+            },
+            {
+              "text": "one",
+              "start": 44.761,
+              "end": 44.993
+            },
+            {
+              "text": "thing",
+              "start": 44.993,
+              "end": 45.379
+            },
+            {
+              "text": "to",
+              "start": 45.379,
+              "end": 45.533
+            },
+            {
+              "text": "do:",
+              "start": 45.533,
+              "end": 45.796
+            },
+            {
+              "text": "stop!",
+              "start": 45.796,
+              "end": 46.213
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.396,
+        0.937,
+        1.0,
+        0.597,
+        0.963,
+        0.865,
+        0.709,
+        0.94,
+        0.985,
+        0.976,
+        0.591,
+        0.816,
+        0.668,
+        0.648,
+        0.592,
+        0.554,
+        0.542,
+        0.373,
+        0.044,
+        0.028,
+        0.405,
+        0.622,
+        1.0,
+        0.96,
+        0.657,
+        0.156,
+        0.201
+      ],
+      "timingMethod": "char-weight-estimate",
+      "emote": "determined",
+      "gesture": "stop"
+    },
+    {
+      "id": "n7",
+      "sceneId": "s4_one_thing",
+      "speaker": "nora",
+      "text": "Then check with your boss, using a number or email you already know. Not the one that texted you.",
+      "start": 48.143,
+      "end": 53.668,
+      "dur": 5.525,
+      "words": [
+        {
+          "text": "Then",
+          "start": 48.193,
+          "end": 48.465
+        },
+        {
+          "text": "check",
+          "start": 48.465,
+          "end": 48.804
+        },
+        {
+          "text": "with",
+          "start": 48.804,
+          "end": 49.076
+        },
+        {
+          "text": "your",
+          "start": 49.076,
+          "end": 49.347
+        },
+        {
+          "text": "boss,",
+          "start": 49.347,
+          "end": 49.714
+        },
+        {
+          "text": "using",
+          "start": 49.714,
+          "end": 50.053
+        },
+        {
+          "text": "a",
+          "start": 50.053,
+          "end": 50.121
+        },
+        {
+          "text": "number",
+          "start": 50.121,
+          "end": 50.529
+        },
+        {
+          "text": "or",
+          "start": 50.529,
+          "end": 50.664
+        },
+        {
+          "text": "email",
+          "start": 50.664,
+          "end": 51.004
+        },
+        {
+          "text": "you",
+          "start": 51.004,
+          "end": 51.208
+        },
+        {
+          "text": "already",
+          "start": 51.208,
+          "end": 51.683
+        },
+        {
+          "text": "know.",
+          "start": 51.683,
+          "end": 52.05
+        },
+        {
+          "text": "Not",
+          "start": 52.05,
+          "end": 52.253
+        },
+        {
+          "text": "the",
+          "start": 52.253,
+          "end": 52.457
+        },
+        {
+          "text": "one",
+          "start": 52.457,
+          "end": 52.661
+        },
+        {
+          "text": "that",
+          "start": 52.661,
+          "end": 52.932
+        },
+        {
+          "text": "texted",
+          "start": 52.932,
+          "end": 53.34
+        },
+        {
+          "text": "you.",
+          "start": 53.34,
+          "end": 53.638
+        }
+      ],
+      "cues": [
+        {
+          "start": 48.193,
+          "end": 49.704,
+          "text": "Then check with your boss,",
+          "words": [
+            {
+              "text": "Then",
+              "start": 48.193,
+              "end": 48.465
+            },
+            {
+              "text": "check",
+              "start": 48.465,
+              "end": 48.804
+            },
+            {
+              "text": "with",
+              "start": 48.804,
+              "end": 49.076
+            },
+            {
+              "text": "your",
+              "start": 49.076,
+              "end": 49.347
+            },
+            {
+              "text": "boss,",
+              "start": 49.347,
+              "end": 49.714
+            }
+          ]
+        },
+        {
+          "start": 49.714,
+          "end": 51.673,
+          "text": "using a number or email you already",
+          "words": [
+            {
+              "text": "using",
+              "start": 49.714,
+              "end": 50.053
+            },
+            {
+              "text": "a",
+              "start": 50.053,
+              "end": 50.121
+            },
+            {
+              "text": "number",
+              "start": 50.121,
+              "end": 50.529
+            },
+            {
+              "text": "or",
+              "start": 50.529,
+              "end": 50.664
+            },
+            {
+              "text": "email",
+              "start": 50.664,
+              "end": 51.004
+            },
+            {
+              "text": "you",
+              "start": 51.004,
+              "end": 51.208
+            },
+            {
+              "text": "already",
+              "start": 51.208,
+              "end": 51.683
+            }
+          ]
+        },
+        {
+          "start": 51.683,
+          "end": 52.04,
+          "text": "know.",
+          "words": [
+            {
+              "text": "know.",
+              "start": 51.683,
+              "end": 52.05
+            }
+          ]
+        },
+        {
+          "start": 52.05,
+          "end": 53.668,
+          "text": "Not the one that texted you.",
+          "words": [
+            {
+              "text": "Not",
+              "start": 52.05,
+              "end": 52.253
+            },
+            {
+              "text": "the",
+              "start": 52.253,
+              "end": 52.457
+            },
+            {
+              "text": "one",
+              "start": 52.457,
+              "end": 52.661
+            },
+            {
+              "text": "that",
+              "start": 52.661,
+              "end": 52.932
+            },
+            {
+              "text": "texted",
+              "start": 52.932,
+              "end": 53.34
+            },
+            {
+              "text": "you.",
+              "start": 53.34,
+              "end": 53.638
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.662,
+        1.0,
+        0.905,
+        0.758,
+        0.829,
+        0.19,
+        0.688,
+        0.558,
+        0.632,
+        0.75,
+        0.666,
+        0.557,
+        0.551,
+        0.67,
+        0.291,
+        0.025,
+        0.577,
+        0.996,
+        0.933,
+        1.0,
+        0.919,
+        0.943,
+        0.888,
+        0.793,
+        0.748,
+        0.422,
+        0.747,
+        0.646,
+        0.42,
+        1.0,
+        1.0,
+        0.793,
+        0.706,
+        0.642,
+        0.66,
+        0.771,
+        0.756,
+        0.677,
+        0.64,
+        0.653,
+        0.628,
+        0.504,
+        0.333,
+        0.306,
+        0.042,
+        0.052,
+        0.044,
+        0.034,
+        0.025,
+        0.587,
+        0.915,
+        0.729,
+        0.631,
+        0.739,
+        0.887,
+        0.823,
+        0.691,
+        0.44,
+        0.555,
+        0.348,
+        0.513,
+        0.525,
+        0.393,
+        0.418,
+        0.259,
+        0.075
+      ],
+      "timingMethod": "char-weight-estimate",
+      "emote": "determined",
+      "gesture": "call"
+    },
+    {
+      "id": "n8",
+      "sceneId": "s4_one_thing",
+      "speaker": "nora",
+      "text": "Wrong number. Right boss. Crisis averted.",
+      "start": 56.668,
+      "end": 59.441,
+      "dur": 2.773,
+      "words": [
+        {
+          "text": "Wrong",
+          "start": 56.718,
+          "end": 57.08
+        },
+        {
+          "text": "number.",
+          "start": 57.08,
+          "end": 57.616
+        },
+        {
+          "text": "Right",
+          "start": 57.616,
+          "end": 57.978
+        },
+        {
+          "text": "boss.",
+          "start": 57.978,
+          "end": 58.369
+        },
+        {
+          "text": "Crisis",
+          "start": 58.369,
+          "end": 58.803
+        },
+        {
+          "text": "averted.",
+          "start": 58.803,
+          "end": 59.411
+        }
+      ],
+      "cues": [
+        {
+          "start": 56.718,
+          "end": 57.606,
+          "text": "Wrong number.",
+          "words": [
+            {
+              "text": "Wrong",
+              "start": 56.718,
+              "end": 57.08
+            },
+            {
+              "text": "number.",
+              "start": 57.08,
+              "end": 57.616
+            }
+          ]
+        },
+        {
+          "start": 57.616,
+          "end": 58.359,
+          "text": "Right boss.",
+          "words": [
+            {
+              "text": "Right",
+              "start": 57.616,
+              "end": 57.978
+            },
+            {
+              "text": "boss.",
+              "start": 57.978,
+              "end": 58.369
+            }
+          ]
+        },
+        {
+          "start": 58.369,
+          "end": 59.441,
+          "text": "Crisis averted.",
+          "words": [
+            {
+              "text": "Crisis",
+              "start": 58.369,
+              "end": 58.803
+            },
+            {
+              "text": "averted.",
+              "start": 58.803,
+              "end": 59.411
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.46,
+        1.0,
+        0.996,
+        0.965,
+        0.956,
+        0.877,
+        0.746,
+        0.553,
+        0.268,
+        0.695,
+        0.802,
+        0.462,
+        0.647,
+        0.625,
+        0.437,
+        0.457,
+        0.568,
+        0.3,
+        0.036,
+        0.025,
+        0.204,
+        0.74,
+        1.0,
+        0.724,
+        0.724,
+        0.652,
+        0.717,
+        0.66,
+        0.801,
+        0.641,
+        0.415,
+        0.279,
+        0.068
+      ],
+      "timingMethod": "char-weight-estimate",
+      "emote": "relieved",
+      "gesture": "relax"
+    },
+    {
+      "id": "n9",
+      "sceneId": "s5_cta",
+      "speaker": "nora",
+      "text": "If you know the signs, you don't take the bait. Follow Almost Got Me, and don't get got.",
+      "start": 60.341,
+      "end": 65.482,
+      "dur": 5.141,
+      "words": [
+        {
+          "text": "If",
+          "start": 60.391,
+          "end": 60.534
+        },
+        {
+          "text": "you",
+          "start": 60.534,
+          "end": 60.749
+        },
+        {
+          "text": "know",
+          "start": 60.749,
+          "end": 61.036
+        },
+        {
+          "text": "the",
+          "start": 61.036,
+          "end": 61.251
+        },
+        {
+          "text": "signs,",
+          "start": 61.251,
+          "end": 61.71
+        },
+        {
+          "text": "you",
+          "start": 61.71,
+          "end": 61.925
+        },
+        {
+          "text": "don't",
+          "start": 61.925,
+          "end": 62.212
+        },
+        {
+          "text": "take",
+          "start": 62.212,
+          "end": 62.499
+        },
+        {
+          "text": "the",
+          "start": 62.499,
+          "end": 62.714
+        },
+        {
+          "text": "bait.",
+          "start": 62.714,
+          "end": 63.101
+        },
+        {
+          "text": "Follow",
+          "start": 63.101,
+          "end": 63.531
+        },
+        {
+          "text": "Almost",
+          "start": 63.531,
+          "end": 63.961
+        },
+        {
+          "text": "Got",
+          "start": 63.961,
+          "end": 64.176
+        },
+        {
+          "text": "Me,",
+          "start": 64.176,
+          "end": 64.42
+        },
+        {
+          "text": "and",
+          "start": 64.42,
+          "end": 64.635
+        },
+        {
+          "text": "don't",
+          "start": 64.635,
+          "end": 64.922
+        },
+        {
+          "text": "get",
+          "start": 64.922,
+          "end": 65.137
+        },
+        {
+          "text": "got.",
+          "start": 65.137,
+          "end": 65.452
+        }
+      ],
+      "cues": [
+        {
+          "start": 60.391,
+          "end": 61.7,
+          "text": "If you know the signs,",
+          "words": [
+            {
+              "text": "If",
+              "start": 60.391,
+              "end": 60.534
+            },
+            {
+              "text": "you",
+              "start": 60.534,
+              "end": 60.749
+            },
+            {
+              "text": "know",
+              "start": 60.749,
+              "end": 61.036
+            },
+            {
+              "text": "the",
+              "start": 61.036,
+              "end": 61.251
+            },
+            {
+              "text": "signs,",
+              "start": 61.251,
+              "end": 61.71
+            }
+          ]
+        },
+        {
+          "start": 61.71,
+          "end": 63.091,
+          "text": "you don't take the bait.",
+          "words": [
+            {
+              "text": "you",
+              "start": 61.71,
+              "end": 61.925
+            },
+            {
+              "text": "don't",
+              "start": 61.925,
+              "end": 62.212
+            },
+            {
+              "text": "take",
+              "start": 62.212,
+              "end": 62.499
+            },
+            {
+              "text": "the",
+              "start": 62.499,
+              "end": 62.714
+            },
+            {
+              "text": "bait.",
+              "start": 62.714,
+              "end": 63.101
+            }
+          ]
+        },
+        {
+          "start": 63.101,
+          "end": 65.482,
+          "text": "Follow Almost Got Me, and don't get got.",
+          "words": [
+            {
+              "text": "Follow",
+              "start": 63.101,
+              "end": 63.531
+            },
+            {
+              "text": "Almost",
+              "start": 63.531,
+              "end": 63.961
+            },
+            {
+              "text": "Got",
+              "start": 63.961,
+              "end": 64.176
+            },
+            {
+              "text": "Me,",
+              "start": 64.176,
+              "end": 64.42
+            },
+            {
+              "text": "and",
+              "start": 64.42,
+              "end": 64.635
+            },
+            {
+              "text": "don't",
+              "start": 64.635,
+              "end": 64.922
+            },
+            {
+              "text": "get",
+              "start": 64.922,
+              "end": 65.137
+            },
+            {
+              "text": "got.",
+              "start": 65.137,
+              "end": 65.452
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.803,
+        0.492,
+        1.0,
+        1.0,
+        0.948,
+        0.779,
+        0.78,
+        0.762,
+        0.743,
+        0.606,
+        0.624,
+        0.742,
+        0.684,
+        0.408,
+        0.168,
+        0.883,
+        0.955,
+        0.831,
+        0.509,
+        0.613,
+        0.626,
+        0.255,
+        0.649,
+        0.682,
+        0.678,
+        0.419,
+        0.454,
+        0.278,
+        0.048,
+        0.052,
+        0.042,
+        0.029,
+        0.022,
+        0.166,
+        0.998,
+        1.0,
+        0.976,
+        1.0,
+        0.78,
+        0.987,
+        0.982,
+        0.8,
+        0.547,
+        0.675,
+        0.819,
+        0.748,
+        0.484,
+        0.496,
+        0.495,
+        0.143,
+        0.508,
+        0.818,
+        0.878,
+        0.667,
+        0.612,
+        0.534,
+        0.529,
+        0.711,
+        0.501,
+        0.209,
+        0.366
+      ],
+      "timingMethod": "char-weight-estimate",
+      "emote": "relieved",
+      "gesture": "wave"
+    }
+  ],
+  "pauses": [],
+  "anchors": {
+    "scenes": {
+      "s1_hook": {
+        "start": 0.0,
+        "end": 5.249
+      },
+      "s2_chase": {
+        "start": 5.249,
+        "end": 24.488
+      },
+      "s3_warning": {
+        "start": 24.488,
+        "end": 43.539
+      },
+      "s4_one_thing": {
+        "start": 43.539,
+        "end": 59.891
+      },
+      "s5_cta": {
+        "start": 59.891,
+        "end": 69.082
+      }
+    },
+    "lines": {
+      "n1": {
+        "start": 0.15,
+        "end": 3.499
+      },
+      "s1": {
+        "start": 5.599,
+        "end": 11.541
+      },
+      "n2": {
+        "start": 12.721,
+        "end": 15.196
+      },
+      "s2": {
+        "start": 15.476,
+        "end": 18.503
+      },
+      "n3": {
+        "start": 20.783,
+        "end": 22.938
+      },
+      "n4": {
+        "start": 24.838,
+        "end": 29.403
+      },
+      "n5": {
+        "start": 32.803,
+        "end": 40.248
+      },
+      "s3": {
+        "start": 40.548,
+        "end": 43.039
+      },
+      "n6": {
+        "start": 43.939,
+        "end": 46.243
+      },
+      "n7": {
+        "start": 48.143,
+        "end": 53.668
+      },
+      "n8": {
+        "start": 56.668,
+        "end": 59.441
+      },
+      "n9": {
+        "start": 60.341,
+        "end": 65.482
+      }
+    },
+    "pauses": {}
+  }
+}

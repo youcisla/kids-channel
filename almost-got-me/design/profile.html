@@ -1,0 +1,83 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Almost Got Me — Profile Assets</title>
+<style>
+@font-face{font-family:"Fredoka";src:url("../assets/Fredoka.ttf") format("truetype");font-weight:300 700;font-display:block}
+html,body{margin:0;background:#14121F;overflow:hidden}canvas{display:block}
+</style></head><body><canvas id="c"></canvas>
+<script type="module">
+import { drawNora, drawSlick, AGM } from "../lib/cast.js";
+const kind = new URLSearchParams(location.search).get("kind") || "avatar";
+const sizes = { avatar:[1080,1080], banner:[2048,1152], fbcover:[1640,624] };
+const [W,H] = sizes[kind];
+const c=document.getElementById("c"); c.width=W; c.height=H; const x=c.getContext("2d");
+await Promise.all([document.fonts.load("700 90px Fredoka"), document.fonts.load("600 40px Fredoka")]).catch(()=>{});
+const ink="#151226", cream="#FFF9EC", paper="#FBF3E2", coral="#FF5D47", teal="#1F9A96", gold="#F5B942", violet="#7A4CD8";
+function halftone(col, step=36, r=2.6){ x.fillStyle=col; for(let yy=step/2; yy<H; yy+=step) for(let xx=(Math.floor(yy/step)%2?step/2:0); xx<W; xx+=step){ x.beginPath(); x.arc(xx,yy,r,0,7); x.fill(); } }
+function rr(a,b,w,h,r,fill,stroke=null,lw=6){ x.save(); x.beginPath(); x.roundRect(a,b,w,h,r); if(fill){x.fillStyle=fill; x.fill();} if(stroke){x.strokeStyle=stroke; x.lineWidth=lw; x.stroke();} x.restore(); }
+function circle(cx,cy,r,fill){ x.save(); x.beginPath(); x.arc(cx,cy,r,0,7); x.fillStyle=fill; x.fill(); x.restore(); }
+function badge(cx,cy,label,size=30){ x.save(); x.font=`700 ${size}px Fredoka`; const tw=x.measureText(label).width; const w=tw+44,h=size*1.25+18; rr(cx-w/2,cy-h/2,w,h,h/2,ink,cream,3); x.fillStyle=cream; x.textAlign="center"; x.textBaseline="middle"; x.fillText(label,cx,cy+2); x.restore(); }
+
+if(kind==="avatar"){
+  // square avatar for circular crop: Nora centred, bold brand colours
+  const g=x.createLinearGradient(0,0,0,H); g.addColorStop(0,"#FF7661"); g.addColorStop(1,"#E5483B");
+  x.fillStyle=g; x.fillRect(0,0,W,H);
+  halftone("rgba(255,249,236,0.11)", 40, 4);
+  // sunburst
+  x.save(); x.translate(540,540); x.rotate(0.12);
+  for(let i=0;i<12;i++){ x.rotate(Math.PI*2/12); x.beginPath(); x.moveTo(0,0); x.lineTo(760,-150); x.lineTo(760,150); x.closePath(); x.fillStyle= i%2? "rgba(245,185,66,0.20)":"rgba(255,249,236,0.09)"; x.fill(); }
+  x.restore();
+  circle(540,548,458,"rgba(255,249,236,0.16)");
+  circle(540,548,432,"rgba(20,18,31,0.10)");
+  // Nora large, confident/smirking-skeptical
+  drawNora(x,{x:540,y:1340,s:2.6,t:0.7,expr:"skeptical",pose:{armL:22,armR:26}});
+  // crisp border ring
+  x.save(); x.lineWidth=26; x.strokeStyle=ink; x.beginPath(); x.arc(540,540,526,0,7); x.stroke(); x.restore();
+}
+
+if(kind==="banner"){
+  // 2048x1152 YouTube banner: all key content in the central 1235x338 safe band (x 406..1642, y 407..745)
+  const g=x.createLinearGradient(0,0,W,H); g.addColorStop(0,"#FDF6E8"); g.addColorStop(1,"#F5E4C8");
+  x.fillStyle=g; x.fillRect(0,0,W,H);
+  halftone("rgba(21,18,38,0.07)", 44, 3.4);
+  circle(230,980,430,"rgba(255,93,71,0.16)");
+  circle(1820,990,420,"rgba(31,154,150,0.16)");
+  circle(1780,160,180,"rgba(245,185,66,0.22)");
+  // side hazard stripes subtle
+  x.save(); x.globalAlpha=0.16; x.strokeStyle=coral; x.lineWidth=30;
+  for(let i=0;i<5;i++){ x.beginPath(); x.moveTo(40+i*44,0); x.lineTo(-80+i*44,340); x.stroke(); x.beginPath(); x.moveTo(W-40-i*44,H); x.lineTo(W+80-i*44,H-340); x.stroke(); }
+  x.restore();
+  // characters outside central TV safe area but inside desktop banner
+  drawNora(x,{x:255,y:1045,s:1.32,t:0.4,expr:"relieved",pose:{armL:18,armR:150}});
+  drawSlick(x,{x:1790,y:1050,s:1.22,t:0.2,expr:"smooth",mask:1,pose:{armL:112,armLExtend:40,armR:56}});
+  // central lockup
+  x.textAlign="center"; x.textBaseline="middle";
+  x.font="700 152px Fredoka";
+  x.lineWidth=14; x.strokeStyle=ink; x.lineJoin="round";
+  x.strokeText("ALMOST GOT ME",1024,508);
+  x.fillStyle=ink; x.fillText("ALMOST GOT ME",1024,508);
+  // coral slash accent
+  x.save(); x.translate(1024,586); x.rotate(-0.012); rr(-250,-10,500,20,10,coral); x.restore();
+  x.font="600 46px Fredoka"; x.fillStyle="#3A2E5C";
+  x.fillText("Cartoon explainers about scams & money traps",1024,640);
+  badge(1024,718,"SPOT THE TRAP. DON'T GET GOT.",30);
+}
+
+if(kind==="fbcover"){
+  // 1640x624 Facebook Page cover
+  const g=x.createLinearGradient(0,0,W,H); g.addColorStop(0,"#FDF6E8"); g.addColorStop(1,"#F5E4C8");
+  x.fillStyle=g; x.fillRect(0,0,W,H);
+  halftone("rgba(21,18,38,0.07)", 40, 3);
+  circle(150,600,260,"rgba(255,93,71,0.16)");
+  circle(1500,610,250,"rgba(31,154,150,0.16)");
+  drawNora(x,{x:165,y:600,s:0.82,t:0.4,expr:"relieved",pose:{armL:18,armR:148}});
+  drawSlick(x,{x:1480,y:604,s:0.78,t:0.2,expr:"smooth",mask:1,pose:{armL:108,armLExtend:26,armR:46}});
+  x.textAlign="center"; x.textBaseline="middle";
+  x.font="700 112px Fredoka"; x.lineWidth=12; x.strokeStyle=ink; x.lineJoin="round";
+  x.strokeText("ALMOST GOT ME",820,238); x.fillStyle=ink; x.fillText("ALMOST GOT ME",820,238);
+  x.save(); x.translate(820,304); x.rotate(-0.012); rr(-190,-8,380,16,8,coral); x.restore();
+  x.font="600 36px Fredoka"; x.fillStyle="#3A2E5C";
+  x.fillText("Cartoon explainers about scams & money traps",820,350);
+  badge(820,420,"SPOT THE TRAP. DON'T GET GOT.",25);
+}
+window.SHEET_READY=true;
+</script></body></html>

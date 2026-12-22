@@ -1,0 +1,352 @@
+{
+ "schemaVersion": "2.0",
+ "productionId": "agm-pilot-boss-giftcards",
+ "episodeId": "agm-pilot-01",
+ "format": "short",
+ "brand": "Almost Got Me",
+ "episodeNumber": 1,
+ "title": "The Boss Who Wasn't | Almost Got Me",
+ "language": "en",
+ "audience": {
+  "minAge": 18,
+  "maxAge": 99,
+  "madeForKids": false
+ },
+ "topic": {
+  "id": "boss-imposter-gift-card-scam",
+  "pillar": "scams-money-traps",
+  "bigQuestion": "How do you spot a fake boss asking for gift cards?",
+  "learningObjectives": [
+   "Recognize the three red flags: urgency, secrecy, and a demand for gift cards.",
+   "Know that only scammers ask for gift card numbers and PINs.",
+   "Stop and verify with the person using a phone number or email you already know."
+  ]
+ },
+ "cast": [
+  "nora",
+  "slick"
+ ],
+ "render": {
+  "aspect": "9:16",
+  "aspects": [
+   "9:16"
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "captions": "burned_in+srt"
+ },
+ "audio": {
+  "profile": "music_voice_sfx",
+  "defaultMood": "mystery",
+  "voices": {
+   "nora": {
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "pitch": 1.0
+   },
+   "slick": {
+    "engine": "kokoro",
+    "voice": "am_echo",
+    "speed": 1.02,
+    "pitch": 0.95
+   }
+  }
+ },
+ "research": {
+  "sources": [
+   {
+    "publisher": "U.S. Federal Trade Commission (Consumer Advice)",
+    "title": "No, that's not your boss asking you to buy gift cards",
+    "url": "https://consumer.ftc.gov/consumer-alerts/2026/01/no-thats-not-your-boss-asking-you-buy-gift-cards",
+    "accessed": "2026-12-22"
+   },
+   {
+    "publisher": "U.S. Federal Trade Commission (Consumer Advice)",
+    "title": "Avoiding and Reporting Gift Card Scams",
+    "url": "https://consumer.ftc.gov/articles/avoiding-and-reporting-gift-card-scams",
+    "accessed": "2026-12-22"
+   }
+  ],
+  "disclaimer": "Educational only. Not financial or investment advice. No real person or brand is depicted."
+ },
+ "scenes": [
+  {
+   "id": "s1_hook",
+   "type": "story",
+   "environment": "phoneglow",
+   "music": {
+    "mood": "mystery"
+   },
+   "leadIn": 0.15,
+   "tailGap": 0.35,
+   "gapAfter": 0.28,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "n1",
+     "speaker": "nora",
+     "text": "Five gift cards? Right now? My boss says it's urgent!",
+     "emote": "worried",
+     "gesture": "phone"
+    },
+    {
+     "kind": "beat",
+     "dur": 1.4
+    }
+   ]
+  },
+  {
+   "id": "s2_chase",
+   "type": "story",
+   "environment": "megastore",
+   "music": {
+    "mood": "playful"
+   },
+   "leadIn": 0.35,
+   "tailGap": 0.45,
+   "gapAfter": 0.28,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "s1",
+     "speaker": "slick",
+     "text": "It's me, your boss! Buy five gift cards and send me the numbers on the back. Fast! And don't tell anyone!",
+     "emote": "smooth",
+     "gesture": "smooth"
+    },
+    {
+     "kind": "beat",
+     "dur": 0.9
+    },
+    {
+     "kind": "say",
+     "id": "n2",
+     "speaker": "nora",
+     "text": "Wait. Why would a boss want gift card numbers?",
+     "emote": "worried",
+     "gesture": "phone"
+    },
+    {
+     "kind": "say",
+     "id": "s2",
+     "speaker": "slick",
+     "text": "New phone! Who's this? I mean, hurry! The cards!",
+     "emote": "panic",
+     "gesture": "flail"
+    },
+    {
+     "kind": "beat",
+     "dur": 2.0
+    },
+    {
+     "kind": "say",
+     "id": "n3",
+     "speaker": "nora",
+     "text": "Urgent. Secret. Gift cards...",
+     "emote": "skeptical",
+     "gesture": "think"
+    },
+    {
+     "kind": "beat",
+     "dur": 1.1
+    }
+   ]
+  },
+  {
+   "id": "s3_warning",
+   "type": "story",
+   "environment": "megastore",
+   "music": {
+    "mood": "mystery"
+   },
+   "leadIn": 0.35,
+   "tailGap": 0.5,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "n4",
+     "speaker": "nora",
+     "text": "Hold on. Urgent, secret, and gift cards? That's not a boss. That's a scam.",
+     "emote": "skeptical",
+     "gesture": "point"
+    },
+    {
+     "kind": "beat",
+     "dur": 3.1
+    },
+    {
+     "kind": "say",
+     "id": "n5",
+     "speaker": "nora",
+     "text": "Only scammers ask for gift card numbers and a PIN. No real boss or business will ask you to pay with gift cards.",
+     "emote": "determined",
+     "gesture": "stop"
+    },
+    {
+     "kind": "say",
+     "id": "s3",
+     "speaker": "slick",
+     "text": "Okay, fine. But don't tell anyone?",
+     "emote": "busted",
+     "gesture": "shrug"
+    }
+   ]
+  },
+  {
+   "id": "s4_one_thing",
+   "type": "story",
+   "environment": "office",
+   "music": {
+    "mood": "curious"
+   },
+   "leadIn": 0.4,
+   "tailGap": 0.45,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "n6",
+     "speaker": "nora",
+     "text": "So here's the one thing to do: stop!",
+     "emote": "determined",
+     "gesture": "stop"
+    },
+    {
+     "kind": "beat",
+     "dur": 1.6
+    },
+    {
+     "kind": "say",
+     "id": "n7",
+     "speaker": "nora",
+     "text": "Then check with your boss, using a number or email you already know. Not the one that texted you.",
+     "emote": "determined",
+     "gesture": "call"
+    },
+    {
+     "kind": "beat",
+     "dur": 2.7
+    },
+    {
+     "kind": "say",
+     "id": "n8",
+     "speaker": "nora",
+     "text": "Wrong number. Right boss. Crisis averted.",
+     "emote": "relieved",
+     "gesture": "relax"
+    }
+   ]
+  },
+  {
+   "id": "s5_cta",
+   "type": "story",
+   "environment": "storefront",
+   "music": {
+    "mood": "celebrate"
+   },
+   "leadIn": 0.45,
+   "tailGap": 2.2,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "n9",
+     "speaker": "nora",
+     "text": "If you know the signs, you don't take the bait. Follow Almost Got Me, and don't get got.",
+     "emote": "relieved",
+     "gesture": "wave"
+    },
+    {
+     "kind": "beat",
+     "dur": 1.4
+    }
+   ]
+  }
+ ],
+ "sfxCues": [
+  {
+   "at": "line:n1",
+   "sfx": "pop",
+   "gain": 0.5
+  },
+  {
+   "at": "scene:s2_chase.start",
+   "sfx": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "at": "line:s1",
+   "sfx": "keystroke",
+   "gain": 0.45
+  },
+  {
+   "at": "line:n2",
+   "sfx": "pop",
+   "gain": 0.4
+  },
+  {
+   "at": "line:s2",
+   "sfx": "glitch",
+   "gain": 0.45
+  },
+  {
+   "at": "line:n3",
+   "sfx": "click",
+   "gain": 0.45
+  },
+  {
+   "at": "line:n4",
+   "sfx": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "at": "scene:s3_warning.start",
+   "sfx": "sub_drop",
+   "gain": 0.4
+  },
+  {
+   "at": "line:n5",
+   "sfx": "chime",
+   "gain": 0.45
+  },
+  {
+   "at": "line:s3",
+   "sfx": "glitch",
+   "gain": 0.45
+  },
+  {
+   "at": "scene:s4_one_thing.start",
+   "sfx": "riser",
+   "gain": 0.4
+  },
+  {
+   "at": "line:n6",
+   "sfx": "sub_drop",
+   "gain": 0.5
+  },
+  {
+   "at": "line:n8",
+   "sfx": "chime",
+   "gain": 0.45
+  },
+  {
+   "at": "line:n9",
+   "sfx": "pop",
+   "gain": 0.45
+  },
+  {
+   "at": "scene:s5_cta.start",
+   "sfx": "chime",
+   "gain": 0.35
+  }
+ ],
+ "publication": {
+  "approvalRequired": true,
+  "status": "draft_only_not_scheduled",
+  "note": "Pilot for review only. Do not publish or schedule without explicit approval.",
+  "description": "A fake 'boss' texts an urgent favor: buy gift cards and send the numbers. Nora almost falls for it. Here are the red flags and the one thing to do.\n\nEducational only. Not financial or investment advice.\n\nOfficial source: U.S. Federal Trade Commission (FTC) Consumer Advice — 'No, that's not your boss asking you to buy gift cards' (January 2026): https://consumer.ftc.gov/consumer-alerts/2026/01/no-thats-not-your-boss-asking-you-buy-gift-cards and 'Avoiding and Reporting Gift Card Scams': https://consumer.ftc.gov/articles/avoiding-and-reporting-gift-card-scams\n\nAlmost Got Me — cartoon explainers about scams and money traps."
+ }
+}
