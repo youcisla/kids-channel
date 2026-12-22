@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-26T15:00:00+01:00",
+  "platform": "facebook",
+  "idempotencyKey": "agm-s1e03-grandma-facebook-2026-12-26",
+  "options": {
+    "facebook": {
+      "publishAs": "reel",
+      "aiGenerated": true
+    }
+  },
+  "response": {
+    "post": {
+      "id": "80d2faa4-6529-418f-99d5-de522add142c",
+      "status": "scheduled",
+      "caption": "A panicked call from a \"grandkid\" in trouble? Don't trust the voice.\n\nScammers can clone a loved one's voice from a short audio clip — then add panic, urgency and secrecy. The giveaway: a panicked voice plus secrecy plus money right now.\n\nHang up. Call the person back on a number you know. Or agree a family safe word.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nOfficial source: U.S. FTC Consumer Advice — \"Grandpa, I need your help!\" How to spot and avoid grandkid scams (https://consumer.ftc.gov/consumer-alerts/2026/11/grandpa-i-need-your-help-how-spot-and-avoid-grandkid-scams) and \"Scammers use AI to enhance their family emergency schemes\" (https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes). Shared family password guidance: FBI Elder Fraud (https://www.fbi.gov/how-we-can-help-you/common-frauds-and-scams/elder-fraud). Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #FamilyEmergencyScam",
+      "title": null,
+      "firstComment": null,
+      "linkUrl": null,
+      "mediaAssetIds": [
+        "b4194f68-aea4-4195-a7c4-48c1d9119049"
+      ],
+      "scheduledAt": "2026-12-26T14:00:00.000Z",
+      "proposedPublishAt": null,
+      "publishedAt": null,
+      "attentionResolvedAt": null,
+      "createdAt": "2026-12-22T23:51:29.993Z",
+      "updatedAt": "2026-12-22T23:51:30.659Z",
+      "createdVia": {
+        "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+        "name": "Claude Code kids-channel"
+      },
+      "channels": [
+        {
+          "accountId": "5bf7dd9d-ad2a-4e08-a95a-b6c97510b189",
+          "platform": "facebook",
+          "handle": "Daily News",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-26T14:00:00.000Z",
+          "publishedAt": null,
+          "url": null,
+          "error": null,
+          "warnings": [],
+          "queuePosition": null,
+          "queueId": null,
+          "caption": "A panicked call from a \"grandkid\" in trouble? Don't trust the voice.\n\nScammers can clone a loved one's voice from a short audio clip — then add panic, urgency and secrecy. The giveaway: a panicked voice plus secrecy plus money right now.\n\nHang up. Call the person back on a number you know. Or agree a family safe word.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nOfficial source: U.S. FTC Consumer Advice — \"Grandpa, I need your help!\" How to spot and avoid grandkid scams (https://consumer.ftc.gov/consumer-alerts/2026/11/grandpa-i-need-your-help-how-spot-and-avoid-grandkid-scams) and \"Scammers use AI to enhance their family emergency schemes\" (https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes). Shared family password guidance: FBI Elder Fraud (https://www.fbi.gov/how-we-can-help-you/common-frauds-and-scams/elder-fraud). Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #FamilyEmergencyScam",
+          "title": null,
+          "firstComment": null,
+          "boardId": null,
+          "options": {
+            "facebook": {
+              "publishAs": "reel",
+              "aiGenerated": true
+            }
+          }
+        }
+      ]
+    },
+    "routed": "enacted"
+  }
+}

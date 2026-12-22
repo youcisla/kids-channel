@@ -1,0 +1,1187 @@
+{
+  "schemaVersion": "2.0",
+  "productionId": "agm-s1e03-grandma",
+  "duration": 73.376,
+  "fps": 30,
+  "sampleRate": 48000,
+  "scenes": [
+    {
+      "id": "s1_hook",
+      "start": 0.0,
+      "end": 9.838,
+      "environment": "editor_stage"
+    },
+    {
+      "id": "s2_chase",
+      "start": 9.838,
+      "end": 28.807,
+      "environment": "editor_stage"
+    },
+    {
+      "id": "s3_tell",
+      "start": 28.807,
+      "end": 42.958,
+      "environment": "editor_stage"
+    },
+    {
+      "id": "s4_action",
+      "start": 42.958,
+      "end": 55.629,
+      "environment": "editor_stage"
+    },
+    {
+      "id": "s5_gag_cta",
+      "start": 55.629,
+      "end": 73.376,
+      "environment": "editor_stage"
+    }
+  ],
+  "lines": [
+    {
+      "id": "01_hook",
+      "sceneId": "s1_hook",
+      "speaker": "narrator",
+      "text": "It's me. I'm in trouble. Send money, don't tell Mum.",
+      "start": 0.15,
+      "end": 3.938,
+      "dur": 3.788,
+      "words": [
+        {
+          "text": "It's",
+          "start": 0.2,
+          "end": 0.467
+        },
+        {
+          "text": "me.",
+          "start": 0.467,
+          "end": 0.77
+        },
+        {
+          "text": "I'm",
+          "start": 0.77,
+          "end": 0.949
+        },
+        {
+          "text": "in",
+          "start": 0.949,
+          "end": 1.127
+        },
+        {
+          "text": "trouble.",
+          "start": 1.127,
+          "end": 1.876
+        },
+        {
+          "text": "Send",
+          "start": 1.876,
+          "end": 2.232
+        },
+        {
+          "text": "money,",
+          "start": 2.232,
+          "end": 2.803
+        },
+        {
+          "text": "don't",
+          "start": 2.803,
+          "end": 3.159
+        },
+        {
+          "text": "tell",
+          "start": 3.159,
+          "end": 3.516
+        },
+        {
+          "text": "Mum.",
+          "start": 3.516,
+          "end": 3.908
+        }
+      ],
+      "cues": [
+        {
+          "start": 0.2,
+          "end": 0.76,
+          "text": "It's me.",
+          "words": [
+            {
+              "text": "It's",
+              "start": 0.2,
+              "end": 0.467
+            },
+            {
+              "text": "me.",
+              "start": 0.467,
+              "end": 0.77
+            }
+          ]
+        },
+        {
+          "start": 0.77,
+          "end": 1.866,
+          "text": "I'm in trouble.",
+          "words": [
+            {
+              "text": "I'm",
+              "start": 0.77,
+              "end": 0.949
+            },
+            {
+              "text": "in",
+              "start": 0.949,
+              "end": 1.127
+            },
+            {
+              "text": "trouble.",
+              "start": 1.127,
+              "end": 1.876
+            }
+          ]
+        },
+        {
+          "start": 1.876,
+          "end": 3.938,
+          "text": "Send money, don't tell Mum.",
+          "words": [
+            {
+              "text": "Send",
+              "start": 1.876,
+              "end": 2.232
+            },
+            {
+              "text": "money,",
+              "start": 2.232,
+              "end": 2.803
+            },
+            {
+              "text": "don't",
+              "start": 2.803,
+              "end": 3.159
+            },
+            {
+              "text": "tell",
+              "start": 3.159,
+              "end": 3.516
+            },
+            {
+              "text": "Mum.",
+              "start": 3.516,
+              "end": 3.908
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.402,
+        0.674,
+        0.677,
+        0.992,
+        0.783,
+        0.44,
+        0.27,
+        0.197,
+        0.148,
+        0.149,
+        0.192,
+        0.654,
+        0.921,
+        0.696,
+        0.735,
+        0.902,
+        0.641,
+        0.5,
+        0.246,
+        0.138,
+        0.098,
+        0.137,
+        0.152,
+        0.13,
+        0.399,
+        0.823,
+        1.0,
+        1.0,
+        1.0,
+        0.819,
+        0.502,
+        0.217,
+        0.178,
+        0.233,
+        0.533,
+        0.714,
+        0.46,
+        0.626,
+        0.764,
+        0.692,
+        0.682,
+        0.477,
+        0.32,
+        0.165,
+        0.047
+      ],
+      "timingMethod": "char-weight-estimate",
+      "emote": "hook"
+    },
+    {
+      "id": "02_chase",
+      "sceneId": "s2_chase",
+      "speaker": "narrator",
+      "text": "Nora's gran picks up. The voice sounds scared, familiar, and a little too rehearsed.",
+      "start": 10.338,
+      "end": 16.607,
+      "dur": 6.269,
+      "words": [
+        {
+          "text": "Nora's",
+          "start": 10.388,
+          "end": 10.82
+        },
+        {
+          "text": "gran",
+          "start": 10.82,
+          "end": 11.166
+        },
+        {
+          "text": "picks",
+          "start": 11.166,
+          "end": 11.598
+        },
+        {
+          "text": "up.",
+          "start": 11.598,
+          "end": 11.892
+        },
+        {
+          "text": "The",
+          "start": 11.892,
+          "end": 12.151
+        },
+        {
+          "text": "voice",
+          "start": 12.151,
+          "end": 12.584
+        },
+        {
+          "text": "sounds",
+          "start": 12.584,
+          "end": 13.102
+        },
+        {
+          "text": "scared,",
+          "start": 13.102,
+          "end": 13.742
+        },
+        {
+          "text": "familiar,",
+          "start": 13.742,
+          "end": 14.555
+        },
+        {
+          "text": "and",
+          "start": 14.555,
+          "end": 14.814
+        },
+        {
+          "text": "a",
+          "start": 14.814,
+          "end": 14.9
+        },
+        {
+          "text": "little",
+          "start": 14.9,
+          "end": 15.419
+        },
+        {
+          "text": "too",
+          "start": 15.419,
+          "end": 15.678
+        },
+        {
+          "text": "rehearsed.",
+          "start": 15.678,
+          "end": 16.577
+        }
+      ],
+      "cues": [
+        {
+          "start": 10.388,
+          "end": 11.882,
+          "text": "Nora's gran picks up.",
+          "words": [
+            {
+              "text": "Nora's",
+              "start": 10.388,
+              "end": 10.82
+            },
+            {
+              "text": "gran",
+              "start": 10.82,
+              "end": 11.166
+            },
+            {
+              "text": "picks",
+              "start": 11.166,
+              "end": 11.598
+            },
+            {
+              "text": "up.",
+              "start": 11.598,
+              "end": 11.892
+            }
+          ]
+        },
+        {
+          "start": 11.892,
+          "end": 14.545,
+          "text": "The voice sounds scared, familiar,",
+          "words": [
+            {
+              "text": "The",
+              "start": 11.892,
+              "end": 12.151
+            },
+            {
+              "text": "voice",
+              "start": 12.151,
+              "end": 12.584
+            },
+            {
+              "text": "sounds",
+              "start": 12.584,
+              "end": 13.102
+            },
+            {
+              "text": "scared,",
+              "start": 13.102,
+              "end": 13.742
+            },
+            {
+              "text": "familiar,",
+              "start": 13.742,
+              "end": 14.555
+            }
+          ]
+        },
+        {
+          "start": 14.555,
+          "end": 16.607,
+          "text": "and a little too rehearsed.",
+          "words": [
+            {
+              "text": "and",
+              "start": 14.555,
+              "end": 14.814
+            },
+            {
+              "text": "a",
+              "start": 14.814,
+              "end": 14.9
+            },
+            {
+              "text": "little",
+              "start": 14.9,
+              "end": 15.419
+            },
+            {
+              "text": "too",
+              "start": 15.419,
+              "end": 15.678
+            },
+            {
+              "text": "rehearsed.",
+              "start": 15.678,
+              "end": 16.577
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.595,
+        1.0,
+        1.0,
+        1.0,
+        0.885,
+        0.62,
+        0.761,
+        0.993,
+        0.886,
+        0.567,
+        0.676,
+        0.587,
+        0.605,
+        0.488,
+        0.347,
+        0.22,
+        0.395,
+        0.156,
+        0.102,
+        0.104,
+        0.098,
+        0.561,
+        0.599,
+        0.617,
+        0.756,
+        0.81,
+        0.749,
+        0.755,
+        0.679,
+        0.684,
+        0.833,
+        0.674,
+        0.411,
+        0.686,
+        0.653,
+        0.352,
+        0.254,
+        0.148,
+        0.094,
+        0.084,
+        0.176,
+        0.355,
+        0.772,
+        0.959,
+        1.0,
+        0.947,
+        0.756,
+        0.527,
+        0.35,
+        0.194,
+        0.123,
+        0.253,
+        0.496,
+        0.435,
+        0.312,
+        0.214,
+        0.383,
+        0.432,
+        0.374,
+        0.484,
+        0.549,
+        0.473,
+        0.635,
+        0.582,
+        0.901,
+        0.742,
+        0.555,
+        0.481,
+        0.591,
+        0.234,
+        0.56,
+        0.432,
+        0.338,
+        0.038,
+        0.011
+      ],
+      "timingMethod": "char-weight-estimate",
+      "emote": "chase"
+    },
+    {
+      "id": "03_tell",
+      "sceneId": "s3_tell",
+      "speaker": "narrator",
+      "text": "Notice this. A panicked voice plus secrecy plus money right now.",
+      "start": 30.707,
+      "end": 35.958,
+      "dur": 5.251,
+      "words": [
+        {
+          "text": "Notice",
+          "start": 30.757,
+          "end": 31.323
+        },
+        {
+          "text": "this.",
+          "start": 31.323,
+          "end": 31.833
+        },
+        {
+          "text": "A",
+          "start": 31.833,
+          "end": 31.927
+        },
+        {
+          "text": "panicked",
+          "start": 31.927,
+          "end": 32.682
+        },
+        {
+          "text": "voice",
+          "start": 32.682,
+          "end": 33.154
+        },
+        {
+          "text": "plus",
+          "start": 33.154,
+          "end": 33.531
+        },
+        {
+          "text": "secrecy",
+          "start": 33.531,
+          "end": 34.192
+        },
+        {
+          "text": "plus",
+          "start": 34.192,
+          "end": 34.569
+        },
+        {
+          "text": "money",
+          "start": 34.569,
+          "end": 35.041
+        },
+        {
+          "text": "right",
+          "start": 35.041,
+          "end": 35.512
+        },
+        {
+          "text": "now.",
+          "start": 35.512,
+          "end": 35.928
+        }
+      ],
+      "cues": [
+        {
+          "start": 30.757,
+          "end": 31.823,
+          "text": "Notice this.",
+          "words": [
+            {
+              "text": "Notice",
+              "start": 30.757,
+              "end": 31.323
+            },
+            {
+              "text": "this.",
+              "start": 31.323,
+              "end": 31.833
+            }
+          ]
+        },
+        {
+          "start": 31.833,
+          "end": 35.958,
+          "text": "A panicked voice plus secrecy plus money right now.",
+          "words": [
+            {
+              "text": "A",
+              "start": 31.833,
+              "end": 31.927
+            },
+            {
+              "text": "panicked",
+              "start": 31.927,
+              "end": 32.682
+            },
+            {
+              "text": "voice",
+              "start": 32.682,
+              "end": 33.154
+            },
+            {
+              "text": "plus",
+              "start": 33.154,
+              "end": 33.531
+            },
+            {
+              "text": "secrecy",
+              "start": 33.531,
+              "end": 34.192
+            },
+            {
+              "text": "plus",
+              "start": 34.192,
+              "end": 34.569
+            },
+            {
+              "text": "money",
+              "start": 34.569,
+              "end": 35.041
+            },
+            {
+              "text": "right",
+              "start": 35.041,
+              "end": 35.512
+            },
+            {
+              "text": "now.",
+              "start": 35.512,
+              "end": 35.928
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.563,
+        1.0,
+        1.0,
+        0.927,
+        0.521,
+        0.602,
+        0.475,
+        0.391,
+        0.531,
+        0.282,
+        0.072,
+        0.048,
+        0.065,
+        0.104,
+        0.57,
+        0.593,
+        1.0,
+        1.0,
+        0.912,
+        0.387,
+        0.525,
+        0.821,
+        0.78,
+        0.568,
+        0.574,
+        0.366,
+        0.099,
+        0.153,
+        0.412,
+        0.814,
+        0.635,
+        0.781,
+        0.734,
+        0.861,
+        0.316,
+        0.758,
+        0.662,
+        0.477,
+        0.406,
+        0.366,
+        0.096,
+        0.129,
+        0.342,
+        0.779,
+        0.602,
+        0.605,
+        0.764,
+        0.891,
+        0.973,
+        0.872,
+        0.704,
+        0.358,
+        0.427,
+        0.64,
+        0.907,
+        0.497,
+        0.401,
+        0.563,
+        0.429,
+        0.225,
+        0.216,
+        0.073,
+        0.02
+      ],
+      "timingMethod": "char-weight-estimate",
+      "emote": "tell"
+    },
+    {
+      "id": "04_action",
+      "sceneId": "s4_action",
+      "speaker": "narrator",
+      "text": "Hang up and call that person, or agree a family safe word.",
+      "start": 44.658,
+      "end": 48.629,
+      "dur": 3.971,
+      "words": [
+        {
+          "text": "Hang",
+          "start": 44.708,
+          "end": 45.034
+        },
+        {
+          "text": "up",
+          "start": 45.034,
+          "end": 45.196
+        },
+        {
+          "text": "and",
+          "start": 45.196,
+          "end": 45.441
+        },
+        {
+          "text": "call",
+          "start": 45.441,
+          "end": 45.766
+        },
+        {
+          "text": "that",
+          "start": 45.766,
+          "end": 46.092
+        },
+        {
+          "text": "person,",
+          "start": 46.092,
+          "end": 46.694
+        },
+        {
+          "text": "or",
+          "start": 46.694,
+          "end": 46.857
+        },
+        {
+          "text": "agree",
+          "start": 46.857,
+          "end": 47.264
+        },
+        {
+          "text": "a",
+          "start": 47.264,
+          "end": 47.345
+        },
+        {
+          "text": "family",
+          "start": 47.345,
+          "end": 47.834
+        },
+        {
+          "text": "safe",
+          "start": 47.834,
+          "end": 48.159
+        },
+        {
+          "text": "word.",
+          "start": 48.159,
+          "end": 48.599
+        }
+      ],
+      "cues": [
+        {
+          "start": 44.708,
+          "end": 48.629,
+          "text": "Hang up and call that person, or agree a family safe word.",
+          "words": [
+            {
+              "text": "Hang",
+              "start": 44.708,
+              "end": 45.034
+            },
+            {
+              "text": "up",
+              "start": 45.034,
+              "end": 45.196
+            },
+            {
+              "text": "and",
+              "start": 45.196,
+              "end": 45.441
+            },
+            {
+              "text": "call",
+              "start": 45.441,
+              "end": 45.766
+            },
+            {
+              "text": "that",
+              "start": 45.766,
+              "end": 46.092
+            },
+            {
+              "text": "person,",
+              "start": 46.092,
+              "end": 46.694
+            },
+            {
+              "text": "or",
+              "start": 46.694,
+              "end": 46.857
+            },
+            {
+              "text": "agree",
+              "start": 46.857,
+              "end": 47.264
+            },
+            {
+              "text": "a",
+              "start": 47.264,
+              "end": 47.345
+            },
+            {
+              "text": "family",
+              "start": 47.345,
+              "end": 47.834
+            },
+            {
+              "text": "safe",
+              "start": 47.834,
+              "end": 48.159
+            },
+            {
+              "text": "word.",
+              "start": 48.159,
+              "end": 48.599
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.15,
+        0.89,
+        0.992,
+        0.823,
+        0.817,
+        0.226,
+        0.318,
+        0.741,
+        0.436,
+        0.54,
+        0.791,
+        1.0,
+        0.733,
+        0.636,
+        0.195,
+        0.584,
+        0.432,
+        0.5,
+        0.239,
+        0.237,
+        0.079,
+        0.076,
+        0.142,
+        1.0,
+        1.0,
+        0.837,
+        0.667,
+        0.342,
+        0.702,
+        0.572,
+        0.745,
+        0.967,
+        0.798,
+        0.423,
+        0.703,
+        0.811,
+        0.7,
+        0.756,
+        0.658,
+        0.606,
+        0.746,
+        0.385,
+        0.311,
+        0.37,
+        0.283,
+        0.144,
+        0.061
+      ],
+      "timingMethod": "char-weight-estimate",
+      "emote": "action"
+    },
+    {
+      "id": "05_cta",
+      "sceneId": "s5_gag_cta",
+      "speaker": "narrator",
+      "text": "Which trick should Slick try next? Tell us.",
+      "start": 64.529,
+      "end": 67.376,
+      "dur": 2.847,
+      "words": [
+        {
+          "text": "Which",
+          "start": 64.579,
+          "end": 64.955
+        },
+        {
+          "text": "trick",
+          "start": 64.955,
+          "end": 65.331
+        },
+        {
+          "text": "should",
+          "start": 65.331,
+          "end": 65.782
+        },
+        {
+          "text": "Slick",
+          "start": 65.782,
+          "end": 66.158
+        },
+        {
+          "text": "try",
+          "start": 66.158,
+          "end": 66.384
+        },
+        {
+          "text": "next?",
+          "start": 66.384,
+          "end": 66.79
+        },
+        {
+          "text": "Tell",
+          "start": 66.79,
+          "end": 67.091
+        },
+        {
+          "text": "us.",
+          "start": 67.091,
+          "end": 67.346
+        }
+      ],
+      "cues": [
+        {
+          "start": 64.579,
+          "end": 66.78,
+          "text": "Which trick should Slick try next?",
+          "words": [
+            {
+              "text": "Which",
+              "start": 64.579,
+              "end": 64.955
+            },
+            {
+              "text": "trick",
+              "start": 64.955,
+              "end": 65.331
+            },
+            {
+              "text": "should",
+              "start": 65.331,
+              "end": 65.782
+            },
+            {
+              "text": "Slick",
+              "start": 65.782,
+              "end": 66.158
+            },
+            {
+              "text": "try",
+              "start": 66.158,
+              "end": 66.384
+            },
+            {
+              "text": "next?",
+              "start": 66.384,
+              "end": 66.79
+            }
+          ]
+        },
+        {
+          "start": 66.79,
+          "end": 67.376,
+          "text": "Tell us.",
+          "words": [
+            {
+              "text": "Tell",
+              "start": 66.79,
+              "end": 67.091
+            },
+            {
+              "text": "us.",
+              "start": 67.091,
+              "end": 67.346
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.497,
+        1.0,
+        0.761,
+        0.866,
+        0.655,
+        0.896,
+        0.557,
+        0.944,
+        0.911,
+        0.623,
+        0.687,
+        0.689,
+        0.793,
+        0.538,
+        0.891,
+        1.0,
+        0.847,
+        0.77,
+        0.353,
+        0.487,
+        0.495,
+        0.297,
+        0.085,
+        0.076,
+        0.079,
+        0.366,
+        0.973,
+        0.916,
+        0.804,
+        0.445,
+        0.474,
+        0.448,
+        0.196,
+        0.029
+      ],
+      "timingMethod": "char-weight-estimate",
+      "emote": "cta"
+    }
+  ],
+  "pauses": [
+    {
+      "id": "s1_hook_g1",
+      "sceneId": "s1_hook",
+      "start": 4.238,
+      "end": 9.638,
+      "prompt": " ",
+      "hint": " "
+    },
+    {
+      "id": "s2_chase_g1",
+      "sceneId": "s2_chase",
+      "start": 16.957,
+      "end": 21.557,
+      "prompt": " ",
+      "hint": " "
+    },
+    {
+      "id": "s2_chase_g2",
+      "sceneId": "s2_chase",
+      "start": 21.557,
+      "end": 24.157,
+      "prompt": " ",
+      "hint": " "
+    },
+    {
+      "id": "s2_chase_g3",
+      "sceneId": "s2_chase",
+      "start": 24.157,
+      "end": 28.557,
+      "prompt": " ",
+      "hint": " "
+    },
+    {
+      "id": "s3_tell_g1",
+      "sceneId": "s3_tell",
+      "start": 29.307,
+      "end": 30.707,
+      "prompt": " ",
+      "hint": " "
+    },
+    {
+      "id": "s3_tell_g2",
+      "sceneId": "s3_tell",
+      "start": 36.308,
+      "end": 42.708,
+      "prompt": " ",
+      "hint": " "
+    },
+    {
+      "id": "s4_action_g1",
+      "sceneId": "s4_action",
+      "start": 43.458,
+      "end": 44.658,
+      "prompt": " ",
+      "hint": " "
+    },
+    {
+      "id": "s4_action_g2",
+      "sceneId": "s4_action",
+      "start": 48.979,
+      "end": 55.379,
+      "prompt": " ",
+      "hint": " "
+    },
+    {
+      "id": "s5_gag_cta_g1",
+      "sceneId": "s5_gag_cta",
+      "start": 56.129,
+      "end": 64.529,
+      "prompt": " ",
+      "hint": " "
+    },
+    {
+      "id": "s5_gag_cta_g2",
+      "sceneId": "s5_gag_cta",
+      "start": 67.726,
+      "end": 71.526,
+      "prompt": " ",
+      "hint": " "
+    }
+  ],
+  "anchors": {
+    "scenes": {
+      "s1_hook": {
+        "start": 0.0,
+        "end": 9.838
+      },
+      "s2_chase": {
+        "start": 9.838,
+        "end": 28.807
+      },
+      "s3_tell": {
+        "start": 28.807,
+        "end": 42.958
+      },
+      "s4_action": {
+        "start": 42.958,
+        "end": 55.629
+      },
+      "s5_gag_cta": {
+        "start": 55.629,
+        "end": 73.376
+      }
+    },
+    "lines": {
+      "01_hook": {
+        "start": 0.15,
+        "end": 3.938
+      },
+      "02_chase": {
+        "start": 10.338,
+        "end": 16.607
+      },
+      "03_tell": {
+        "start": 30.707,
+        "end": 35.958
+      },
+      "04_action": {
+        "start": 44.658,
+        "end": 48.629
+      },
+      "05_cta": {
+        "start": 64.529,
+        "end": 67.376
+      }
+    },
+    "pauses": {
+      "s1_hook_g1": {
+        "start": 4.238,
+        "end": 9.638
+      },
+      "s2_chase_g1": {
+        "start": 16.957,
+        "end": 21.557
+      },
+      "s2_chase_g2": {
+        "start": 21.557,
+        "end": 24.157
+      },
+      "s2_chase_g3": {
+        "start": 24.157,
+        "end": 28.557
+      },
+      "s3_tell_g1": {
+        "start": 29.307,
+        "end": 30.707
+      },
+      "s3_tell_g2": {
+        "start": 36.308,
+        "end": 42.708
+      },
+      "s4_action_g1": {
+        "start": 43.458,
+        "end": 44.658
+      },
+      "s4_action_g2": {
+        "start": 48.979,
+        "end": 55.379
+      },
+      "s5_gag_cta_g1": {
+        "start": 56.129,
+        "end": 64.529
+      },
+      "s5_gag_cta_g2": {
+        "start": 67.726,
+        "end": 71.526
+      }
+    }
+  }
+}

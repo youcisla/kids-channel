@@ -1,0 +1,70 @@
+{
+  "at": "2026-12-22T23:51:35.020Z",
+  "platform": "youtube",
+  "response": {
+    "id": "9505f219-0b08-4700-87db-30fc8f06ca46",
+    "status": "scheduled",
+    "caption": "Nora's gran picks up. The voice sounds scared, familiar, and a little too rehearsed. Notice this: a panicked voice plus secrecy plus money right now. Hang up and call that person, or agree a family safe word.\n\nEducational only. Not financial or investment advice. No real person or brand is depicted as a villain.\n\nOfficial source: U.S. Federal Trade Commission (FTC) Consumer Advice — \"Grandpa, I need your help!\" How to spot and avoid grandkid scams: https://consumer.ftc.gov/consumer-alerts/2026/11/grandpa-i-need-your-help-how-spot-and-avoid-grandkid-scams ; \"Scammers use AI to enhance their family emergency schemes\": https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes ; and \"Scammers Use Fake Emergencies To Steal Your Money\": https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money . Shared family password/phrase guidance: FBI Elder Fraud: https://www.fbi.gov/how-we-can-help-you/common-frauds-and-scams/elder-fraud . Accessed 23 Dec 2026.\n\nAlmost Got Me — cartoon explainers about scams and money traps.\n\n#AlmostGotMe #Shorts #ScamAwareness #VoiceCloningScam",
+    "title": null,
+    "firstComment": null,
+    "linkUrl": null,
+    "mediaAssetIds": [
+      "b4194f68-aea4-4195-a7c4-48c1d9119049"
+    ],
+    "scheduledAt": "2026-12-26T21:00:00.000Z",
+    "proposedPublishAt": null,
+    "publishedAt": null,
+    "attentionResolvedAt": null,
+    "createdAt": "2026-12-22T23:51:34.333Z",
+    "updatedAt": "2026-12-22T23:51:34.686Z",
+    "createdVia": {
+      "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+      "name": "Claude Code kids-channel"
+    },
+    "channels": [
+      {
+        "accountId": "5bfaf9bb-2c5e-42b7-8864-7e6221a97212",
+        "platform": "youtube",
+        "handle": "WonderSprouts",
+        "status": "scheduled",
+        "scheduledAt": "2026-12-26T21:00:00.000Z",
+        "publishedAt": null,
+        "url": null,
+        "error": null,
+        "warnings": [],
+        "queuePosition": null,
+        "queueId": null,
+        "caption": "Nora's gran picks up. The voice sounds scared, familiar, and a little too rehearsed. Notice this: a panicked voice plus secrecy plus money right now. Hang up and call that person, or agree a family safe word.\n\nEducational only. Not financial or investment advice. No real person or brand is depicted as a villain.\n\nOfficial source: U.S. Federal Trade Commission (FTC) Consumer Advice — \"Grandpa, I need your help!\" How to spot and avoid grandkid scams: https://consumer.ftc.gov/consumer-alerts/2026/11/grandpa-i-need-your-help-how-spot-and-avoid-grandkid-scams ; \"Scammers use AI to enhance their family emergency schemes\": https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes ; and \"Scammers Use Fake Emergencies To Steal Your Money\": https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money . Shared family password/phrase guidance: FBI Elder Fraud: https://www.fbi.gov/how-we-can-help-you/common-frauds-and-scams/elder-fraud . Accessed 23 Dec 2026.\n\nAlmost Got Me — cartoon explainers about scams and money traps.\n\n#AlmostGotMe #Shorts #ScamAwareness #VoiceCloningScam",
+        "title": "A 'Grandkid' Call Asking for Money? Don't Trust the Voice | Almost Got Me #Shorts",
+        "firstComment": null,
+        "boardId": null,
+        "options": {
+          "youtube": {
+            "privacyStatus": "public",
+            "madeForKids": false,
+            "containsSyntheticMedia": true,
+            "tags": [
+              "almost got me",
+              "scam awareness",
+              "family emergency scam",
+              "grandparent scam",
+              "voice cloning scam",
+              "ai voice scam",
+              "fake grandkid call",
+              "consumer protection",
+              "ftc consumer advice",
+              "scam explained",
+              "money traps",
+              "animated explainer",
+              "shorts"
+            ],
+            "categoryId": "27",
+            "thumbnail": {
+              "assetId": "f3f40c6d-8676-4c75-8c4f-b12f1f348f20"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-22T23:51:32.397Z",
+  "platform": "instagram",
+  "response": {
+    "id": "2a10ab81-4269-439e-8521-5e034e19e9b8",
+    "status": "scheduled",
+    "caption": "\"It's me. I'm in trouble. Send money, don't tell Mum.\"\n\nA panicked voice, secrecy and money right now — those are the three red flags.\n\nHang up and call that person on a number you already have, or agree a family safe word.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nOfficial source: U.S. FTC Consumer Advice — consumer.ftc.gov: \"Grandpa, I need your help!\" How to spot and avoid grandkid scams and \"Scammers use AI to enhance their family emergency schemes\"; shared family password guidance from FBI Elder Fraud (fbi.gov), accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #VoiceCloningScam #FamilyEmergencyScam #ConsumerTips",
+    "title": null,
+    "firstComment": null,
+    "linkUrl": null,
+    "mediaAssetIds": [
+      "b4194f68-aea4-4195-a7c4-48c1d9119049"
+    ],
+    "scheduledAt": "2026-12-26T17:00:00.000Z",
+    "proposedPublishAt": null,
+    "publishedAt": null,
+    "attentionResolvedAt": null,
+    "createdAt": "2026-12-22T23:51:31.414Z",
+    "updatedAt": "2026-12-22T23:51:31.940Z",
+    "createdVia": {
+      "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+      "name": "Claude Code kids-channel"
+    },
+    "channels": [
+      {
+        "accountId": "a008b60e-c274-418d-b21c-70bd9c9ee86f",
+        "platform": "instagram",
+        "handle": "daily_news_003",
+        "status": "scheduled",
+        "scheduledAt": "2026-12-26T17:00:00.000Z",
+        "publishedAt": null,
+        "url": null,
+        "error": null,
+        "warnings": [],
+        "queuePosition": null,
+        "queueId": null,
+        "caption": "\"It's me. I'm in trouble. Send money, don't tell Mum.\"\n\nA panicked voice, secrecy and money right now — those are the three red flags.\n\nHang up and call that person on a number you already have, or agree a family safe word.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nOfficial source: U.S. FTC Consumer Advice — consumer.ftc.gov: \"Grandpa, I need your help!\" How to spot and avoid grandkid scams and \"Scammers use AI to enhance their family emergency schemes\"; shared family password guidance from FBI Elder Fraud (fbi.gov), accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #VoiceCloningScam #FamilyEmergencyScam #ConsumerTips",
+        "title": null,
+        "firstComment": null,
+        "boardId": null,
+        "options": {
+          "instagram": {
+            "aiGenerated": true,
+            "publishAs": "feed"
+          }
+        }
+      }
+    ]
+  }
+}

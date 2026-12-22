@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-22T23:51:29.412Z",
+  "sha256": "075aecd2bdf892abcc0b9f4566b832393da9052dd83e5440a2c4679609670e47",
+  "mediaAssetId": "b4194f68-aea4-4195-a7c4-48c1d9119049",
+  "response": {
+    "id": "b4194f68-aea4-4195-a7c4-48c1d9119049",
+    "mediaType": "video",
+    "contentType": "video/mp4",
+    "sizeBytes": 19141532,
+    "width": 1080,
+    "height": 1920,
+    "durationSec": 73.36667,
+    "altText": "Almost Got Me animated short: Grandma, It's Me",
+    "processingStatus": "pending",
+    "uploadedAt": "2026-12-22T23:51:24.501Z",
+    "createdAt": "2026-12-22T23:51:22.001Z"
+  }
+}
