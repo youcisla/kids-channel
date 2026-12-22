@@ -1,0 +1,1195 @@
+{
+  "schemaVersion": "2.0",
+  "productionId": "agm-s1e01-parcel",
+  "duration": 68.085,
+  "fps": 30,
+  "sampleRate": 48000,
+  "scenes": [
+    {
+      "id": "s1_hook",
+      "start": 0.0,
+      "end": 7.811,
+      "environment": "satire_page"
+    },
+    {
+      "id": "s2_chase",
+      "start": 7.811,
+      "end": 26.353,
+      "environment": "satire_page"
+    },
+    {
+      "id": "s3_tell",
+      "start": 26.353,
+      "end": 39.015,
+      "environment": "satire_page"
+    },
+    {
+      "id": "s4_action",
+      "start": 39.015,
+      "end": 51.977,
+      "environment": "satire_page"
+    },
+    {
+      "id": "s5_gag_cta",
+      "start": 51.977,
+      "end": 68.085,
+      "environment": "satire_page"
+    }
+  ],
+  "lines": [
+    {
+      "id": "01_hook",
+      "sceneId": "s1_hook",
+      "speaker": "narrator",
+      "text": "Your parcel is stuck. Pay a tiny fee now.",
+      "start": 0.15,
+      "end": 3.311,
+      "dur": 3.161,
+      "words": [
+        {
+          "text": "Your",
+          "start": 0.2,
+          "end": 0.565
+        },
+        {
+          "text": "parcel",
+          "start": 0.565,
+          "end": 1.111
+        },
+        {
+          "text": "is",
+          "start": 1.111,
+          "end": 1.294
+        },
+        {
+          "text": "stuck.",
+          "start": 1.294,
+          "end": 1.877
+        },
+        {
+          "text": "Pay",
+          "start": 1.877,
+          "end": 2.151
+        },
+        {
+          "text": "a",
+          "start": 2.151,
+          "end": 2.242
+        },
+        {
+          "text": "tiny",
+          "start": 2.242,
+          "end": 2.606
+        },
+        {
+          "text": "fee",
+          "start": 2.606,
+          "end": 2.88
+        },
+        {
+          "text": "now.",
+          "start": 2.88,
+          "end": 3.281
+        }
+      ],
+      "cues": [
+        {
+          "start": 0.2,
+          "end": 1.867,
+          "text": "Your parcel is stuck.",
+          "words": [
+            {
+              "text": "Your",
+              "start": 0.2,
+              "end": 0.565
+            },
+            {
+              "text": "parcel",
+              "start": 0.565,
+              "end": 1.111
+            },
+            {
+              "text": "is",
+              "start": 1.111,
+              "end": 1.294
+            },
+            {
+              "text": "stuck.",
+              "start": 1.294,
+              "end": 1.877
+            }
+          ]
+        },
+        {
+          "start": 1.877,
+          "end": 3.311,
+          "text": "Pay a tiny fee now.",
+          "words": [
+            {
+              "text": "Pay",
+              "start": 1.877,
+              "end": 2.151
+            },
+            {
+              "text": "a",
+              "start": 2.151,
+              "end": 2.242
+            },
+            {
+              "text": "tiny",
+              "start": 2.242,
+              "end": 2.606
+            },
+            {
+              "text": "fee",
+              "start": 2.606,
+              "end": 2.88
+            },
+            {
+              "text": "now.",
+              "start": 2.88,
+              "end": 3.281
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.31,
+        1.0,
+        0.473,
+        1.0,
+        0.992,
+        0.846,
+        0.746,
+        0.834,
+        0.771,
+        0.935,
+        0.883,
+        0.582,
+        0.933,
+        0.335,
+        0.249,
+        0.285,
+        0.179,
+        0.103,
+        0.079,
+        0.365,
+        0.836,
+        0.868,
+        0.714,
+        0.596,
+        0.529,
+        0.815,
+        0.88,
+        0.885,
+        0.43,
+        0.687,
+        0.859,
+        0.578,
+        0.658,
+        0.618,
+        0.305,
+        0.257,
+        0.083
+      ],
+      "timingMethod": "char-weight-estimate",
+      "emote": "hook"
+    },
+    {
+      "id": "02_chase",
+      "sceneId": "s2_chase",
+      "speaker": "narrator",
+      "text": "Nora is waiting for shoes. Slick knows it, because nearly everyone is waiting for something.",
+      "start": 8.311,
+      "end": 13.953,
+      "dur": 5.642,
+      "words": [
+        {
+          "text": "Nora",
+          "start": 8.361,
+          "end": 8.642
+        },
+        {
+          "text": "is",
+          "start": 8.642,
+          "end": 8.782
+        },
+        {
+          "text": "waiting",
+          "start": 8.782,
+          "end": 9.274
+        },
+        {
+          "text": "for",
+          "start": 9.274,
+          "end": 9.485
+        },
+        {
+          "text": "shoes.",
+          "start": 9.485,
+          "end": 9.934
+        },
+        {
+          "text": "Slick",
+          "start": 9.934,
+          "end": 10.285
+        },
+        {
+          "text": "knows",
+          "start": 10.285,
+          "end": 10.637
+        },
+        {
+          "text": "it,",
+          "start": 10.637,
+          "end": 10.875
+        },
+        {
+          "text": "because",
+          "start": 10.875,
+          "end": 11.367
+        },
+        {
+          "text": "nearly",
+          "start": 11.367,
+          "end": 11.788
+        },
+        {
+          "text": "everyone",
+          "start": 11.788,
+          "end": 12.35
+        },
+        {
+          "text": "is",
+          "start": 12.35,
+          "end": 12.491
+        },
+        {
+          "text": "waiting",
+          "start": 12.491,
+          "end": 12.982
+        },
+        {
+          "text": "for",
+          "start": 12.982,
+          "end": 13.193
+        },
+        {
+          "text": "something.",
+          "start": 13.193,
+          "end": 13.923
+        }
+      ],
+      "cues": [
+        {
+          "start": 8.361,
+          "end": 9.924,
+          "text": "Nora is waiting for shoes.",
+          "words": [
+            {
+              "text": "Nora",
+              "start": 8.361,
+              "end": 8.642
+            },
+            {
+              "text": "is",
+              "start": 8.642,
+              "end": 8.782
+            },
+            {
+              "text": "waiting",
+              "start": 8.782,
+              "end": 9.274
+            },
+            {
+              "text": "for",
+              "start": 9.274,
+              "end": 9.485
+            },
+            {
+              "text": "shoes.",
+              "start": 9.485,
+              "end": 9.934
+            }
+          ]
+        },
+        {
+          "start": 9.934,
+          "end": 10.865,
+          "text": "Slick knows it,",
+          "words": [
+            {
+              "text": "Slick",
+              "start": 9.934,
+              "end": 10.285
+            },
+            {
+              "text": "knows",
+              "start": 10.285,
+              "end": 10.637
+            },
+            {
+              "text": "it,",
+              "start": 10.637,
+              "end": 10.875
+            }
+          ]
+        },
+        {
+          "start": 10.875,
+          "end": 13.183,
+          "text": "because nearly everyone is waiting for",
+          "words": [
+            {
+              "text": "because",
+              "start": 10.875,
+              "end": 11.367
+            },
+            {
+              "text": "nearly",
+              "start": 11.367,
+              "end": 11.788
+            },
+            {
+              "text": "everyone",
+              "start": 11.788,
+              "end": 12.35
+            },
+            {
+              "text": "is",
+              "start": 12.35,
+              "end": 12.491
+            },
+            {
+              "text": "waiting",
+              "start": 12.491,
+              "end": 12.982
+            },
+            {
+              "text": "for",
+              "start": 12.982,
+              "end": 13.193
+            }
+          ]
+        },
+        {
+          "start": 13.193,
+          "end": 13.953,
+          "text": "something.",
+          "words": [
+            {
+              "text": "something.",
+              "start": 13.193,
+              "end": 13.923
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.286,
+        0.846,
+        1.0,
+        1.0,
+        0.793,
+        0.614,
+        0.732,
+        0.714,
+        0.784,
+        1.0,
+        0.752,
+        0.456,
+        0.549,
+        0.612,
+        0.713,
+        0.646,
+        0.416,
+        0.267,
+        0.382,
+        0.348,
+        0.11,
+        0.075,
+        0.071,
+        0.229,
+        0.632,
+        0.779,
+        0.691,
+        0.817,
+        0.881,
+        0.884,
+        0.572,
+        0.409,
+        0.239,
+        0.091,
+        0.073,
+        0.067,
+        0.086,
+        0.791,
+        0.713,
+        1.0,
+        0.601,
+        0.759,
+        0.938,
+        0.826,
+        0.843,
+        0.229,
+        0.532,
+        0.745,
+        0.703,
+        1.0,
+        0.777,
+        0.515,
+        0.367,
+        0.535,
+        0.574,
+        0.803,
+        0.707,
+        0.465,
+        0.384,
+        0.626,
+        0.63,
+        0.674,
+        0.514,
+        0.327,
+        0.257,
+        0.239,
+        0.044
+      ],
+      "timingMethod": "char-weight-estimate",
+      "emote": "chase"
+    },
+    {
+      "id": "03_tell",
+      "sceneId": "s3_tell",
+      "speaker": "narrator",
+      "text": "Here's the giveaway: A surprise text asks you to pay through a link.",
+      "start": 28.053,
+      "end": 32.415,
+      "dur": 4.362,
+      "words": [
+        {
+          "text": "Here's",
+          "start": 28.103,
+          "end": 28.487
+        },
+        {
+          "text": "the",
+          "start": 28.487,
+          "end": 28.717
+        },
+        {
+          "text": "giveaway:",
+          "start": 28.717,
+          "end": 29.438
+        },
+        {
+          "text": "A",
+          "start": 29.438,
+          "end": 29.515
+        },
+        {
+          "text": "surprise",
+          "start": 29.515,
+          "end": 30.129
+        },
+        {
+          "text": "text",
+          "start": 30.129,
+          "end": 30.436
+        },
+        {
+          "text": "asks",
+          "start": 30.436,
+          "end": 30.743
+        },
+        {
+          "text": "you",
+          "start": 30.743,
+          "end": 30.973
+        },
+        {
+          "text": "to",
+          "start": 30.973,
+          "end": 31.127
+        },
+        {
+          "text": "pay",
+          "start": 31.127,
+          "end": 31.357
+        },
+        {
+          "text": "through",
+          "start": 31.357,
+          "end": 31.894
+        },
+        {
+          "text": "a",
+          "start": 31.894,
+          "end": 31.971
+        },
+        {
+          "text": "link.",
+          "start": 31.971,
+          "end": 32.385
+        }
+      ],
+      "cues": [
+        {
+          "start": 28.103,
+          "end": 29.428,
+          "text": "Here's the giveaway:",
+          "words": [
+            {
+              "text": "Here's",
+              "start": 28.103,
+              "end": 28.487
+            },
+            {
+              "text": "the",
+              "start": 28.487,
+              "end": 28.717
+            },
+            {
+              "text": "giveaway:",
+              "start": 28.717,
+              "end": 29.438
+            }
+          ]
+        },
+        {
+          "start": 29.438,
+          "end": 31.884,
+          "text": "A surprise text asks you to pay through",
+          "words": [
+            {
+              "text": "A",
+              "start": 29.438,
+              "end": 29.515
+            },
+            {
+              "text": "surprise",
+              "start": 29.515,
+              "end": 30.129
+            },
+            {
+              "text": "text",
+              "start": 30.129,
+              "end": 30.436
+            },
+            {
+              "text": "asks",
+              "start": 30.436,
+              "end": 30.743
+            },
+            {
+              "text": "you",
+              "start": 30.743,
+              "end": 30.973
+            },
+            {
+              "text": "to",
+              "start": 30.973,
+              "end": 31.127
+            },
+            {
+              "text": "pay",
+              "start": 31.127,
+              "end": 31.357
+            },
+            {
+              "text": "through",
+              "start": 31.357,
+              "end": 31.894
+            }
+          ]
+        },
+        {
+          "start": 31.894,
+          "end": 32.415,
+          "text": "a link.",
+          "words": [
+            {
+              "text": "a",
+              "start": 31.894,
+              "end": 31.971
+            },
+            {
+              "text": "link.",
+              "start": 31.971,
+              "end": 32.385
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.164,
+        1.0,
+        1.0,
+        0.615,
+        0.896,
+        0.973,
+        0.672,
+        0.571,
+        0.394,
+        0.28,
+        0.114,
+        0.039,
+        0.008,
+        0.008,
+        0.008,
+        0.025,
+        0.646,
+        0.888,
+        0.751,
+        0.835,
+        0.76,
+        0.727,
+        0.613,
+        0.262,
+        0.449,
+        0.992,
+        0.521,
+        0.6,
+        0.486,
+        0.328,
+        0.172,
+        0.756,
+        0.685,
+        0.806,
+        0.636,
+        0.62,
+        0.833,
+        0.651,
+        0.252,
+        1.0,
+        0.859,
+        0.718,
+        0.399,
+        0.315,
+        0.591,
+        0.61,
+        0.551,
+        0.596,
+        0.271,
+        0.216,
+        0.16,
+        0.066
+      ],
+      "timingMethod": "char-weight-estimate",
+      "emote": "tell"
+    },
+    {
+      "id": "04_action",
+      "sceneId": "s4_action",
+      "speaker": "narrator",
+      "text": "Don't tap. Open the carrier's own app or website and check there.",
+      "start": 40.515,
+      "end": 44.877,
+      "dur": 4.362,
+      "words": [
+        {
+          "text": "Don't",
+          "start": 40.565,
+          "end": 40.889
+        },
+        {
+          "text": "tap.",
+          "start": 40.889,
+          "end": 41.246
+        },
+        {
+          "text": "Open",
+          "start": 41.246,
+          "end": 41.571
+        },
+        {
+          "text": "the",
+          "start": 41.571,
+          "end": 41.814
+        },
+        {
+          "text": "carrier's",
+          "start": 41.814,
+          "end": 42.463
+        },
+        {
+          "text": "own",
+          "start": 42.463,
+          "end": 42.706
+        },
+        {
+          "text": "app",
+          "start": 42.706,
+          "end": 42.95
+        },
+        {
+          "text": "or",
+          "start": 42.95,
+          "end": 43.112
+        },
+        {
+          "text": "website",
+          "start": 43.112,
+          "end": 43.68
+        },
+        {
+          "text": "and",
+          "start": 43.68,
+          "end": 43.923
+        },
+        {
+          "text": "check",
+          "start": 43.923,
+          "end": 44.328
+        },
+        {
+          "text": "there.",
+          "start": 44.328,
+          "end": 44.847
+        }
+      ],
+      "cues": [
+        {
+          "start": 40.565,
+          "end": 41.236,
+          "text": "Don't tap.",
+          "words": [
+            {
+              "text": "Don't",
+              "start": 40.565,
+              "end": 40.889
+            },
+            {
+              "text": "tap.",
+              "start": 40.889,
+              "end": 41.246
+            }
+          ]
+        },
+        {
+          "start": 41.246,
+          "end": 43.67,
+          "text": "Open the carrier's own app or website",
+          "words": [
+            {
+              "text": "Open",
+              "start": 41.246,
+              "end": 41.571
+            },
+            {
+              "text": "the",
+              "start": 41.571,
+              "end": 41.814
+            },
+            {
+              "text": "carrier's",
+              "start": 41.814,
+              "end": 42.463
+            },
+            {
+              "text": "own",
+              "start": 42.463,
+              "end": 42.706
+            },
+            {
+              "text": "app",
+              "start": 42.706,
+              "end": 42.95
+            },
+            {
+              "text": "or",
+              "start": 42.95,
+              "end": 43.112
+            },
+            {
+              "text": "website",
+              "start": 43.112,
+              "end": 43.68
+            }
+          ]
+        },
+        {
+          "start": 43.68,
+          "end": 44.877,
+          "text": "and check there.",
+          "words": [
+            {
+              "text": "and",
+              "start": 43.68,
+              "end": 43.923
+            },
+            {
+              "text": "check",
+              "start": 43.923,
+              "end": 44.328
+            },
+            {
+              "text": "there.",
+              "start": 44.328,
+              "end": 44.847
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.423,
+        0.917,
+        1.0,
+        0.446,
+        0.576,
+        0.516,
+        0.795,
+        0.327,
+        0.115,
+        0.489,
+        0.248,
+        0.125,
+        0.089,
+        0.115,
+        0.699,
+        1.0,
+        0.996,
+        0.781,
+        0.718,
+        0.445,
+        0.949,
+        0.884,
+        0.913,
+        0.843,
+        0.442,
+        0.395,
+        0.905,
+        1.0,
+        0.638,
+        0.515,
+        0.593,
+        0.478,
+        0.561,
+        0.687,
+        0.745,
+        0.899,
+        0.683,
+        0.611,
+        0.498,
+        0.498,
+        0.21,
+        0.441,
+        0.535,
+        0.704,
+        0.842,
+        0.207,
+        0.841,
+        0.808,
+        0.31,
+        0.192,
+        0.076,
+        0.018
+      ],
+      "timingMethod": "char-weight-estimate",
+      "emote": "action"
+    },
+    {
+      "id": "05_cta",
+      "sceneId": "s5_gag_cta",
+      "speaker": "narrator",
+      "text": "Follow Almost Got Me for the next trap.",
+      "start": 59.977,
+      "end": 62.485,
+      "dur": 2.508,
+      "words": [
+        {
+          "text": "Follow",
+          "start": 60.027,
+          "end": 60.477
+        },
+        {
+          "text": "Almost",
+          "start": 60.477,
+          "end": 60.926
+        },
+        {
+          "text": "Got",
+          "start": 60.926,
+          "end": 61.151
+        },
+        {
+          "text": "Me",
+          "start": 61.151,
+          "end": 61.301
+        },
+        {
+          "text": "for",
+          "start": 61.301,
+          "end": 61.526
+        },
+        {
+          "text": "the",
+          "start": 61.526,
+          "end": 61.75
+        },
+        {
+          "text": "next",
+          "start": 61.75,
+          "end": 62.05
+        },
+        {
+          "text": "trap.",
+          "start": 62.05,
+          "end": 62.455
+        }
+      ],
+      "cues": [
+        {
+          "start": 60.027,
+          "end": 62.485,
+          "text": "Follow Almost Got Me for the next trap.",
+          "words": [
+            {
+              "text": "Follow",
+              "start": 60.027,
+              "end": 60.477
+            },
+            {
+              "text": "Almost",
+              "start": 60.477,
+              "end": 60.926
+            },
+            {
+              "text": "Got",
+              "start": 60.926,
+              "end": 61.151
+            },
+            {
+              "text": "Me",
+              "start": 61.151,
+              "end": 61.301
+            },
+            {
+              "text": "for",
+              "start": 61.301,
+              "end": 61.526
+            },
+            {
+              "text": "the",
+              "start": 61.526,
+              "end": 61.75
+            },
+            {
+              "text": "next",
+              "start": 61.75,
+              "end": 62.05
+            },
+            {
+              "text": "trap.",
+              "start": 62.05,
+              "end": 62.455
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.144,
+        0.737,
+        1.0,
+        0.942,
+        0.96,
+        0.392,
+        0.97,
+        0.952,
+        0.901,
+        0.823,
+        0.509,
+        1.0,
+        0.844,
+        0.295,
+        0.308,
+        0.216,
+        0.114,
+        0.313,
+        0.778,
+        0.827,
+        0.842,
+        0.726,
+        0.669,
+        0.448,
+        0.457,
+        0.277,
+        0.14,
+        0.423,
+        0.157,
+        0.037
+      ],
+      "timingMethod": "char-weight-estimate",
+      "emote": "cta"
+    }
+  ],
+  "pauses": [
+    {
+      "id": "s1_hook_g1",
+      "sceneId": "s1_hook",
+      "start": 3.611,
+      "end": 7.611,
+      "prompt": " ",
+      "hint": " "
+    },
+    {
+      "id": "s2_chase_g1",
+      "sceneId": "s2_chase",
+      "start": 14.303,
+      "end": 19.503,
+      "prompt": " ",
+      "hint": " "
+    },
+    {
+      "id": "s2_chase_g2",
+      "sceneId": "s2_chase",
+      "start": 19.503,
+      "end": 21.903,
+      "prompt": " ",
+      "hint": " "
+    },
+    {
+      "id": "s2_chase_g3",
+      "sceneId": "s2_chase",
+      "start": 21.903,
+      "end": 26.103,
+      "prompt": " ",
+      "hint": " "
+    },
+    {
+      "id": "s3_tell_g1",
+      "sceneId": "s3_tell",
+      "start": 26.853,
+      "end": 28.053,
+      "prompt": " ",
+      "hint": " "
+    },
+    {
+      "id": "s3_tell_g2",
+      "sceneId": "s3_tell",
+      "start": 32.765,
+      "end": 38.765,
+      "prompt": " ",
+      "hint": " "
+    },
+    {
+      "id": "s4_action_g1",
+      "sceneId": "s4_action",
+      "start": 39.515,
+      "end": 40.515,
+      "prompt": " ",
+      "hint": " "
+    },
+    {
+      "id": "s4_action_g2",
+      "sceneId": "s4_action",
+      "start": 45.227,
+      "end": 51.727,
+      "prompt": " ",
+      "hint": " "
+    },
+    {
+      "id": "s5_gag_cta_g1",
+      "sceneId": "s5_gag_cta",
+      "start": 52.477,
+      "end": 59.977,
+      "prompt": " ",
+      "hint": " "
+    },
+    {
+      "id": "s5_gag_cta_g2",
+      "sceneId": "s5_gag_cta",
+      "start": 62.835,
+      "end": 66.235,
+      "prompt": " ",
+      "hint": " "
+    }
+  ],
+  "anchors": {
+    "scenes": {
+      "s1_hook": {
+        "start": 0.0,
+        "end": 7.811
+      },
+      "s2_chase": {
+        "start": 7.811,
+        "end": 26.353
+      },
+      "s3_tell": {
+        "start": 26.353,
+        "end": 39.015
+      },
+      "s4_action": {
+        "start": 39.015,
+        "end": 51.977
+      },
+      "s5_gag_cta": {
+        "start": 51.977,
+        "end": 68.085
+      }
+    },
+    "lines": {
+      "01_hook": {
+        "start": 0.15,
+        "end": 3.311
+      },
+      "02_chase": {
+        "start": 8.311,
+        "end": 13.953
+      },
+      "03_tell": {
+        "start": 28.053,
+        "end": 32.415
+      },
+      "04_action": {
+        "start": 40.515,
+        "end": 44.877
+      },
+      "05_cta": {
+        "start": 59.977,
+        "end": 62.485
+      }
+    },
+    "pauses": {
+      "s1_hook_g1": {
+        "start": 3.611,
+        "end": 7.611
+      },
+      "s2_chase_g1": {
+        "start": 14.303,
+        "end": 19.503
+      },
+      "s2_chase_g2": {
+        "start": 19.503,
+        "end": 21.903
+      },
+      "s2_chase_g3": {
+        "start": 21.903,
+        "end": 26.103
+      },
+      "s3_tell_g1": {
+        "start": 26.853,
+        "end": 28.053
+      },
+      "s3_tell_g2": {
+        "start": 32.765,
+        "end": 38.765
+      },
+      "s4_action_g1": {
+        "start": 39.515,
+        "end": 40.515
+      },
+      "s4_action_g2": {
+        "start": 45.227,
+        "end": 51.727
+      },
+      "s5_gag_cta_g1": {
+        "start": 52.477,
+        "end": 59.977
+      },
+      "s5_gag_cta_g2": {
+        "start": 62.835,
+        "end": 66.235
+      }
+    }
+  }
+}

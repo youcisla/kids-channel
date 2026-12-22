@@ -1,0 +1,305 @@
+{
+ "schemaVersion": "2.0",
+ "productionId": "agm-s1e01-parcel",
+ "episodeId": "s1e01",
+ "season": 1,
+ "episodeNumber": 1,
+ "format": "short",
+ "brand": "Almost Got Me",
+ "title": "The Parcel That Wasn't | Almost Got Me",
+ "language": "en",
+ "style": "satire-punch-explainer",
+ "styleKey": "A",
+ "audience": {
+  "minAge": 18,
+  "maxAge": 99,
+  "madeForKids": false
+ },
+ "topic": {
+  "id": "fake-package-delivery-text-scam",
+  "pillar": "scams-money-traps",
+  "bigQuestion": "How do you spot a fake parcel-delivery text?",
+  "learningObjectives": [
+   "Spot the giveaway: a surprise text asks you to pay through a link.",
+   "Do not tap the link.",
+   "Open the carrier's own app or website and check there."
+  ]
+ },
+ "cast": [
+  "nora",
+  "slick"
+ ],
+ "render": {
+  "aspect": "9:16",
+  "aspects": [
+   "9:16"
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "captions": "burned_in+srt"
+ },
+ "audio": {
+  "profile": "music_voice_sfx",
+  "defaultMood": "mystery",
+  "voices": {
+   "narrator": {
+    "engine": "elevenlabs",
+    "voice": "VCgLBmBjldJmfphyB8sZ",
+    "speed": 1.0,
+    "pitch": 1.0,
+    "model": "eleven_v4",
+    "stability": 0.5,
+    "similarity": 0.75,
+    "source": "ElevenLabs web Text to Speech"
+   }
+  }
+ },
+ "research": {
+  "sources": [
+   {
+    "publisher": "U.S. Federal Trade Commission (Consumer Advice)",
+    "title": "Think that text message is from USPS? It could be a scam",
+    "url": "https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam",
+    "accessed": "2026-12-22"
+   },
+   {
+    "publisher": "U.S. Federal Trade Commission (Consumer Advice)",
+    "title": "Is that unexpected text a scam?",
+    "url": "https://consumer.ftc.gov/consumer-alerts/2025/04/unexpected-text-scam",
+    "accessed": "2026-12-22"
+   }
+  ],
+  "disclaimer": "Educational only. Not financial or investment advice. No real person or brand is depicted as a villain."
+ },
+ "scenes": [
+  {
+   "id": "s1_hook",
+   "type": "story",
+   "environment": "satire_page",
+   "music": {
+    "mood": "mystery"
+   },
+   "leadIn": 0.15,
+   "tailGap": 0.5,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "01_hook",
+     "speaker": "narrator",
+     "text": "Your parcel is stuck. Pay a tiny fee now.",
+     "emote": "hook"
+    },
+    {
+     "kind": "pause",
+     "dur": 4.0,
+     "prompt": " ",
+     "hint": " ",
+     "visualGag": "parcel alert hold",
+     "id": "s1_hook_g1"
+    }
+   ]
+  },
+  {
+   "id": "s2_chase",
+   "type": "story",
+   "environment": "satire_page",
+   "music": {
+    "mood": "playful"
+   },
+   "leadIn": 0.5,
+   "tailGap": 0.6,
+   "gapAfter": 0.35,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "02_chase",
+     "speaker": "narrator",
+     "text": "Nora is waiting for shoes. Slick knows it, because nearly everyone is waiting for something.",
+     "emote": "chase"
+    },
+    {
+     "kind": "pause",
+     "dur": 5.2,
+     "prompt": " ",
+     "hint": " ",
+     "visualGag": "box chase gag 1",
+     "id": "s2_chase_g1"
+    },
+    {
+     "kind": "pause",
+     "dur": 2.4,
+     "prompt": " ",
+     "hint": " ",
+     "visualGag": "tiny-fee coin toss",
+     "id": "s2_chase_g2"
+    },
+    {
+     "kind": "pause",
+     "dur": 4.2,
+     "prompt": " ",
+     "hint": " ",
+     "visualGag": "card reader growth gag",
+     "id": "s2_chase_g3"
+    }
+   ]
+  },
+  {
+   "id": "s3_tell",
+   "type": "story",
+   "environment": "satire_page",
+   "music": {
+    "mood": "mystery"
+   },
+   "leadIn": 0.5,
+   "tailGap": 0.6,
+   "gapAfter": 0.35,
+   "beats": [
+    {
+     "kind": "pause",
+     "dur": 1.2,
+     "prompt": " ",
+     "hint": " ",
+     "visualGag": "surprise text pops",
+     "id": "s3_tell_g1"
+    },
+    {
+     "kind": "say",
+     "id": "03_tell",
+     "speaker": "narrator",
+     "text": "Here's the giveaway: A surprise text asks you to pay through a link.",
+     "emote": "tell"
+    },
+    {
+     "kind": "pause",
+     "dur": 6.0,
+     "prompt": " ",
+     "hint": " ",
+     "visualGag": "link circled + red flags",
+     "id": "s3_tell_g2"
+    }
+   ]
+  },
+  {
+   "id": "s4_action",
+   "type": "story",
+   "environment": "satire_page",
+   "music": {
+    "mood": "curious"
+   },
+   "leadIn": 0.5,
+   "tailGap": 0.6,
+   "gapAfter": 0.35,
+   "beats": [
+    {
+     "kind": "pause",
+     "dur": 1.0,
+     "prompt": " ",
+     "hint": " ",
+     "visualGag": "phone temptation",
+     "id": "s4_action_g1"
+    },
+    {
+     "kind": "say",
+     "id": "04_action",
+     "speaker": "narrator",
+     "text": "Don't tap. Open the carrier's own app or website and check there.",
+     "emote": "action"
+    },
+    {
+     "kind": "pause",
+     "dur": 6.5,
+     "prompt": " ",
+     "hint": " ",
+     "visualGag": "app check gag",
+     "id": "s4_action_g2"
+    }
+   ]
+  },
+  {
+   "id": "s5_gag_cta",
+   "type": "story",
+   "environment": "satire_page",
+   "music": {
+    "mood": "celebrate"
+   },
+   "leadIn": 0.5,
+   "tailGap": 2.2,
+   "gapAfter": 0.35,
+   "beats": [
+    {
+     "kind": "pause",
+     "dur": 7.5,
+     "prompt": " ",
+     "hint": " ",
+     "visualGag": "card reader topples Slick",
+     "id": "s5_gag_cta_g1"
+    },
+    {
+     "kind": "say",
+     "id": "05_cta",
+     "speaker": "narrator",
+     "text": "Follow Almost Got Me for the next trap.",
+     "emote": "cta"
+    },
+    {
+     "kind": "pause",
+     "dur": 3.4,
+     "prompt": " ",
+     "hint": " ",
+     "visualGag": "follow card hold",
+     "id": "s5_gag_cta_g2"
+    }
+   ]
+  }
+ ],
+ "sfxCues": [
+  {
+   "at": "line:01_hook",
+   "sfx": "pop",
+   "gain": 0.45
+  },
+  {
+   "at": "scene:s2_chase.start",
+   "sfx": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "at": "line:03_tell",
+   "sfx": "glitch",
+   "gain": 0.4
+  },
+  {
+   "at": "line:04_action",
+   "sfx": "marker",
+   "gain": 0.4
+  },
+  {
+   "at": "line:05_cta",
+   "sfx": "chime",
+   "gain": 0.4
+  }
+ ],
+ "publication": {
+  "approvalRequired": false,
+  "status": "scheduled",
+  "scheduleDateLocal": "2026-12-24",
+  "timezone": "Europe/Paris",
+  "targets": {
+   "facebook": {
+    "time": "15:00"
+   },
+   "instagram": {
+    "time": "18:00"
+   },
+   "tiktok": {
+    "time": "19:00"
+   },
+   "youtube": {
+    "time": "22:00"
+   }
+  },
+  "description": "Nora is waiting for shoes. A surprise text says her parcel is stuck and asks for a tiny fee through a link. Here's the giveaway - and the one thing to do.\n\nEducational only. Not financial or investment advice. No real person or brand is depicted as a villain.\n\nOfficial source: U.S. Federal Trade Commission (FTC) Consumer Advice - \"Think that text message is from USPS? It could be a scam\": https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam and \"Is that unexpected text a scam?\": https://consumer.ftc.gov/consumer-alerts/2025/04/unexpected-text-scam\n\nAlmost Got Me - cartoon explainers about scams and money traps."
+ }
+}

@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-22T22:50:41.477Z",
+  "platform": "instagram",
+  "response": {
+    "id": "cb967d83-bd49-4379-9b74-8273013b2602",
+    "status": "scheduled",
+    "caption": "Tiny fee. Big trap.\n\nA surprise text says your parcel is stuck and asks you to pay through a link. That's the tell.\n\nDon't tap. Open the carrier's own app or website and check there.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nOfficial source: U.S. FTC Consumer Advice — consumer.ftc.gov: \"Think that text message is from USPS? It could be a scam\" and \"Is that unexpected text a scam?\" (accessed 22 Dec 2026).\n\n#AlmostGotMe #ScamAwareness #Smishing #DeliveryScam #ConsumerTips",
+    "title": null,
+    "firstComment": null,
+    "linkUrl": null,
+    "mediaAssetIds": [
+      "4f1ed457-bf8b-4ffd-ba41-6720b9886177"
+    ],
+    "scheduledAt": "2026-12-24T17:00:00.000Z",
+    "proposedPublishAt": null,
+    "publishedAt": null,
+    "attentionResolvedAt": null,
+    "createdAt": "2026-12-22T22:50:40.332Z",
+    "updatedAt": "2026-12-22T22:50:41.074Z",
+    "createdVia": {
+      "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+      "name": "Claude Code kids-channel"
+    },
+    "channels": [
+      {
+        "accountId": "a008b60e-c274-418d-b21c-70bd9c9ee86f",
+        "platform": "instagram",
+        "handle": "daily_news_003",
+        "status": "scheduled",
+        "scheduledAt": "2026-12-24T17:00:00.000Z",
+        "publishedAt": null,
+        "url": null,
+        "error": null,
+        "warnings": [],
+        "queuePosition": null,
+        "queueId": null,
+        "caption": "Tiny fee. Big trap.\n\nA surprise text says your parcel is stuck and asks you to pay through a link. That's the tell.\n\nDon't tap. Open the carrier's own app or website and check there.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nOfficial source: U.S. FTC Consumer Advice — consumer.ftc.gov: \"Think that text message is from USPS? It could be a scam\" and \"Is that unexpected text a scam?\" (accessed 22 Dec 2026).\n\n#AlmostGotMe #ScamAwareness #Smishing #DeliveryScam #ConsumerTips",
+        "title": null,
+        "firstComment": null,
+        "boardId": null,
+        "options": {
+          "instagram": {
+            "aiGenerated": true,
+            "publishAs": "feed"
+          }
+        }
+      }
+    ]
+  }
+}

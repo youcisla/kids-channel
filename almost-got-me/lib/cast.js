@@ -10,6 +10,67 @@ export const AGM = {
   mask: "#FFF1D8", maskShade: "#E8D4B4", sweat: "#8FD3FF", red: "#E5483B",
 };
 
+// Required recurring-cast traits. The build gate (pipeline/build_cast_sheets.mjs) fails if any
+// flag is false or any signature colour is missing from the rendered style sheet.
+export const RIG_FEATURES = {
+  nora: {
+    amberFace: true,
+    darkBun: true,
+    twoGoldPins: true,
+    tealRoundGlasses: true,
+    tealCoat: true,
+    coralTote: true,
+  },
+  slick: {
+    violetBody: true,
+    rubberyArms: true,
+    coralBowTie: true,
+    smileMask: true,
+    redString: true,
+  },
+};
+
+export const CAST_TRAITS = [
+  { id: "nora_amber_face", who: "nora", trait: "amber face", feature: "amberFace", colorKey: "noraHead", minPx: 800 },
+  { id: "nora_dark_bun", who: "nora", trait: "dark bun", feature: "darkBun", colorKey: "noraHair", minPx: 900 },
+  { id: "nora_gold_pins", who: "nora", trait: "two gold pins", feature: "twoGoldPins", colorKey: "gold", minPx: 160 },
+  { id: "nora_teal_glasses", who: "nora", trait: "teal round glasses", feature: "tealRoundGlasses", colorKey: "tealFrame", minPx: 60 },
+  { id: "nora_teal_coat", who: "nora", trait: "teal coat", feature: "tealCoat", colorKey: "noraCoat", minPx: 260 },
+  { id: "nora_coral_tote", who: "nora", trait: "coral tote", feature: "coralTote", colorKey: "coral", minPx: 240 },
+  { id: "slick_violet_body", who: "slick", trait: "violet body", feature: "violetBody", colorKey: "slick", minPx: 500 },
+  { id: "slick_rubbery_arms", who: "slick", trait: "rubbery arms", feature: "rubberyArms", colorKey: "slick", minPx: 500 },
+  { id: "slick_coral_bow_tie", who: "slick", trait: "coral bow tie", feature: "coralBowTie", colorKey: "coral", minPx: 80 },
+  { id: "slick_smile_mask", who: "slick", trait: "smile mask", feature: "smileMask", colorKey: "mask", minPx: 500 },
+  { id: "slick_red_string", who: "slick", trait: "red string", feature: "redString", colorKey: "red", minPx: 40 },
+];
+
+export const TRAIT_HEX = {
+  noraHead: AGM.noraHead,
+  noraHair: AGM.noraHair,
+  gold: AGM.gold,
+  tealFrame: "#1F8C88",
+  noraCoat: AGM.noraCoat,
+  coral: AGM.coral,
+  slick: AGM.slick,
+  mask: AGM.mask,
+  red: AGM.red,
+};
+
+export function assertCastTraits() {
+  const missing = [];
+  if (typeof drawNora !== "function") missing.push("Nora rig missing");
+  if (typeof drawSlick !== "function") missing.push("Slick rig missing");
+  for (const [who, flags] of Object.entries(RIG_FEATURES)) {
+    for (const [flag, ok] of Object.entries(flags)) if (ok !== true) missing.push(`${who}.${flag}`);
+  }
+  for (const tr of CAST_TRAITS) {
+    if (!(tr.feature in RIG_FEATURES[tr.who]) || RIG_FEATURES[tr.who][tr.feature] !== true) missing.push(`${tr.who}.${tr.trait} (feature flag)`);
+    if (!TRAIT_HEX[tr.colorKey]) missing.push(`${tr.who}.${tr.trait} (colour ${tr.colorKey})`);
+  }
+  if (missing.length) throw new Error("Cast trait gate failed: " + missing.join(", "));
+  return true;
+}
+
 function stroke(ctx, color, lw, cap = "round") {
   ctx.strokeStyle = color; ctx.lineWidth = lw; ctx.lineCap = cap; ctx.lineJoin = "round";
 }
@@ -324,6 +385,7 @@ export function drawSlick(ctx, o = {}) {
   // cream mask (cover face when mask=1; slides up-right / falls when 0)
   ctx.save();
   const mp = 1 - clamp(mask);
+  if (clamp(mask) > 0.001) {
   ctx.translate(mp * 118, -mp * 104);
   ctx.rotate(mp * 0.55);
   const maskAlpha = ctx.globalAlpha * clamp(0.35 + 0.65 * clamp(mask));
@@ -344,6 +406,12 @@ export function drawSlick(ctx, o = {}) {
   ctx.fillStyle = "rgba(255,93,71,0.35)";
   ctx.beginPath(); ctx.arc(hx - 36, hy + 12, 10, 0, TAU); ctx.fill();
   ctx.beginPath(); ctx.arc(hx + 36, hy + 12, 10, 0, TAU); ctx.fill();
+  // red string tying the mask around the head (visible outer arc + knot tail)
+  stroke(ctx, AGM.red, 8);
+  ctx.beginPath(); ctx.ellipse(hx, hy, 68, 79, 0, Math.PI * 1.04, Math.PI * 1.96); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(hx + 66, hy - 8); ctx.quadraticCurveTo(hx + 86, hy + 8, hx + 76, hy + 30); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(hx + 66, hy - 4); ctx.quadraticCurveTo(hx + 92, hy + 2, hx + 94, hy + 20); ctx.stroke();
+  }
   // little gold pin on collar
   ctx.restore();
 

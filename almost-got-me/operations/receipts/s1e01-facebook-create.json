@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-24T15:00:00+01:00",
+  "platform": "facebook",
+  "idempotencyKey": "agm-s1e01-parcel-facebook-2026-12-24",
+  "options": {
+    "facebook": {
+      "publishAs": "reel",
+      "aiGenerated": true
+    }
+  },
+  "response": {
+    "post": {
+      "id": "03fee463-a763-4b42-8bf8-9f08138ee625",
+      "status": "scheduled",
+      "caption": "That parcel text? Don't tap the link.\n\nA surprise \"delivery\" message says your parcel is stuck and asks for a tiny fee. The giveaway: it wants you to pay through a link.\n\nDon't tap. Open the carrier's own app or website and check there.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nOfficial source: U.S. FTC Consumer Advice — \"Think that text message is from USPS? It could be a scam\" (https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam) and \"Is that unexpected text a scam?\" (https://consumer.ftc.gov/consumer-alerts/2025/04/unexpected-text-scam), accessed 22 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #DeliveryScam",
+      "title": null,
+      "firstComment": null,
+      "linkUrl": null,
+      "mediaAssetIds": [
+        "4f1ed457-bf8b-4ffd-ba41-6720b9886177"
+      ],
+      "scheduledAt": "2026-12-24T14:00:00.000Z",
+      "proposedPublishAt": null,
+      "publishedAt": null,
+      "attentionResolvedAt": null,
+      "createdAt": "2026-12-22T22:50:39.010Z",
+      "updatedAt": "2026-12-22T22:50:39.639Z",
+      "createdVia": {
+        "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+        "name": "Claude Code kids-channel"
+      },
+      "channels": [
+        {
+          "accountId": "5bf7dd9d-ad2a-4e08-a95a-b6c97510b189",
+          "platform": "facebook",
+          "handle": "Daily News",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-24T14:00:00.000Z",
+          "publishedAt": null,
+          "url": null,
+          "error": null,
+          "warnings": [],
+          "queuePosition": null,
+          "queueId": null,
+          "caption": "That parcel text? Don't tap the link.\n\nA surprise \"delivery\" message says your parcel is stuck and asks for a tiny fee. The giveaway: it wants you to pay through a link.\n\nDon't tap. Open the carrier's own app or website and check there.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nOfficial source: U.S. FTC Consumer Advice — \"Think that text message is from USPS? It could be a scam\" (https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam) and \"Is that unexpected text a scam?\" (https://consumer.ftc.gov/consumer-alerts/2025/04/unexpected-text-scam), accessed 22 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #DeliveryScam",
+          "title": null,
+          "firstComment": null,
+          "boardId": null,
+          "options": {
+            "facebook": {
+              "publishAs": "reel",
+              "aiGenerated": true
+            }
+          }
+        }
+      ]
+    },
+    "routed": "enacted"
+  }
+}

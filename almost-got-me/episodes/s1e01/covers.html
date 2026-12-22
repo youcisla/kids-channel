@@ -1,0 +1,172 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Almost Got Me — S1E01 Covers</title>
+<style>
+@font-face{font-family:"Fredoka";src:url("../../assets/Fredoka.ttf") format("truetype");font-weight:300 700;font-display:block}
+html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}
+</style></head><body><canvas id="c"></canvas>
+<script type="module">
+import { drawNora, drawSlick, AGM } from "../../lib/cast.js";
+const q = new URLSearchParams(location.search);
+const cover = (q.get("cover") || "instagram").toLowerCase();
+const W = Number(q.get("w") || (cover === "youtube" ? 1280 : 1080));
+const H = Number(q.get("h") || (cover === "youtube" ? 720 : 1920));
+const c = document.getElementById("c"), x = c.getContext("2d");
+c.width = W; c.height = H;
+await Promise.all([document.fonts.load("700 80px Fredoka"), document.fonts.load("600 40px Fredoka"), document.fonts.load("500 30px Fredoka")]).catch(()=>{});
+
+const C = { bg:"#020202", chalk:"#F8F8F4", cyan:"#5DDDE5", red:"#FF3D41", green:"#4DE983", gold:"#FFD454", orange:"#FF863D", grey:"#A7ABB4", card:"#2B2E3A", ink:"#14121C" };
+const F = "Fredoka, 'Trebuchet MS', sans-serif";
+
+function rr(a,b,w,h,r,fill,stroke=null,lw=0){ x.save(); x.beginPath(); x.roundRect(a,b,w,h,r); if(fill){x.fillStyle=fill; x.fill();} if(stroke){x.strokeStyle=stroke; x.lineWidth=lw; x.lineJoin="round"; x.stroke();} x.restore(); }
+function circ(cx,cy,r,fill,stroke=null,lw=0){ x.save(); x.beginPath(); x.arc(cx,cy,r,0,Math.PI*2); if(fill){x.fillStyle=fill; x.fill();} if(stroke){x.strokeStyle=stroke; x.lineWidth=lw; x.stroke();} x.restore(); }
+function txt(s,px,py,size,weight,color,align="left",maxW=null,stroke=null,lw=0){
+  x.save(); x.font=`${weight} ${size}px ${F}`;
+  if(maxW){ let m=x.measureText(s).width; if(m>maxW){ x.font=`${weight} ${Math.floor(size*maxW/m)}px ${F}`; } }
+  x.textAlign=align; x.textBaseline="middle";
+  if(stroke){ x.strokeStyle=stroke; x.lineWidth=lw; x.lineJoin="round"; x.strokeText(s,px,py); }
+  x.fillStyle=color; x.fillText(s,px,py); x.restore();
+}
+function wrapWords(parts, y, size, weight, align="center", px=W/2, gap=0.3, stroke=null, lw=0){
+  x.save(); x.textBaseline="middle"; x.textAlign="left";
+  let fontPx=size;
+  const widths=()=>{ x.font=`${weight} ${fontPx}px ${F}`; return parts.map(p=>x.measureText(p[0]).width); };
+  let ws=widths(); let total=ws.reduce((a,b)=>a+b,0)+gap*fontPx*(parts.length-1);
+  const maxW=W-140;
+  if(total>maxW){ const k=maxW/total; fontPx=Math.floor(fontPx*k); ws=widths(); total=ws.reduce((a,b)=>a+b,0)+gap*fontPx*(parts.length-1); }
+  let cx = align==="center" ? px-total/2 : align==="right" ? px-total : px;
+  x.font=`${weight} ${fontPx}px ${F}`;
+  parts.forEach((p,i)=>{ if(stroke){ x.strokeStyle=stroke; x.lineWidth=lw; x.lineJoin="round"; x.strokeText(p[0],cx,y); } x.fillStyle=p[1]; x.fillText(p[0],cx,y); cx+=ws[i]+gap*fontPx; });
+  x.restore();
+}
+function wScale(){ return W/1080; }
+function bg(){
+  x.fillStyle=C.bg; x.fillRect(0,0,W,H);
+  const g=x.createRadialGradient(W*0.5,H*0.44,60,W*0.5,H*0.52,Math.max(W,H)*0.72);
+  g.addColorStop(0,"rgba(255,134,61,0.22)"); g.addColorStop(0.55,"rgba(255,134,61,0.07)"); g.addColorStop(1,"rgba(255,134,61,0)");
+  x.fillStyle=g; x.fillRect(0,0,W,H);
+  x.fillStyle="rgba(248,248,244,0.035)";
+  for(let yy=18; yy<H; yy+=36) for(let xx=(Math.floor(yy/36)%2?18:0); xx<W; xx+=36){ x.beginPath(); x.arc(xx,yy,2.1,0,7); x.fill(); }
+  const ins=20;
+  x.save(); x.strokeStyle=C.cyan; x.lineWidth=Math.max(4,wScale()*9); x.lineCap="round"; x.lineJoin="round"; x.beginPath(); x.moveTo(ins,ins); x.lineTo(W-ins-2,ins+2); x.lineTo(W-ins,ins+1); x.lineTo(W-ins-1,H-ins); x.lineTo(ins+1,H-ins-1); x.closePath(); x.stroke(); x.restore();
+}
+function brand(y=66, s=null){
+  const k = s || Math.max(0.72,wScale());
+  circ(72*wScale()+14*k, y+2, 12*k, C.red);
+  txt("ALMOST GOT ME", 72*wScale()+38*k, y+4, Math.round(30*k), 700, C.chalk);
+}
+function tab(label, y=64){
+  const k=Math.max(0.72,wScale());
+  const tw=Math.min(W*0.5, 360*k), th=58*k, cx=W-74*k-tw/2;
+  x.save(); x.translate(cx,y+th/2); x.rotate(-0.03);
+  x.beginPath(); x.roundRect(-tw/2,-th/2,tw,th,8*k); x.fillStyle=C.chalk; x.fill();
+  x.fillStyle=C.gold; x.fillRect(-tw/2+10*k, -2*k, tw-20*k, 5*k);
+  x.restore();
+  txt(label, cx, y+th/2-4*k, Math.round(24*k), 700, C.bg, "center", tw-36*k);
+}
+function phone(px,py,pw,ph,o={}){
+  const k=pw/700;
+  rr(px,py,pw,ph,34*k,"#1B1D26","#5DDDE5",9*k);
+  txt(o.header || "NEW TEXT · UNKNOWN SENDER", px+34*k, py+42*k, Math.round(24*k), 700, C.cyan, "left", pw-110*k);
+  txt("now", px+pw-34*k, py+42*k, Math.round(20*k), 600, C.grey, "right");
+  x.fillStyle="rgba(248,248,244,0.14)"; x.fillRect(px+30*k, py+66*k, pw-60*k, 2*k);
+  rr(px+42*k, py+92*k, pw-84*k, 74*k, 20*k, C.chalk);
+  txt(o.b1 || "Your parcel is stuck.", px+pw/2, py+129*k, Math.round(34*k), 700, C.ink, "center", pw-140*k);
+  if(o.b2 !== null){
+    rr(px+42*k, py+184*k, pw-84*k, 74*k, 20*k, C.chalk);
+    txt(o.b2 || "Pay a tiny fee now:", px+pw/2, py+221*k, Math.round(32*k), 700, C.ink, "center", pw-140*k);
+  }
+  const by = o.b2===null ? 190*k : 282*k;
+  rr(px+58*k, py+by, pw-116*k, 92*k, 46*k, C.red, C.chalk, 6*k);
+  txt(o.btn || "PAY TINY FEE", px+pw/2, py+by+46*k, Math.round(34*k), 700, C.chalk, "center", pw-190*k);
+  if(o.xMark){ circ(px+pw-46*k, py+by+48*k, 46*k, C.red, C.chalk, 6*k); x.save(); x.strokeStyle=C.chalk; x.lineWidth=10*k; x.lineCap="round"; x.beginPath(); x.moveTo(px+pw-64*k, py+by+30*k); x.lineTo(px+pw-28*k, py+by+66*k); x.moveTo(px+pw-28*k, py+by+30*k); x.lineTo(px+pw-64*k, py+by+66*k); x.stroke(); x.restore(); }
+  if(o.checkMark){ circ(px+pw-46*k, py+by+48*k, 46*k, C.green, C.ink, 6*k); x.save(); x.strokeStyle=C.ink; x.lineWidth=11*k; x.lineCap="round"; x.lineJoin="round"; x.beginPath(); x.moveTo(px+pw-68*k, py+by+48*k); x.lineTo(px+pw-52*k, py+by+65*k); x.lineTo(px+pw-24*k, py+by+31*k); x.stroke(); x.restore(); }
+  if(o.cursor){ x.save(); x.translate(px+pw-105*k, py+by+12*k); x.fillStyle=C.chalk; x.strokeStyle=C.ink; x.lineWidth=5*k; x.beginPath(); x.moveTo(0,0); x.lineTo(0,54*k); x.lineTo(14*k,41*k); x.lineTo(26*k,64*k); x.lineTo(38*k,57*k); x.lineTo(25*k,35*k); x.lineTo(45*k,32*k); x.closePath(); x.fill(); x.stroke(); x.restore(); }
+}
+function reader(cx,cy,s=1){
+  x.save(); x.translate(cx,cy); x.scale(s,s);
+  rr(-92,-118,184,236,26,"#C8CDD6",C.ink,8);
+  rr(-64,-88,128,92,12,"#101018","#5DDDE5",6);
+  circ(0,-44,27,C.gold,C.ink,5); txt("$",0,-43,34,700,C.ink,"center"); txt("FEE",0,-8,18,700,C.cyan,"center");
+  for(let r=0;r<3;r++) for(let c2=0;c2<4;c2++) circ(-58+c2*28, 34+r*28, 10, "#586074");
+  circ(44,96,11,C.red);
+  x.restore();
+}
+function strokeArrow(ax,ay,len,col,lw){
+  x.save(); x.strokeStyle=col; x.lineWidth=lw; x.lineCap="round"; x.lineJoin="round";
+  x.beginPath(); x.moveTo(ax,ay+len/2); x.lineTo(ax,ay-len/2); x.moveTo(ax-20,ay-len/2+22); x.lineTo(ax,ay-len/2); x.lineTo(ax+20,ay-len/2+22); x.stroke(); x.restore();
+}
+function shadow(cx,cy,rx,a=0.55){ x.save(); x.globalAlpha=a; x.translate(cx,cy); x.scale(1,0.24); x.beginPath(); x.arc(0,0,rx,0,7); x.fillStyle="#0B0A12"; x.fill(); x.restore(); }
+function footer(lines,y,size,px=W/2,align="center"){
+  lines.forEach((l,i)=> txt(l,px,y+i*(size+8),size,600,C.grey,align,W-140));
+}
+
+function coverInstagram(){
+  bg(); brand(); tab("CASE 01");
+  wrapWords([["TINY",C.chalk],["FEE.",C.gold]], 270, 150, 700, "center");
+  wrapWords([["BIG",C.chalk],["TRAP.",C.red]], 430, 150, 700, "center");
+  txt("The parcel text, decoded.", W/2, 560, 48, 600, C.cyan, "center");
+  phone(190, 640, 700, 430, {cursor:true});
+  rr(234, 916, 612, 106, 53, null, C.red, 8);
+  shadow(250,1752,180); shadow(840,1750,180);
+  drawNora(x,{x:250,y:1746,s:1.38,t:0.7,expr:"skeptical",pose:{armL:16,armR:112}});
+  drawSlick(x,{x:838,y:1746,s:1.28,t:0.3,expr:"smooth",mask:1,pose:{armL:110,armLExtend:46,armR:80}});
+  reader(690, 1660, 0.82);
+  txt("Spot the tell. Skip the trap.", W/2, 1848, 38, 700, C.chalk, "center");
+}
+
+function coverFacebook(){
+  bg(); brand(); tab("DO THIS");
+  wrapWords([["THAT",C.chalk],["PARCEL",C.gold],["TEXT?",C.gold]], 220, 118, 700, "center");
+  wrapWords([["DON'T",C.red],["TAP",C.red],["THE",C.chalk],["LINK.",C.chalk]], 380, 118, 700, "center");
+  const cxp=90, cyp=500, cw=W-180, ch=330;
+  rr(cxp,cyp,cw,ch,28,"#102A1E",C.green,8);
+  circ(cxp+90, cyp+ch/2, 52, C.green, C.ink, 6);
+  x.save(); x.strokeStyle=C.ink; x.lineWidth=13; x.lineCap="round"; x.lineJoin="round"; x.beginPath(); x.moveTo(cxp+66,cyp+ch/2+2); x.lineTo(cxp+86,cyp+ch/2+22); x.lineTo(cxp+116,cyp+ch/2-20); x.stroke(); x.restore();
+  txt("Open the carrier's own", cxp+176, cyp+104, 58, 700, C.chalk, "left", cw-220);
+  txt("app or website.", cxp+176, cyp+178, 58, 700, C.chalk, "left", cw-220);
+  txt("Check there.", cxp+176, cyp+252, 62, 700, C.green, "left", cw-220);
+  shadow(310,1744,200); shadow(850,1750,170);
+  drawNora(x,{x:300,y:1738,s:1.52,t:0.5,expr:"determined",pose:{armL:16,armR:124}});
+  x.save(); x.translate(465,1380); x.rotate(0.06); rr(-62,-102,124,204,20,"#1B1D26",C.cyan,8); rr(-46,-70,92,30,8,C.green); txt("CHECKED",0,-55,16,700,C.ink,"center"); circ(0,8,30,C.green,C.ink,5); x.strokeStyle=C.ink; x.lineWidth=8; x.lineCap="round"; x.beginPath(); x.moveTo(-14,8); x.lineTo(-3,19); x.lineTo(15,-3); x.stroke(); x.restore();
+  drawSlick(x,{x:862,y:1746,s:1.18,t:0.2,expr:"smooth",mask:1,pose:{armL:108,armLExtend:34,armR:78}});
+  x.save(); x.translate(862,1746); x.scale(1.18,1.18); rr(-104,-206,208,176,10,"#C98E55","#14121C",7); x.fillStyle="#D9A15E"; x.fillRect(-14,-206,28,176); rr(-94,-164,96,54,6,C.chalk,"#14121C",4); txt("DELIVERY",-46,-136,20,700,C.ink,"center"); strokeArrow(52,-128,76,"#14121C",12); x.restore();
+  footer(["Source: U.S. FTC Consumer Advice · consumer.ftc.gov · accessed 22 Dec 2026","Educational only. No real brand or person is depicted as a villain."], 1846, 24);
+}
+
+function coverTiktok(){
+  bg(); brand(70);
+  txt("POV:", W/2, 216, 76, 700, C.cyan, "center");
+  wrapWords([["your",C.chalk],["parcel",C.chalk],["is",C.chalk],["“stuck”",C.gold]], 344, 136, 700, "center");
+  wrapWords([["Then",C.chalk],["it",C.chalk],["asks",C.chalk],["for",C.chalk],["a",C.chalk],["“tiny",C.chalk],["fee”",C.red]], 500, 84, 700, "center");
+  txt("Don't tap. Check the carrier's app.", W/2, 620, 52, 600, C.green, "center", W-180);
+  phone(245, 650, 590, 405, {cursor:true, xMark:true});
+  shadow(238,1596,170); shadow(785,1596,170);
+  drawNora(x,{x:236,y:1590,s:1.16,t:0.4,expr:"worried",pose:{armL:14,armR:118}});
+  drawSlick(x,{x:780,y:1594,s:1.08,t:0.2,expr:"smooth",mask:1,pose:{armL:104,armLExtend:36,armR:74}});
+  reader(664,1524,0.7);
+  txt("ALMOST GOT ME · CASE 01 · THE PARCEL THAT WASN'T", W/2, 1748, 27, 600, C.grey, "center", W-160);
+}
+
+function coverYoutube(){
+  bg();
+  circ(78, 62, 12, C.red);
+  txt("ALMOST GOT ME", 102, 64, 30, 700, C.chalk);
+  x.save(); x.translate(1080,30); x.rotate(-0.03); x.beginPath(); x.roundRect(-150,-24,320,48,8); x.fillStyle=C.chalk; x.fill(); x.fillStyle=C.gold; x.fillRect(-138,-2,296,5); x.restore();
+  txt("CASE 01", 1080, 26, 22, 700, C.bg, "center");
+  wrapWords([["YOUR",C.chalk],["PARCEL",C.chalk]], 190, 92, 700, "left", 66, 0.26);
+  wrapWords([["IS",C.chalk],["STUCK.",C.red]], 298, 112, 700, "left", 66, 0.26);
+  wrapWords([["The",C.chalk],["“tiny",C.cyan],["fee”",C.cyan],["text,",C.cyan],["explained.",C.cyan]], 408, 50, 600, "left", 68, 0.24);
+  phone(815, 62, 410, 262, {cursor:true});
+  shadow(835, 690, 130); shadow(1082, 690, 130);
+  drawNora(x,{x:832,y:686,s:0.84,t:0.5,expr:"worried",pose:{armL:14,armR:112}});
+  drawSlick(x,{x:1084,y:688,s:0.8,t:0.3,expr:"smooth",mask:1,pose:{armL:100,armLExtend:30,armR:72}});
+  reader(972,648,0.5);
+  txt("Based on U.S. FTC Consumer Advice · consumer.ftc.gov", 68, 668, 20, 600, C.grey, "left", 560);
+}
+
+if(cover === "youtube") coverYoutube();
+else if(cover === "facebook") coverFacebook();
+else if(cover === "tiktok") coverTiktok();
+else coverInstagram();
+window.READY = true;
+</script></body></html>

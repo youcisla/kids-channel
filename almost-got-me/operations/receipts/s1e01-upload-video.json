@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-22T22:50:38.384Z",
+  "sha256": "08d71adbcf49d04b7348632af875d9a475bf20d854a166c7feee1fe8e916df58",
+  "mediaAssetId": "4f1ed457-bf8b-4ffd-ba41-6720b9886177",
+  "response": {
+    "id": "4f1ed457-bf8b-4ffd-ba41-6720b9886177",
+    "mediaType": "video",
+    "contentType": "video/mp4",
+    "sizeBytes": 21184899,
+    "width": 1080,
+    "height": 1920,
+    "durationSec": 68.085,
+    "altText": "Almost Got Me animated short: The Parcel That Wasn't",
+    "processingStatus": "pending",
+    "uploadedAt": "2026-12-22T22:50:34.118Z",
+    "createdAt": "2026-12-22T22:50:31.853Z"
+  }
+}

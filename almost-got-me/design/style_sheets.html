@@ -1,0 +1,214 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Almost Got Me — Style Sheets</title>
+<style>
+@font-face{font-family:"Fredoka";src:url("../assets/Fredoka.ttf") format("truetype");font-weight:300 700;font-display:block}
+html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}
+</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+import { drawNora, drawSlick, AGM, CAST_TRAITS } from "../lib/cast.js";
+const params = new URLSearchParams(location.search);
+const which = (params.get("style") || "A").toUpperCase();
+const c = document.getElementById("c"), x = c.getContext("2d");
+const W = 1920, H = 1080;
+await Promise.all([document.fonts.load("700 70px Fredoka"), document.fonts.load("600 30px Fredoka")]).catch(()=>{});
+
+const F = {
+  A: "'Trebuchet MS', 'Segoe UI', sans-serif",
+  B: "'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive",
+  C: "Consolas, 'Courier New', monospace",
+  D: "Georgia, 'Times New Roman', serif",
+};
+const styleMeta = {
+  A: { name: "STYLE A · SATIRE PUNCH EXPLAINER", tag: "Chalk lettering · huge heads · spare limbs · warm backlight · cyan marker frame", code: "satire-punch-explainer" },
+  B: { name: "STYLE B · DEADPAN MINIMALIST DOODLE", tag: "MS-Paint white page · flat fills · black strokes · awkward pauses", code: "casually-minimal-doodle" },
+  C: { name: "STYLE C · DESKTOP STICKMAN STUDIO", tag: "Round-head stick cast · editor chrome · selection marquee · dusk wallpaper", code: "desktop-stickman-studio" },
+  D: { name: "STYLE D · STICK-FIGURE HISTORY Q&A", tag: "Slate-blue field · white inked lettering · dry Q&A · paper map panels", code: "stick-qa-history" },
+};
+function halftone(col, step=34, r=2.4){ x.fillStyle=col; for(let yy=step/2; yy<H; yy+=step) for(let xx=(Math.floor(yy/step)%2?step/2:0); xx<W; xx+=step){ x.beginPath(); x.arc(xx,yy,r,0,7); x.fill(); } }
+function txt(s,px,py,size,weight,font,color,align="left",stroke=null,lw=0,alpha=1){
+  x.save(); x.globalAlpha*=alpha; x.font=`${weight} ${size}px ${font}`; x.textAlign=align; x.textBaseline="middle";
+  if(stroke){ x.strokeStyle=stroke; x.lineWidth=lw; x.lineJoin="round"; x.strokeText(s,px,py); }
+  x.fillStyle=color; x.fillText(s,px,py); x.restore();
+}
+function rr(a,b,w,h,r,fill,stroke=null,lw=6){ x.save(); x.beginPath(); x.roundRect(a,b,w,h,r); if(fill){x.fillStyle=fill; x.fill();} if(stroke){x.strokeStyle=stroke; x.lineWidth=lw; x.stroke();} x.restore(); }
+function circle(cx,cy,r,fill,stroke=null,lw=0){ x.save(); x.beginPath(); x.arc(cx,cy,r,0,7); if(fill){x.fillStyle=fill; x.fill();} if(stroke){x.strokeStyle=stroke; x.lineWidth=lw; x.stroke();} x.restore(); }
+function shadow(cx,cy,rx,alpha=.25){ x.save(); x.globalAlpha=alpha; x.translate(cx,cy); x.scale(1,.26); x.beginPath(); x.arc(0,0,rx,0,7); x.fillStyle="#0B0A12"; x.fill(); x.restore(); }
+function markerStroke(pts, color, lw=9, jitter=0, alpha=1){ x.save(); x.globalAlpha*=alpha; x.strokeStyle=color; x.lineWidth=lw; x.lineCap="round"; x.lineJoin="round"; x.beginPath(); pts.forEach(([px,py],i)=> i? x.lineTo(px+Math.sin(i*2.1)*jitter,py+Math.cos(i*1.7)*jitter): x.moveTo(px,py)); x.stroke(); x.restore(); }
+function personLabels(font, main, sub, traitsL1, traitsL2, align="left"){
+  const lx = align==="left" ? 64 : W-64;
+  txt("NORA", lx, 168, 48, 700, font, main, align, sub?null:null);
+  txt("THE TARGET — amber face · dark bun + two gold pins · teal round glasses · teal coat · coral tote", align==="left"?64:W-156, 168, 18, 600, font, sub, align);
+  txt("SLICK", align==="left"?W-64:64, 0, 0, 0, font, main); // no-op keeps branch simple
+}
+function traitLines(font, col, dim, align="split"){
+  // left / right trait strips (kept out of character regions)
+  txt("AMBER FACE · DARK BUN + 2 GOLD PINS · TEAL ROUND GLASSES", 64, 1002, 20, 700, font, col, "left");
+  txt("TEAL COAT · CORAL TOTE", 64, 1034, 20, 700, font, col, "left");
+  txt("VIOLET BODY · RUBBERY ARMS · CORAL BOW TIE", W-64, 1002, 20, 700, font, col, "right");
+  txt("SMILE MASK ON A RED STRING", W-64, 1034, 20, 700, font, col, "right");
+  txt(`Original rigs: lib/cast.js  ·  Style ref: doorlessai/explainer-video / ${styleMeta[which].code}`, W/2, 1062, 14, 600, font, dim, "center");
+}
+function nameplates(font, col, subCol){
+  txt("NORA", 64, 170, 46, 700, font, col);
+  txt("THE TARGET", 64, 205, 22, 700, font, subCol);
+  txt("SLICK", W-64, 170, 46, 700, font, col, "right");
+  txt("THE SCAMMER", W-64, 205, 22, 700, font, subCol, "right");
+}
+
+// ---------------------------------------------------------------------------
+// STYLE A — Satire Punch Explainer
+// ---------------------------------------------------------------------------
+function sheetA(){
+  x.fillStyle="#020202"; x.fillRect(0,0,W,H);
+  // warm light gathers behind the action
+  const g=x.createRadialGradient(960,560,80,960,620,820);
+  g.addColorStop(0,"rgba(255,134,61,0.22)"); g.addColorStop(0.55,"rgba(255,134,61,0.07)"); g.addColorStop(1,"rgba(255,134,61,0)");
+  x.fillStyle=g; x.fillRect(0,0,W,H);
+  halftone("rgba(248,248,244,0.035)", 38, 2.2);
+  // cyan marker frame, drawn twice with wobble
+  const frame=[[26,26],[1894,26],[1894,1054],[26,1054],[26,26]];
+  markerStroke(frame,"#5DDDE5",11,-4,.95); markerStroke(frame,"#5DDDE5",4,5,.35);
+  // torn paper tab
+  x.save(); x.translate(1450,74); x.rotate(-0.035);
+  x.beginPath(); x.moveTo(-280,-34); x.lineTo(270,-40); x.lineTo(284,-8); x.lineTo(272,26); x.lineTo(258,36); x.lineTo(-270,40); x.lineTo(-284,8); x.closePath();
+  x.fillStyle="#F8F8F4"; x.fill(); x.strokeStyle="#020202"; x.lineWidth=4; x.stroke();
+  x.fillStyle="#FFD454"; x.fillRect(-270,-2,540,6);
+  txt("CASE FILE 01 — CAST", 0, -13, 24, 700, F.A, "#020202", "center");
+  x.restore();
+  // header
+  txt(styleMeta.A.name, 64, 76, 36, 700, F.A, "#F8F8F4");
+  txt("Almost Got Me · Season 1 reference sheet", 64, 116, 24, 600, F.A, "#5DDDE5");
+  // chalk captions behind actors
+  txt("THE TRAP HAS A FACE.", 960, 112, 34, 700, F.A, "#F8F8F4", "center");
+  // little domino row + reaction checks
+  for(let i=0;i<6;i++){ const dx=840+i*42; x.save(); x.translate(dx, 898 - i*2); x.rotate(0.16+i*0.07); rr(-11,-38,22,76,5,"#F8F8F4","#020202",4); x.fillStyle="#FF3D41"; x.beginPath(); x.arc(0,-2,4,0,7); x.fill(); x.restore(); }
+  txt("CHECK THE TELL.", 960, 956, 24, 700, F.A, "#4DE983", "center");
+  shadow(420, 928, 170, .55); shadow(1480, 934, 185, .55);
+  drawNora(x,{x:420,y:920,s:1.58,t:0.6,expr:"skeptical",pose:{armL:16,armR:118}});
+  drawSlick(x,{x:1480,y:928,s:1.5,t:0.4,expr:"smooth",mask:1,pose:{armL:106,armLExtend:40,armR:84,armRExtend:30}});
+  nameplates(F.A, "#F8F8F4", "#FFD454");
+  traitLines(F.A, "#F8F8F4", "#A7ABB4");
+  // green/red margin stamps
+  txt("GREEN = CONFIDENCE", 64, 258, 19, 700, F.A, "#4DE983");
+  txt("RED = INTERRUPTION", W-64, 258, 19, 700, F.A, "#FF3D41", "right");
+}
+
+// ---------------------------------------------------------------------------
+// STYLE B — Deadpan Minimalist Stick Doodle
+// ---------------------------------------------------------------------------
+function sheetB(){
+  x.fillStyle="#FFFFFF"; x.fillRect(0,0,W,H);
+  // MS-Paint style toolbar
+  const tb=x.createLinearGradient(0,0,0,64); tb.addColorStop(0,"#F7F7F7"); tb.addColorStop(1,"#E3E3E3");
+  x.fillStyle=tb; x.fillRect(0,0,W,64); x.strokeStyle="#000"; x.lineWidth=4; x.beginPath(); x.moveTo(0,64); x.lineTo(W,64); x.stroke();
+  for(let i=0;i<7;i++){ const bx=54+i*66; rr(bx,12,48,40,4,"#FFFFFF","#000000",4); if(i===0){x.beginPath(); x.moveTo(bx+12,36); x.lineTo(bx+24,18); x.lineTo(bx+36,36); x.closePath(); x.fillStyle="#000"; x.fill();} else if(i===1){ rr(bx+10,20,28,22,2,null,"#000",4);} else if(i===2){ x.beginPath(); x.arc(bx+24,32,12,0,7); x.strokeStyle="#000"; x.lineWidth=4; x.stroke(); } else if(i===3){ x.beginPath(); x.moveTo(bx+10,22); x.lineTo(bx+38,42); x.moveTo(bx+38,22); x.lineTo(bx+10,42); x.strokeStyle="#000"; x.lineWidth=4; x.stroke(); } else if(i===4){ x.fillStyle="#000"; x.fillRect(bx+10,20,28,6); x.fillRect(bx+10,32,28,6);} else if(i===5){ x.beginPath(); x.arc(bx+24,24,8,0,7); x.strokeStyle="#000"; x.lineWidth=4; x.stroke(); x.fillStyle="#000"; x.fillRect(bx+22,32,4,12);} else { x.fillStyle="#1667D9"; x.fillRect(bx+10,18,28,26); } }
+  txt("untitled — Paint", 760, 33, 20, 400, F.B, "#444", "left");
+  // flat panels
+  rr(64, 154, 830, 760, 4, "#C5ECFD", "#000000", 6);
+  rr(1026, 154, 830, 760, 4, "#F1CD98", "#000000", 6);
+  // clean header under the toolbar
+  x.fillStyle="#FFFFFF"; x.fillRect(0,68,W,76);
+  txt(styleMeta.B.name, 64, 106, 32, 700, F.B, "#000000");
+  txt("white page · flat fill · one black stroke", W-64, 106, 22, 400, F.B, "#000000", "right");
+  // red/blue annotations
+  x.save(); x.strokeStyle="#F40000"; x.lineWidth=6; x.lineCap="round";
+  x.beginPath(); x.moveTo(660, 250); x.quadraticCurveTo(740, 226, 790, 270); x.stroke();
+  x.beginPath(); x.moveTo(776, 248); x.lineTo(794, 272); x.lineTo(766, 274); x.stroke();
+  x.strokeStyle="#1667D9"; x.beginPath(); x.moveTo(1260, 250); x.quadraticCurveTo(1180, 226, 1130, 270); x.stroke();
+  x.beginPath(); x.moveTo(1144, 248); x.lineTo(1126, 272); x.lineTo(1154, 274); x.stroke();
+  x.restore();
+  txt("the confident one", 760, 300, 24, 400, F.B, "#F40000", "center");
+  txt("the too-smooth one", 1180, 300, 24, 400, F.B, "#1667D9", "center");
+  // awkward pause dots
+  for(let i=0;i<3;i++) circle(924+i*36, 470, 8, "#000000");
+  txt("...", 960, 412, 44, 700, F.B, "#000", "center");
+  shadow(460, 902, 150, .22); shadow(1470, 906, 165, .22);
+  drawNora(x,{x:460,y:896,s:1.42,t:0.5,expr:"neutral",pose:{armL:18,armR:34}});
+  drawSlick(x,{x:1470,y:902,s:1.38,t:0.3,expr:"smooth",mask:1,pose:{armL:72,armLExtend:20,armR:62,armRExtend:16}});
+  txt("NORA", 92, 190, 42, 700, F.B, "#000000");
+  txt("THE TARGET", 92, 224, 22, 700, F.B, "#1667D9");
+  txt("SLICK", W-92, 190, 42, 700, F.B, "#000000", "right");
+  txt("THE SCAMMER", W-92, 224, 22, 700, F.B, "#1667D9", "right");
+  traitLines(F.B, "#000000", "#555555");
+  // bottom paint palette
+  const pal=["#000000","#FFFFFF","#F40000","#C5ECFD","#F1CD98","#79C9FF","#1667D9","#F7BA61","#75FF59","#BB3EE0"];
+  pal.forEach((col,i)=>{ rr(1220+i*48, 1080-30, 34, 20, 2, col, "#000000", 3); });
+}
+
+// ---------------------------------------------------------------------------
+// STYLE C — Desktop Stickman Studio
+// ---------------------------------------------------------------------------
+function sheetC(){
+  const bg=x.createLinearGradient(0,0,0,H); bg.addColorStop(0,"#141A33"); bg.addColorStop(0.55,"#2A2B58"); bg.addColorStop(1,"#4C3A62");
+  x.fillStyle=bg; x.fillRect(0,0,W,H);
+  // dusk mountains
+  x.fillStyle="#1B2142"; x.beginPath(); x.moveTo(0,760); x.lineTo(260,470); x.lineTo(480,700); x.lineTo(760,420); x.lineTo(1040,720); x.lineTo(1320,500); x.lineTo(1600,740); x.lineTo(1920,460); x.lineTo(1920,1080); x.lineTo(0,1080); x.closePath(); x.fill();
+  x.fillStyle="#14162E"; x.beginPath(); x.moveTo(0,860); x.lineTo(360,640); x.lineTo(650,820); x.lineTo(980,600); x.lineTo(1260,840); x.lineTo(1560,660); x.lineTo(1920,860); x.lineTo(1920,1080); x.lineTo(0,1080); x.closePath(); x.fill();
+  // window chrome
+  rr(40, 120, 1840, 840, 18, "#0E1220", "#05060C", 8);
+  rr(42, 122, 1836, 50, 16, "#1C2338", null);
+  ["#FF5F57","#FEBC2E","#28C840"].forEach((col,i)=>circle(72+i*28, 147, 8, col));
+  txt("cast_reference.png — Almost Got Me studio", 170, 148, 20, 600, F.C, "#C9D2E8", "left");
+  // pale drawing surface
+  rr(50, 172, 1820, 776, 4, "#EEF0E7", null);
+  // left tool rail
+  x.fillStyle="#1C2338"; x.fillRect(50,172,46,776);
+  for(let i=0;i<7;i++){ const col=i===0?"#5DDDE5":"#7C88A6"; rr(61, 196+i*58, 24, 24, 4, null, col, 4); if(i===0){x.fillStyle="#5DDDE5"; x.beginPath(); x.moveTo(65,214); x.lineTo(73,198); x.lineTo(81,214); x.closePath(); x.fill();} }
+  // electric-blue selection marquees
+  x.save(); x.strokeStyle="#3D8CFF"; x.lineWidth=3; x.setLineDash([9,7]);
+  x.strokeRect(236, 242, 414, 620); x.strokeRect(1254, 208, 452, 660); x.restore();
+  [[236,242],[650,242],[236,862],[650,862],[1254,208],[1706,208],[1254,868],[1706,868]].forEach(([hx,hy])=>rr(hx-8,hy-8,16,16,3,"#EEF0E7","#3D8CFF",3));
+  // white pointer + impact arcs
+  x.save(); x.translate(1200, 380); x.rotate(-0.18); x.fillStyle="#FFFFFF"; x.strokeStyle="#05060C"; x.lineWidth=4;
+  x.beginPath(); x.moveTo(0,0); x.lineTo(0,78); x.lineTo(20,60); x.lineTo(38,96); x.lineTo(52,88); x.lineTo(34,52); x.lineTo(62,48); x.closePath(); x.fill(); x.stroke(); x.restore();
+  // characters inside the pale canvas
+  shadow(440, 852, 135, .2); shadow(1480, 858, 145, .2);
+  drawNora(x,{x:440,y:852,s:1.38,t:0.6,expr:"determined",pose:{armL:18,armR:62}});
+  drawSlick(x,{x:1480,y:858,s:1.32,t:0.35,expr:"smooth",mask:1,pose:{armL:100,armLExtend:34,armR:78,armRExtend:24}});
+  // header + labels
+  txt(styleMeta.C.name, 64, 60, 34, 700, F.C, "#F8F8F4");
+  txt(styleMeta.C.tag, 64, 98, 19, 600, F.C, "#8FE7EE");
+  txt("NORA — THE TARGET", 118, 198, 24, 700, F.C, "#17202B");
+  txt("SLICK — THE SCAMMER", W-76, 198, 24, 700, F.C, "#17202B", "right");
+  traitLines(F.C, "#DDE7FA", "#8D97B5");
+}
+
+// ---------------------------------------------------------------------------
+// STYLE D — Stick-Figure History Q&A
+// ---------------------------------------------------------------------------
+function sheetD(){
+  x.fillStyle="#465F78"; x.fillRect(0,0,W,H);
+  // map contours / grid
+  x.save(); x.strokeStyle="rgba(255,255,255,0.10)"; x.lineWidth=2;
+  for(let i=0;i<10;i++){ x.beginPath(); x.arc(960, 560, 140+i*90, 0.15, Math.PI*1.2); x.stroke(); }
+  for(let gx=0; gx<W; gx+=80){ x.beginPath(); x.moveTo(gx,0); x.lineTo(gx,H); x.stroke(); }
+  for(let gy=0; gy<H; gy+=80){ x.beginPath(); x.moveTo(0,gy); x.lineTo(W,gy); x.stroke(); }
+  x.restore();
+  // paper panels
+  rr(64, 148, 836, 772, 6, "#E8DEC8", "#17202B", 7);
+  rr(1020, 148, 836, 772, 6, "#E8DEC8", "#17202B", 7);
+  x.save(); x.strokeStyle="rgba(23,32,43,0.25)"; x.lineWidth=2;
+  for(let i=0;i<5;i++){ x.beginPath(); x.moveTo(64, 190+i*150); x.lineTo(900, 190+i*150); x.stroke(); x.beginPath(); x.moveTo(1020, 190+i*150); x.lineTo(1856, 190+i*150); x.stroke(); }
+  x.restore();
+  // generic map flecks and compass
+  x.save(); x.strokeStyle="#7C6A4D"; x.lineWidth=3; x.beginPath(); x.arc(760, 300, 34, 0, 7); x.stroke(); x.beginPath(); x.moveTo(760, 252); x.lineTo(760, 348); x.moveTo(712, 300); x.lineTo(808, 300); x.stroke(); x.restore();
+  // header
+  txt(styleMeta.D.name, 64, 60, 35, 700, F.D, "#F8F8F4", "left", "#17202B", 9);
+  txt(styleMeta.D.tag, 64, 102, 20, 600, F.D, "#D9E6F2");
+  txt("Q: WHO ARE THE RECURRING CAST?", W-64, 66, 30, 700, F.D, "#F8F8F4", "right", "#17202B", 7);
+  // panel questions/answers
+  txt("Q: WHO IS THE TARGET?", 92, 188, 26, 700, F.D, "#17202B");
+  txt("A: NORA — everywoman with a sharp eye.", 92, 222, 20, 600, F.D, "#5B4B33");
+  txt("Q: WHO IS THE SCAMMER?", 1048, 188, 26, 700, F.D, "#17202B");
+  txt("A: SLICK — too smooth, until the mask slips.", 1048, 222, 20, 600, F.D, "#5B4B33");
+  shadow(460, 884, 135, .28); shadow(1470, 890, 140, .28);
+  drawNora(x,{x:460,y:884,s:1.38,t:0.5,expr:"skeptical",pose:{armL:16,armR:96}});
+  drawSlick(x,{x:1470,y:890,s:1.34,t:0.3,expr:"smooth",mask:1,pose:{armL:96,armLExtend:28,armR:74,armRExtend:18}});
+  traitLines(F.D, "#F8F8F4", "#C1D3E4");
+  // small flags on cards
+  x.save(); x.translate(860, 190); x.fillStyle="#F8F8F4"; x.strokeStyle="#17202B"; x.lineWidth=3; x.fillRect(-24,-6,48,28); x.strokeRect(-24,-6,48,28); x.fillStyle="#62A6FF"; x.fillRect(-24,-6,16,28); x.fillStyle="#FFD454"; x.fillRect(0,-6,24,9); x.restore();
+}
+
+if(which==="A") sheetA(); else if(which==="B") sheetB(); else if(which==="C") sheetC(); else sheetD();
+window.SHEET_READY=true;
+</script></body></html>

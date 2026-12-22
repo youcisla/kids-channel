@@ -1,0 +1,94 @@
+{
+  "episodeId": "s1e01",
+  "productionId": "agm-s1e01-parcel",
+  "episodeTitle": "The Parcel That Wasn't",
+  "style": "satire-punch-explainer",
+  "styleKey": "A",
+  "format": "short",
+  "scheduleDateLocal": "2026-12-24",
+  "timezone": "Europe/Paris",
+  "videoFile": "episodes/s1e01/out/video.mp4",
+  "source": {
+    "publisher": "U.S. Federal Trade Commission (FTC) Consumer Advice",
+    "title1": "Think that text message is from USPS? It could be a scam",
+    "url1": "https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam",
+    "title2": "Is that unexpected text a scam?",
+    "url2": "https://consumer.ftc.gov/consumer-alerts/2025/04/unexpected-text-scam",
+    "accessed": "2026-12-22"
+  },
+  "platforms": {
+    "facebook": {
+      "accountId": "5bf7dd9d-ad2a-4e08-a95a-b6c97510b189",
+      "scheduledAt": "2026-12-24T15:00:00+01:00",
+      "idempotencyKey": "agm-s1e01-parcel-facebook-2026-12-24",
+      "title": "That parcel text? Don't tap the link. | Almost Got Me",
+      "caption": "That parcel text? Don't tap the link.\n\nA surprise \"delivery\" message says your parcel is stuck and asks for a tiny fee. The giveaway: it wants you to pay through a link.\n\nDon't tap. Open the carrier's own app or website and check there.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nOfficial source: U.S. FTC Consumer Advice — \"Think that text message is from USPS? It could be a scam\" (https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam) and \"Is that unexpected text a scam?\" (https://consumer.ftc.gov/consumer-alerts/2025/04/unexpected-text-scam), accessed 22 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #DeliveryScam",
+      "tags": ["Almost Got Me", "scam awareness", "delivery scam", "parcel scam", "smishing", "consumer protection"],
+      "cover": "episodes/s1e01/covers/facebook.jpg",
+      "options": {
+        "facebook": {
+          "publishAs": "reel",
+          "aiGenerated": true
+        }
+      }
+    },
+    "instagram": {
+      "accountId": "a008b60e-c274-418d-b21c-70bd9c9ee86f",
+      "scheduledAt": "2026-12-24T18:00:00+01:00",
+      "idempotencyKey": "agm-s1e01-parcel-instagram-2026-12-24",
+      "title": "Tiny fee. Big trap. | Almost Got Me",
+      "caption": "Tiny fee. Big trap.\n\nA surprise text says your parcel is stuck and asks you to pay through a link. That's the tell.\n\nDon't tap. Open the carrier's own app or website and check there.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nOfficial source: U.S. FTC Consumer Advice — consumer.ftc.gov: \"Think that text message is from USPS? It could be a scam\" and \"Is that unexpected text a scam?\" (accessed 22 Dec 2026).\n\n#AlmostGotMe #ScamAwareness #Smishing #DeliveryScam #ConsumerTips",
+      "tags": ["#AlmostGotMe", "#ScamAwareness", "#Smishing", "#DeliveryScam", "#ConsumerTips"],
+      "cover": "episodes/s1e01/covers/instagram.jpg",
+      "options": {
+        "instagram": {
+          "publishAs": "feed",
+          "aiGenerated": true
+        }
+      }
+    },
+    "tiktok": {
+      "accountId": "0c9351b6-4005-4c84-87b9-08bf54c27b22",
+      "scheduledAt": "2026-12-24T19:00:00+01:00",
+      "idempotencyKey": "agm-s1e01-parcel-tiktok-2026-12-24",
+      "title": "POV: your parcel is 'stuck' | Almost Got Me",
+      "caption": "POV: your parcel is \"stuck\" and a text wants a \"tiny fee\".\n\nDon't tap the link. Open the carrier's own app or website and check there.\n\nSource: U.S. FTC Consumer Advice (consumer.ftc.gov), accessed 22 Dec 2026. Educational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\n#AlmostGotMe #ScamAwareness #Smishing #DeliveryScam #ScamTok",
+      "tags": ["#AlmostGotMe", "#ScamAwareness", "#Smishing", "#DeliveryScam", "#ScamTok"],
+      "cover": "episodes/s1e01/covers/tiktok.jpg",
+      "coverMs": 1200,
+      "options": {
+        "tiktok": {
+          "privacyLevel": "PUBLIC_TO_EVERYONE",
+          "allowComment": true,
+          "allowDuet": true,
+          "allowStitch": true,
+          "disclose": false,
+          "brandOrganic": false,
+          "brandContent": false,
+          "aiGenerated": true,
+          "coverMs": 1200,
+          "autoAddMusic": false
+        }
+      }
+    },
+    "youtube": {
+      "accountId": "5bfaf9bb-2c5e-42b7-8864-7e6221a97212",
+      "scheduledAt": "2026-12-24T22:00:00+01:00",
+      "idempotencyKey": "agm-s1e01-parcel-youtube-2026-12-24",
+      "title": "Your Parcel Is 'Stuck'? The 'Tiny Fee' Text, Explained | Almost Got Me #Shorts",
+      "caption": "Nora is waiting for shoes when a surprise text says her parcel is stuck and asks for a tiny fee through a link. Here's the giveaway — and the one thing to do.\n\nEducational only. Not financial or investment advice. No real person or brand is depicted as a villain.\n\nOfficial source: U.S. Federal Trade Commission (FTC) Consumer Advice — \"Think that text message is from USPS? It could be a scam\": https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam and \"Is that unexpected text a scam?\": https://consumer.ftc.gov/consumer-alerts/2025/04/unexpected-text-scam (accessed 22 Dec 2026).\n\nAlmost Got Me — cartoon explainers about scams and money traps.\n\n#AlmostGotMe #Shorts #ScamAwareness #DeliveryScam",
+      "tags": ["almost got me", "scam awareness", "parcel scam", "delivery scam text", "smishing", "fake delivery text", "unexpected text scam", "consumer protection", "ftc consumer advice", "scam explained", "money traps", "animated explainer", "shorts"],
+      "cover": "episodes/s1e01/covers/youtube.jpg",
+      "options": {
+        "youtube": {
+          "privacyStatus": "public",
+          "madeForKids": false,
+          "containsSyntheticMedia": true,
+          "categoryId": "27",
+          "tags": ["almost got me", "scam awareness", "parcel scam", "delivery scam text", "smishing", "fake delivery text", "unexpected text scam", "consumer protection", "ftc consumer advice", "scam explained", "money traps", "animated explainer", "shorts"],
+          "thumbnail": {}
+        }
+      }
+    }
+  }
+}

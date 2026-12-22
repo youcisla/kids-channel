@@ -1,0 +1,76 @@
+{
+  "at": "2026-12-24T19:00:00+01:00",
+  "platform": "tiktok",
+  "idempotencyKey": "agm-s1e01-parcel-tiktok-2026-12-24",
+  "options": {
+    "tiktok": {
+      "privacyLevel": "PUBLIC_TO_EVERYONE",
+      "allowComment": true,
+      "allowDuet": true,
+      "allowStitch": true,
+      "disclose": false,
+      "brandOrganic": false,
+      "brandContent": false,
+      "aiGenerated": true,
+      "coverMs": 1200,
+      "autoAddMusic": false
+    }
+  },
+  "response": {
+    "post": {
+      "id": "6a930d2f-3f5a-436f-bbb5-43cf9292a04f",
+      "status": "scheduled",
+      "caption": "POV: your parcel is \"stuck\" and a text wants a \"tiny fee\".\n\nDon't tap the link. Open the carrier's own app or website and check there.\n\nSource: U.S. FTC Consumer Advice (consumer.ftc.gov), accessed 22 Dec 2026. Educational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\n#AlmostGotMe #ScamAwareness #Smishing #DeliveryScam #ScamTok",
+      "title": null,
+      "firstComment": null,
+      "linkUrl": null,
+      "mediaAssetIds": [
+        "4f1ed457-bf8b-4ffd-ba41-6720b9886177"
+      ],
+      "scheduledAt": "2026-12-24T18:00:00.000Z",
+      "proposedPublishAt": null,
+      "publishedAt": null,
+      "attentionResolvedAt": null,
+      "createdAt": "2026-12-22T22:50:41.707Z",
+      "updatedAt": "2026-12-22T22:50:42.704Z",
+      "createdVia": {
+        "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+        "name": "Claude Code kids-channel"
+      },
+      "channels": [
+        {
+          "accountId": "0c9351b6-4005-4c84-87b9-08bf54c27b22",
+          "platform": "tiktok",
+          "handle": "daily.news.003",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-24T18:00:00.000Z",
+          "publishedAt": null,
+          "url": null,
+          "error": null,
+          "warnings": [],
+          "queuePosition": null,
+          "queueId": null,
+          "caption": "POV: your parcel is \"stuck\" and a text wants a \"tiny fee\".\n\nDon't tap the link. Open the carrier's own app or website and check there.\n\nSource: U.S. FTC Consumer Advice (consumer.ftc.gov), accessed 22 Dec 2026. Educational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\n#AlmostGotMe #ScamAwareness #Smishing #DeliveryScam #ScamTok",
+          "title": null,
+          "firstComment": null,
+          "boardId": null,
+          "options": {
+            "tiktok": {
+              "privacyLevel": "PUBLIC_TO_EVERYONE",
+              "allowComment": true,
+              "allowDuet": true,
+              "allowStitch": true,
+              "disclose": false,
+              "brandOrganic": false,
+              "brandContent": false,
+              "aiGenerated": true,
+              "coverMs": 1200,
+              "autoAddMusic": false
+            }
+          }
+        }
+      ]
+    },
+    "routed": "enacted"
+  }
+}
