@@ -374,7 +374,7 @@ function hangar(ctx, o) {
   ctx.font = `700 ${P ? 30 : 34}px Fredoka, sans-serif`;
   ctx.textAlign = "center";
   ctx.textBaseline = "middle";
-  ctx.fillText("TINY ENCOUNTERS HANGAR", 0, 2);
+  ctx.fillText("WONDERSPROUTS HANGAR", 0, 2);
   ctx.restore();
   // crates near wall (right bottom in landscape)
   if (!P) {

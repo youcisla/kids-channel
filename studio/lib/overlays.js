@@ -304,7 +304,7 @@ export function brandBug(ctx, st, o = {}) {
   ctx.save();
   ctx.globalAlpha = 0.92;
   ctx.font = `700 ${P ? 26 : 24}px ${FONT}`;
-  const label = "Tiny Encounters";
+  const label = o.label || "Tiny Encounters";
   const tw = ctx.measureText(label).width;
   const w = tw + 74;
   const h = P ? 46 : 42;

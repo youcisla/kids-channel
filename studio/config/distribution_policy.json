@@ -1,67 +1,173 @@
 {
-  "policyVersion": "1.0",
-  "brand": "Tiny Encounters",
-  "dryRunOnly": true,
+  "policyVersion": "2.0",
+  "brand": "WonderSprouts",
+  "dryRunOnly": false,
   "ownerApprovalRequired": true,
   "accountIsolation": {
-    "note": "Only children's-brand accounts of Tiny Encounters may ever be allowlisted. The financial-content business is a separate project with separate credentials and must never be referenced here.",
+    "note": "Only WonderSprouts children's-brand accounts connected in the new BrightBean workspace (News Fonti) may be allowlisted. The old baby/puppy workspace accounts and the financial-content business are out of scope and must never be used here. LinkedIn is excluded by owner instruction.",
     "allowlist": {
       "youtube": [
-        { "accountId": "f6fc4ff0-4936-48a6-987a-6bac32af2682", "handle": "Tiny Encounters", "label": "Tiny Encounters (YouTube)" }
-      ],
-      "tiktok": [],
-      "instagram": [],
-      "facebook": []
-    },
-    "candidatesPendingOwnerConfirmation": {
-      "tiktok": [
-        { "accountId": "da871129-3fcc-4920-847c-a012d1a4a43c", "handle": "baby🐥" },
-        { "accountId": "bb79d3e5-ecf6-4977-b133-11271819b48f", "handle": "JC SHOP", "warning": "shop-style handle — blocked by pattern until owner proves otherwise" }
+        {
+          "accountId": "5bfaf9bb-2c5e-42b7-8864-7e6221a97212",
+          "handle": "Wonder Sprouts",
+          "label": "WonderSprouts (YouTube)"
+        }
       ],
       "instagram": [
-        { "accountId": "9b7923a6-8531-4895-979a-ac4d88bcfe07", "handle": "cute.baby_family" }
+        {
+          "accountId": "a008b60e-c274-418d-b21c-70bd9c9ee86f",
+          "handle": "wondersprouts.kids",
+          "label": "WonderSprouts (Instagram)"
+        }
+      ],
+      "tiktok": [
+        {
+          "accountId": "0c9351b6-4005-4c84-87b9-08bf54c27b22",
+          "handle": "wondersprouts.kids",
+          "label": "WonderSprouts (TikTok)"
+        }
       ],
       "facebook": [
-        { "accountId": "a026961f-27b7-437d-8c81-bff69887fe76", "handle": "Jarche" },
-        { "accountId": "b7b8793e-8d41-447b-a188-9f12ac440460", "handle": "Mixelc" }
+        {
+          "accountId": "5bf7dd9d-ad2a-4e08-a95a-b6c97510b189",
+          "handle": "WonderSprouts",
+          "label": "WonderSprouts (Facebook Page)"
+        }
       ]
     },
-    "blockedHandlePatterns": ["jetc", "jc shop", "jc_shop", "jcshop", "shop", "store", "finance", "financial", "forex", "trader", "trading", "crypto", "invest"]
+    "candidatesPendingOwnerConfirmation": {
+      "pinterest": [
+        {
+          "accountId": "ea8d26ee-9138-4b8f-80fe-1b1a7f3e3442",
+          "handle": "newsfonti",
+          "note": "Connected in BrightBean but boardRequired=true and the account has no boards; profile also still shows newsfonti — skipped."
+        }
+      ],
+      "linkedin": [
+        {
+          "accountId": "e4cad504-c07a-4543-b50c-4201b6b04200",
+          "handle": "News fonti",
+          "note": "EXCLUDED by owner instruction ('post the videos everywhere (beside linkedin)')."
+        }
+      ],
+      "snapchat": [
+        {
+          "note": "No Snapchat channel exists in the BrightBean workspace or MCP (6 connected channels: facebook, instagram, tiktok, pinterest, linkedin, youtube)."
+        }
+      ]
+    },
+    "blockedHandlePatterns": [
+      "jetc",
+      "jc shop",
+      "jc_shop",
+      "jcshop",
+      "shop",
+      "store",
+      "finance",
+      "financial",
+      "forex",
+      "trader",
+      "trading",
+      "crypto",
+      "invest"
+    ]
   },
   "platformRules": {
     "youtube": {
-      "aspects": ["16:9", "9:16"],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
       "madeForKidsRequired": true,
       "maxTitleChars": 100,
       "maxDescriptionChars": 5000,
       "maxTagChars": 500,
-      "long": { "minSec": 240, "maxSec": 660, "contentType": "youtube_long" },
-      "short": { "minSec": 15, "maxSec": 60, "contentType": "youtube_short" },
-      "options": { "privacyStatus": ["public", "unlisted", "private"] }
+      "long": {
+        "minSec": 240,
+        "maxSec": 660,
+        "contentType": "youtube_long"
+      },
+      "short": {
+        "minSec": 15,
+        "maxSec": 60,
+        "contentType": "youtube_short"
+      },
+      "options": {
+        "privacyStatus": [
+          "public",
+          "unlisted",
+          "private"
+        ]
+      },
+      "enabled": true
     },
     "tiktok": {
-      "aspects": ["9:16"],
-      "preflight": ["social_get_tiktok_creator_info"],
-      "short": { "minSec": 15, "maxSec": 60 },
-      "long": { "enabled": false },
-      "privacyLevels": ["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "FOLLOWER_OF_CREATOR", "SELF_ONLY"],
-      "note": "Privacy level must be one of those returned by social_get_tiktok_creator_info for the target account immediately before posting. Note that TikTok's own kids-audience setting for children's content must be verified in-app."
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "preflight": [
+        "social_get_tiktok_creator_info"
+      ],
+      "short": {
+        "minSec": 15,
+        "maxSec": 60
+      },
+      "long": {
+        "enabled": true,
+        "minSec": 60,
+        "maxSec": 600
+      },
+      "privacyLevels": [
+        "PUBLIC_TO_EVERYONE",
+        "MUTUAL_FOLLOW_FRIENDS",
+        "SELF_ONLY"
+      ],
+      "enabled": true,
+      "note": "Creator info on 2026-12-22: canPost=true, maxVideoPostDurationSec=600, privacyLevelOptions PUBLIC_TO_EVERYONE/MUTUAL_FOLLOW_FRIENDS/SELF_ONLY."
     },
     "instagram": {
-      "aspects": ["9:16"],
-      "short": { "minSec": 15, "maxSec": 60 },
-      "long": { "enabled": false },
-      "publishAsAllowed": ["feed", "story"],
-      "note": "Brightbean exposes no explicit 'reel' enum for Instagram. A 9:16 feed video is normally treated as a Reel by Instagram, but this must be verified before enabling automatic Instagram distribution.",
-      "enabled": false
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
+      "short": {
+        "minSec": 15,
+        "maxSec": 60
+      },
+      "long": {
+        "minSec": 240,
+        "maxSec": 660
+      },
+      "publishAsAllowed": [
+        "feed",
+        "story"
+      ],
+      "enabled": true,
+      "note": "BrightBean exposes no explicit 'reel' enum; vertical feed videos normally publish as Reels. Long 16:9 uses feed video."
     },
     "facebook": {
-      "aspects": ["9:16"],
+      "aspects": [
+        "16:9",
+        "9:16"
+      ],
       "publishAs": "reel",
-      "short": { "minSec": 15, "maxSec": 60 },
-      "long": { "enabled": false },
-      "note": "Requires the owner to confirm which Facebook page is the children's page before allowlisting.",
-      "enabled": false
+      "longPublishAs": "video",
+      "short": {
+        "minSec": 15,
+        "maxSec": 60
+      },
+      "long": {
+        "minSec": 240,
+        "maxSec": 660
+      },
+      "enabled": true,
+      "note": "WonderSprouts Page (facebook.com/wondersprouts.kidsclub). Shorts as Reels, long-form as feed video."
+    },
+    "pinterest": {
+      "enabled": false,
+      "boardRequired": true,
+      "note": "No boards on the connected Pinterest account; pin cannot be created without boardId."
     }
   },
   "phases": {
@@ -69,8 +175,14 @@
       "label": "Weeks 1-4 — validate quality & reach (default)",
       "long_per_week": 2,
       "short_per_week": 2,
-      "long_days": ["Tue", "Sat"],
-      "short_days": ["Mon", "Thu"],
+      "long_days": [
+        "Tue",
+        "Sat"
+      ],
+      "short_days": [
+        "Mon",
+        "Thu"
+      ],
       "time_local": "17:30",
       "timezone": "Europe/Paris",
       "cross_post": false,
@@ -80,8 +192,20 @@
       "label": "Scale — only after validation",
       "long_per_week": 3,
       "short_per_week": 7,
-      "long_days": ["Mon", "Wed", "Sat"],
-      "short_days": ["Tue", "Wed", "Thu", "Fri", "Sat", "Sun", "Mon"],
+      "long_days": [
+        "Mon",
+        "Wed",
+        "Sat"
+      ],
+      "short_days": [
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun",
+        "Mon"
+      ],
       "time_local": "17:30",
       "timezone": "Europe/Paris",
       "cross_post": true,
@@ -89,7 +213,27 @@
     }
   },
   "activePhase": "P1",
-  "retry": { "uploadMaxAttempts": 4, "backoffSeconds": [2, 5, 10], "scheduleMaxAttempts": 3, "publishMaxAttempts": 2 },
-  "idempotency": { "keyPrefix": "te-v2", "scope": "productionId + sha256(video)[:12] + platform + accountId" },
-  "approval": { "required": true, "humanReviewedFlags": ["audio_auditioned", "visual_reviewed", "educational_reviewed", "account_confirmed"] }
+  "retry": {
+    "uploadMaxAttempts": 4,
+    "backoffSeconds": [
+      2,
+      5,
+      10
+    ],
+    "scheduleMaxAttempts": 3,
+    "publishMaxAttempts": 2
+  },
+  "idempotency": {
+    "keyPrefix": "te-v2",
+    "scope": "productionId + sha256(video)[:12] + platform + accountId"
+  },
+  "approval": {
+    "required": true,
+    "humanReviewedFlags": [
+      "audio_auditioned",
+      "visual_reviewed",
+      "educational_reviewed",
+      "account_confirmed"
+    ]
+  }
 }

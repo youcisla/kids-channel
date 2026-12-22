@@ -1,0 +1,130 @@
+{
+  "brand": {
+    "name": "WonderSprouts",
+    "tagline": "Little adventures. Big discoveries.",
+    "audience": "curious kids ages 4–8 and their grown-ups",
+    "username": "wondersprouts.kids",
+    "usernameNotes": {
+      "instagram": "verified live: @wondersprouts.kids, display name WonderSprouts, bio and profile photo applied",
+      "tiktok": "verified live: @wondersprouts.kids, nickname WonderSprouts, bio and profile photo applied (next nickname change 2026-12-28; username once per 30 days)",
+      "youtube": "verified live: handle @WonderSproutsKidsHub, name WonderSprouts, description, banner and avatar applied (Studio rejected periods in handles and @WonderSprouts-Kids was unavailable)",
+      "facebook": "verified live: page name WonderSprouts, username @wondersprouts.kidsclub, profile photo, cover photo and bio applied",
+      "snapchat": "not changed (Snapchat not supported by the Brightbean MCP and web client has no profile/username editor)"
+    }
+  },
+  "channelDescriptions": {
+    "youtube": {
+      "name": "WonderSprouts",
+      "description": "Welcome to WonderSprouts! 🌱 Little adventures, big discoveries.\n\nWonderSprouts makes bright, safe animated adventures for curious kids ages 4–8. Every episode starts with a kid-sized question — How do airplanes fly? Why is the sky blue? Where does rain come from? — and turns it into a playful story with original characters, clear science and a \"Try It\" moment to explore together.\n\nWhat you'll find:\n• Animated science and how-things-work adventures\n• Machines, vehicles and engineering\n• Animals, dinosaurs, space, nature and oceans\n• Short quizzes and simple at-home experiments for ages 4–8\n\nFor grown-ups: our videos are made for kids — gentle, positive storytelling designed to spark curiosity and hands-on discovery.\n\nNew discoveries are always sprouting. Subscribe and come explore with us!\n\n#WonderSprouts #KidsLearning #ScienceForKids #EducationalCartoons"
+    },
+    "instagram": {
+      "name": "WonderSprouts",
+      "bio": "🌱 Little adventures, big discoveries!\n✨ Animated science & wonder for curious kids ages 4–8",
+      "coverImage": "not supported by Instagram (profile picture only)"
+    },
+    "tiktok": {
+      "nickname": "WonderSprouts",
+      "bio": "🌱 Little adventures, big discoveries! Animated wonder for kids ages 4–8.",
+      "coverImage": "not supported by TikTok (profile photo only)"
+    },
+    "facebook": {
+      "pageName": "WonderSprouts (verified live)",
+      "username": "wondersprouts.kidsclub (verified live; facebook.com/wondersprouts.kidsclub)",
+      "bio": "Welcome to WonderSprouts! 🌱 Bright, safe animated adventures for curious kids ages 4–8. Big questions, playful stories, clear science — little adventures, big discoveries!"
+    },
+    "snapchat": {
+      "displayName": "WonderSprouts (if editable on the logged-in web session)",
+      "bio": "🌱 Little adventures, big discoveries! Animated wonder for curious kids ages 4–8.",
+      "note": "Snapchat is not among the accounts exposed by the configured Brightbean MCP (38 tools have no Snapchat support) and the Snapchat web client is a chat/camera app with no Spotlight upload or profile/username editor."
+    }
+  },
+  "posts": {
+    "airplanes-long": {
+      "format": "long",
+      "durationSec": 364.282,
+      "youtube": {
+        "title": "How Do Airplanes Fly? ✈️ The Case of the Wobbly Wing | WonderSprouts",
+        "description": "Why don't airplanes fall out of the sky? Join Milo the fox, Tilly the tortoise, Zuzu the hover-bot and Captain Gale as they solve The Case of the Wobbly Wing and discover the four forces of flight: lift, weight, thrust and drag.\n\nIn this 6-minute learning adventure for ages 4–8:\n• Meet the four forces on the Skyhopper airplane\n• Zoom inside a wing with Zuzu's Zoom Lens and see how lift works\n• Discover what happens in a stall — and how pilots recover\n• See how propellers and jet engines make thrust, and why drag pushes back\n• Try two safe paper experiments with a grown-up: the lifting paper strip and the wobbly-wing paper plane\n• Play the Four Forces Quiz!\n\nChapters:\n0:00 The Case of the Wobbly Wing\n0:24 Captain Gale's Skyhopper\n0:42 The Four Forces of Flight\n1:31 Inside a Wing: How Lift Works\n2:17 More Lift, Stalls and Recovery\n2:44 Propellers and Thrust\n3:14 Inside a Jet Engine\n3:38 Try It: The Lifting Paper Strip\n4:09 Try It: Fix the Wobbly Wing\n4:37 The Big Sky Show\n5:13 Four Forces Quiz\n5:51 Wonder On! What's Next?\n\nMade for curious explorers aged 4 to 8. New discoveries are always sprouting — subscribe and come explore with us!\n\n#WonderSprouts #HowDoAirplanesFly #ScienceForKids #FourForcesOfFlight #KidsLearning",
+        "tags": ["how do airplanes fly", "how airplanes fly for kids", "four forces of flight", "lift", "thrust", "drag", "flight for kids", "science for kids", "educational cartoon", "kids learning video", "airplane for kids", "WonderSprouts"],
+        "categoryId": "27",
+        "privacyStatus": "public",
+        "madeForKids": true,
+        "containsSyntheticMedia": false
+      },
+      "tiktok": {
+        "caption": "Why don't airplanes fall out of the sky? ✈️🤔 Milo and Tilly solve The Case of the Wobbly Wing and discover the four forces of flight: lift, weight, thrust and drag — with two safe paper experiments to try with a grown-up! 🌱 Little adventures, big discoveries. #WonderSprouts #ScienceForKids #HowDoAirplanesFly #STEMforkids #KidsLearning #EducationalVideo",
+        "note": "TikTok has no separate title field; the first sentence is the hook/title."
+      },
+      "instagram": {
+        "caption": "How Do Airplanes Fly? ✈️ The Case of the Wobbly Wing\n\nWhy doesn't a giant metal airplane fall out of the sky? Milo the fox has a problem — his paper airplane keeps wobbling! — so he and Tilly the tortoise, Zuzu the hover-bot and Captain Gale set off to find the four forces of flight: LIFT, WEIGHT, THRUST and DRAG.\n\n🚀 Watch a wing in action with Zuzu's Zoom Lens\n🛩️ See what a stall is — and how pilots recover\n🧪 Try two paper experiments with a grown-up (safety first!)\n🧠 Play the Four Forces Quiz at the end\n\nA 6-minute animated science adventure for curious kids ages 4–8.\n\n🌱 Little adventures, big discoveries.\n#WonderSprouts #ScienceForKids #HowDoAirplanesFly #STEMforkids #KidsLearning #EducationalCartoons #Lift #Thrust #Drag #LearningThroughPlay",
+        "aspectNote": "16:9 landscape feed video (not a Reel)"
+      },
+      "facebook": {
+        "title": "How Do Airplanes Fly? ✈️ The Case of the Wobbly Wing | WonderSprouts",
+        "description": "Why don't airplanes fall out of the sky? Join Milo, Tilly, Zuzu and Captain Gale on a bright animated adventure to discover the four forces of flight — lift, weight, thrust and drag — with two safe paper experiments to try at home and a fun quiz at the end.\n\nMade for curious explorers aged 4 to 8. 🌱 Little adventures, big discoveries.\n\n#WonderSprouts #ScienceForKids #HowDoAirplanesFly #KidsLearning"
+      },
+      "snapchat": {
+        "caption": "How do airplanes fly? ✈️ The four forces of flight explained for curious kids ages 4–8! #WonderSprouts #ScienceForKids",
+        "note": "Long 16:9 video is not a good fit for Snapchat; only the two vertical Shorts are recommended for Snapchat."
+      }
+    },
+    "airplanes-short-lift": {
+      "format": "short",
+      "durationSec": 45.699,
+      "youtube": {
+        "title": "Why Don't Airplanes Fall? ✈️ The Secret of Lift | WonderSprouts #Shorts",
+        "description": "Milo and Zuzu zoom inside a wing to discover the secret of LIFT! See how faster air over the curved top pushes less, how the wing pushes air DOWN, and why the air pushes the wing UP. A 45-second science adventure for curious kids ages 4 to 8.\n\n🌱 WonderSprouts — Little adventures, big discoveries.\n#Shorts #ScienceForKids #Lift #HowDoAirplanesFly #KidsLearning",
+        "tags": ["why don't airplanes fall", "lift for kids", "how do airplanes fly", "science shorts", "kids science", "WonderSprouts"],
+        "categoryId": "27",
+        "privacyStatus": "public",
+        "madeForKids": true,
+        "containsSyntheticMedia": false
+      },
+      "tiktok": {
+        "caption": "Why doesn't that giant airplane fall out of the sky? ✈️ Zoom inside a wing with Milo and Zuzu and discover the secret of LIFT! 🌱 Little adventures, big discoveries. #WonderSprouts #ScienceForKids #Lift #HowDoAirplanesFly #KidsLearning #Shorts",
+        "note": "Vertical 9:16, 45.7 s."
+      },
+      "instagram": {
+        "caption": "Why Don't Airplanes Fall? ✈️ The Secret of Lift\n\nZoom inside a wing with Milo and Zuzu! 🛩️\n✨ Air over the curved top moves faster — so the pressure up there gets lower\n✨ The wing pushes air DOWN\n✨ And the air pushes the wing UP — that's LIFT!\n\nQuick question for little explorers: which way does a wing push the air? Pause and think! 🧠\n\nA 45-second science short for curious kids ages 4–8.\n\n🌱 Little adventures, big discoveries.\n#WonderSprouts #ScienceForKids #Lift #HowDoAirplanesFly #KidsScience #STEMforkids #LearningIsFun #Reels",
+        "aspectNote": "9:16 vertical → Instagram Reel (publishAs: feed as the available MCP option; verify Reel placement)"
+      },
+      "facebook": {
+        "title": "Why Don't Airplanes Fall? ✈️ The Secret of Lift | WonderSprouts",
+        "description": "Zoom inside a wing with Milo and Zuzu to discover the secret of LIFT! A 45-second animated science short for curious kids ages 4–8. 🌱 Little adventures, big discoveries.\n\n#WonderSprouts #ScienceForKids #Lift #HowDoAirplanesFly",
+        "publishAs": "reel"
+      },
+      "snapchat": {
+        "caption": "Why don't airplanes fall? ✈️ The secret of LIFT in 45 seconds! #WonderSprouts #ScienceForKids"
+      }
+    },
+    "airplanes-short-thrust": {
+      "format": "short",
+      "durationSec": 46.065,
+      "youtube": {
+        "title": "What Pushes an Airplane Forward? ✈️ The Propeller Secret | WonderSprouts #Shorts",
+        "description": "A propeller pushes air backward, so the airplane is pushed forward! Discover THRUST and DRAG with Milo and Tilly in 46 seconds. Science for curious kids aged 4 to 8.\n\n🌱 WonderSprouts — Little adventures, big discoveries.\n#Shorts #ScienceForKids #Thrust #HowDoAirplanesFly #KidsLearning",
+        "tags": ["thrust for kids", "how do airplanes fly", "propeller for kids", "drag for kids", "science shorts", "WonderSprouts"],
+        "categoryId": "27",
+        "privacyStatus": "public",
+        "madeForKids": true,
+        "containsSyntheticMedia": false
+      },
+      "tiktok": {
+        "caption": "What pushes a heavy airplane forward? ✈️🌀 The propeller pushes air backward — and the air pushes the airplane forward! That's THRUST. Then what slows it down? DRAG! 🌱 Little adventures, big discoveries. #WonderSprouts #ScienceForKids #Thrust #HowDoAirplanesFly #KidsLearning #Shorts",
+        "note": "Vertical 9:16, 46.1 s."
+      },
+      "instagram": {
+        "caption": "What Pushes an Airplane Forward? ✈️ The Propeller Secret\n\nThis airplane is really heavy! So what pushes it forward? 🌬️\n✨ The propeller spins and pushes air BACKWARD\n✨ The air pushes the airplane FORWARD — that's THRUST!\n✨ Air pushes back against the airplane too — that's DRAG\n✨ When thrust equals drag, the airplane goes at a steady speed!\n\nQuick question: what does a propeller push backward? Pause and think! 🧠\n\nA 46-second science short for curious kids ages 4–8.\n\n🌱 Little adventures, big discoveries.\n#WonderSprouts #ScienceForKids #Thrust #Drag #HowDoAirplanesFly #KidsScience #STEMforkids #Reels",
+        "aspectNote": "9:16 vertical → Instagram Reel (publishAs: feed as the available MCP option; verify Reel placement)"
+      },
+      "facebook": {
+        "title": "What Pushes an Airplane Forward? ✈️ The Propeller Secret | WonderSprouts",
+        "description": "A propeller pushes air backward, so the airplane is pushed forward! Discover THRUST and DRAG with Milo and Tilly in this 46-second animated science short for curious kids ages 4–8. 🌱 Little adventures, big discoveries.\n\n#WonderSprouts #ScienceForKids #Thrust #Drag #HowDoAirplanesFly",
+        "publishAs": "reel"
+      },
+      "snapchat": {
+        "caption": "What pushes an airplane forward? ✈️ The propeller secret in 46 seconds! #WonderSprouts #ScienceForKids"
+      }
+    }
+  }
+}

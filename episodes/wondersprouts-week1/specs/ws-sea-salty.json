@@ -1,0 +1,472 @@
+{
+  "schemaVersion": "2.0",
+  "productionId": "ws-sea-salty",
+  "episodeId": "wondersprouts-week1",
+  "format": "short",
+  "series": "WonderSprouts",
+  "brand": "WonderSprouts",
+  "episodeNumber": 17,
+  "title": "Why Is the Sea Salty? 🌊 Rivers, Rain and the Sun | WonderSprouts",
+  "language": "en",
+  "localization": {
+    "default": "en",
+    "supported": [
+      "en"
+    ],
+    "ready": [
+      "en"
+    ],
+    "note": "All dialogue lives in spec beat.text; duplicate per locale."
+  },
+  "audience": {
+    "minAge": 4,
+    "maxAge": 8,
+    "madeForKids": true
+  },
+  "topic": {
+    "id": "sea-salty",
+    "pillar": "nature-oceans",
+    "bigQuestion": "Why is the sea salty while rivers are not?",
+    "learningObjectives": [
+      "Explain that rain slowly dissolves salts from rocks, rivers carry them to the sea, and evaporation leaves salts behind."
+    ],
+    "vocabulary": [
+      {
+        "term": "evaporate",
+        "definition": "When a liquid warms up and turns into vapor in the air."
+      }
+    ]
+  },
+  "cast": [
+    "milo",
+    "tilly",
+    "zuzu",
+    "gale"
+  ],
+  "render": {
+    "aspect": "9:16",
+    "aspects": [
+      "9:16"
+    ],
+    "width": 1080,
+    "height": 1920,
+    "fps": 24,
+    "captions": "burned_in+srt",
+    "posterTime": 3.2
+  },
+  "audio": {
+    "profile": "music_voice_sfx",
+    "defaultMood": "adventure",
+    "voices": {
+      "milo": {
+        "engine": "kokoro",
+        "voice": "am_puck",
+        "speed": 0.78,
+        "pitch": 1.0
+      },
+      "tilly": {
+        "engine": "kokoro",
+        "voice": "af_bella",
+        "speed": 0.96,
+        "pitch": 1.0
+      },
+      "zuzu": {
+        "engine": "kokoro",
+        "voice": "af_sky",
+        "speed": 0.95,
+        "pitch": 1.06
+      },
+      "gale": {
+        "engine": "kokoro",
+        "voice": "bm_george",
+        "speed": 0.9,
+        "pitch": 0.94
+      }
+    }
+  },
+  "assets": {
+    "provenance": [
+      {
+        "id": "engine",
+        "type": "code",
+        "source": "doorlessai/explainer-video (MIT)",
+        "license": "MIT",
+        "commercialUse": true
+      },
+      {
+        "id": "font-fredoka",
+        "type": "font",
+        "source": "Google Fonts — Fredoka",
+        "license": "SIL OFL 1.1",
+        "commercialUse": true
+      },
+      {
+        "id": "tts-kokoro",
+        "type": "voice-model",
+        "source": "hexgrad/Kokoro-82M via kokoro-onnx",
+        "license": "Apache-2.0",
+        "commercialUse": true
+      },
+      {
+        "id": "music",
+        "type": "original-audio",
+        "source": "procedural synthesis (pipeline/studio_music.py)",
+        "license": "original work — WonderSprouts",
+        "commercialUse": true
+      },
+      {
+        "id": "artwork",
+        "type": "original-art",
+        "source": "Canvas 2D vector rigs, environments and concept illustrations (studio/lib)",
+        "license": "original work — WonderSprouts",
+        "commercialUse": true
+      },
+      {
+        "id": "foley",
+        "type": "original-audio",
+        "source": "procedural Foley from explainer-video core/audio/synth_audio.py",
+        "license": "MIT",
+        "commercialUse": true
+      },
+      {
+        "id": "research",
+        "type": "reference",
+        "source": "public science-education references (see ../research/claims.md)",
+        "license": "facts cited, no text copied",
+        "commercialUse": true
+      }
+    ]
+  },
+  "qa": {
+    "status": "pending"
+  },
+  "research": {
+    "briefFile": "../research/claims.md",
+    "sourceFiles": [
+      "../research/claims.md"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "h01_hook",
+      "type": "story",
+      "environment": "coast",
+      "music": {
+        "mood": "playful"
+      },
+      "leadIn": 0.45,
+      "tailGap": 0.35,
+      "stage": [
+        {
+          "char": "milo",
+          "expr": "curious",
+          "at": {
+            "16:9": [
+              300,
+              886,
+              1.1
+            ],
+            "9:16": [
+              250,
+              1470,
+              1.14
+            ]
+          }
+        },
+        {
+          "char": "tilly",
+          "expr": "curious",
+          "at": {
+            "16:9": [
+              1500,
+              780,
+              1.0
+            ],
+            "9:16": [
+              800,
+              1470,
+              1.05
+            ]
+          }
+        }
+      ],
+      "beats": [
+        {
+          "kind": "say",
+          "id": "h1",
+          "speaker": "milo",
+          "text": "Tilly! Why is the sea salty but the river is not?",
+          "emote": "curious",
+          "gesture": "point"
+        },
+        {
+          "kind": "say",
+          "id": "h2",
+          "speaker": "tilly",
+          "text": "Rain and rivers have a secret job. Let's follow the salt!",
+          "emote": "excited",
+          "gesture": "think"
+        }
+      ]
+    },
+    {
+      "id": "h02_concept",
+      "type": "concept",
+      "environment": "coast",
+      "concept": "sea_salty",
+      "showSpeaker": true,
+      "music": {
+        "mood": "curious"
+      },
+      "leadIn": 0.45,
+      "tailGap": 0.35,
+      "cues": [
+        {
+          "kind": "a",
+          "at": "line:c1",
+          "hideDuringPause": true
+        },
+        {
+          "kind": "b",
+          "at": "line:c2",
+          "hideDuringPause": true
+        },
+        {
+          "kind": "c",
+          "at": "line:c3",
+          "hideDuringPause": true
+        }
+      ],
+      "labels": [
+        {
+          "slot": "top",
+          "text": "Rivers carry tiny bits of salt to the sea",
+          "at": "line:c2",
+          "bg": "#3E8FD6"
+        },
+        {
+          "slot": "bottom",
+          "text": "Rain wears down rocks and rivers carry the salt",
+          "at": "line:c1",
+          "until": "line:c2",
+          "bg": "#C9861A"
+        },
+        {
+          "slot": "bottom",
+          "text": "The Sun evaporates water, but salt stays behind",
+          "at": "line:c3",
+          "until": "line:c6",
+          "bg": "#177E78"
+        },
+        {
+          "slot": "bottom",
+          "text": "Salt builds up in the sea over a very long time!",
+          "at": "line:c6",
+          "bg": "#2F8F4E"
+        }
+      ],
+      "beats": [
+        {
+          "kind": "say",
+          "id": "c1",
+          "speaker": "tilly",
+          "text": "Rain water is fresh, but it slowly wears down rocks on land.",
+          "emote": "explaining",
+          "gesture": "point"
+        },
+        {
+          "kind": "say",
+          "id": "c2",
+          "speaker": "tilly",
+          "text": "Rivers carry tiny amounts of salt from the rocks to the sea.",
+          "emote": "explaining",
+          "gesture": "explain"
+        },
+        {
+          "kind": "say",
+          "id": "c3",
+          "speaker": "tilly",
+          "text": "The Sun warms the sea and evaporates the water into vapor.",
+          "emote": "explaining",
+          "gesture": "pointUp"
+        },
+        {
+          "kind": "say",
+          "id": "c4",
+          "speaker": "tilly",
+          "text": "The salt stays behind, so the sea gets saltier and saltier.",
+          "emote": "explaining",
+          "gesture": "point"
+        },
+        {
+          "kind": "say",
+          "id": "c5",
+          "speaker": "tilly",
+          "text": "Quick question! What stays behind when sea water evaporates?",
+          "emote": "curious",
+          "gesture": "think"
+        },
+        {
+          "kind": "pause",
+          "id": "cp",
+          "dur": 2.8,
+          "prompt": "What stays behind when sea water evaporates?",
+          "hint": "Pause and think!",
+          "y": {
+            "9:16": 380
+          }
+        },
+        {
+          "kind": "say",
+          "id": "c6",
+          "speaker": "tilly",
+          "text": "Salt! Water rises as vapor, but the salt stays in the sea.",
+          "emote": "excited",
+          "gesture": "armsUp",
+          "answer": "SALT!",
+          "answerY": {
+            "9:16": 380
+          }
+        }
+      ]
+    },
+    {
+      "id": "h03_outro",
+      "type": "outro",
+      "environment": "meadow",
+      "music": {
+        "mood": "celebrate"
+      },
+      "leadIn": 0.4,
+      "tailGap": 0.3,
+      "headingText": "You did it!",
+      "headingAt": 0.15,
+      "questionLines": [
+        "Now you know why",
+        "the sea is salty!"
+      ],
+      "questionAt": "line:o1",
+      "brandAt": "line:o2",
+      "brandText": "WonderSprouts",
+      "tagline": "Little adventures. Big discoveries.",
+      "cta": "Ask a grown-up to follow WonderSprouts!",
+      "stage": [
+        {
+          "char": "milo",
+          "expr": "excited",
+          "at": {
+            "16:9": [
+              300,
+              886,
+              1.1
+            ],
+            "9:16": [
+              250,
+              1470,
+              1.1
+            ]
+          },
+          "pose": {
+            "armR": 150,
+            "waveR": 1,
+            "armL": 150,
+            "waveL": 1
+          }
+        },
+        {
+          "char": "tilly",
+          "expr": "excited",
+          "at": {
+            "16:9": [
+              1500,
+              780,
+              1.0
+            ],
+            "9:16": [
+              800,
+              1400,
+              1.05
+            ]
+          },
+          "pose": {
+            "armR": 150,
+            "waveR": 1
+          }
+        }
+      ],
+      "beats": [
+        {
+          "kind": "say",
+          "id": "o1",
+          "speaker": "milo",
+          "text": "Rivers bring salt, the Sun takes water — the sea gets salty!",
+          "emote": "excited",
+          "gesture": "wave"
+        },
+        {
+          "kind": "say",
+          "id": "o2",
+          "speaker": "tilly",
+          "text": "Ask a grown-up to follow WonderSprouts for more big discoveries!",
+          "emote": "excited",
+          "gesture": "wave"
+        }
+      ]
+    }
+  ],
+  "sfxCues": [
+    {
+      "at": "line:h1",
+      "sfx": "pop",
+      "gain": 0.4
+    },
+    {
+      "at": "line:c1",
+      "sfx": "pop",
+      "gain": 0.4
+    },
+    {
+      "at": "line:c2",
+      "sfx": "whoosh",
+      "gain": 0.35
+    },
+    {
+      "at": "pause:cp.end",
+      "sfx": "chime",
+      "gain": 0.4
+    },
+    {
+      "at": "line:o1",
+      "sfx": "chime",
+      "gain": 0.4
+    }
+  ],
+  "publication": {
+    "approvalRequired": true,
+    "targets": {
+      "youtube": [
+        {
+          "accountId": "5bfaf9bb-2c5e-42b7-8864-7e6221a97212",
+          "handle": "Wonder Sprouts"
+        }
+      ]
+    },
+    "youtube": {
+      "title": "Why Is the Sea Salty? 🌊 Rivers, Rain and the Sun | WonderSprouts #Shorts",
+      "description": "Why is the sea salty?\n\nRivers carry a little salt from rocks to the sea. The Sun evaporates the water, but the salt stays behind — so the sea is salty!\n\nWonderSprouts — Little adventures. Big discoveries.\n#Shorts #ScienceForKids #WhyIsTheSeaSalty #KidsLearning #WonderSprouts",
+      "tags": [
+        "why is the sea salty",
+        "ocean salt for kids",
+        "water cycle for kids",
+        "ocean for kids",
+        "science for kids",
+        "WonderSprouts",
+        "shorts"
+      ],
+      "categoryId": "27",
+      "privacyStatus": "public",
+      "madeForKids": true,
+      "containsSyntheticMedia": false
+    }
+  }
+}

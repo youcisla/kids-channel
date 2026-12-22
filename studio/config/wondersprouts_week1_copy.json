@@ -1,0 +1,589 @@
+{
+  "brand": {
+    "name": "WonderSprouts",
+    "tagline": "Little adventures. Big discoveries.",
+    "audience": "curious kids ages 4–8 and their grown-ups"
+  },
+  "episodes": {
+    "ws-trains-track": {
+      "format": "short",
+      "video": "episodes/wondersprouts-week1/out/ws-trains-track/video.mp4",
+      "youtube": {
+        "title": "Why Don't Trains Fall Off the Track? 🚂 The Flange Secret | WonderSprouts #Shorts",
+        "description": "Why don't trains fall off the track?\n\nFast wheels, a clever lip called a flange, and a rail that guides them home — discover why trains stay on track!\n\nWonderSprouts — Little adventures. Big discoveries.\n#Shorts #ScienceForKids #TrainsForKids #KidsLearning #WonderSprouts",
+        "tags": [
+          "trains for kids",
+          "flange",
+          "how trains work",
+          "train wheels",
+          "machines for kids",
+          "WonderSprouts",
+          "science for kids",
+          "shorts"
+        ],
+        "categoryId": "27",
+        "privacyStatus": "public",
+        "madeForKids": true,
+        "containsSyntheticMedia": false
+      },
+      "tiktok": {
+        "caption": "Why don't trains fall off the track? 🚂 Fast wheels, a clever lip called a flange, and a rail that guides them home — discover why trains stay on track! #WonderSprouts #ScienceForKids #TrainsForKids #STEMforkids #Shorts"
+      },
+      "instagram": {
+        "caption": "Why don't trains fall off the track? 🚂\n\nFast wheels, a clever lip called a flange, and a rail that guides them home — discover why trains stay on track!\n\n🌱 Little adventures. Big discoveries.\n#WonderSprouts #ScienceForKids #TrainsForKids #KidsLearning #STEMforkids #Shorts"
+      },
+      "facebook": {
+        "title": "Why don't trains fall off the track? 🚂 | WonderSprouts",
+        "description": "Fast wheels, a clever lip called a flange, and a rail that guides them home — discover why trains stay on track!\n\n🌱 Little adventures. Big discoveries. #WonderSprouts #ScienceForKids #TrainsForKids",
+        "publishAs": "reel"
+      }
+    },
+    "ws-sky-blue": {
+      "format": "short",
+      "video": "episodes/wondersprouts-week1/out/ws-sky-blue/video.mp4",
+      "youtube": {
+        "title": "Why Is the Sky Blue? 🌈 Sunlight and Tiny Air Bits | WonderSprouts #Shorts",
+        "description": "Why is the sky blue?\n\nSunlight is a mix of all colors. Tiny bits of air scatter blue light all around the sky, so that is the color we see!\n\nWonderSprouts — Little adventures. Big discoveries.\n#Shorts #ScienceForKids #WhyIsTheSkyBlue #KidsLearning #WonderSprouts",
+        "tags": [
+          "why is the sky blue",
+          "sky blue for kids",
+          "sunlight",
+          "colors for kids",
+          "science for kids",
+          "WonderSprouts",
+          "shorts"
+        ],
+        "categoryId": "27",
+        "privacyStatus": "public",
+        "madeForKids": true,
+        "containsSyntheticMedia": false
+      },
+      "tiktok": {
+        "caption": "Why is the sky blue? 🌈 Sunlight is a mix of all colors. Tiny bits of air scatter blue light all around the sky, so that is the color we see! #WonderSprouts #ScienceForKids #WhyIsTheSkyBlue #STEMforkids #Shorts"
+      },
+      "instagram": {
+        "caption": "Why is the sky blue? 🌈\n\nSunlight is a mix of all colors. Tiny bits of air scatter blue light all around the sky, so that is the color we see!\n\n🌱 Little adventures. Big discoveries.\n#WonderSprouts #ScienceForKids #WhyIsTheSkyBlue #KidsLearning #STEMforkids #Shorts"
+      },
+      "facebook": {
+        "title": "Why is the sky blue? 🌈 | WonderSprouts",
+        "description": "Sunlight is a mix of all colors. Tiny bits of air scatter blue light all around the sky, so that is the color we see!\n\n🌱 Little adventures. Big discoveries. #WonderSprouts #ScienceForKids #WhyIsTheSkyBlue",
+        "publishAs": "reel"
+      }
+    },
+    "ws-rain-cycle": {
+      "format": "short",
+      "video": "episodes/wondersprouts-week1/out/ws-rain-cycle/video.mp4",
+      "youtube": {
+        "title": "Where Does Rain Come From? 🌧️ The Water Cycle | WonderSprouts #Shorts",
+        "description": "Where does rain come from?\n\nThe Sun warms water into vapor, vapor cools into cloud drops, and heavy drops fall as rain. Follow the water cycle!\n\nWonderSprouts — Little adventures. Big discoveries.\n#Shorts #ScienceForKids #WaterCycle #KidsLearning #WonderSprouts",
+        "tags": [
+          "where does rain come from",
+          "water cycle for kids",
+          "rain",
+          "weather for kids",
+          "science for kids",
+          "WonderSprouts",
+          "shorts"
+        ],
+        "categoryId": "27",
+        "privacyStatus": "public",
+        "madeForKids": true,
+        "containsSyntheticMedia": false
+      },
+      "tiktok": {
+        "caption": "Where does rain come from? 🌧️ The Sun warms water into vapor, vapor cools into cloud drops, and heavy drops fall as rain. Follow the water cycle! #WonderSprouts #ScienceForKids #WaterCycle #STEMforkids #Shorts"
+      },
+      "instagram": {
+        "caption": "Where does rain come from? 🌧️\n\nThe Sun warms water into vapor, vapor cools into cloud drops, and heavy drops fall as rain. Follow the water cycle!\n\n🌱 Little adventures. Big discoveries.\n#WonderSprouts #ScienceForKids #WaterCycle #KidsLearning #STEMforkids #Shorts"
+      },
+      "facebook": {
+        "title": "Where does rain come from? 🌧️ | WonderSprouts",
+        "description": "The Sun warms water into vapor, vapor cools into cloud drops, and heavy drops fall as rain. Follow the water cycle!\n\n🌱 Little adventures. Big discoveries. #WonderSprouts #ScienceForKids #WaterCycle",
+        "publishAs": "reel"
+      }
+    },
+    "ws-submarine-dive": {
+      "format": "short",
+      "video": "episodes/wondersprouts-week1/out/ws-submarine-dive/video.mp4",
+      "youtube": {
+        "title": "How Does a Submarine Dive? 🚢 Ballast Tanks Explained | WonderSprouts #Shorts",
+        "description": "How does a submarine dive?\n\nBallast tanks let a submarine hold water or air. Fill them with water to dive, blow air in to rise!\n\nWonderSprouts — Little adventures. Big discoveries.\n#Shorts #ScienceForKids #SubmarinesForKids #KidsLearning #WonderSprouts",
+        "tags": [
+          "how does a submarine dive",
+          "submarine for kids",
+          "ballast tank",
+          "buoyancy for kids",
+          "machines for kids",
+          "WonderSprouts",
+          "science for kids",
+          "shorts"
+        ],
+        "categoryId": "27",
+        "privacyStatus": "public",
+        "madeForKids": true,
+        "containsSyntheticMedia": false
+      },
+      "tiktok": {
+        "caption": "How does a submarine dive? 🚢 Ballast tanks let a submarine hold water or air. Fill them with water to dive, blow air in to rise! #WonderSprouts #ScienceForKids #SubmarinesForKids #STEMforkids #Shorts"
+      },
+      "instagram": {
+        "caption": "How does a submarine dive? 🚢\n\nBallast tanks let a submarine hold water or air. Fill them with water to dive, blow air in to rise!\n\n🌱 Little adventures. Big discoveries.\n#WonderSprouts #ScienceForKids #SubmarinesForKids #KidsLearning #STEMforkids #Shorts"
+      },
+      "facebook": {
+        "title": "How does a submarine dive? 🚢 | WonderSprouts",
+        "description": "Ballast tanks let a submarine hold water or air. Fill them with water to dive, blow air in to rise!\n\n🌱 Little adventures. Big discoveries. #WonderSprouts #ScienceForKids #SubmarinesForKids",
+        "publishAs": "reel"
+      }
+    },
+    "ws-thunder-lightning": {
+      "format": "short",
+      "video": "episodes/wondersprouts-week1/out/ws-thunder-lightning/video.mp4",
+      "youtube": {
+        "title": "Why Do We Hear Thunder After Lightning? ⚡ Light vs Sound | WonderSprouts #Shorts",
+        "description": "Why do we hear thunder after lightning?\n\nLightning makes the air boom — that boom is thunder! Light reaches us much faster than sound, so we see lightning first.\n\nWonderSprouts — Little adventures. Big discoveries.\n#Shorts #ScienceForKids #ThunderAndLightning #KidsLearning #WonderSprouts",
+        "tags": [
+          "thunder and lightning for kids",
+          "why thunder after lightning",
+          "lightning",
+          "sound for kids",
+          "weather for kids",
+          "WonderSprouts",
+          "science for kids",
+          "shorts"
+        ],
+        "categoryId": "27",
+        "privacyStatus": "public",
+        "madeForKids": true,
+        "containsSyntheticMedia": false
+      },
+      "tiktok": {
+        "caption": "Why do we hear thunder after lightning? ⚡ Lightning makes the air boom — that boom is thunder! Light reaches us much faster than sound, so we see lightning first. #WonderSprouts #ScienceForKids #ThunderAndLightning #STEMforkids #Shorts"
+      },
+      "instagram": {
+        "caption": "Why do we hear thunder after lightning? ⚡\n\nLightning makes the air boom — that boom is thunder! Light reaches us much faster than sound, so we see lightning first.\n\n🌱 Little adventures. Big discoveries.\n#WonderSprouts #ScienceForKids #ThunderAndLightning #KidsLearning #STEMforkids #Shorts"
+      },
+      "facebook": {
+        "title": "Why do we hear thunder after lightning? ⚡ | WonderSprouts",
+        "description": "Lightning makes the air boom — that boom is thunder! Light reaches us much faster than sound, so we see lightning first.\n\n🌱 Little adventures. Big discoveries. #WonderSprouts #ScienceForKids #ThunderAndLightning",
+        "publishAs": "reel"
+      }
+    },
+    "ws-moon-phases": {
+      "format": "short",
+      "video": "episodes/wondersprouts-week1/out/ws-moon-phases/video.mp4",
+      "youtube": {
+        "title": "Why Does the Moon Change Shape? 🌙 Moon Phases | WonderSprouts #Shorts",
+        "description": "Why does the Moon change shape?\n\nThe Moon reflects sunlight. Half of it is always lit, and as it orbits Earth we see different lit parts — that's Moon phases!\n\nWonderSprouts — Little adventures. Big discoveries.\n#Shorts #ScienceForKids #MoonPhases #KidsLearning #WonderSprouts",
+        "tags": [
+          "moon phases for kids",
+          "why does the moon change shape",
+          "moon for kids",
+          "space for kids",
+          "astronomy for kids",
+          "WonderSprouts",
+          "science for kids",
+          "shorts"
+        ],
+        "categoryId": "27",
+        "privacyStatus": "public",
+        "madeForKids": true,
+        "containsSyntheticMedia": false
+      },
+      "tiktok": {
+        "caption": "Why does the Moon change shape? 🌙 The Moon reflects sunlight. Half of it is always lit, and as it orbits Earth we see different lit parts — that's Moon phases! #WonderSprouts #ScienceForKids #MoonPhases #STEMforkids #Shorts"
+      },
+      "instagram": {
+        "caption": "Why does the Moon change shape? 🌙\n\nThe Moon reflects sunlight. Half of it is always lit, and as it orbits Earth we see different lit parts — that's Moon phases!\n\n🌱 Little adventures. Big discoveries.\n#WonderSprouts #ScienceForKids #MoonPhases #KidsLearning #STEMforkids #Shorts"
+      },
+      "facebook": {
+        "title": "Why does the Moon change shape? 🌙 | WonderSprouts",
+        "description": "The Moon reflects sunlight. Half of it is always lit, and as it orbits Earth we see different lit parts — that's Moon phases!\n\n🌱 Little adventures. Big discoveries. #WonderSprouts #ScienceForKids #MoonPhases",
+        "publishAs": "reel"
+      }
+    },
+    "ws-maglev-magnets": {
+      "format": "short",
+      "video": "episodes/wondersprouts-week1/out/ws-maglev-magnets/video.mp4",
+      "youtube": {
+        "title": "How Do Magnets Move a Train? 🧲 Maglev Magic | WonderSprouts #Shorts",
+        "description": "How do magnets move a train?\n\nMagnets can push and pull. Maglev trains float on magnetic force and use changing magnets to zoom forward with almost no friction!\n\nWonderSprouts — Little adventures. Big discoveries.\n#Shorts #ScienceForKids #MagnetsForKids #KidsLearning #WonderSprouts",
+        "tags": [
+          "how do magnets move a train",
+          "maglev for kids",
+          "magnets for kids",
+          "how trains work",
+          "science for kids",
+          "WonderSprouts",
+          "shorts"
+        ],
+        "categoryId": "27",
+        "privacyStatus": "public",
+        "madeForKids": true,
+        "containsSyntheticMedia": false
+      },
+      "tiktok": {
+        "caption": "How do magnets move a train? 🧲 Magnets can push and pull. Maglev trains float on magnetic force and use changing magnets to zoom forward with almost no friction! #WonderSprouts #ScienceForKids #MagnetsForKids #STEMforkids #Shorts"
+      },
+      "instagram": {
+        "caption": "How do magnets move a train? 🧲\n\nMagnets can push and pull. Maglev trains float on magnetic force and use changing magnets to zoom forward with almost no friction!\n\n🌱 Little adventures. Big discoveries.\n#WonderSprouts #ScienceForKids #MagnetsForKids #KidsLearning #STEMforkids #Shorts"
+      },
+      "facebook": {
+        "title": "How do magnets move a train? 🧲 | WonderSprouts",
+        "description": "Magnets can push and pull. Maglev trains float on magnetic force and use changing magnets to zoom forward with almost no friction!\n\n🌱 Little adventures. Big discoveries. #WonderSprouts #ScienceForKids #MagnetsForKids",
+        "publishAs": "reel"
+      }
+    },
+    "ws-soap-clean": {
+      "format": "short",
+      "video": "episodes/wondersprouts-week1/out/ws-soap-clean/video.mp4",
+      "youtube": {
+        "title": "How Does Soap Clean? 🫧 The Dirty Secret | WonderSprouts #Shorts",
+        "description": "How does soap clean?\n\nSoap molecules have a water-loving head and a dirt-loving tail. Tails grab the dirt, and water rinses it all away!\n\nWonderSprouts — Little adventures. Big discoveries.\n#Shorts #ScienceForKids #HowSoapWorks #KidsLearning #WonderSprouts",
+        "tags": [
+          "how does soap clean",
+          "how soap works for kids",
+          "soap bubbles",
+          "germs for kids",
+          "science for kids",
+          "WonderSprouts",
+          "shorts"
+        ],
+        "categoryId": "27",
+        "privacyStatus": "public",
+        "madeForKids": true,
+        "containsSyntheticMedia": false
+      },
+      "tiktok": {
+        "caption": "How does soap clean? 🫧 Soap molecules have a water-loving head and a dirt-loving tail. Tails grab the dirt, and water rinses it all away! #WonderSprouts #ScienceForKids #HowSoapWorks #STEMforkids #Shorts"
+      },
+      "instagram": {
+        "caption": "How does soap clean? 🫧\n\nSoap molecules have a water-loving head and a dirt-loving tail. Tails grab the dirt, and water rinses it all away!\n\n🌱 Little adventures. Big discoveries.\n#WonderSprouts #ScienceForKids #HowSoapWorks #KidsLearning #STEMforkids #Shorts"
+      },
+      "facebook": {
+        "title": "How does soap clean? 🫧 | WonderSprouts",
+        "description": "Soap molecules have a water-loving head and a dirt-loving tail. Tails grab the dirt, and water rinses it all away!\n\n🌱 Little adventures. Big discoveries. #WonderSprouts #ScienceForKids #HowSoapWorks",
+        "publishAs": "reel"
+      }
+    },
+    "ws-ice-floats": {
+      "format": "short",
+      "video": "episodes/wondersprouts-week1/out/ws-ice-floats/video.mp4",
+      "youtube": {
+        "title": "Why Does Ice Float? 🧊 Water's Special Trick | WonderSprouts #Shorts",
+        "description": "Why does ice float?\n\nWater expands when it freezes! Ice takes more space for the same weight, so it floats on top of liquid water.\n\nWonderSprouts — Little adventures. Big discoveries.\n#Shorts #ScienceForKids #WhyIceFloats #KidsLearning #WonderSprouts",
+        "tags": [
+          "why does ice float",
+          "water density for kids",
+          "ice for kids",
+          "science at home",
+          "science for kids",
+          "WonderSprouts",
+          "shorts"
+        ],
+        "categoryId": "27",
+        "privacyStatus": "public",
+        "madeForKids": true,
+        "containsSyntheticMedia": false
+      },
+      "tiktok": {
+        "caption": "Why does ice float? 🧊 Water expands when it freezes! Ice takes more space for the same weight, so it floats on top of liquid water. #WonderSprouts #ScienceForKids #WhyIceFloats #STEMforkids #Shorts"
+      },
+      "instagram": {
+        "caption": "Why does ice float? 🧊\n\nWater expands when it freezes! Ice takes more space for the same weight, so it floats on top of liquid water.\n\n🌱 Little adventures. Big discoveries.\n#WonderSprouts #ScienceForKids #WhyIceFloats #KidsLearning #STEMforkids #Shorts"
+      },
+      "facebook": {
+        "title": "Why does ice float? 🧊 | WonderSprouts",
+        "description": "Water expands when it freezes! Ice takes more space for the same weight, so it floats on top of liquid water.\n\n🌱 Little adventures. Big discoveries. #WonderSprouts #ScienceForKids #WhyIceFloats",
+        "publishAs": "reel"
+      }
+    },
+    "ws-bird-beaks": {
+      "format": "short",
+      "video": "episodes/wondersprouts-week1/out/ws-bird-beaks/video.mp4",
+      "youtube": {
+        "title": "Why Do Birds Have Beaks Like Tools? 🐦 Crack, Probe, Scoop! | WonderSprouts #Shorts",
+        "description": "Why do birds have beaks like tools?\n\nStrong hooked beaks crack seeds, long beaks probe, and flat bills scoop. Every bird's beak is a tool for the food it eats!\n\nWonderSprouts — Little adventures. Big discoveries.\n#Shorts #ScienceForKids #BirdBeaks #KidsLearning #WonderSprouts",
+        "tags": [
+          "bird beaks for kids",
+          "why birds have different beaks",
+          "birds for kids",
+          "animal adaptations",
+          "science for kids",
+          "WonderSprouts",
+          "shorts"
+        ],
+        "categoryId": "27",
+        "privacyStatus": "public",
+        "madeForKids": true,
+        "containsSyntheticMedia": false
+      },
+      "tiktok": {
+        "caption": "Why do birds have beaks like tools? 🐦 Strong hooked beaks crack seeds, long beaks probe, and flat bills scoop. Every bird's beak is a tool for the food it eats! #WonderSprouts #ScienceForKids #BirdBeaks #STEMforkids #Shorts"
+      },
+      "instagram": {
+        "caption": "Why do birds have beaks like tools? 🐦\n\nStrong hooked beaks crack seeds, long beaks probe, and flat bills scoop. Every bird's beak is a tool for the food it eats!\n\n🌱 Little adventures. Big discoveries.\n#WonderSprouts #ScienceForKids #BirdBeaks #KidsLearning #STEMforkids #Shorts"
+      },
+      "facebook": {
+        "title": "Why do birds have beaks like tools? 🐦 | WonderSprouts",
+        "description": "Strong hooked beaks crack seeds, long beaks probe, and flat bills scoop. Every bird's beak is a tool for the food it eats!\n\n🌱 Little adventures. Big discoveries. #WonderSprouts #ScienceForKids #BirdBeaks",
+        "publishAs": "reel"
+      }
+    },
+    "ws-trex-arms": {
+      "format": "short",
+      "video": "episodes/wondersprouts-week1/out/ws-trex-arms/video.mp4",
+      "youtube": {
+        "title": "How Did T. rex Use Tiny Arms? 🦖 Short but Strong! | WonderSprouts #Shorts",
+        "description": "How did T. rex use tiny arms?\n\nT. rex had tiny but muscular arms. Scientists think they may have helped grip and hold small prey close to those giant jaws!\n\nWonderSprouts — Little adventures. Big discoveries.\n#Shorts #ScienceForKids #TRexForKids #KidsLearning #WonderSprouts",
+        "tags": [
+          "t rex for kids",
+          "tyrannosaurus rex arms",
+          "dinosaurs for kids",
+          "dinosaur facts",
+          "science for kids",
+          "WonderSprouts",
+          "shorts"
+        ],
+        "categoryId": "27",
+        "privacyStatus": "public",
+        "madeForKids": true,
+        "containsSyntheticMedia": false
+      },
+      "tiktok": {
+        "caption": "How did T. rex use tiny arms? 🦖 T. rex had tiny but muscular arms. Scientists think they may have helped grip and hold small prey close to those giant jaws! #WonderSprouts #ScienceForKids #TRexForKids #STEMforkids #Shorts"
+      },
+      "instagram": {
+        "caption": "How did T. rex use tiny arms? 🦖\n\nT. rex had tiny but muscular arms. Scientists think they may have helped grip and hold small prey close to those giant jaws!\n\n🌱 Little adventures. Big discoveries.\n#WonderSprouts #ScienceForKids #TRexForKids #KidsLearning #STEMforkids #Shorts"
+      },
+      "facebook": {
+        "title": "How did T. rex use tiny arms? 🦖 | WonderSprouts",
+        "description": "T. rex had tiny but muscular arms. Scientists think they may have helped grip and hold small prey close to those giant jaws!\n\n🌱 Little adventures. Big discoveries. #WonderSprouts #ScienceForKids #TRexForKids",
+        "publishAs": "reel"
+      }
+    },
+    "ws-octopus-hearts": {
+      "format": "short",
+      "video": "episodes/wondersprouts-week1/out/ws-octopus-hearts/video.mp4",
+      "youtube": {
+        "title": "Why Do Octopuses Have Three Hearts? 🐙 Blue Blood! | WonderSprouts #Shorts",
+        "description": "Why do octopuses have three hearts?\n\nTwo hearts pump blood to the gills for oxygen, and one pumps it around the body. Plus, copper makes octopus blood blue!\n\nWonderSprouts — Little adventures. Big discoveries.\n#Shorts #ScienceForKids #OctopusFacts #KidsLearning #WonderSprouts",
+        "tags": [
+          "octopus facts for kids",
+          "why do octopuses have three hearts",
+          "octopus for kids",
+          "ocean animals",
+          "science for kids",
+          "WonderSprouts",
+          "shorts"
+        ],
+        "categoryId": "27",
+        "privacyStatus": "public",
+        "madeForKids": true,
+        "containsSyntheticMedia": false
+      },
+      "tiktok": {
+        "caption": "Why do octopuses have three hearts? 🐙 Two hearts pump blood to the gills for oxygen, and one pumps it around the body. Plus, copper makes octopus blood blue! #WonderSprouts #ScienceForKids #OctopusFacts #STEMforkids #Shorts"
+      },
+      "instagram": {
+        "caption": "Why do octopuses have three hearts? 🐙\n\nTwo hearts pump blood to the gills for oxygen, and one pumps it around the body. Plus, copper makes octopus blood blue!\n\n🌱 Little adventures. Big discoveries.\n#WonderSprouts #ScienceForKids #OctopusFacts #KidsLearning #STEMforkids #Shorts"
+      },
+      "facebook": {
+        "title": "Why do octopuses have three hearts? 🐙 | WonderSprouts",
+        "description": "Two hearts pump blood to the gills for oxygen, and one pumps it around the body. Plus, copper makes octopus blood blue!\n\n🌱 Little adventures. Big discoveries. #WonderSprouts #ScienceForKids #OctopusFacts",
+        "publishAs": "reel"
+      }
+    },
+    "ws-rocket-no-wings": {
+      "format": "short",
+      "video": "episodes/wondersprouts-week1/out/ws-rocket-no-wings/video.mp4",
+      "youtube": {
+        "title": "How Does a Rocket Fly Without Wings? 🚀 Push Down, Go Up! | WonderSprouts #Shorts",
+        "description": "How does a rocket fly without wings?\n\nRockets push hot gas down, and the gas pushes the rocket up — action and reaction! No wings needed to reach space.\n\nWonderSprouts — Little adventures. Big discoveries.\n#Shorts #ScienceForKids #RocketsForKids #KidsLearning #WonderSprouts",
+        "tags": [
+          "how do rockets work",
+          "rockets for kids",
+          "newtons third law for kids",
+          "space for kids",
+          "science for kids",
+          "WonderSprouts",
+          "shorts"
+        ],
+        "categoryId": "27",
+        "privacyStatus": "public",
+        "madeForKids": true,
+        "containsSyntheticMedia": false
+      },
+      "tiktok": {
+        "caption": "How does a rocket fly without wings? 🚀 Rockets push hot gas down, and the gas pushes the rocket up — action and reaction! No wings needed to reach space. #WonderSprouts #ScienceForKids #RocketsForKids #STEMforkids #Shorts"
+      },
+      "instagram": {
+        "caption": "How does a rocket fly without wings? 🚀\n\nRockets push hot gas down, and the gas pushes the rocket up — action and reaction! No wings needed to reach space.\n\n🌱 Little adventures. Big discoveries.\n#WonderSprouts #ScienceForKids #RocketsForKids #KidsLearning #STEMforkids #Shorts"
+      },
+      "facebook": {
+        "title": "How does a rocket fly without wings? 🚀 | WonderSprouts",
+        "description": "Rockets push hot gas down, and the gas pushes the rocket up — action and reaction! No wings needed to reach space.\n\n🌱 Little adventures. Big discoveries. #WonderSprouts #ScienceForKids #RocketsForKids",
+        "publishAs": "reel"
+      }
+    },
+    "ws-mars-red": {
+      "format": "short",
+      "video": "episodes/wondersprouts-week1/out/ws-mars-red/video.mp4",
+      "youtube": {
+        "title": "Why Is Mars Red? 🔴 The Rusty Planet Secret | WonderSprouts #Shorts",
+        "description": "Why is Mars red?\n\nMars is covered in iron-rich dust. When iron meets oxygen it makes rust, and that rusty dust makes Mars look red!\n\nWonderSprouts — Little adventures. Big discoveries.\n#Shorts #ScienceForKids #MarsForKids #KidsLearning #WonderSprouts",
+        "tags": [
+          "why is mars red",
+          "mars for kids",
+          "red planet",
+          "space for kids",
+          "science for kids",
+          "WonderSprouts",
+          "shorts"
+        ],
+        "categoryId": "27",
+        "privacyStatus": "public",
+        "madeForKids": true,
+        "containsSyntheticMedia": false
+      },
+      "tiktok": {
+        "caption": "Why is Mars red? 🔴 Mars is covered in iron-rich dust. When iron meets oxygen it makes rust, and that rusty dust makes Mars look red! #WonderSprouts #ScienceForKids #MarsForKids #STEMforkids #Shorts"
+      },
+      "instagram": {
+        "caption": "Why is Mars red? 🔴\n\nMars is covered in iron-rich dust. When iron meets oxygen it makes rust, and that rusty dust makes Mars look red!\n\n🌱 Little adventures. Big discoveries.\n#WonderSprouts #ScienceForKids #MarsForKids #KidsLearning #STEMforkids #Shorts"
+      },
+      "facebook": {
+        "title": "Why is Mars red? 🔴 | WonderSprouts",
+        "description": "Mars is covered in iron-rich dust. When iron meets oxygen it makes rust, and that rusty dust makes Mars look red!\n\n🌱 Little adventures. Big discoveries. #WonderSprouts #ScienceForKids #MarsForKids",
+        "publishAs": "reel"
+      }
+    },
+    "ws-waves-beach": {
+      "format": "short",
+      "video": "episodes/wondersprouts-week1/out/ws-waves-beach/video.mp4",
+      "youtube": {
+        "title": "Why Do Waves Roll Onto the Beach? 🌊 Wind, Energy and Circles | WonderSprouts #Shorts",
+        "description": "Why do waves roll onto the beach?\n\nWind pushes the water and makes waves. The water mostly moves in circles while the wave carries energy to the shore!\n\nWonderSprouts — Little adventures. Big discoveries.\n#Shorts #ScienceForKids #OceanWaves #KidsLearning #WonderSprouts",
+        "tags": [
+          "why do waves roll to the beach",
+          "ocean waves for kids",
+          "how waves work",
+          "beach for kids",
+          "science for kids",
+          "WonderSprouts",
+          "shorts"
+        ],
+        "categoryId": "27",
+        "privacyStatus": "public",
+        "madeForKids": true,
+        "containsSyntheticMedia": false
+      },
+      "tiktok": {
+        "caption": "Why do waves roll onto the beach? 🌊 Wind pushes the water and makes waves. The water mostly moves in circles while the wave carries energy to the shore! #WonderSprouts #ScienceForKids #OceanWaves #STEMforkids #Shorts"
+      },
+      "instagram": {
+        "caption": "Why do waves roll onto the beach? 🌊\n\nWind pushes the water and makes waves. The water mostly moves in circles while the wave carries energy to the shore!\n\n🌱 Little adventures. Big discoveries.\n#WonderSprouts #ScienceForKids #OceanWaves #KidsLearning #STEMforkids #Shorts"
+      },
+      "facebook": {
+        "title": "Why do waves roll onto the beach? 🌊 | WonderSprouts",
+        "description": "Wind pushes the water and makes waves. The water mostly moves in circles while the wave carries energy to the shore!\n\n🌱 Little adventures. Big discoveries. #WonderSprouts #ScienceForKids #OceanWaves",
+        "publishAs": "reel"
+      }
+    },
+    "ws-trees-drink": {
+      "format": "short",
+      "video": "episodes/wondersprouts-week1/out/ws-trees-drink/video.mp4",
+      "youtube": {
+        "title": "How Do Trees Drink Water? 🌳 Roots, Trunks and Leaves | WonderSprouts #Shorts",
+        "description": "How do trees drink water?\n\nRoots soak up water from the soil. Tiny tubes inside the trunk carry it up to the leaves, where it helps make food!\n\nWonderSprouts — Little adventures. Big discoveries.\n#Shorts #ScienceForKids #TreesForKids #KidsLearning #WonderSprouts",
+        "tags": [
+          "how do trees drink water",
+          "trees for kids",
+          "roots for kids",
+          "plants for kids",
+          "science for kids",
+          "WonderSprouts",
+          "shorts"
+        ],
+        "categoryId": "27",
+        "privacyStatus": "public",
+        "madeForKids": true,
+        "containsSyntheticMedia": false
+      },
+      "tiktok": {
+        "caption": "How do trees drink water? 🌳 Roots soak up water from the soil. Tiny tubes inside the trunk carry it up to the leaves, where it helps make food! #WonderSprouts #ScienceForKids #TreesForKids #STEMforkids #Shorts"
+      },
+      "instagram": {
+        "caption": "How do trees drink water? 🌳\n\nRoots soak up water from the soil. Tiny tubes inside the trunk carry it up to the leaves, where it helps make food!\n\n🌱 Little adventures. Big discoveries.\n#WonderSprouts #ScienceForKids #TreesForKids #KidsLearning #STEMforkids #Shorts"
+      },
+      "facebook": {
+        "title": "How do trees drink water? 🌳 | WonderSprouts",
+        "description": "Roots soak up water from the soil. Tiny tubes inside the trunk carry it up to the leaves, where it helps make food!\n\n🌱 Little adventures. Big discoveries. #WonderSprouts #ScienceForKids #TreesForKids",
+        "publishAs": "reel"
+      }
+    },
+    "ws-sea-salty": {
+      "format": "short",
+      "video": "episodes/wondersprouts-week1/out/ws-sea-salty/video.mp4",
+      "youtube": {
+        "title": "Why Is the Sea Salty? 🌊 Rivers, Rain and the Sun | WonderSprouts #Shorts",
+        "description": "Why is the sea salty?\n\nRivers carry a little salt from rocks to the sea. The Sun evaporates the water, but the salt stays behind — so the sea is salty!\n\nWonderSprouts — Little adventures. Big discoveries.\n#Shorts #ScienceForKids #WhyIsTheSeaSalty #KidsLearning #WonderSprouts",
+        "tags": [
+          "why is the sea salty",
+          "ocean salt for kids",
+          "water cycle for kids",
+          "ocean for kids",
+          "science for kids",
+          "WonderSprouts",
+          "shorts"
+        ],
+        "categoryId": "27",
+        "privacyStatus": "public",
+        "madeForKids": true,
+        "containsSyntheticMedia": false
+      },
+      "tiktok": {
+        "caption": "Why is the sea salty? 🌊 Rivers carry a little salt from rocks to the sea. The Sun evaporates the water, but the salt stays behind — so the sea is salty! #WonderSprouts #ScienceForKids #WhyIsTheSeaSalty #STEMforkids #Shorts"
+      },
+      "instagram": {
+        "caption": "Why is the sea salty? 🌊\n\nRivers carry a little salt from rocks to the sea. The Sun evaporates the water, but the salt stays behind — so the sea is salty!\n\n🌱 Little adventures. Big discoveries.\n#WonderSprouts #ScienceForKids #WhyIsTheSeaSalty #KidsLearning #STEMforkids #Shorts"
+      },
+      "facebook": {
+        "title": "Why is the sea salty? 🌊 | WonderSprouts",
+        "description": "Rivers carry a little salt from rocks to the sea. The Sun evaporates the water, but the salt stays behind — so the sea is salty!\n\n🌱 Little adventures. Big discoveries. #WonderSprouts #ScienceForKids #WhyIsTheSeaSalty",
+        "publishAs": "reel"
+      }
+    },
+    "ws-birds-sing": {
+      "format": "short",
+      "video": "episodes/wondersprouts-week1/out/ws-birds-sing/video.mp4",
+      "youtube": {
+        "title": "Why Do Birds Sing? 🐦 Songs for Home and Friends | WonderSprouts #Shorts",
+        "description": "Why do birds sing?\n\nBirds sing to say 'this is my home!' and to find a mate. Some songs also call chicks or warn of danger.\n\nWonderSprouts — Little adventures. Big discoveries.\n#Shorts #ScienceForKids #WhyDoBirdsSing #KidsLearning #WonderSprouts",
+        "tags": [
+          "why do birds sing",
+          "bird songs for kids",
+          "birds for kids",
+          "animal behavior",
+          "science for kids",
+          "WonderSprouts",
+          "shorts"
+        ],
+        "categoryId": "27",
+        "privacyStatus": "public",
+        "madeForKids": true,
+        "containsSyntheticMedia": false
+      },
+      "tiktok": {
+        "caption": "Why do birds sing? 🐦 Birds sing to say 'this is my home!' and to find a mate. Some songs also call chicks or warn of danger. #WonderSprouts #ScienceForKids #WhyDoBirdsSing #STEMforkids #Shorts"
+      },
+      "instagram": {
+        "caption": "Why do birds sing? 🐦\n\nBirds sing to say 'this is my home!' and to find a mate. Some songs also call chicks or warn of danger.\n\n🌱 Little adventures. Big discoveries.\n#WonderSprouts #ScienceForKids #WhyDoBirdsSing #KidsLearning #STEMforkids #Shorts"
+      },
+      "facebook": {
+        "title": "Why do birds sing? 🐦 | WonderSprouts",
+        "description": "Birds sing to say 'this is my home!' and to find a mate. Some songs also call chicks or warn of danger.\n\n🌱 Little adventures. Big discoveries. #WonderSprouts #ScienceForKids #WhyDoBirdsSing",
+        "publishAs": "reel"
+      }
+    }
+  }
+}

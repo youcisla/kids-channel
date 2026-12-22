@@ -6,6 +6,7 @@ import { drawCharacter, CHARACTER_META } from "./characters.js";
 import { drawEnvironment, ENV_GROUND } from "./environments.js";
 import { drawSkyhopper, drawPaperPlane, drawCloud, drawSparkleBurst, drawSun, drawWindsock, BRAND } from "./props.js";
 import * as D from "./diagrams.js";
+import * as CX from "./concepts.js";
 import * as O from "./overlays.js";
 
 const qs = new URLSearchParams(location.search);
@@ -39,7 +40,7 @@ for (const p of timing.pauses || []) {
 
 const st = new ExplainerStage({
   id: spec.productionId,
-  title: spec.title || "Tiny Encounters",
+  title: spec.title || spec.brand || "Tiny Encounters",
   fps: FPS,
   duration: timing.duration,
   bg: "#FFF6E5",
@@ -247,13 +248,12 @@ function drawSceneProps(sc, t, front = false) {
   }
 }
 
-// speaker avatar bubble for diagram scenes (landscape only, keeps the cast present while explaining)
-function drawSpeakerAvatar(sc, t) {
+// speaker avatar bubble for diagram scenes (keeps the cast present while explaining)
+function drawSpeakerAvatarAt(sc, t, cx, cy, r, showName = true) {
   const act = activeLine(sc.id, t);
   if (!act) return;
   const meta = CHARACTER_META[act.speaker];
   if (!meta) return;
-  const cx = 148, cy = 150, r = 66;
   ctx.save();
   ctx.fillStyle = "rgba(255,253,246,0.95)";
   ctx.beginPath();
@@ -270,11 +270,14 @@ function drawSpeakerAvatar(sc, t) {
   grad.addColorStop(1, "#FFF6E5");
   ctx.fillStyle = grad;
   ctx.fillRect(cx - r, cy - r, r * 2, r * 2);
-  const scale = 0.36;
-  const anchorY = cy + 74; // places head near the bubble centre
+  const scale = (r / 66) * 0.36;
+  const anchorY = cy + r * 1.12; // places head near the bubble centre
   drawCharacter(ctx, act.speaker, { x: cx, y: anchorY, s: scale, t, expr: act.emote || "happy", talk: talkState(act, t), pose: { ...(act.pose || {}), ...gesturePose(act.gesture) }, flip: false });
   ctx.restore();
-  O.pill(ctx, st, meta.name, { x: cx + r + 16, y: cy, size: 26, color: "#1B2A4A", bg: "rgba(255,253,246,0.92)", border: "rgba(27,42,74,0.35)", align: "left", padX: 16, padY: 8, role: "speaker-name", shadow: true });
+  if (showName) O.pill(ctx, st, meta.name, { x: cx + r + 16, y: cy, size: 26, color: "#1B2A4A", bg: "rgba(255,253,246,0.92)", border: "rgba(27,42,74,0.35)", align: "left", padX: 16, padY: 8, role: "speaker-name", shadow: true });
+}
+function drawSpeakerAvatar(sc, t) {
+  drawSpeakerAvatarAt(sc, t, 148, 150, 66, true);
 }
 
 /** Standard background + camera wrap for environments. */
@@ -806,6 +809,53 @@ function renderOutro(sc, t, sT, sDur) {
 }
 
 // ---------------------------------------------------------------------------
+// SCENE: concept (topic illustration card + cue-gated callouts)
+// ---------------------------------------------------------------------------
+function renderConcept(sc, t, sT, sDur) {
+  const cam = cameraAt(sc, t);
+  drawEnvironment(ctx, sc.environment, { W, H, P, t, cam });
+  const box = P ? { x: 540, y: 900, s: 0.94 } : { x: 960, y: 560, s: 0.64 };
+  const rev = {};
+  for (const k of ["a", "b", "c", "d"]) rev[k] = cueP(sc, k, t, 0.55);
+  const pausing = !!currentPause(sc.id, t);
+  withCamera(cam, () => {
+    ctx.save();
+    ctx.translate(box.x, box.y);
+    ctx.scale(box.s, box.s);
+    CX.drawConcept(ctx, sc.concept, { t, sT, rev });
+    ctx.restore();
+  });
+  const slot = P
+    ? { top: [540, 520], bottom: [540, 1282], bottom2: [540, 1370] }
+    : { top: [960, 300], bottom: [960, 845], bottom2: [1600, 845] };
+  if (!pausing) {
+    for (const lb of sc.labels || []) {
+      const t0 = anchorAbs(lb.at, sc.id);
+      if (t < t0) continue;
+      let alpha = clamp((t - t0) / 0.18, 0, 1);
+      if (lb.until) {
+        const t1 = anchorAbs(lb.until, sc.id);
+        alpha *= 1 - clamp((t - (t1 - 0.15)) / 0.15, 0, 1);
+        if (t >= t1) continue;
+      }
+      if (alpha <= 0.01) continue;
+      const pos = slot[lb.slot || "bottom"] || slot.bottom;
+      const px = lb.x != null ? V(lb.x) : pos[0];
+      const py = lb.y != null ? V(lb.y) : pos[1];
+      O.pill(ctx, st, lb.text, {
+        x: px, y: py, size: V(lb.size ?? (P ? 40 : 34)), color: "#FFFFFF", bg: lb.bg || "#177E78",
+        border: "rgba(255,255,255,0.85)", alpha, maxWidth: V(lb.maxWidth ?? (P ? 900 : 760)),
+        role: "diagram-label", scale: 0.8 + 0.2 * Easing.outBack(clamp((t - t0) / 0.3, 0, 1), 1.3),
+      });
+    }
+  }
+  if (sc.showSpeaker) {
+    if (P) drawSpeakerAvatarAt(sc, t, 955, 186, 58, false);
+    else drawSpeakerAvatar(sc, t);
+  }
+}
+
+// ---------------------------------------------------------------------------
 // Master loop
 // ---------------------------------------------------------------------------
 const RENDERERS = {
@@ -817,6 +867,7 @@ const RENDERERS = {
   try_it: renderTryIt,
   recap_quiz: renderRecapQuiz,
   outro: renderOutro,
+  concept: renderConcept,
 };
 
 function currentScene(t) {
@@ -865,7 +916,7 @@ st.start((t) => {
   }
 
   // brand bug (not during outro or when hidden)
-  if (!sc.hideBug && sc.type !== "outro") O.brandBug(ctx, st, { P, W, H });
+  if (!sc.hideBug && sc.type !== "outro") O.brandBug(ctx, st, { P, W, H, label: spec.brand || "Tiny Encounters" });
 
   // pause-and-think banner
   const pp = currentPause(sct.id, t);

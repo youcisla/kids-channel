@@ -11,7 +11,7 @@
     "episodeId": { "type": "string", "pattern": "^[a-z0-9-]{2,40}$" },
     "format": { "enum": ["long", "short", "collection"] },
     "series": { "type": "string" },
-    "brand": { "const": "Tiny Encounters" },
+    "brand": { "enum": ["Tiny Encounters", "WonderSprouts"] },
     "episodeNumber": { "type": "integer", "minimum": 1 },
     "title": { "type": "string", "minLength": 3, "maxLength": 120 },
     "language": { "type": "string", "pattern": "^[a-z]{2}(-[A-Z]{2})?$" },
@@ -225,7 +225,7 @@
       "required": ["id", "type", "environment", "beats"],
       "properties": {
         "id": { "type": "string", "pattern": "^[a-z0-9_]{2,24}$" },
-        "type": { "enum": ["title_card", "story", "four_forces", "wing_cutaway", "thrust_drag", "try_it", "recap_quiz", "outro"] },
+        "type": { "enum": ["title_card", "story", "four_forces", "wing_cutaway", "thrust_drag", "try_it", "recap_quiz", "outro", "concept"] },
         "environment": { "enum": ["meadow", "hangar", "airfield", "coast", "cloudcanyon", "winglab", "windtunnel"] },
         "music": { "type": "object", "properties": { "mood": { "enum": ["adventure", "curious", "playful", "calm", "mystery", "celebrate", "quiz"] } } },
         "leadIn": { "type": "number", "minimum": 0, "maximum": 10 },
@@ -253,6 +253,8 @@
         "camera": { "type": "array", "items": { "type": "object", "required": ["at"], "properties": { "at": { "oneOf": [{ "type": "number" }, { "type": "string" }] }, "zoom": { "type": "number" }, "x": { "type": "number" }, "y": { "type": "number" } } } },
         "cues": { "type": "array", "items": { "$ref": "#/$defs/cue" } },
         "heading": { "type": "array" },
+        "concept": { "type": "string" },
+        "showSpeaker": { "type": "boolean" },
         "pills": { "type": "array" },
         "cards": { "type": "array" },
         "beats": { "type": "array", "items": { "$ref": "#/$defs/beat" } }

@@ -1,0 +1,472 @@
+{
+  "schemaVersion": "2.0",
+  "productionId": "ws-trees-drink",
+  "episodeId": "wondersprouts-week1",
+  "format": "short",
+  "series": "WonderSprouts",
+  "brand": "WonderSprouts",
+  "episodeNumber": 16,
+  "title": "How Do Trees Drink Water? 🌳 Roots, Trunks and Leaves | WonderSprouts",
+  "language": "en",
+  "localization": {
+    "default": "en",
+    "supported": [
+      "en"
+    ],
+    "ready": [
+      "en"
+    ],
+    "note": "All dialogue lives in spec beat.text; duplicate per locale."
+  },
+  "audience": {
+    "minAge": 4,
+    "maxAge": 8,
+    "madeForKids": true
+  },
+  "topic": {
+    "id": "trees-drink",
+    "pillar": "nature-oceans",
+    "bigQuestion": "How does a tall tree drink water from the ground?",
+    "learningObjectives": [
+      "Explain root absorption, upward transport through xylem tubes in the trunk, and transpiration pull from leaves."
+    ],
+    "vocabulary": [
+      {
+        "term": "roots",
+        "definition": "The parts of a plant that grow underground and soak up water."
+      }
+    ]
+  },
+  "cast": [
+    "milo",
+    "tilly",
+    "zuzu",
+    "gale"
+  ],
+  "render": {
+    "aspect": "9:16",
+    "aspects": [
+      "9:16"
+    ],
+    "width": 1080,
+    "height": 1920,
+    "fps": 24,
+    "captions": "burned_in+srt",
+    "posterTime": 3.2
+  },
+  "audio": {
+    "profile": "music_voice_sfx",
+    "defaultMood": "adventure",
+    "voices": {
+      "milo": {
+        "engine": "kokoro",
+        "voice": "am_puck",
+        "speed": 0.78,
+        "pitch": 1.0
+      },
+      "tilly": {
+        "engine": "kokoro",
+        "voice": "af_bella",
+        "speed": 0.96,
+        "pitch": 1.0
+      },
+      "zuzu": {
+        "engine": "kokoro",
+        "voice": "af_sky",
+        "speed": 0.95,
+        "pitch": 1.06
+      },
+      "gale": {
+        "engine": "kokoro",
+        "voice": "bm_george",
+        "speed": 0.9,
+        "pitch": 0.94
+      }
+    }
+  },
+  "assets": {
+    "provenance": [
+      {
+        "id": "engine",
+        "type": "code",
+        "source": "doorlessai/explainer-video (MIT)",
+        "license": "MIT",
+        "commercialUse": true
+      },
+      {
+        "id": "font-fredoka",
+        "type": "font",
+        "source": "Google Fonts — Fredoka",
+        "license": "SIL OFL 1.1",
+        "commercialUse": true
+      },
+      {
+        "id": "tts-kokoro",
+        "type": "voice-model",
+        "source": "hexgrad/Kokoro-82M via kokoro-onnx",
+        "license": "Apache-2.0",
+        "commercialUse": true
+      },
+      {
+        "id": "music",
+        "type": "original-audio",
+        "source": "procedural synthesis (pipeline/studio_music.py)",
+        "license": "original work — WonderSprouts",
+        "commercialUse": true
+      },
+      {
+        "id": "artwork",
+        "type": "original-art",
+        "source": "Canvas 2D vector rigs, environments and concept illustrations (studio/lib)",
+        "license": "original work — WonderSprouts",
+        "commercialUse": true
+      },
+      {
+        "id": "foley",
+        "type": "original-audio",
+        "source": "procedural Foley from explainer-video core/audio/synth_audio.py",
+        "license": "MIT",
+        "commercialUse": true
+      },
+      {
+        "id": "research",
+        "type": "reference",
+        "source": "public science-education references (see ../research/claims.md)",
+        "license": "facts cited, no text copied",
+        "commercialUse": true
+      }
+    ]
+  },
+  "qa": {
+    "status": "pending"
+  },
+  "research": {
+    "briefFile": "../research/claims.md",
+    "sourceFiles": [
+      "../research/claims.md"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "h01_hook",
+      "type": "story",
+      "environment": "meadow",
+      "music": {
+        "mood": "playful"
+      },
+      "leadIn": 0.45,
+      "tailGap": 0.35,
+      "stage": [
+        {
+          "char": "zuzu",
+          "expr": "curious",
+          "at": {
+            "16:9": [
+              300,
+              886,
+              1.1
+            ],
+            "9:16": [
+              250,
+              1470,
+              1.14
+            ]
+          }
+        },
+        {
+          "char": "milo",
+          "expr": "curious",
+          "at": {
+            "16:9": [
+              1500,
+              780,
+              1.0
+            ],
+            "9:16": [
+              800,
+              1470,
+              1.05
+            ]
+          }
+        }
+      ],
+      "beats": [
+        {
+          "kind": "say",
+          "id": "h1",
+          "speaker": "zuzu",
+          "text": "Milo! How does a tall tree drink water from the ground?",
+          "emote": "curious",
+          "gesture": "pointUp"
+        },
+        {
+          "kind": "say",
+          "id": "h2",
+          "speaker": "milo",
+          "text": "Let's look inside the roots and trunk!",
+          "emote": "excited",
+          "gesture": "point"
+        }
+      ]
+    },
+    {
+      "id": "h02_concept",
+      "type": "concept",
+      "environment": "meadow",
+      "concept": "trees_drink",
+      "showSpeaker": true,
+      "music": {
+        "mood": "curious"
+      },
+      "leadIn": 0.45,
+      "tailGap": 0.35,
+      "cues": [
+        {
+          "kind": "a",
+          "at": "line:c1",
+          "hideDuringPause": true
+        },
+        {
+          "kind": "b",
+          "at": "line:c2",
+          "hideDuringPause": true
+        },
+        {
+          "kind": "c",
+          "at": "line:c4",
+          "hideDuringPause": true
+        }
+      ],
+      "labels": [
+        {
+          "slot": "top",
+          "text": "Roots soak up water from the soil",
+          "at": "line:c1",
+          "bg": "#2F8F4E"
+        },
+        {
+          "slot": "bottom",
+          "text": "Water hides in tiny spaces in the soil",
+          "at": "line:c1",
+          "until": "line:c2",
+          "bg": "#177E78"
+        },
+        {
+          "slot": "bottom",
+          "text": "Tiny tubes in the trunk carry water up",
+          "at": "line:c2",
+          "until": "line:c4",
+          "bg": "#3E8FD6"
+        },
+        {
+          "slot": "bottom",
+          "text": "Water reaches the leaves!",
+          "at": "line:c4",
+          "bg": "#2F8F4E"
+        }
+      ],
+      "beats": [
+        {
+          "kind": "say",
+          "id": "c1",
+          "speaker": "tilly",
+          "text": "Roots soak up water from tiny spaces in the soil.",
+          "emote": "explaining",
+          "gesture": "point"
+        },
+        {
+          "kind": "say",
+          "id": "c2",
+          "speaker": "tilly",
+          "text": "Tiny tubes inside the trunk carry that water upward.",
+          "emote": "explaining",
+          "gesture": "explain"
+        },
+        {
+          "kind": "say",
+          "id": "c3",
+          "speaker": "tilly",
+          "text": "As water evaporates from the leaves, more water is pulled up.",
+          "emote": "explaining",
+          "gesture": "pointUp"
+        },
+        {
+          "kind": "say",
+          "id": "c4",
+          "speaker": "tilly",
+          "text": "The water reaches the leaves and helps the tree make food.",
+          "emote": "happy",
+          "gesture": "explain"
+        },
+        {
+          "kind": "say",
+          "id": "c5",
+          "speaker": "tilly",
+          "text": "Quick question! Which part of the tree soaks up water?",
+          "emote": "curious",
+          "gesture": "think"
+        },
+        {
+          "kind": "pause",
+          "id": "cp",
+          "dur": 2.8,
+          "prompt": "Which part of the tree soaks up water?",
+          "hint": "Pause and think!",
+          "y": {
+            "9:16": 380
+          }
+        },
+        {
+          "kind": "say",
+          "id": "c6",
+          "speaker": "tilly",
+          "text": "The roots! Then water travels up the trunk to the leaves.",
+          "emote": "excited",
+          "gesture": "armsUp",
+          "answer": "THE ROOTS!",
+          "answerY": {
+            "9:16": 380
+          }
+        }
+      ]
+    },
+    {
+      "id": "h03_outro",
+      "type": "outro",
+      "environment": "meadow",
+      "music": {
+        "mood": "celebrate"
+      },
+      "leadIn": 0.4,
+      "tailGap": 0.3,
+      "headingText": "You did it!",
+      "headingAt": 0.15,
+      "questionLines": [
+        "Now you know how",
+        "trees drink water!"
+      ],
+      "questionAt": "line:o1",
+      "brandAt": "line:o2",
+      "brandText": "WonderSprouts",
+      "tagline": "Little adventures. Big discoveries.",
+      "cta": "Ask a grown-up to follow WonderSprouts!",
+      "stage": [
+        {
+          "char": "zuzu",
+          "expr": "excited",
+          "at": {
+            "16:9": [
+              300,
+              886,
+              1.1
+            ],
+            "9:16": [
+              250,
+              1470,
+              1.1
+            ]
+          },
+          "pose": {
+            "armR": 150,
+            "waveR": 1,
+            "armL": 150,
+            "waveL": 1
+          }
+        },
+        {
+          "char": "milo",
+          "expr": "excited",
+          "at": {
+            "16:9": [
+              1500,
+              780,
+              1.0
+            ],
+            "9:16": [
+              800,
+              1400,
+              1.05
+            ]
+          },
+          "pose": {
+            "armR": 150,
+            "waveR": 1
+          }
+        }
+      ],
+      "beats": [
+        {
+          "kind": "say",
+          "id": "o1",
+          "speaker": "zuzu",
+          "text": "Roots drink, trunk carries, leaves use the water!",
+          "emote": "excited",
+          "gesture": "wave"
+        },
+        {
+          "kind": "say",
+          "id": "o2",
+          "speaker": "tilly",
+          "text": "Ask a grown-up to follow WonderSprouts for more big discoveries!",
+          "emote": "excited",
+          "gesture": "wave"
+        }
+      ]
+    }
+  ],
+  "sfxCues": [
+    {
+      "at": "line:h1",
+      "sfx": "pop",
+      "gain": 0.4
+    },
+    {
+      "at": "line:c1",
+      "sfx": "pop",
+      "gain": 0.4
+    },
+    {
+      "at": "line:c2",
+      "sfx": "whoosh",
+      "gain": 0.35
+    },
+    {
+      "at": "pause:cp.end",
+      "sfx": "chime",
+      "gain": 0.4
+    },
+    {
+      "at": "line:o1",
+      "sfx": "chime",
+      "gain": 0.4
+    }
+  ],
+  "publication": {
+    "approvalRequired": true,
+    "targets": {
+      "youtube": [
+        {
+          "accountId": "5bfaf9bb-2c5e-42b7-8864-7e6221a97212",
+          "handle": "Wonder Sprouts"
+        }
+      ]
+    },
+    "youtube": {
+      "title": "How Do Trees Drink Water? 🌳 Roots, Trunks and Leaves | WonderSprouts #Shorts",
+      "description": "How do trees drink water?\n\nRoots soak up water from the soil. Tiny tubes inside the trunk carry it up to the leaves, where it helps make food!\n\nWonderSprouts — Little adventures. Big discoveries.\n#Shorts #ScienceForKids #TreesForKids #KidsLearning #WonderSprouts",
+      "tags": [
+        "how do trees drink water",
+        "trees for kids",
+        "roots for kids",
+        "plants for kids",
+        "science for kids",
+        "WonderSprouts",
+        "shorts"
+      ],
+      "categoryId": "27",
+      "privacyStatus": "public",
+      "madeForKids": true,
+      "containsSyntheticMedia": false
+    }
+  }
+}
