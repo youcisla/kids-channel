@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-25T18:00:00+01:00",
+  "platform": "instagram",
+  "idempotencyKey": "agm-s1e02-boss-instagram-2026-12-25",
+  "options": {
+    "instagram": {
+      "publishAs": "feed",
+      "aiGenerated": true
+    }
+  },
+  "response": {
+    "post": {
+      "id": "b3967357-b829-4130-8502-41756d9d17ab",
+      "status": "scheduled",
+      "caption": "Urgent favor. Buy five gift cards. Tell no one.\n\nThat's the giveaway: urgent, secret, paid in gift cards.\n\nStop. Call your boss on a number you already have. Not the number that texted you.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nOfficial source: U.S. FTC Consumer Advice — consumer.ftc.gov: \"No, that's not your boss asking you to buy gift cards\" and \"Avoid gift card scams this Mother's Day\" (accessed 23 Dec 2026).\n\n#AlmostGotMe #ScamAwareness #GiftCardScam #BossImposterScam #ConsumerTips",
+      "title": null,
+      "firstComment": null,
+      "linkUrl": null,
+      "mediaAssetIds": [
+        "bb3a34a9-15a9-40c0-b9dc-92726a7848f6"
+      ],
+      "scheduledAt": "2026-12-25T17:00:00.000Z",
+      "proposedPublishAt": null,
+      "publishedAt": null,
+      "attentionResolvedAt": null,
+      "createdAt": "2026-12-22T23:27:58.097Z",
+      "updatedAt": "2026-12-22T23:27:58.670Z",
+      "createdVia": {
+        "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+        "name": "Claude Code kids-channel"
+      },
+      "channels": [
+        {
+          "accountId": "a008b60e-c274-418d-b21c-70bd9c9ee86f",
+          "platform": "instagram",
+          "handle": "daily_news_003",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-25T17:00:00.000Z",
+          "publishedAt": null,
+          "url": null,
+          "error": null,
+          "warnings": [],
+          "queuePosition": null,
+          "queueId": null,
+          "caption": "Urgent favor. Buy five gift cards. Tell no one.\n\nThat's the giveaway: urgent, secret, paid in gift cards.\n\nStop. Call your boss on a number you already have. Not the number that texted you.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nOfficial source: U.S. FTC Consumer Advice — consumer.ftc.gov: \"No, that's not your boss asking you to buy gift cards\" and \"Avoid gift card scams this Mother's Day\" (accessed 23 Dec 2026).\n\n#AlmostGotMe #ScamAwareness #GiftCardScam #BossImposterScam #ConsumerTips",
+          "title": null,
+          "firstComment": null,
+          "boardId": null,
+          "options": {
+            "instagram": {
+              "aiGenerated": true,
+              "publishAs": "feed"
+            }
+          }
+        }
+      ]
+    },
+    "routed": "enacted"
+  }
+}

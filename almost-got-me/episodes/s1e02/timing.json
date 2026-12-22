@@ -1,0 +1,1179 @@
+{
+  "schemaVersion": "2.0",
+  "productionId": "agm-s1e02-boss",
+  "duration": 71.802,
+  "fps": 30,
+  "sampleRate": 48000,
+  "scenes": [
+    {
+      "id": "s1_hook",
+      "start": 0.0,
+      "end": 9.699,
+      "environment": "doodle_page"
+    },
+    {
+      "id": "s2_chase",
+      "start": 9.699,
+      "end": 29.157,
+      "environment": "doodle_page"
+    },
+    {
+      "id": "s3_tell",
+      "start": 29.157,
+      "end": 42.455,
+      "environment": "doodle_page"
+    },
+    {
+      "id": "s4_action",
+      "start": 42.455,
+      "end": 54.708,
+      "environment": "doodle_page"
+    },
+    {
+      "id": "s5_gag_cta",
+      "start": 54.708,
+      "end": 71.802,
+      "environment": "doodle_page"
+    }
+  ],
+  "lines": [
+    {
+      "id": "01_hook",
+      "sceneId": "s1_hook",
+      "speaker": "narrator",
+      "text": "Urgent favor. Buy five gift cards. Tell no one.",
+      "start": 0.15,
+      "end": 4.199,
+      "dur": 4.049,
+      "words": [
+        {
+          "text": "Urgent",
+          "start": 0.2,
+          "end": 0.792
+        },
+        {
+          "text": "favor.",
+          "start": 0.792,
+          "end": 1.424
+        },
+        {
+          "text": "Buy",
+          "start": 1.424,
+          "end": 1.72
+        },
+        {
+          "text": "five",
+          "start": 1.72,
+          "end": 2.115
+        },
+        {
+          "text": "gift",
+          "start": 2.115,
+          "end": 2.51
+        },
+        {
+          "text": "cards.",
+          "start": 2.51,
+          "end": 3.142
+        },
+        {
+          "text": "Tell",
+          "start": 3.142,
+          "end": 3.537
+        },
+        {
+          "text": "no",
+          "start": 3.537,
+          "end": 3.735
+        },
+        {
+          "text": "one.",
+          "start": 3.735,
+          "end": 4.169
+        }
+      ],
+      "cues": [
+        {
+          "start": 0.2,
+          "end": 1.414,
+          "text": "Urgent favor.",
+          "words": [
+            {
+              "text": "Urgent",
+              "start": 0.2,
+              "end": 0.792
+            },
+            {
+              "text": "favor.",
+              "start": 0.792,
+              "end": 1.424
+            }
+          ]
+        },
+        {
+          "start": 1.424,
+          "end": 3.132,
+          "text": "Buy five gift cards.",
+          "words": [
+            {
+              "text": "Buy",
+              "start": 1.424,
+              "end": 1.72
+            },
+            {
+              "text": "five",
+              "start": 1.72,
+              "end": 2.115
+            },
+            {
+              "text": "gift",
+              "start": 2.115,
+              "end": 2.51
+            },
+            {
+              "text": "cards.",
+              "start": 2.51,
+              "end": 3.142
+            }
+          ]
+        },
+        {
+          "start": 3.142,
+          "end": 4.199,
+          "text": "Tell no one.",
+          "words": [
+            {
+              "text": "Tell",
+              "start": 3.142,
+              "end": 3.537
+            },
+            {
+              "text": "no",
+              "start": 3.537,
+              "end": 3.735
+            },
+            {
+              "text": "one.",
+              "start": 3.735,
+              "end": 4.169
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.292,
+        1.0,
+        1.0,
+        1.0,
+        0.582,
+        0.378,
+        0.615,
+        0.758,
+        0.472,
+        0.245,
+        0.239,
+        0.1,
+        0.064,
+        0.056,
+        0.059,
+        0.152,
+        0.461,
+        0.947,
+        0.835,
+        0.453,
+        0.328,
+        0.855,
+        0.89,
+        0.77,
+        0.373,
+        0.781,
+        0.333,
+        0.227,
+        0.455,
+        0.225,
+        0.208,
+        0.369,
+        0.157,
+        0.059,
+        0.058,
+        0.281,
+        0.475,
+        0.676,
+        0.634,
+        0.548,
+        0.571,
+        0.675,
+        0.565,
+        0.346,
+        0.234,
+        0.148,
+        0.103,
+        0.058
+      ],
+      "timingMethod": "char-weight-estimate",
+      "emote": "hook"
+    },
+    {
+      "id": "02_chase",
+      "sceneId": "s2_chase",
+      "speaker": "narrator",
+      "text": "Monday, 9 a.m. Nora's phone says the boss needs her. Her boss is, in fact, at the dentist.",
+      "start": 10.199,
+      "end": 17.357,
+      "dur": 7.158,
+      "words": [
+        {
+          "text": "Monday,",
+          "start": 10.249,
+          "end": 10.963
+        },
+        {
+          "text": "9",
+          "start": 10.963,
+          "end": 11.059
+        },
+        {
+          "text": "a.m.",
+          "start": 11.059,
+          "end": 11.387
+        },
+        {
+          "text": "Nora's",
+          "start": 11.387,
+          "end": 11.869
+        },
+        {
+          "text": "phone",
+          "start": 11.869,
+          "end": 12.351
+        },
+        {
+          "text": "says",
+          "start": 12.351,
+          "end": 12.737
+        },
+        {
+          "text": "the",
+          "start": 12.737,
+          "end": 13.026
+        },
+        {
+          "text": "boss",
+          "start": 13.026,
+          "end": 13.412
+        },
+        {
+          "text": "needs",
+          "start": 13.412,
+          "end": 13.894
+        },
+        {
+          "text": "her.",
+          "start": 13.894,
+          "end": 14.318
+        },
+        {
+          "text": "Her",
+          "start": 14.318,
+          "end": 14.607
+        },
+        {
+          "text": "boss",
+          "start": 14.607,
+          "end": 14.993
+        },
+        {
+          "text": "is,",
+          "start": 14.993,
+          "end": 15.321
+        },
+        {
+          "text": "in",
+          "start": 15.321,
+          "end": 15.514
+        },
+        {
+          "text": "fact,",
+          "start": 15.514,
+          "end": 16.034
+        },
+        {
+          "text": "at",
+          "start": 16.034,
+          "end": 16.227
+        },
+        {
+          "text": "the",
+          "start": 16.227,
+          "end": 16.517
+        },
+        {
+          "text": "dentist.",
+          "start": 16.517,
+          "end": 17.327
+        }
+      ],
+      "cues": [
+        {
+          "start": 10.249,
+          "end": 11.377,
+          "text": "Monday, 9 a.m.",
+          "words": [
+            {
+              "text": "Monday,",
+              "start": 10.249,
+              "end": 10.963
+            },
+            {
+              "text": "9",
+              "start": 10.963,
+              "end": 11.059
+            },
+            {
+              "text": "a.m.",
+              "start": 11.059,
+              "end": 11.387
+            }
+          ]
+        },
+        {
+          "start": 11.387,
+          "end": 14.308,
+          "text": "Nora's phone says the boss needs her.",
+          "words": [
+            {
+              "text": "Nora's",
+              "start": 11.387,
+              "end": 11.869
+            },
+            {
+              "text": "phone",
+              "start": 11.869,
+              "end": 12.351
+            },
+            {
+              "text": "says",
+              "start": 12.351,
+              "end": 12.737
+            },
+            {
+              "text": "the",
+              "start": 12.737,
+              "end": 13.026
+            },
+            {
+              "text": "boss",
+              "start": 13.026,
+              "end": 13.412
+            },
+            {
+              "text": "needs",
+              "start": 13.412,
+              "end": 13.894
+            },
+            {
+              "text": "her.",
+              "start": 13.894,
+              "end": 14.318
+            }
+          ]
+        },
+        {
+          "start": 14.318,
+          "end": 17.357,
+          "text": "Her boss is, in fact, at the dentist.",
+          "words": [
+            {
+              "text": "Her",
+              "start": 14.318,
+              "end": 14.607
+            },
+            {
+              "text": "boss",
+              "start": 14.607,
+              "end": 14.993
+            },
+            {
+              "text": "is,",
+              "start": 14.993,
+              "end": 15.321
+            },
+            {
+              "text": "in",
+              "start": 15.321,
+              "end": 15.514
+            },
+            {
+              "text": "fact,",
+              "start": 15.514,
+              "end": 16.034
+            },
+            {
+              "text": "at",
+              "start": 16.034,
+              "end": 16.227
+            },
+            {
+              "text": "the",
+              "start": 16.227,
+              "end": 16.517
+            },
+            {
+              "text": "dentist.",
+              "start": 16.517,
+              "end": 17.327
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.506,
+        1.0,
+        1.0,
+        0.733,
+        0.499,
+        0.286,
+        0.161,
+        0.149,
+        0.113,
+        0.643,
+        0.997,
+        1.0,
+        0.933,
+        0.774,
+        0.54,
+        0.313,
+        0.255,
+        0.087,
+        0.053,
+        0.057,
+        0.075,
+        0.075,
+        0.078,
+        0.08,
+        0.636,
+        1.0,
+        0.833,
+        0.845,
+        0.875,
+        0.572,
+        1.0,
+        0.84,
+        0.707,
+        0.745,
+        0.779,
+        0.429,
+        0.635,
+        0.738,
+        0.841,
+        0.692,
+        0.535,
+        0.396,
+        0.369,
+        0.469,
+        0.366,
+        0.343,
+        0.122,
+        0.058,
+        0.052,
+        0.055,
+        0.053,
+        0.047,
+        0.577,
+        0.839,
+        0.88,
+        0.86,
+        0.694,
+        0.537,
+        0.71,
+        0.962,
+        0.733,
+        0.602,
+        0.525,
+        0.426,
+        0.394,
+        0.543,
+        0.363,
+        0.528,
+        0.45,
+        0.482,
+        0.34,
+        0.321,
+        0.171,
+        0.325,
+        0.618,
+        0.586,
+        0.789,
+        0.878,
+        0.798,
+        0.365,
+        0.334,
+        0.399,
+        0.294,
+        0.229,
+        0.052
+      ],
+      "timingMethod": "char-weight-estimate",
+      "emote": "chase"
+    },
+    {
+      "id": "03_tell",
+      "sceneId": "s3_tell",
+      "speaker": "narrator",
+      "text": "Pause right there. Urgent, secret, paid in gift cards.",
+      "start": 31.057,
+      "end": 35.655,
+      "dur": 4.598,
+      "words": [
+        {
+          "text": "Pause",
+          "start": 31.107,
+          "end": 31.582
+        },
+        {
+          "text": "right",
+          "start": 31.582,
+          "end": 32.056
+        },
+        {
+          "text": "there.",
+          "start": 32.056,
+          "end": 32.663
+        },
+        {
+          "text": "Urgent,",
+          "start": 32.663,
+          "end": 33.366
+        },
+        {
+          "text": "secret,",
+          "start": 33.366,
+          "end": 34.068
+        },
+        {
+          "text": "paid",
+          "start": 34.068,
+          "end": 34.448
+        },
+        {
+          "text": "in",
+          "start": 34.448,
+          "end": 34.638
+        },
+        {
+          "text": "gift",
+          "start": 34.638,
+          "end": 35.017
+        },
+        {
+          "text": "cards.",
+          "start": 35.017,
+          "end": 35.625
+        }
+      ],
+      "cues": [
+        {
+          "start": 31.107,
+          "end": 32.653,
+          "text": "Pause right there.",
+          "words": [
+            {
+              "text": "Pause",
+              "start": 31.107,
+              "end": 31.582
+            },
+            {
+              "text": "right",
+              "start": 31.582,
+              "end": 32.056
+            },
+            {
+              "text": "there.",
+              "start": 32.056,
+              "end": 32.663
+            }
+          ]
+        },
+        {
+          "start": 32.663,
+          "end": 35.655,
+          "text": "Urgent, secret, paid in gift cards.",
+          "words": [
+            {
+              "text": "Urgent,",
+              "start": 32.663,
+              "end": 33.366
+            },
+            {
+              "text": "secret,",
+              "start": 33.366,
+              "end": 34.068
+            },
+            {
+              "text": "paid",
+              "start": 34.068,
+              "end": 34.448
+            },
+            {
+              "text": "in",
+              "start": 34.448,
+              "end": 34.638
+            },
+            {
+              "text": "gift",
+              "start": 34.638,
+              "end": 35.017
+            },
+            {
+              "text": "cards.",
+              "start": 35.017,
+              "end": 35.625
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.403,
+        0.791,
+        1.0,
+        0.99,
+        0.682,
+        1.0,
+        0.72,
+        0.516,
+        0.48,
+        0.23,
+        0.174,
+        0.082,
+        0.073,
+        0.074,
+        0.073,
+        0.11,
+        0.071,
+        0.806,
+        1.0,
+        0.843,
+        0.819,
+        0.511,
+        0.488,
+        0.138,
+        0.083,
+        0.25,
+        0.626,
+        0.851,
+        0.946,
+        0.581,
+        0.606,
+        0.753,
+        0.381,
+        0.255,
+        0.087,
+        0.069,
+        0.069,
+        0.085,
+        0.687,
+        0.839,
+        0.768,
+        0.797,
+        0.597,
+        0.251,
+        0.763,
+        0.535,
+        0.419,
+        0.404,
+        0.485,
+        0.287,
+        0.304,
+        0.427,
+        0.237,
+        0.044,
+        0.009
+      ],
+      "timingMethod": "char-weight-estimate",
+      "emote": "tell"
+    },
+    {
+      "id": "04_action",
+      "sceneId": "s4_action",
+      "speaker": "narrator",
+      "text": "Stop. Call your boss on a number you already have.",
+      "start": 44.155,
+      "end": 47.708,
+      "dur": 3.553,
+      "words": [
+        {
+          "text": "Stop.",
+          "start": 44.205,
+          "end": 44.654
+        },
+        {
+          "text": "Call",
+          "start": 44.654,
+          "end": 44.986
+        },
+        {
+          "text": "your",
+          "start": 44.986,
+          "end": 45.318
+        },
+        {
+          "text": "boss",
+          "start": 45.318,
+          "end": 45.651
+        },
+        {
+          "text": "on",
+          "start": 45.651,
+          "end": 45.817
+        },
+        {
+          "text": "a",
+          "start": 45.817,
+          "end": 45.9
+        },
+        {
+          "text": "number",
+          "start": 45.9,
+          "end": 46.398
+        },
+        {
+          "text": "you",
+          "start": 46.398,
+          "end": 46.647
+        },
+        {
+          "text": "already",
+          "start": 46.647,
+          "end": 47.229
+        },
+        {
+          "text": "have.",
+          "start": 47.229,
+          "end": 47.678
+        }
+      ],
+      "cues": [
+        {
+          "start": 44.205,
+          "end": 44.644,
+          "text": "Stop.",
+          "words": [
+            {
+              "text": "Stop.",
+              "start": 44.205,
+              "end": 44.654
+            }
+          ]
+        },
+        {
+          "start": 44.654,
+          "end": 47.708,
+          "text": "Call your boss on a number you already have.",
+          "words": [
+            {
+              "text": "Call",
+              "start": 44.654,
+              "end": 44.986
+            },
+            {
+              "text": "your",
+              "start": 44.986,
+              "end": 45.318
+            },
+            {
+              "text": "boss",
+              "start": 45.318,
+              "end": 45.651
+            },
+            {
+              "text": "on",
+              "start": 45.651,
+              "end": 45.817
+            },
+            {
+              "text": "a",
+              "start": 45.817,
+              "end": 45.9
+            },
+            {
+              "text": "number",
+              "start": 45.9,
+              "end": 46.398
+            },
+            {
+              "text": "you",
+              "start": 46.398,
+              "end": 46.647
+            },
+            {
+              "text": "already",
+              "start": 46.647,
+              "end": 47.229
+            },
+            {
+              "text": "have.",
+              "start": 47.229,
+              "end": 47.678
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.414,
+        0.848,
+        0.701,
+        1.0,
+        0.489,
+        0.156,
+        0.635,
+        0.302,
+        0.103,
+        0.076,
+        0.07,
+        0.069,
+        0.274,
+        0.648,
+        1.0,
+        0.969,
+        0.981,
+        0.74,
+        1.0,
+        0.956,
+        0.836,
+        0.661,
+        0.901,
+        0.904,
+        0.864,
+        0.82,
+        0.779,
+        0.779,
+        0.69,
+        0.532,
+        0.24,
+        0.688,
+        0.813,
+        0.837,
+        0.886,
+        0.748,
+        0.533,
+        0.623,
+        0.385,
+        0.258,
+        0.209,
+        0.12
+      ],
+      "timingMethod": "char-weight-estimate",
+      "emote": "action"
+    },
+    {
+      "id": "05_cta",
+      "sceneId": "s5_gag_cta",
+      "speaker": "narrator",
+      "text": "Send this to the person who'd fall for it.",
+      "start": 63.608,
+      "end": 65.802,
+      "dur": 2.194,
+      "words": [
+        {
+          "text": "Send",
+          "start": 63.658,
+          "end": 63.911
+        },
+        {
+          "text": "this",
+          "start": 63.911,
+          "end": 64.164
+        },
+        {
+          "text": "to",
+          "start": 64.164,
+          "end": 64.291
+        },
+        {
+          "text": "the",
+          "start": 64.291,
+          "end": 64.481
+        },
+        {
+          "text": "person",
+          "start": 64.481,
+          "end": 64.861
+        },
+        {
+          "text": "who'd",
+          "start": 64.861,
+          "end": 65.114
+        },
+        {
+          "text": "fall",
+          "start": 65.114,
+          "end": 65.367
+        },
+        {
+          "text": "for",
+          "start": 65.367,
+          "end": 65.557
+        },
+        {
+          "text": "it.",
+          "start": 65.557,
+          "end": 65.772
+        }
+      ],
+      "cues": [
+        {
+          "start": 63.658,
+          "end": 65.802,
+          "text": "Send this to the person who'd fall for it.",
+          "words": [
+            {
+              "text": "Send",
+              "start": 63.658,
+              "end": 63.911
+            },
+            {
+              "text": "this",
+              "start": 63.911,
+              "end": 64.164
+            },
+            {
+              "text": "to",
+              "start": 64.164,
+              "end": 64.291
+            },
+            {
+              "text": "the",
+              "start": 64.291,
+              "end": 64.481
+            },
+            {
+              "text": "person",
+              "start": 64.481,
+              "end": 64.861
+            },
+            {
+              "text": "who'd",
+              "start": 64.861,
+              "end": 65.114
+            },
+            {
+              "text": "fall",
+              "start": 65.114,
+              "end": 65.367
+            },
+            {
+              "text": "for",
+              "start": 65.367,
+              "end": 65.557
+            },
+            {
+              "text": "it.",
+              "start": 65.557,
+              "end": 65.772
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.386,
+        0.787,
+        1.0,
+        0.68,
+        0.699,
+        0.58,
+        0.793,
+        0.82,
+        0.418,
+        1.0,
+        0.984,
+        0.722,
+        0.737,
+        0.791,
+        0.575,
+        0.316,
+        0.591,
+        0.679,
+        0.591,
+        0.257,
+        0.415,
+        0.359,
+        0.277,
+        0.101,
+        0.122,
+        0.063
+      ],
+      "timingMethod": "char-weight-estimate",
+      "emote": "cta"
+    }
+  ],
+  "pauses": [
+    {
+      "id": "s1_hook_g1",
+      "sceneId": "s1_hook",
+      "start": 4.499,
+      "end": 9.499,
+      "prompt": " ",
+      "hint": " "
+    },
+    {
+      "id": "s2_chase_g1",
+      "sceneId": "s2_chase",
+      "start": 17.707,
+      "end": 22.107,
+      "prompt": " ",
+      "hint": " "
+    },
+    {
+      "id": "s2_chase_g2",
+      "sceneId": "s2_chase",
+      "start": 22.107,
+      "end": 24.707,
+      "prompt": " ",
+      "hint": " "
+    },
+    {
+      "id": "s2_chase_g3",
+      "sceneId": "s2_chase",
+      "start": 24.707,
+      "end": 28.907,
+      "prompt": " ",
+      "hint": " "
+    },
+    {
+      "id": "s3_tell_g1",
+      "sceneId": "s3_tell",
+      "start": 29.657,
+      "end": 31.057,
+      "prompt": " ",
+      "hint": " "
+    },
+    {
+      "id": "s3_tell_g2",
+      "sceneId": "s3_tell",
+      "start": 36.005,
+      "end": 42.205,
+      "prompt": " ",
+      "hint": " "
+    },
+    {
+      "id": "s4_action_g1",
+      "sceneId": "s4_action",
+      "start": 42.955,
+      "end": 44.155,
+      "prompt": " ",
+      "hint": " "
+    },
+    {
+      "id": "s4_action_g2",
+      "sceneId": "s4_action",
+      "start": 48.058,
+      "end": 54.458,
+      "prompt": " ",
+      "hint": " "
+    },
+    {
+      "id": "s5_gag_cta_g1",
+      "sceneId": "s5_gag_cta",
+      "start": 55.208,
+      "end": 63.608,
+      "prompt": " ",
+      "hint": " "
+    },
+    {
+      "id": "s5_gag_cta_g2",
+      "sceneId": "s5_gag_cta",
+      "start": 66.152,
+      "end": 69.952,
+      "prompt": " ",
+      "hint": " "
+    }
+  ],
+  "anchors": {
+    "scenes": {
+      "s1_hook": {
+        "start": 0.0,
+        "end": 9.699
+      },
+      "s2_chase": {
+        "start": 9.699,
+        "end": 29.157
+      },
+      "s3_tell": {
+        "start": 29.157,
+        "end": 42.455
+      },
+      "s4_action": {
+        "start": 42.455,
+        "end": 54.708
+      },
+      "s5_gag_cta": {
+        "start": 54.708,
+        "end": 71.802
+      }
+    },
+    "lines": {
+      "01_hook": {
+        "start": 0.15,
+        "end": 4.199
+      },
+      "02_chase": {
+        "start": 10.199,
+        "end": 17.357
+      },
+      "03_tell": {
+        "start": 31.057,
+        "end": 35.655
+      },
+      "04_action": {
+        "start": 44.155,
+        "end": 47.708
+      },
+      "05_cta": {
+        "start": 63.608,
+        "end": 65.802
+      }
+    },
+    "pauses": {
+      "s1_hook_g1": {
+        "start": 4.499,
+        "end": 9.499
+      },
+      "s2_chase_g1": {
+        "start": 17.707,
+        "end": 22.107
+      },
+      "s2_chase_g2": {
+        "start": 22.107,
+        "end": 24.707
+      },
+      "s2_chase_g3": {
+        "start": 24.707,
+        "end": 28.907
+      },
+      "s3_tell_g1": {
+        "start": 29.657,
+        "end": 31.057
+      },
+      "s3_tell_g2": {
+        "start": 36.005,
+        "end": 42.205
+      },
+      "s4_action_g1": {
+        "start": 42.955,
+        "end": 44.155
+      },
+      "s4_action_g2": {
+        "start": 48.058,
+        "end": 54.458
+      },
+      "s5_gag_cta_g1": {
+        "start": 55.208,
+        "end": 63.608
+      },
+      "s5_gag_cta_g2": {
+        "start": 66.152,
+        "end": 69.952
+      }
+    }
+  }
+}

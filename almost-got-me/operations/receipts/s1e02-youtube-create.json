@@ -1,0 +1,98 @@
+{
+  "at": "2026-12-25T22:00:00+01:00",
+  "platform": "youtube",
+  "idempotencyKey": "agm-s1e02-boss-youtube-2026-12-25",
+  "options": {
+    "youtube": {
+      "privacyStatus": "public",
+      "madeForKids": false,
+      "containsSyntheticMedia": true,
+      "categoryId": "27",
+      "tags": [
+        "almost got me",
+        "scam awareness",
+        "gift card scam",
+        "boss imposter scam",
+        "fake boss text",
+        "gift card scams",
+        "consumer protection",
+        "ftc consumer advice",
+        "scam explained",
+        "money traps",
+        "animated explainer",
+        "shorts"
+      ],
+      "thumbnail": {
+        "assetId": "1e40c4c4-4ba6-4b3a-94fa-ed5156290ee0"
+      }
+    }
+  },
+  "response": {
+    "post": {
+      "id": "5d08830a-30dc-4b77-9fe7-648fa4194b88",
+      "status": "scheduled",
+      "caption": "Nora's phone says the boss needs her. Her boss is, in fact, at the dentist. Pause right there: urgent, secret, paid in gift cards. Stop. Call your boss on a number you already have.\n\nEducational only. Not financial or investment advice. No real person or brand is depicted as a villain.\n\nOfficial source: U.S. Federal Trade Commission (FTC) Consumer Advice — \"No, that's not your boss asking you to buy gift cards\": https://consumer.ftc.gov/consumer-alerts/2026/01/no-thats-not-your-boss-asking-you-buy-gift-cards and \"Avoid gift card scams this Mother's Day\": https://consumer.ftc.gov/consumer-alerts/2025/05/avoid-gift-card-scams-mothers-day (accessed 23 Dec 2026).\n\nAlmost Got Me — cartoon explainers about scams and money traps.\n\n#AlmostGotMe #Shorts #ScamAwareness #GiftCardScam",
+      "title": null,
+      "firstComment": null,
+      "linkUrl": null,
+      "mediaAssetIds": [
+        "bb3a34a9-15a9-40c0-b9dc-92726a7848f6"
+      ],
+      "scheduledAt": "2026-12-25T21:00:00.000Z",
+      "proposedPublishAt": null,
+      "publishedAt": null,
+      "attentionResolvedAt": null,
+      "createdAt": "2026-12-22T23:28:01.645Z",
+      "updatedAt": "2026-12-22T23:28:02.534Z",
+      "createdVia": {
+        "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+        "name": "Claude Code kids-channel"
+      },
+      "channels": [
+        {
+          "accountId": "5bfaf9bb-2c5e-42b7-8864-7e6221a97212",
+          "platform": "youtube",
+          "handle": "WonderSprouts",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-25T21:00:00.000Z",
+          "publishedAt": null,
+          "url": null,
+          "error": null,
+          "warnings": [],
+          "queuePosition": null,
+          "queueId": null,
+          "caption": "Nora's phone says the boss needs her. Her boss is, in fact, at the dentist. Pause right there: urgent, secret, paid in gift cards. Stop. Call your boss on a number you already have.\n\nEducational only. Not financial or investment advice. No real person or brand is depicted as a villain.\n\nOfficial source: U.S. Federal Trade Commission (FTC) Consumer Advice — \"No, that's not your boss asking you to buy gift cards\": https://consumer.ftc.gov/consumer-alerts/2026/01/no-thats-not-your-boss-asking-you-buy-gift-cards and \"Avoid gift card scams this Mother's Day\": https://consumer.ftc.gov/consumer-alerts/2025/05/avoid-gift-card-scams-mothers-day (accessed 23 Dec 2026).\n\nAlmost Got Me — cartoon explainers about scams and money traps.\n\n#AlmostGotMe #Shorts #ScamAwareness #GiftCardScam",
+          "title": "A 'Boss' Text Asking for Gift Cards? The 3 Red Flags | Almost Got Me #Shorts",
+          "firstComment": null,
+          "boardId": null,
+          "options": {
+            "youtube": {
+              "privacyStatus": "public",
+              "madeForKids": false,
+              "containsSyntheticMedia": true,
+              "tags": [
+                "almost got me",
+                "scam awareness",
+                "gift card scam",
+                "boss imposter scam",
+                "fake boss text",
+                "gift card scams",
+                "consumer protection",
+                "ftc consumer advice",
+                "scam explained",
+                "money traps",
+                "animated explainer",
+                "shorts"
+              ],
+              "categoryId": "27",
+              "thumbnail": {
+                "assetId": "1e40c4c4-4ba6-4b3a-94fa-ed5156290ee0"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "routed": "enacted"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "episodeId": "s1e02",
+  "productionId": "agm-s1e02-boss",
+  "episodeTitle": "The Boss Who Wasn't",
+  "style": "casually-minimal-doodle",
+  "styleKey": "B",
+  "format": "short",
+  "scheduleDateLocal": "2026-12-25",
+  "timezone": "Europe/Paris",
+  "videoFile": "episodes/s1e02/out/video.mp4",
+  "source": {
+    "publisher": "U.S. Federal Trade Commission (FTC) Consumer Advice",
+    "title1": "No, that's not your boss asking you to buy gift cards",
+    "url1": "https://consumer.ftc.gov/consumer-alerts/2026/01/no-thats-not-your-boss-asking-you-buy-gift-cards",
+    "title2": "Avoid gift card scams this Mother's Day",
+    "url2": "https://consumer.ftc.gov/consumer-alerts/2025/05/avoid-gift-card-scams-mothers-day",
+    "accessed": "2026-12-23"
+  },
+  "platforms": {
+    "facebook": {
+      "accountId": "5bf7dd9d-ad2a-4e08-a95a-b6c97510b189",
+      "scheduledAt": "2026-12-25T15:00:00+01:00",
+      "idempotencyKey": "agm-s1e02-boss-facebook-2026-12-25",
+      "title": "A 'boss' text asking for gift cards? Don't buy them. | Almost Got Me",
+      "caption": "A \"boss\" text asking for an urgent favor? It's a scam.\n\nScammers pose as your boss and ask you to buy gift cards in a hurry — sometimes telling you to keep it secret. The giveaway: urgent, secret, paid in gift cards.\n\nStop. Call your boss on a number you already have — not the one that texted you.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nOfficial source: U.S. FTC Consumer Advice — \"No, that's not your boss asking you to buy gift cards\" (https://consumer.ftc.gov/consumer-alerts/2026/01/no-thats-not-your-boss-asking-you-buy-gift-cards) and \"Avoid gift card scams this Mother's Day\" (https://consumer.ftc.gov/consumer-alerts/2025/05/avoid-gift-card-scams-mothers-day), accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #GiftCardScam",
+      "tags": ["Almost Got Me", "scam awareness", "gift card scam", "boss imposter scam", "fake boss text", "consumer protection"],
+      "cover": "episodes/s1e02/covers/facebook.jpg",
+      "options": {
+        "facebook": {
+          "publishAs": "reel",
+          "aiGenerated": true
+        }
+      }
+    },
+    "instagram": {
+      "accountId": "a008b60e-c274-418d-b21c-70bd9c9ee86f",
+      "scheduledAt": "2026-12-25T18:00:00+01:00",
+      "idempotencyKey": "agm-s1e02-boss-instagram-2026-12-25",
+      "title": "Urgent favor. Buy five gift cards. Tell no one. | Almost Got Me",
+      "caption": "Urgent favor. Buy five gift cards. Tell no one.\n\nThat's the giveaway: urgent, secret, paid in gift cards.\n\nStop. Call your boss on a number you already have. Not the number that texted you.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nOfficial source: U.S. FTC Consumer Advice — consumer.ftc.gov: \"No, that's not your boss asking you to buy gift cards\" and \"Avoid gift card scams this Mother's Day\" (accessed 23 Dec 2026).\n\n#AlmostGotMe #ScamAwareness #GiftCardScam #BossImposterScam #ConsumerTips",
+      "tags": ["#AlmostGotMe", "#ScamAwareness", "#GiftCardScam", "#BossImposterScam", "#ConsumerTips"],
+      "cover": "episodes/s1e02/covers/instagram.jpg",
+      "options": {
+        "instagram": {
+          "publishAs": "feed",
+          "aiGenerated": true
+        }
+      }
+    },
+    "tiktok": {
+      "accountId": "0c9351b6-4005-4c84-87b9-08bf54c27b22",
+      "scheduledAt": "2026-12-25T19:00:00+01:00",
+      "idempotencyKey": "agm-s1e02-boss-tiktok-2026-12-25",
+      "title": "POV: your 'boss' wants 5 gift cards | Almost Got Me",
+      "caption": "POV: your \"boss\" texts for an urgent favor and wants 5 gift cards.\n\nUrgent + secret + gift cards = scam. Stop and call your boss on a number you already have.\n\nSource: U.S. FTC Consumer Advice (consumer.ftc.gov), accessed 23 Dec 2026. Educational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\n#AlmostGotMe #ScamAwareness #GiftCardScam #ScamTok",
+      "tags": ["#AlmostGotMe", "#ScamAwareness", "#GiftCardScam", "#ScamTok"],
+      "cover": "episodes/s1e02/covers/tiktok.jpg",
+      "coverMs": 7600,
+      "options": {
+        "tiktok": {
+          "privacyLevel": "PUBLIC_TO_EVERYONE",
+          "allowComment": true,
+          "allowDuet": true,
+          "allowStitch": true,
+          "disclose": false,
+          "brandOrganic": false,
+          "brandContent": false,
+          "aiGenerated": true,
+          "coverMs": 7600,
+          "autoAddMusic": false
+        }
+      }
+    },
+    "youtube": {
+      "accountId": "5bfaf9bb-2c5e-42b7-8864-7e6221a97212",
+      "scheduledAt": "2026-12-25T22:00:00+01:00",
+      "idempotencyKey": "agm-s1e02-boss-youtube-2026-12-25",
+      "title": "A 'Boss' Text Asking for Gift Cards? The 3 Red Flags | Almost Got Me #Shorts",
+      "caption": "Nora's phone says the boss needs her. Her boss is, in fact, at the dentist. Pause right there: urgent, secret, paid in gift cards. Stop. Call your boss on a number you already have.\n\nEducational only. Not financial or investment advice. No real person or brand is depicted as a villain.\n\nOfficial source: U.S. Federal Trade Commission (FTC) Consumer Advice — \"No, that's not your boss asking you to buy gift cards\": https://consumer.ftc.gov/consumer-alerts/2026/01/no-thats-not-your-boss-asking-you-buy-gift-cards and \"Avoid gift card scams this Mother's Day\": https://consumer.ftc.gov/consumer-alerts/2025/05/avoid-gift-card-scams-mothers-day (accessed 23 Dec 2026).\n\nAlmost Got Me — cartoon explainers about scams and money traps.\n\n#AlmostGotMe #Shorts #ScamAwareness #GiftCardScam",
+      "tags": ["almost got me", "scam awareness", "gift card scam", "boss imposter scam", "fake boss text", "gift card scams", "consumer protection", "ftc consumer advice", "scam explained", "money traps", "animated explainer", "shorts"],
+      "cover": "episodes/s1e02/covers/youtube.jpg",
+      "options": {
+        "youtube": {
+          "privacyStatus": "public",
+          "madeForKids": false,
+          "containsSyntheticMedia": true,
+          "categoryId": "27",
+          "tags": ["almost got me", "scam awareness", "gift card scam", "boss imposter scam", "fake boss text", "gift card scams", "consumer protection", "ftc consumer advice", "scam explained", "money traps", "animated explainer", "shorts"],
+          "thumbnail": {}
+        }
+      }
+    }
+  }
+}

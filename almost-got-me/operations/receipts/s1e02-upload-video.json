@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-22T23:27:55.933Z",
+  "sha256": "1e0ab038fae63b510af526ab7ad957debff7695851e05578336c261514fe65a8",
+  "mediaAssetId": "bb3a34a9-15a9-40c0-b9dc-92726a7848f6",
+  "response": {
+    "id": "bb3a34a9-15a9-40c0-b9dc-92726a7848f6",
+    "mediaType": "video",
+    "contentType": "video/mp4",
+    "sizeBytes": 17738595,
+    "width": 1080,
+    "height": 1920,
+    "durationSec": 71.8,
+    "altText": "Almost Got Me animated short: The Boss Who Wasn't",
+    "processingStatus": "pending",
+    "uploadedAt": "2026-12-22T23:27:50.820Z",
+    "createdAt": "2026-12-22T23:27:48.531Z"
+  }
+}

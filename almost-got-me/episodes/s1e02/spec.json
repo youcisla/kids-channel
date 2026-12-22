@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "2.0",
+  "productionId": "agm-s1e02-boss",
+  "episodeId": "s1e02",
+  "season": 1,
+  "episodeNumber": 2,
+  "format": "short",
+  "brand": "Almost Got Me",
+  "title": "The Boss Who Wasn't | Almost Got Me",
+  "language": "en",
+  "style": "casually-minimal-doodle",
+  "styleKey": "B",
+  "audience": {
+    "minAge": 18,
+    "maxAge": 99,
+    "madeForKids": false
+  },
+  "topic": {
+    "category": "scams",
+    "subcategory": "gift card scams",
+    "title": "The Boss Who Wasn't",
+    "sourceOrg": "U.S. Federal Trade Commission (FTC) Consumer Advice",
+    "tell": "Urgent, secret, paid in gift cards.",
+    "action": "Stop. Call your boss on a number you already have.",
+    "keyFacts": [
+      "Scammers pretend to be your boss and ask for an urgent favor: buy gift cards and send the numbers on the back.",
+      "Only scammers ask for gift card numbers and PINs.",
+      "Scammers often say it is urgent and sometimes tell you to keep it a secret.",
+      "Check with your boss using a phone number or email you know is real, not the one that contacted you."
+    ]
+  },
+  "cast": ["nora", "slick"],
+  "render": {
+    "aspect": "9:16",
+    "aspects": ["9:16"],
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "captions": "burned_in+srt"
+  },
+  "audio": {
+    "profile": "music_voice_sfx",
+    "defaultMood": "curious",
+    "voices": {
+      "narrator": {
+        "engine": "elevenlabs",
+        "voice": "VCgLBmBjldJmfphyB8sZ",
+        "speed": 1.0,
+        "pitch": 1.0,
+        "model": "eleven_v4",
+        "stability": 0.5,
+        "similarity": 0.75,
+        "source": "ElevenLabs web Text to Speech"
+      }
+    }
+  },
+  "research": {
+    "sources": [
+      {
+        "publisher": "U.S. Federal Trade Commission (Consumer Advice)",
+        "title": "No, that's not your boss asking you to buy gift cards",
+        "url": "https://consumer.ftc.gov/consumer-alerts/2026/01/no-thats-not-your-boss-asking-you-buy-gift-cards",
+        "accessed": "2026-12-23"
+      },
+      {
+        "publisher": "U.S. Federal Trade Commission (Consumer Advice)",
+        "title": "Avoid gift card scams this Mother's Day",
+        "url": "https://consumer.ftc.gov/consumer-alerts/2025/05/avoid-gift-card-scams-mothers-day",
+        "accessed": "2026-12-23"
+      },
+      {
+        "publisher": "U.S. Federal Trade Commission (Consumer Advice)",
+        "title": "Gift Card Scams",
+        "url": "https://consumer.ftc.gov/gift-card-scams",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "disclaimer": "Educational only. Not financial or investment advice. No real person or brand is depicted as a villain."
+  },
+  "scenes": [
+    {
+      "id": "s1_hook",
+      "type": "story",
+      "environment": "doodle_page",
+      "music": { "mood": "mystery" },
+      "leadIn": 0.15,
+      "tailGap": 0.5,
+      "gapAfter": 0.3,
+      "beats": [
+        { "kind": "say", "id": "01_hook", "speaker": "narrator", "text": "Urgent favor. Buy five gift cards. Tell no one.", "emote": "hook" },
+        { "kind": "pause", "id": "s1_hook_g1", "dur": 5.0, "prompt": " ", "hint": " ", "visualGag": "urgent favor bubble + five gift cards pop up" }
+      ]
+    },
+    {
+      "id": "s2_chase",
+      "type": "story",
+      "environment": "doodle_page",
+      "music": { "mood": "playful" },
+      "leadIn": 0.5,
+      "tailGap": 0.6,
+      "gapAfter": 0.35,
+      "beats": [
+        { "kind": "say", "id": "02_chase", "speaker": "narrator", "text": "Monday, 9 a.m. Nora's phone says the boss needs her. Her boss is, in fact, at the dentist.", "emote": "chase" },
+        { "kind": "pause", "id": "s2_chase_g1", "dur": 4.4, "prompt": " ", "hint": " ", "visualGag": "gift-card aisle chase" },
+        { "kind": "pause", "id": "s2_chase_g2", "dur": 2.6, "prompt": " ", "hint": " ", "visualGag": "Slick mask slips in the aisle" },
+        { "kind": "pause", "id": "s2_chase_g3", "dur": 4.2, "prompt": " ", "hint": " ", "visualGag": "gift-card fountain buries Slick" }
+      ]
+    },
+    {
+      "id": "s3_tell",
+      "type": "story",
+      "environment": "doodle_page",
+      "music": { "mood": "curious" },
+      "leadIn": 0.5,
+      "tailGap": 0.6,
+      "gapAfter": 0.35,
+      "beats": [
+        { "kind": "pause", "id": "s3_tell_g1", "dur": 1.4, "prompt": " ", "hint": " ", "visualGag": "pause button freezes the aisle" },
+        { "kind": "say", "id": "03_tell", "speaker": "narrator", "text": "Pause right there. Urgent, secret, paid in gift cards.", "emote": "tell" },
+        { "kind": "pause", "id": "s3_tell_g2", "dur": 6.2, "prompt": " ", "hint": " ", "visualGag": "three red flags: URGENT, SECRET, GIFT CARDS" }
+      ]
+    },
+    {
+      "id": "s4_action",
+      "type": "story",
+      "environment": "doodle_page",
+      "music": { "mood": "quiz" },
+      "leadIn": 0.5,
+      "tailGap": 0.6,
+      "gapAfter": 0.35,
+      "beats": [
+        { "kind": "pause", "id": "s4_action_g1", "dur": 1.2, "prompt": " ", "hint": " ", "visualGag": "finger hovers over the unknown number" },
+        { "kind": "say", "id": "04_action", "speaker": "narrator", "text": "Stop. Call your boss on a number you already have.", "emote": "action" },
+        { "kind": "pause", "id": "s4_action_g2", "dur": 6.4, "prompt": " ", "hint": " ", "visualGag": "known-number call confirms boss is at the dentist" }
+      ]
+    },
+    {
+      "id": "s5_gag_cta",
+      "type": "story",
+      "environment": "doodle_page",
+      "music": { "mood": "celebrate" },
+      "leadIn": 0.5,
+      "tailGap": 2.2,
+      "gapAfter": 0.35,
+      "beats": [
+        { "kind": "pause", "id": "s5_gag_cta_g1", "dur": 8.4, "prompt": " ", "hint": " ", "visualGag": "gift-card fountain prop topples and buries Slick" },
+        { "kind": "say", "id": "05_cta", "speaker": "narrator", "text": "Send this to the person who'd fall for it.", "emote": "cta" },
+        { "kind": "pause", "id": "s5_gag_cta_g2", "dur": 3.8, "prompt": " ", "hint": " ", "visualGag": "send/share card hold" }
+      ]
+    }
+  ],
+  "sfxCues": [],
+  "publication": {
+    "approvalRequired": false,
+    "status": "scheduled",
+    "scheduleDateLocal": "2026-12-25",
+    "timezone": "Europe/Paris",
+    "targets": {
+      "facebook": { "time": "15:00" },
+      "instagram": { "time": "18:00" },
+      "tiktok": { "time": "19:00" },
+      "youtube": { "time": "22:00" }
+    },
+    "description": "Nora's phone says the boss needs her. Her boss is, in fact, at the dentist. Here's the giveaway - and the one thing to do.\n\nEducational only. Not financial or investment advice. No real person or brand is depicted as a villain.\n\nOfficial source: U.S. Federal Trade Commission (FTC) Consumer Advice - \"No, that's not your boss asking you to buy gift cards\": https://consumer.ftc.gov/consumer-alerts/2026/01/no-thats-not-your-boss-asking-you-buy-gift-cards and \"Avoid gift card scams this Mother's Day\": https://consumer.ftc.gov/consumer-alerts/2025/05/avoid-gift-card-scams-mothers-day\n\nAlmost Got Me - cartoon explainers about scams and money traps."
+  }
+}

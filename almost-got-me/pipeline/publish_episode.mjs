@@ -232,7 +232,7 @@ const coverFile = path.join(ROOT, yt.cover);
 const coverSha = sha256File(coverFile);
 let ytThumbAssetId = media[`${pub.productionId}:youtube-cover:${coverSha}`];
 if (!ytThumbAssetId) {
-  ytThumbAssetId = await uploadImage(coverFile, "Almost Got Me S1E01 YouTube thumbnail: Your parcel is stuck — the tiny fee text, explained", `agm-${pub.episodeId}-ytcover-${coverSha.slice(0, 16)}`);
+  ytThumbAssetId = await uploadImage(coverFile, `Almost Got Me ${pub.episodeId} YouTube thumbnail: ${pub.title}`, `agm-${pub.episodeId}-ytcover-${coverSha.slice(0, 16)}`);
   if (!ytThumbAssetId) throw new Error("No mediaAssetId returned from YouTube thumbnail upload");
   media[`${pub.productionId}:youtube-cover:${coverSha}`] = ytThumbAssetId;
   saveMediaState(media);
