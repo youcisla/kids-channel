@@ -1,0 +1,426 @@
+{
+  "snapshotAt": "2026-12-23T14:21:14.330Z",
+  "accounts": {
+    "facebook": "5bf7dd9d-ad2a-4e08-a95a-b6c97510b189",
+    "instagram": "a008b60e-c274-418d-b21c-70bd9c9ee86f",
+    "tiktok": "0c9351b6-4005-4c84-87b9-08bf54c27b22",
+    "youtube": "5bfaf9bb-2c5e-42b7-8864-7e6221a97212"
+  },
+  "platforms": {
+    "facebook": {
+      "count": 6,
+      "posts": [
+        {
+          "id": "1ec2e7fa-542f-49a3-8e70-4e7ba72851e2",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-24T14:00:00.000Z",
+          "title": null,
+          "captionHead": "\"Urgent favour. Buy five gift cards. Tell no one.\" If your boss texts that, it probably isn't your boss. Scamm",
+          "captionLength": 910,
+          "mediaAssetIds": [
+            "d3334ed6-ec8c-4b87-9377-a2457d8d76dc"
+          ],
+          "coverMs": null,
+          "thumbnailAssetId": null,
+          "accountId": "5bf7dd9d-ad2a-4e08-a95a-b6c97510b189"
+        },
+        {
+          "id": "80d2faa4-6529-418f-99d5-de522add142c",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-25T14:00:00.000Z",
+          "title": null,
+          "captionHead": "\"Grandma, it's me. I'm in trouble. Please send money... don't tell Mum.\" That's a family emergency scam — and ",
+          "captionLength": 1195,
+          "mediaAssetIds": [
+            "3214604d-c96e-4dcb-9b2d-6a9e2ad0a2a6"
+          ],
+          "coverMs": null,
+          "thumbnailAssetId": null,
+          "accountId": "5bf7dd9d-ad2a-4e08-a95a-b6c97510b189"
+        },
+        {
+          "id": "3361f66c-6add-41f5-aa41-d1aff9f28903",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-26T14:00:00.000Z",
+          "title": null,
+          "captionHead": "\"We refunded you. Oh no — we sent far too much.\" That's the overpayment fake check scam. The cheque looks real",
+          "captionLength": 854,
+          "mediaAssetIds": [
+            "d403bfbf-848b-45e7-9352-7c99324c965f"
+          ],
+          "coverMs": null,
+          "thumbnailAssetId": null,
+          "accountId": "5bf7dd9d-ad2a-4e08-a95a-b6c97510b189"
+        },
+        {
+          "id": "c2272b15-3b61-415f-88cf-6d0d136bd065",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-27T15:00:00.000Z",
+          "title": null,
+          "captionHead": "Four traps. One habit. Nora's holiday errands turn into a 4-minute scam marathon. 00:27 A parcel that's \"stuck",
+          "captionLength": 1355,
+          "mediaAssetIds": [
+            "f6423d7a-49f0-489f-ac9b-f4e22bbaea6a"
+          ],
+          "coverMs": null,
+          "thumbnailAssetId": null,
+          "accountId": "5bf7dd9d-ad2a-4e08-a95a-b6c97510b189"
+        },
+        {
+          "id": "9e7c03ff-eff2-4467-ae26-9b937c6c3db4",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-28T14:00:00.000Z",
+          "title": null,
+          "captionHead": "\"WARNING! Virus detected! Call this number immediately!\" That's a fake tech-support pop-up. One loud beep, a f",
+          "captionLength": 1270,
+          "mediaAssetIds": [
+            "3d93e597-0f71-41a2-9eab-20f1c54f5739"
+          ],
+          "coverMs": null,
+          "thumbnailAssetId": null,
+          "accountId": "5bf7dd9d-ad2a-4e08-a95a-b6c97510b189"
+        },
+        {
+          "id": "49545af7-3c49-4763-b0d7-5b586a6a9afc",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-29T14:00:00.000Z",
+          "title": null,
+          "captionHead": "\"Congratulations! You've WON! Just pay a small processing fee.\" That's a prize scam. Nora has won a contest sh",
+          "captionLength": 1006,
+          "mediaAssetIds": [
+            "8ab4379b-84f2-4bcd-a7bc-480ee00f8ade"
+          ],
+          "coverMs": null,
+          "thumbnailAssetId": null,
+          "accountId": "5bf7dd9d-ad2a-4e08-a95a-b6c97510b189"
+        }
+      ]
+    },
+    "instagram": {
+      "count": 7,
+      "posts": [
+        {
+          "id": "cb967d83-bd49-4379-9b74-8273013b2602",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-23T17:00:00.000Z",
+          "title": null,
+          "captionHead": "\"Your parcel is stuck. Pay one tiny fee.\" A surprise text + a little panic + a link asking you to pay = the wh",
+          "captionLength": 643,
+          "mediaAssetIds": [
+            "86871199-c4af-43c1-99a3-90d814470fa6"
+          ],
+          "coverMs": null,
+          "thumbnailAssetId": null,
+          "accountId": "a008b60e-c274-418d-b21c-70bd9c9ee86f"
+        },
+        {
+          "id": "b3967357-b829-4130-8502-41756d9d17ab",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-24T17:00:00.000Z",
+          "title": null,
+          "captionHead": "Urgent. Secret. Paid in gift cards. A message that sounds like your boss asks you to buy five gift cards and s",
+          "captionLength": 581,
+          "mediaAssetIds": [
+            "d3334ed6-ec8c-4b87-9377-a2457d8d76dc"
+          ],
+          "coverMs": null,
+          "thumbnailAssetId": null,
+          "accountId": "a008b60e-c274-418d-b21c-70bd9c9ee86f"
+        },
+        {
+          "id": "2a10ab81-4269-439e-8521-5e034e19e9b8",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-25T17:00:00.000Z",
+          "title": null,
+          "captionHead": "“Grandma, it's me. I'm in trouble. Please send money… don't tell Mum.” Panic + secrecy + money right now = thr",
+          "captionLength": 691,
+          "mediaAssetIds": [
+            "3214604d-c96e-4dcb-9b2d-6a9e2ad0a2a6"
+          ],
+          "coverMs": null,
+          "thumbnailAssetId": null,
+          "accountId": "a008b60e-c274-418d-b21c-70bd9c9ee86f"
+        },
+        {
+          "id": "6da3d010-073b-47ec-bac1-6989a871945f",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-26T17:00:00.000Z",
+          "title": null,
+          "captionHead": "A giant cheque with too many zeros? That's the overpayment fake check scam. The first money can vanish. The mo",
+          "captionLength": 736,
+          "mediaAssetIds": [
+            "d403bfbf-848b-45e7-9352-7c99324c965f"
+          ],
+          "coverMs": null,
+          "thumbnailAssetId": null,
+          "accountId": "a008b60e-c274-418d-b21c-70bd9c9ee86f"
+        },
+        {
+          "id": "a1d0b1c1-3e2d-469f-af64-ad3f923a5d7a",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-27T15:00:00.000Z",
+          "title": null,
+          "captionHead": "Four traps. One habit. A 4-minute holiday scam marathon with Nora and Slick. 01 · A parcel that's \"stuck\" — pa",
+          "captionLength": 957,
+          "mediaAssetIds": [
+            "f6423d7a-49f0-489f-ac9b-f4e22bbaea6a"
+          ],
+          "coverMs": null,
+          "thumbnailAssetId": null,
+          "accountId": "a008b60e-c274-418d-b21c-70bd9c9ee86f"
+        },
+        {
+          "id": "5fe20a29-34e3-4083-ab7d-27c4da994c4e",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-28T17:00:00.000Z",
+          "title": null,
+          "captionHead": "\"WARNING! Virus detected! Call this number immediately!\" A fake pop-up + a scary countdown + a 'helpful techni",
+          "captionLength": 816,
+          "mediaAssetIds": [
+            "3d93e597-0f71-41a2-9eab-20f1c54f5739"
+          ],
+          "coverMs": null,
+          "thumbnailAssetId": null,
+          "accountId": "a008b60e-c274-418d-b21c-70bd9c9ee86f"
+        },
+        {
+          "id": "0806cddf-b384-4bd1-a59b-19a6d7647c53",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-29T17:00:00.000Z",
+          "title": null,
+          "captionHead": "\"Congratulations! You've WON! Just pay a small processing fee.\" A fake prize notice + a golden trophy + a fee.",
+          "captionLength": 772,
+          "mediaAssetIds": [
+            "8ab4379b-84f2-4bcd-a7bc-480ee00f8ade"
+          ],
+          "coverMs": null,
+          "thumbnailAssetId": null,
+          "accountId": "a008b60e-c274-418d-b21c-70bd9c9ee86f"
+        }
+      ]
+    },
+    "tiktok": {
+      "count": 7,
+      "posts": [
+        {
+          "id": "6a930d2f-3f5a-436f-bbb5-43cf9292a04f",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-23T18:00:00.000Z",
+          "title": null,
+          "captionHead": "POV: a text says your parcel is stuck and asks for a tiny fee. They didn't know you were waiting for a deliver",
+          "captionLength": 534,
+          "mediaAssetIds": [
+            "86871199-c4af-43c1-99a3-90d814470fa6"
+          ],
+          "coverMs": null,
+          "thumbnailAssetId": null,
+          "accountId": "0c9351b6-4005-4c84-87b9-08bf54c27b22"
+        },
+        {
+          "id": "4b8243b0-b902-4d45-b606-cb629fae7e2e",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-24T18:00:00.000Z",
+          "title": null,
+          "captionHead": "POV: your \"boss\" texts for five gift cards — today, and it's a secret. Urgent + secret + gift cards = the trap",
+          "captionLength": 390,
+          "mediaAssetIds": [
+            "d3334ed6-ec8c-4b87-9377-a2457d8d76dc"
+          ],
+          "coverMs": null,
+          "thumbnailAssetId": null,
+          "accountId": "0c9351b6-4005-4c84-87b9-08bf54c27b22"
+        },
+        {
+          "id": "d9a99d41-397e-4843-99b1-6c68f376528b",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-25T18:00:00.000Z",
+          "title": null,
+          "captionHead": "POV: a panicked call from \"grandma's grandkid\" asks for money — and says don't tell Mum. The voice sounds fami",
+          "captionLength": 442,
+          "mediaAssetIds": [
+            "3214604d-c96e-4dcb-9b2d-6a9e2ad0a2a6"
+          ],
+          "coverMs": null,
+          "thumbnailAssetId": null,
+          "accountId": "0c9351b6-4005-4c84-87b9-08bf54c27b22"
+        },
+        {
+          "id": "e462b135-0aa7-44b1-9892-6e5a34dc59bf",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-26T18:00:00.000Z",
+          "title": null,
+          "captionHead": "\"We sent far too much — send the difference back?\" That's the overpayment fake check scam. A fake cheque can s",
+          "captionLength": 514,
+          "mediaAssetIds": [
+            "d403bfbf-848b-45e7-9352-7c99324c965f"
+          ],
+          "coverMs": null,
+          "thumbnailAssetId": null,
+          "accountId": "0c9351b6-4005-4c84-87b9-08bf54c27b22"
+        },
+        {
+          "id": "8d1825be-78f6-4cbf-a26e-83cd76d6ef3e",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-27T15:00:00.000Z",
+          "title": null,
+          "captionHead": "POV: your holiday errands turn into four scam traps in one day. Parcel fee? Check the carrier's own app. Boss ",
+          "captionLength": 480,
+          "mediaAssetIds": [
+            "f6423d7a-49f0-489f-ac9b-f4e22bbaea6a"
+          ],
+          "coverMs": null,
+          "thumbnailAssetId": null,
+          "accountId": "0c9351b6-4005-4c84-87b9-08bf54c27b22"
+        },
+        {
+          "id": "082b6041-9b00-46dc-93db-04de4147974f",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-28T18:00:00.000Z",
+          "title": null,
+          "captionHead": "POV: a pop-up says your computer has a virus and tells you to call a number. It's a fake tech-support pop-up. ",
+          "captionLength": 672,
+          "mediaAssetIds": [
+            "3d93e597-0f71-41a2-9eab-20f1c54f5739"
+          ],
+          "coverMs": null,
+          "thumbnailAssetId": null,
+          "accountId": "0c9351b6-4005-4c84-87b9-08bf54c27b22"
+        },
+        {
+          "id": "8d1530f2-cf55-43bb-87ed-7dc3f84af0bc",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-29T18:00:00.000Z",
+          "title": null,
+          "captionHead": "POV: a text says you've won a prize — just pay a small processing fee. It's a prize scam. Real prizes are free",
+          "captionLength": 541,
+          "mediaAssetIds": [
+            "8ab4379b-84f2-4bcd-a7bc-480ee00f8ade"
+          ],
+          "coverMs": null,
+          "thumbnailAssetId": null,
+          "accountId": "0c9351b6-4005-4c84-87b9-08bf54c27b22"
+        }
+      ]
+    },
+    "youtube": {
+      "count": 7,
+      "posts": [
+        {
+          "id": "56b6dd26-b7d5-4dea-9637-72376713bc2f",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-23T21:00:00.000Z",
+          "title": "Your Parcel Is 'Stuck'? The 'Tiny Fee' Text, Explained | Almost Got Me #Shorts",
+          "captionHead": "\"Your parcel is stuck. Pay one tiny fee.\" That's a delivery-text scam. Nora IS waiting for shoes, so the text ",
+          "captionLength": 905,
+          "mediaAssetIds": [
+            "86871199-c4af-43c1-99a3-90d814470fa6"
+          ],
+          "coverMs": null,
+          "thumbnailAssetId": null,
+          "accountId": "5bfaf9bb-2c5e-42b7-8864-7e6221a97212"
+        },
+        {
+          "id": "5d08830a-30dc-4b77-9fe7-648fa4194b88",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-24T21:00:00.000Z",
+          "title": "A 'Boss' Text Asking for Gift Cards? The 3 Red Flags | Almost Got Me #Shorts",
+          "captionHead": "\"Urgent favour. Buy five gift cards. Tell no one.\" It sounds like the boss — but look at what he's asking for:",
+          "captionLength": 944,
+          "mediaAssetIds": [
+            "d3334ed6-ec8c-4b87-9377-a2457d8d76dc"
+          ],
+          "coverMs": null,
+          "thumbnailAssetId": null,
+          "accountId": "5bfaf9bb-2c5e-42b7-8864-7e6221a97212"
+        },
+        {
+          "id": "9505f219-0b08-4700-87db-30fc8f06ca46",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-25T21:00:00.000Z",
+          "title": "A 'Grandkid' Call Asking for Money? Don't Trust the Voice | Almost Got Me #Shorts",
+          "captionHead": "\"Grandma, it's me. I'm in trouble. Please send money... don't tell Mum.\" It sounds like a panicked grandchild ",
+          "captionLength": 1205,
+          "mediaAssetIds": [
+            "3214604d-c96e-4dcb-9b2d-6a9e2ad0a2a6"
+          ],
+          "coverMs": null,
+          "thumbnailAssetId": null,
+          "accountId": "5bfaf9bb-2c5e-42b7-8864-7e6221a97212"
+        },
+        {
+          "id": "16cd48a7-03f1-48fb-bd80-1af8bf57ea2f",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-26T21:00:00.000Z",
+          "title": "A Fake Cheque With Extra Zeros? The Overpayment Scam | Almost Got Me #Shorts",
+          "captionHead": "A giant cheque squeezes through Nora's door — with far too many zeros. Slick says he refunded too much and beg",
+          "captionLength": 991,
+          "mediaAssetIds": [
+            "d403bfbf-848b-45e7-9352-7c99324c965f"
+          ],
+          "coverMs": null,
+          "thumbnailAssetId": null,
+          "accountId": "5bfaf9bb-2c5e-42b7-8864-7e6221a97212"
+        },
+        {
+          "id": "d9e783f3-ae0d-4ac2-8def-87fd5eec98ce",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-27T15:00:00.000Z",
+          "title": null,
+          "captionHead": "Nora's holiday errands turn into a four-trap marathon: a parcel that needs a tiny fee, a boss who wants gift c",
+          "captionLength": 1325,
+          "mediaAssetIds": [
+            "f6423d7a-49f0-489f-ac9b-f4e22bbaea6a"
+          ],
+          "coverMs": null,
+          "thumbnailAssetId": null,
+          "accountId": "5bfaf9bb-2c5e-42b7-8864-7e6221a97212"
+        },
+        {
+          "id": "66874231-1fac-4a18-9a42-2eead472c3a3",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-28T21:00:00.000Z",
+          "title": "A 'Virus' Pop-Up With a Phone Number? Don't Call It | Almost Got Me #Shorts",
+          "captionHead": "\"WARNING! Virus detected! Call this number immediately!\" That's a fake tech-support pop-up — not a real securi",
+          "captionLength": 1282,
+          "mediaAssetIds": [
+            "3d93e597-0f71-41a2-9eab-20f1c54f5739"
+          ],
+          "coverMs": null,
+          "thumbnailAssetId": null,
+          "accountId": "5bfaf9bb-2c5e-42b7-8864-7e6221a97212"
+        },
+        {
+          "id": "3e4b259b-94c5-4167-b6f0-7d5a45e68097",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-29T21:00:00.000Z",
+          "title": "Won a Prize You Never Entered? The 'Processing Fee' Scam | Almost Got Me #Shorts",
+          "captionHead": "\"Congratulations! You've WON! Just pay a small processing fee.\" That's a prize scam — not a real sweepstakes. ",
+          "captionLength": 1123,
+          "mediaAssetIds": [
+            "8ab4379b-84f2-4bcd-a7bc-480ee00f8ade"
+          ],
+          "coverMs": null,
+          "thumbnailAssetId": null,
+          "accountId": "5bfaf9bb-2c5e-42b7-8864-7e6221a97212"
+        }
+      ]
+    }
+  },
+  "firstPostKeys": [
+    "id",
+    "status",
+    "caption",
+    "title",
+    "firstComment",
+    "linkUrl",
+    "mediaAssetIds",
+    "scheduledAt",
+    "proposedPublishAt",
+    "publishedAt",
+    "attentionResolvedAt",
+    "createdAt",
+    "updatedAt",
+    "createdVia",
+    "channels"
+  ]
+}
