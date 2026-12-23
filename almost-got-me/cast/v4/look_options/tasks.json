@@ -1,0 +1,65 @@
+{
+ "ref_url": "https://tempfile.redpandaai.co/kieai/223924/agm/ref/cast3d_sheet.jpg",
+ "tasks": {
+  "opt-a": {
+   "taskId": "6cbc9c0ae91d7b8efaf058aacc97e421",
+   "prompt": "Style option A \u2014 SOFT SCULPTED 3D FILM LOOK: high-end soft 3D animated feature film still, sculpted rounded forms, plush matte materials, subsurface glow, soft global illumination, warm key light and cool teal rim light, gentle depth of field, crisp clean render, cinematic and warm. Use the provided reference image for the two characters' identity and colour scheme, then REDESIGN them in a polished, appealing modern cartoon look. Keep these traits fixed: NORA is a confident young woman with a dark hair bun and two gold hair pins, round teal glasses, a teal coat and a mustard-yellow scarf. SLICK is a very tall, thin violet trickster with a big curly hair curl on top of his head, a cream smile mask with red string ties, and a coral bow tie. Both full body, front-facing, standing side by side, appealing rounded shapes, strong readable silhouettes, expressive friendly cartoon faces, clean hands with five fingers. Background: a detailed cozy corner shop at evening \u2014 shelves of colourful snacks and jars, a glowing warm lamp, a window with rain. Soft cinematic lighting, gentle rim light, rich detail. Original character designs only. No text, no lettering, no signs with words, no logos, no watermarks, no frame borders.",
+   "created": "2026-12-23T14:54:15.699987Z",
+   "status": "success",
+   "raw": {
+    "state": "success",
+    "resultJson": "{\"resultUrls\":[\"https://tempfile.aiquickdraw.com/vnp/6cbc9c0ae91d7b8efaf058aacc97e421_0_1798037694.jpeg\"]}",
+    "failMsg": null,
+    "failCode": null,
+    "model": "nano-banana-3",
+    "costTime": 39,
+    "completeTime": 1798037695682,
+    "creditsConsumed": 6.0
+   },
+   "resultUrls": [
+    "https://tempfile.aiquickdraw.com/vnp/6cbc9c0ae91d7b8efaf058aacc97e421_0_1798037694.jpeg"
+   ],
+   "file": "C:\\Users\\Y.CHEHBOUB\\PERSONAL__DO_NOT_TOUCH\\kids-channel\\almost-got-me\\cast\\v4\\look_options\\opt-a.jpg"
+  },
+  "opt-b": {
+   "taskId": "d1b176c03f5349f7207ed868d6bb1986",
+   "prompt": "Style option B \u2014 HAND-PAINTED GOUACHE STORYBOOK 2D: hand-drawn 2D animation with confident dark ink outlines, visible gouache brush texture, warm teal and amber palette, theatrical painted lighting, richly painted detailed shop background, storybook charm. Use the provided reference image for the two characters' identity and colour scheme, then REDESIGN them in a polished, appealing modern cartoon look. Keep these traits fixed: NORA is a confident young woman with a dark hair bun and two gold hair pins, round teal glasses, a teal coat and a mustard-yellow scarf. SLICK is a very tall, thin violet trickster with a big curly hair curl on top of his head, a cream smile mask with red string ties, and a coral bow tie. Both full body, front-facing, standing side by side, appealing rounded shapes, strong readable silhouettes, expressive friendly cartoon faces, clean hands with five fingers. Background: a detailed cozy corner shop at evening \u2014 shelves of colourful snacks and jars, a glowing warm lamp, a window with rain. Soft cinematic lighting, gentle rim light, rich detail. Original character designs only. No text, no lettering, no signs with words, no logos, no watermarks, no frame borders.",
+   "created": "2026-12-23T14:54:16.039387Z",
+   "status": "success",
+   "raw": {
+    "state": "success",
+    "resultJson": "{\"resultUrls\":[\"https://tempfile.aiquickdraw.com/vnp/d1b176c03f5349f7207ed868d6bb1986_0_1798037701.jpeg\"]}",
+    "failMsg": null,
+    "failCode": null,
+    "model": "nano-banana-3",
+    "costTime": 46,
+    "completeTime": 1798037702302,
+    "creditsConsumed": 6.0
+   },
+   "resultUrls": [
+    "https://tempfile.aiquickdraw.com/vnp/d1b176c03f5349f7207ed868d6bb1986_0_1798037701.jpeg"
+   ],
+   "file": "C:\\Users\\Y.CHEHBOUB\\PERSONAL__DO_NOT_TOUCH\\kids-channel\\almost-got-me\\cast\\v4\\look_options\\opt-b.jpg"
+  },
+  "opt-c": {
+   "taskId": "73ddad3821d2bfd79030701d7088520c",
+   "prompt": "Style option C \u2014 MODERN CUT-PAPER COLLAGE CARTOON: layered cut-paper shapes with soft drop shadows, bold geometric silhouettes, limited teal / amber / violet / coral palette, subtle paper grain texture, warm spotlight, a detailed corner shop set built from layered paper shapes, playful graphic design. Use the provided reference image for the two characters' identity and colour scheme, then REDESIGN them in a polished, appealing modern cartoon look. Keep these traits fixed: NORA is a confident young woman with a dark hair bun and two gold hair pins, round teal glasses, a teal coat and a mustard-yellow scarf. SLICK is a very tall, thin violet trickster with a big curly hair curl on top of his head, a cream smile mask with red string ties, and a coral bow tie. Both full body, front-facing, standing side by side, appealing rounded shapes, strong readable silhouettes, expressive friendly cartoon faces, clean hands with five fingers. Background: a detailed cozy corner shop at evening \u2014 shelves of colourful snacks and jars, a glowing warm lamp, a window with rain. Soft cinematic lighting, gentle rim light, rich detail. Original character designs only. No text, no lettering, no signs with words, no logos, no watermarks, no frame borders.",
+   "created": "2026-12-23T14:54:16.333488Z",
+   "status": "success",
+   "raw": {
+    "state": "success",
+    "resultJson": "{\"resultUrls\":[\"https://tempfile.aiquickdraw.com/vnp/73ddad3821d2bfd79030701d7088520c_0_1798037701.jpeg\"]}",
+    "failMsg": null,
+    "failCode": null,
+    "model": "nano-banana-3",
+    "costTime": 45,
+    "completeTime": 1798037701730,
+    "creditsConsumed": 6.0
+   },
+   "resultUrls": [
+    "https://tempfile.aiquickdraw.com/vnp/73ddad3821d2bfd79030701d7088520c_0_1798037701.jpeg"
+   ],
+   "file": "C:\\Users\\Y.CHEHBOUB\\PERSONAL__DO_NOT_TOUCH\\kids-channel\\almost-got-me\\cast\\v4\\look_options\\opt-c.jpg"
+  }
+ }
+}

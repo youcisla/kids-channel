@@ -1,1 +1,4 @@
 date_utc,episode,stage,tool,model,units,unit_type,unit_cost_usd,amount_usd,request_id,status,notes
+2026-12-23T14:55:11Z,look-options,gate-a-look,kie.ai,nano-banana-3,1,image-2K,0.03,0.03,6cbc9c0ae91d7b8efaf058aacc97e421,success,"Gate A look opt-a; ref cast3d_sheet.jpg; 6 credits at ~$0.005"
+2026-12-23T14:55:11Z,look-options,gate-a-look,kie.ai,nano-banana-3,1,image-2K,0.03,0.03,d1b176c03f5349f7207ed868d6bb1986,success,"Gate A look opt-b; ref cast3d_sheet.jpg; 6 credits at ~$0.005"
+2026-12-23T14:55:11Z,look-options,gate-a-look,kie.ai,nano-banana-3,1,image-2K,0.03,0.03,73ddad3821d2bfd79030701d7088520c,success,"Gate A look opt-c; ref cast3d_sheet.jpg; 6 credits at ~$0.005"
