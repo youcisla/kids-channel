@@ -1,0 +1,291 @@
+{
+  "at": "2026-12-23T12:55:44.846Z",
+  "platform": "youtube",
+  "postId": "9505f219-0b08-4700-87db-30fc8f06ca46",
+  "from": "2026-12-26T21:00:00.000Z",
+  "to": "2026-12-25T22:00:00+01:00",
+  "before": {
+    "status": "scheduled",
+    "scheduledAt": "2026-12-26T21:00:00.000Z",
+    "mediaAssetIds": [
+      "3214604d-c96e-4dcb-9b2d-6a9e2ad0a2a6"
+    ]
+  },
+  "cancel": {
+    "post": {
+      "id": "9505f219-0b08-4700-87db-30fc8f06ca46",
+      "status": "draft",
+      "caption": "\"Grandma, it's me. I'm in trouble. Please send money... don't tell Mum.\" It sounds like a panicked grandchild — but notice the pattern: panic, secrecy, and money right now.\n\nThe caller may never say which grandchild they are; they wait for you to guess a name. And software can copy a real voice from a short recording, so sounding right isn't proof anymore.\n\nHang up. Call that person on their usual number, or ring someone else in the family. Even better: agree a safe word today, before you ever need it.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSources: U.S. FTC Consumer Advice — \"Grandpa, I need your help!\" How to spot and avoid grandkid scams (https://consumer.ftc.gov/consumer-alerts/2026/11/grandpa-i-need-your-help-how-spot-and-avoid-grandkid-scams) and \"Scammers use AI to enhance their family emergency schemes\" (https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes). Shared family safe-word guidance: FBI Elder Fraud (https://www.fbi.gov/how-we-can-help-you/common-frauds-and-scams/elder-fraud). Accessed 23 Dec 2026.\n\n#AlmostGotMe #Shorts #ScamAwareness #FamilyEmergencyScam",
+      "title": "A 'Grandkid' Call Asking for Money? Don't Trust the Voice | Almost Got Me #Shorts",
+      "firstComment": null,
+      "linkUrl": null,
+      "mediaAssetIds": [
+        "3214604d-c96e-4dcb-9b2d-6a9e2ad0a2a6"
+      ],
+      "scheduledAt": null,
+      "proposedPublishAt": null,
+      "publishedAt": null,
+      "attentionResolvedAt": null,
+      "createdAt": "2026-12-22T23:51:34.333Z",
+      "updatedAt": "2026-12-23T12:55:45.384Z",
+      "createdVia": {
+        "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+        "name": "Claude Code kids-channel"
+      },
+      "channels": [
+        {
+          "accountId": "5bfaf9bb-2c5e-42b7-8864-7e6221a97212",
+          "platform": "youtube",
+          "handle": "WonderSprouts",
+          "status": "draft",
+          "scheduledAt": null,
+          "publishedAt": null,
+          "url": null,
+          "error": null,
+          "warnings": [],
+          "queuePosition": null,
+          "queueId": null,
+          "caption": "\"Grandma, it's me. I'm in trouble. Please send money... don't tell Mum.\" It sounds like a panicked grandchild — but notice the pattern: panic, secrecy, and money right now.\n\nThe caller may never say which grandchild they are; they wait for you to guess a name. And software can copy a real voice from a short recording, so sounding right isn't proof anymore.\n\nHang up. Call that person on their usual number, or ring someone else in the family. Even better: agree a safe word today, before you ever need it.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSources: U.S. FTC Consumer Advice — \"Grandpa, I need your help!\" How to spot and avoid grandkid scams (https://consumer.ftc.gov/consumer-alerts/2026/11/grandpa-i-need-your-help-how-spot-and-avoid-grandkid-scams) and \"Scammers use AI to enhance their family emergency schemes\" (https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes). Shared family safe-word guidance: FBI Elder Fraud (https://www.fbi.gov/how-we-can-help-you/common-frauds-and-scams/elder-fraud). Accessed 23 Dec 2026.\n\n#AlmostGotMe #Shorts #ScamAwareness #FamilyEmergencyScam",
+          "title": "A 'Grandkid' Call Asking for Money? Don't Trust the Voice | Almost Got Me #Shorts",
+          "firstComment": null,
+          "boardId": null,
+          "options": {
+            "youtube": {
+              "privacyStatus": "public",
+              "madeForKids": false,
+              "containsSyntheticMedia": true,
+              "tags": [
+                "almost got me",
+                "scam awareness",
+                "family emergency scam",
+                "grandparent scam",
+                "voice cloning scam",
+                "ai voice scam",
+                "fake grandkid call",
+                "safe word",
+                "consumer protection",
+                "ftc consumer advice",
+                "scam explained",
+                "money traps",
+                "animated explainer",
+                "shorts"
+              ],
+              "categoryId": "27",
+              "thumbnail": {
+                "assetId": "822e6fb3-9f9f-4832-9e0e-545ff742fde4"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "routed": "draft"
+  },
+  "update": {
+    "post": {
+      "id": "9505f219-0b08-4700-87db-30fc8f06ca46",
+      "status": "draft",
+      "caption": "\"Grandma, it's me. I'm in trouble. Please send money... don't tell Mum.\" It sounds like a panicked grandchild — but notice the pattern: panic, secrecy, and money right now.\n\nThe caller may never say which grandchild they are; they wait for you to guess a name. And software can copy a real voice from a short recording, so sounding right isn't proof anymore.\n\nHang up. Call that person on their usual number, or ring someone else in the family. Even better: agree a safe word today, before you ever need it.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSources: U.S. FTC Consumer Advice — \"Grandpa, I need your help!\" How to spot and avoid grandkid scams (https://consumer.ftc.gov/consumer-alerts/2026/11/grandpa-i-need-your-help-how-spot-and-avoid-grandkid-scams) and \"Scammers use AI to enhance their family emergency schemes\" (https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes). Shared family safe-word guidance: FBI Elder Fraud (https://www.fbi.gov/how-we-can-help-you/common-frauds-and-scams/elder-fraud). Accessed 23 Dec 2026.\n\n#AlmostGotMe #Shorts #ScamAwareness #FamilyEmergencyScam",
+      "title": "A 'Grandkid' Call Asking for Money? Don't Trust the Voice | Almost Got Me #Shorts",
+      "firstComment": null,
+      "linkUrl": null,
+      "mediaAssetIds": [
+        "3214604d-c96e-4dcb-9b2d-6a9e2ad0a2a6"
+      ],
+      "scheduledAt": null,
+      "proposedPublishAt": null,
+      "publishedAt": null,
+      "attentionResolvedAt": null,
+      "createdAt": "2026-12-22T23:51:34.333Z",
+      "updatedAt": "2026-12-23T12:55:45.814Z",
+      "createdVia": {
+        "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+        "name": "Claude Code kids-channel"
+      },
+      "channels": [
+        {
+          "accountId": "5bfaf9bb-2c5e-42b7-8864-7e6221a97212",
+          "platform": "youtube",
+          "handle": "WonderSprouts",
+          "status": "draft",
+          "scheduledAt": null,
+          "publishedAt": null,
+          "url": null,
+          "error": null,
+          "warnings": [],
+          "queuePosition": null,
+          "queueId": null,
+          "caption": "\"Grandma, it's me. I'm in trouble. Please send money... don't tell Mum.\" It sounds like a panicked grandchild — but notice the pattern: panic, secrecy, and money right now.\n\nThe caller may never say which grandchild they are; they wait for you to guess a name. And software can copy a real voice from a short recording, so sounding right isn't proof anymore.\n\nHang up. Call that person on their usual number, or ring someone else in the family. Even better: agree a safe word today, before you ever need it.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSources: U.S. FTC Consumer Advice — \"Grandpa, I need your help!\" How to spot and avoid grandkid scams (https://consumer.ftc.gov/consumer-alerts/2026/11/grandpa-i-need-your-help-how-spot-and-avoid-grandkid-scams) and \"Scammers use AI to enhance their family emergency schemes\" (https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes). Shared family safe-word guidance: FBI Elder Fraud (https://www.fbi.gov/how-we-can-help-you/common-frauds-and-scams/elder-fraud). Accessed 23 Dec 2026.\n\n#AlmostGotMe #Shorts #ScamAwareness #FamilyEmergencyScam",
+          "title": "A 'Grandkid' Call Asking for Money? Don't Trust the Voice | Almost Got Me #Shorts",
+          "firstComment": null,
+          "boardId": null,
+          "options": {
+            "youtube": {
+              "privacyStatus": "public",
+              "madeForKids": false,
+              "containsSyntheticMedia": true,
+              "tags": [
+                "almost got me",
+                "scam awareness",
+                "family emergency scam",
+                "grandparent scam",
+                "voice cloning scam",
+                "ai voice scam",
+                "fake grandkid call",
+                "safe word",
+                "consumer protection",
+                "ftc consumer advice",
+                "scam explained",
+                "money traps",
+                "animated explainer",
+                "shorts"
+              ],
+              "categoryId": "27",
+              "thumbnail": {
+                "assetId": "822e6fb3-9f9f-4832-9e0e-545ff742fde4"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "routed": "draft"
+  },
+  "schedule": {
+    "post": {
+      "id": "9505f219-0b08-4700-87db-30fc8f06ca46",
+      "status": "scheduled",
+      "caption": "\"Grandma, it's me. I'm in trouble. Please send money... don't tell Mum.\" It sounds like a panicked grandchild — but notice the pattern: panic, secrecy, and money right now.\n\nThe caller may never say which grandchild they are; they wait for you to guess a name. And software can copy a real voice from a short recording, so sounding right isn't proof anymore.\n\nHang up. Call that person on their usual number, or ring someone else in the family. Even better: agree a safe word today, before you ever need it.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSources: U.S. FTC Consumer Advice — \"Grandpa, I need your help!\" How to spot and avoid grandkid scams (https://consumer.ftc.gov/consumer-alerts/2026/11/grandpa-i-need-your-help-how-spot-and-avoid-grandkid-scams) and \"Scammers use AI to enhance their family emergency schemes\" (https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes). Shared family safe-word guidance: FBI Elder Fraud (https://www.fbi.gov/how-we-can-help-you/common-frauds-and-scams/elder-fraud). Accessed 23 Dec 2026.\n\n#AlmostGotMe #Shorts #ScamAwareness #FamilyEmergencyScam",
+      "title": "A 'Grandkid' Call Asking for Money? Don't Trust the Voice | Almost Got Me #Shorts",
+      "firstComment": null,
+      "linkUrl": null,
+      "mediaAssetIds": [
+        "3214604d-c96e-4dcb-9b2d-6a9e2ad0a2a6"
+      ],
+      "scheduledAt": "2026-12-25T21:00:00.000Z",
+      "proposedPublishAt": null,
+      "publishedAt": null,
+      "attentionResolvedAt": null,
+      "createdAt": "2026-12-22T23:51:34.333Z",
+      "updatedAt": "2026-12-23T12:55:46.935Z",
+      "createdVia": {
+        "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+        "name": "Claude Code kids-channel"
+      },
+      "channels": [
+        {
+          "accountId": "5bfaf9bb-2c5e-42b7-8864-7e6221a97212",
+          "platform": "youtube",
+          "handle": "WonderSprouts",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-25T21:00:00.000Z",
+          "publishedAt": null,
+          "url": null,
+          "error": null,
+          "warnings": [],
+          "queuePosition": null,
+          "queueId": null,
+          "caption": "\"Grandma, it's me. I'm in trouble. Please send money... don't tell Mum.\" It sounds like a panicked grandchild — but notice the pattern: panic, secrecy, and money right now.\n\nThe caller may never say which grandchild they are; they wait for you to guess a name. And software can copy a real voice from a short recording, so sounding right isn't proof anymore.\n\nHang up. Call that person on their usual number, or ring someone else in the family. Even better: agree a safe word today, before you ever need it.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSources: U.S. FTC Consumer Advice — \"Grandpa, I need your help!\" How to spot and avoid grandkid scams (https://consumer.ftc.gov/consumer-alerts/2026/11/grandpa-i-need-your-help-how-spot-and-avoid-grandkid-scams) and \"Scammers use AI to enhance their family emergency schemes\" (https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes). Shared family safe-word guidance: FBI Elder Fraud (https://www.fbi.gov/how-we-can-help-you/common-frauds-and-scams/elder-fraud). Accessed 23 Dec 2026.\n\n#AlmostGotMe #Shorts #ScamAwareness #FamilyEmergencyScam",
+          "title": "A 'Grandkid' Call Asking for Money? Don't Trust the Voice | Almost Got Me #Shorts",
+          "firstComment": null,
+          "boardId": null,
+          "options": {
+            "youtube": {
+              "privacyStatus": "public",
+              "madeForKids": false,
+              "containsSyntheticMedia": true,
+              "tags": [
+                "almost got me",
+                "scam awareness",
+                "family emergency scam",
+                "grandparent scam",
+                "voice cloning scam",
+                "ai voice scam",
+                "fake grandkid call",
+                "safe word",
+                "consumer protection",
+                "ftc consumer advice",
+                "scam explained",
+                "money traps",
+                "animated explainer",
+                "shorts"
+              ],
+              "categoryId": "27",
+              "thumbnail": {
+                "assetId": "822e6fb3-9f9f-4832-9e0e-545ff742fde4"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "routed": "enacted"
+  },
+  "readback": {
+    "id": "9505f219-0b08-4700-87db-30fc8f06ca46",
+    "status": "scheduled",
+    "caption": "\"Grandma, it's me. I'm in trouble. Please send money... don't tell Mum.\" It sounds like a panicked grandchild — but notice the pattern: panic, secrecy, and money right now.\n\nThe caller may never say which grandchild they are; they wait for you to guess a name. And software can copy a real voice from a short recording, so sounding right isn't proof anymore.\n\nHang up. Call that person on their usual number, or ring someone else in the family. Even better: agree a safe word today, before you ever need it.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSources: U.S. FTC Consumer Advice — \"Grandpa, I need your help!\" How to spot and avoid grandkid scams (https://consumer.ftc.gov/consumer-alerts/2026/11/grandpa-i-need-your-help-how-spot-and-avoid-grandkid-scams) and \"Scammers use AI to enhance their family emergency schemes\" (https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes). Shared family safe-word guidance: FBI Elder Fraud (https://www.fbi.gov/how-we-can-help-you/common-frauds-and-scams/elder-fraud). Accessed 23 Dec 2026.\n\n#AlmostGotMe #Shorts #ScamAwareness #FamilyEmergencyScam",
+    "title": "A 'Grandkid' Call Asking for Money? Don't Trust the Voice | Almost Got Me #Shorts",
+    "firstComment": null,
+    "linkUrl": null,
+    "mediaAssetIds": [
+      "3214604d-c96e-4dcb-9b2d-6a9e2ad0a2a6"
+    ],
+    "scheduledAt": "2026-12-25T21:00:00.000Z",
+    "proposedPublishAt": null,
+    "publishedAt": null,
+    "attentionResolvedAt": null,
+    "createdAt": "2026-12-22T23:51:34.333Z",
+    "updatedAt": "2026-12-23T12:55:46.935Z",
+    "createdVia": {
+      "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+      "name": "Claude Code kids-channel"
+    },
+    "channels": [
+      {
+        "accountId": "5bfaf9bb-2c5e-42b7-8864-7e6221a97212",
+        "platform": "youtube",
+        "handle": "WonderSprouts",
+        "status": "scheduled",
+        "scheduledAt": "2026-12-25T21:00:00.000Z",
+        "publishedAt": null,
+        "url": null,
+        "error": null,
+        "warnings": [],
+        "queuePosition": null,
+        "queueId": null,
+        "caption": "\"Grandma, it's me. I'm in trouble. Please send money... don't tell Mum.\" It sounds like a panicked grandchild — but notice the pattern: panic, secrecy, and money right now.\n\nThe caller may never say which grandchild they are; they wait for you to guess a name. And software can copy a real voice from a short recording, so sounding right isn't proof anymore.\n\nHang up. Call that person on their usual number, or ring someone else in the family. Even better: agree a safe word today, before you ever need it.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSources: U.S. FTC Consumer Advice — \"Grandpa, I need your help!\" How to spot and avoid grandkid scams (https://consumer.ftc.gov/consumer-alerts/2026/11/grandpa-i-need-your-help-how-spot-and-avoid-grandkid-scams) and \"Scammers use AI to enhance their family emergency schemes\" (https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes). Shared family safe-word guidance: FBI Elder Fraud (https://www.fbi.gov/how-we-can-help-you/common-frauds-and-scams/elder-fraud). Accessed 23 Dec 2026.\n\n#AlmostGotMe #Shorts #ScamAwareness #FamilyEmergencyScam",
+        "title": "A 'Grandkid' Call Asking for Money? Don't Trust the Voice | Almost Got Me #Shorts",
+        "firstComment": null,
+        "boardId": null,
+        "options": {
+          "youtube": {
+            "privacyStatus": "public",
+            "madeForKids": false,
+            "containsSyntheticMedia": true,
+            "tags": [
+              "almost got me",
+              "scam awareness",
+              "family emergency scam",
+              "grandparent scam",
+              "voice cloning scam",
+              "ai voice scam",
+              "fake grandkid call",
+              "safe word",
+              "consumer protection",
+              "ftc consumer advice",
+              "scam explained",
+              "money traps",
+              "animated explainer",
+              "shorts"
+            ],
+            "categoryId": "27",
+            "thumbnail": {
+              "assetId": "822e6fb3-9f9f-4832-9e0e-545ff742fde4"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

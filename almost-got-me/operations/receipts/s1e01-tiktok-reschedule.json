@@ -1,0 +1,239 @@
+{
+  "at": "2026-12-23T12:55:09.227Z",
+  "platform": "tiktok",
+  "postId": "6a930d2f-3f5a-436f-bbb5-43cf9292a04f",
+  "from": "2026-12-24T18:00:00.000Z",
+  "to": "2026-12-23T19:00:00+01:00",
+  "before": {
+    "status": "scheduled",
+    "scheduledAt": "2026-12-24T18:00:00.000Z",
+    "mediaAssetIds": [
+      "07b8e4d3-7be1-4161-ba6d-649b69c59e81"
+    ]
+  },
+  "cancel": {
+    "post": {
+      "id": "6a930d2f-3f5a-436f-bbb5-43cf9292a04f",
+      "status": "draft",
+      "caption": "POV: a text says your parcel is stuck and asks for a tiny fee.\n\nThey didn't know you were waiting for a delivery — they sent the same message to thousands of people. Don't tap the link. Open the carrier's own app or type their website yourself.\n\nSource: U.S. FTC Consumer Advice — \"Think that text message is from USPS? It could be a scam\" (https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam). Accessed 23 Dec 2026. Educational only.\n\n#AlmostGotMe #ScamAwareness #Smishing #DeliveryScam #ScamTok",
+      "title": null,
+      "firstComment": null,
+      "linkUrl": null,
+      "mediaAssetIds": [
+        "07b8e4d3-7be1-4161-ba6d-649b69c59e81"
+      ],
+      "scheduledAt": null,
+      "proposedPublishAt": null,
+      "publishedAt": null,
+      "attentionResolvedAt": null,
+      "createdAt": "2026-12-22T22:50:41.707Z",
+      "updatedAt": "2026-12-23T12:55:09.810Z",
+      "createdVia": {
+        "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+        "name": "Claude Code kids-channel"
+      },
+      "channels": [
+        {
+          "accountId": "0c9351b6-4005-4c84-87b9-08bf54c27b22",
+          "platform": "tiktok",
+          "handle": "WonderSprouts",
+          "status": "draft",
+          "scheduledAt": null,
+          "publishedAt": null,
+          "url": null,
+          "error": null,
+          "warnings": [],
+          "queuePosition": null,
+          "queueId": null,
+          "caption": "POV: a text says your parcel is stuck and asks for a tiny fee.\n\nThey didn't know you were waiting for a delivery — they sent the same message to thousands of people. Don't tap the link. Open the carrier's own app or type their website yourself.\n\nSource: U.S. FTC Consumer Advice — \"Think that text message is from USPS? It could be a scam\" (https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam). Accessed 23 Dec 2026. Educational only.\n\n#AlmostGotMe #ScamAwareness #Smishing #DeliveryScam #ScamTok",
+          "title": null,
+          "firstComment": null,
+          "boardId": null,
+          "options": {
+            "tiktok": {
+              "privacyLevel": "PUBLIC_TO_EVERYONE",
+              "allowComment": true,
+              "allowDuet": true,
+              "allowStitch": true,
+              "disclose": false,
+              "brandOrganic": false,
+              "brandContent": false,
+              "aiGenerated": true,
+              "coverMs": 59000,
+              "autoAddMusic": false
+            }
+          }
+        }
+      ]
+    },
+    "routed": "draft"
+  },
+  "update": {
+    "post": {
+      "id": "6a930d2f-3f5a-436f-bbb5-43cf9292a04f",
+      "status": "draft",
+      "caption": "POV: a text says your parcel is stuck and asks for a tiny fee.\n\nThey didn't know you were waiting for a delivery — they sent the same message to thousands of people. Don't tap the link. Open the carrier's own app or type their website yourself.\n\nSource: U.S. FTC Consumer Advice — \"Think that text message is from USPS? It could be a scam\" (https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam). Accessed 23 Dec 2026. Educational only.\n\n#AlmostGotMe #ScamAwareness #Smishing #DeliveryScam #ScamTok",
+      "title": null,
+      "firstComment": null,
+      "linkUrl": null,
+      "mediaAssetIds": [
+        "07b8e4d3-7be1-4161-ba6d-649b69c59e81"
+      ],
+      "scheduledAt": null,
+      "proposedPublishAt": null,
+      "publishedAt": null,
+      "attentionResolvedAt": null,
+      "createdAt": "2026-12-22T22:50:41.707Z",
+      "updatedAt": "2026-12-23T12:55:10.317Z",
+      "createdVia": {
+        "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+        "name": "Claude Code kids-channel"
+      },
+      "channels": [
+        {
+          "accountId": "0c9351b6-4005-4c84-87b9-08bf54c27b22",
+          "platform": "tiktok",
+          "handle": "WonderSprouts",
+          "status": "draft",
+          "scheduledAt": null,
+          "publishedAt": null,
+          "url": null,
+          "error": null,
+          "warnings": [],
+          "queuePosition": null,
+          "queueId": null,
+          "caption": "POV: a text says your parcel is stuck and asks for a tiny fee.\n\nThey didn't know you were waiting for a delivery — they sent the same message to thousands of people. Don't tap the link. Open the carrier's own app or type their website yourself.\n\nSource: U.S. FTC Consumer Advice — \"Think that text message is from USPS? It could be a scam\" (https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam). Accessed 23 Dec 2026. Educational only.\n\n#AlmostGotMe #ScamAwareness #Smishing #DeliveryScam #ScamTok",
+          "title": null,
+          "firstComment": null,
+          "boardId": null,
+          "options": {
+            "tiktok": {
+              "privacyLevel": "PUBLIC_TO_EVERYONE",
+              "allowComment": true,
+              "allowDuet": true,
+              "allowStitch": true,
+              "disclose": false,
+              "brandOrganic": false,
+              "brandContent": false,
+              "aiGenerated": true,
+              "coverMs": 59000,
+              "autoAddMusic": false
+            }
+          }
+        }
+      ]
+    },
+    "routed": "draft"
+  },
+  "schedule": {
+    "post": {
+      "id": "6a930d2f-3f5a-436f-bbb5-43cf9292a04f",
+      "status": "scheduled",
+      "caption": "POV: a text says your parcel is stuck and asks for a tiny fee.\n\nThey didn't know you were waiting for a delivery — they sent the same message to thousands of people. Don't tap the link. Open the carrier's own app or type their website yourself.\n\nSource: U.S. FTC Consumer Advice — \"Think that text message is from USPS? It could be a scam\" (https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam). Accessed 23 Dec 2026. Educational only.\n\n#AlmostGotMe #ScamAwareness #Smishing #DeliveryScam #ScamTok",
+      "title": null,
+      "firstComment": null,
+      "linkUrl": null,
+      "mediaAssetIds": [
+        "07b8e4d3-7be1-4161-ba6d-649b69c59e81"
+      ],
+      "scheduledAt": "2026-12-23T18:00:00.000Z",
+      "proposedPublishAt": null,
+      "publishedAt": null,
+      "attentionResolvedAt": null,
+      "createdAt": "2026-12-22T22:50:41.707Z",
+      "updatedAt": "2026-12-23T12:55:12.047Z",
+      "createdVia": {
+        "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+        "name": "Claude Code kids-channel"
+      },
+      "channels": [
+        {
+          "accountId": "0c9351b6-4005-4c84-87b9-08bf54c27b22",
+          "platform": "tiktok",
+          "handle": "WonderSprouts",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-23T18:00:00.000Z",
+          "publishedAt": null,
+          "url": null,
+          "error": null,
+          "warnings": [],
+          "queuePosition": null,
+          "queueId": null,
+          "caption": "POV: a text says your parcel is stuck and asks for a tiny fee.\n\nThey didn't know you were waiting for a delivery — they sent the same message to thousands of people. Don't tap the link. Open the carrier's own app or type their website yourself.\n\nSource: U.S. FTC Consumer Advice — \"Think that text message is from USPS? It could be a scam\" (https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam). Accessed 23 Dec 2026. Educational only.\n\n#AlmostGotMe #ScamAwareness #Smishing #DeliveryScam #ScamTok",
+          "title": null,
+          "firstComment": null,
+          "boardId": null,
+          "options": {
+            "tiktok": {
+              "privacyLevel": "PUBLIC_TO_EVERYONE",
+              "allowComment": true,
+              "allowDuet": true,
+              "allowStitch": true,
+              "disclose": false,
+              "brandOrganic": false,
+              "brandContent": false,
+              "aiGenerated": true,
+              "coverMs": 59000,
+              "autoAddMusic": false
+            }
+          }
+        }
+      ]
+    },
+    "routed": "enacted"
+  },
+  "readback": {
+    "id": "6a930d2f-3f5a-436f-bbb5-43cf9292a04f",
+    "status": "scheduled",
+    "caption": "POV: a text says your parcel is stuck and asks for a tiny fee.\n\nThey didn't know you were waiting for a delivery — they sent the same message to thousands of people. Don't tap the link. Open the carrier's own app or type their website yourself.\n\nSource: U.S. FTC Consumer Advice — \"Think that text message is from USPS? It could be a scam\" (https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam). Accessed 23 Dec 2026. Educational only.\n\n#AlmostGotMe #ScamAwareness #Smishing #DeliveryScam #ScamTok",
+    "title": null,
+    "firstComment": null,
+    "linkUrl": null,
+    "mediaAssetIds": [
+      "07b8e4d3-7be1-4161-ba6d-649b69c59e81"
+    ],
+    "scheduledAt": "2026-12-23T18:00:00.000Z",
+    "proposedPublishAt": null,
+    "publishedAt": null,
+    "attentionResolvedAt": null,
+    "createdAt": "2026-12-22T22:50:41.707Z",
+    "updatedAt": "2026-12-23T12:55:12.047Z",
+    "createdVia": {
+      "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+      "name": "Claude Code kids-channel"
+    },
+    "channels": [
+      {
+        "accountId": "0c9351b6-4005-4c84-87b9-08bf54c27b22",
+        "platform": "tiktok",
+        "handle": "WonderSprouts",
+        "status": "scheduled",
+        "scheduledAt": "2026-12-23T18:00:00.000Z",
+        "publishedAt": null,
+        "url": null,
+        "error": null,
+        "warnings": [],
+        "queuePosition": null,
+        "queueId": null,
+        "caption": "POV: a text says your parcel is stuck and asks for a tiny fee.\n\nThey didn't know you were waiting for a delivery — they sent the same message to thousands of people. Don't tap the link. Open the carrier's own app or type their website yourself.\n\nSource: U.S. FTC Consumer Advice — \"Think that text message is from USPS? It could be a scam\" (https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam). Accessed 23 Dec 2026. Educational only.\n\n#AlmostGotMe #ScamAwareness #Smishing #DeliveryScam #ScamTok",
+        "title": null,
+        "firstComment": null,
+        "boardId": null,
+        "options": {
+          "tiktok": {
+            "privacyLevel": "PUBLIC_TO_EVERYONE",
+            "allowComment": true,
+            "allowDuet": true,
+            "allowStitch": true,
+            "disclose": false,
+            "brandOrganic": false,
+            "brandContent": false,
+            "aiGenerated": true,
+            "coverMs": 59000,
+            "autoAddMusic": false
+          }
+        }
+      }
+    ]
+  }
+}

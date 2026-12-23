@@ -1,0 +1,207 @@
+{
+  "at": "2026-12-23T12:55:40.234Z",
+  "platform": "instagram",
+  "postId": "2a10ab81-4269-439e-8521-5e034e19e9b8",
+  "from": "2026-12-26T17:00:00.000Z",
+  "to": "2026-12-25T18:00:00+01:00",
+  "before": {
+    "status": "scheduled",
+    "scheduledAt": "2026-12-26T17:00:00.000Z",
+    "mediaAssetIds": [
+      "3214604d-c96e-4dcb-9b2d-6a9e2ad0a2a6"
+    ]
+  },
+  "cancel": {
+    "post": {
+      "id": "2a10ab81-4269-439e-8521-5e034e19e9b8",
+      "status": "draft",
+      "caption": "“Grandma, it's me. I'm in trouble. Please send money… don't tell Mum.”\n\nPanic + secrecy + money right now = three things that stop you from checking. The caller may wait for you to guess a name, and software can copy a real voice from a short recording.\n\nHang up. Call that person on their usual number, or ring someone else in the family. Agree a safe word today.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — grandkid scams & AI family-emergency schemes (consumer.ftc.gov); FBI Elder Fraud. Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #VoiceCloningScam #FamilyEmergencyScam #ConsumerTips",
+      "title": null,
+      "firstComment": null,
+      "linkUrl": null,
+      "mediaAssetIds": [
+        "3214604d-c96e-4dcb-9b2d-6a9e2ad0a2a6"
+      ],
+      "scheduledAt": null,
+      "proposedPublishAt": null,
+      "publishedAt": null,
+      "attentionResolvedAt": null,
+      "createdAt": "2026-12-22T23:51:31.414Z",
+      "updatedAt": "2026-12-23T12:55:40.766Z",
+      "createdVia": {
+        "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+        "name": "Claude Code kids-channel"
+      },
+      "channels": [
+        {
+          "accountId": "a008b60e-c274-418d-b21c-70bd9c9ee86f",
+          "platform": "instagram",
+          "handle": "daily_news_003",
+          "status": "draft",
+          "scheduledAt": null,
+          "publishedAt": null,
+          "url": null,
+          "error": null,
+          "warnings": [],
+          "queuePosition": null,
+          "queueId": null,
+          "caption": "“Grandma, it's me. I'm in trouble. Please send money… don't tell Mum.”\n\nPanic + secrecy + money right now = three things that stop you from checking. The caller may wait for you to guess a name, and software can copy a real voice from a short recording.\n\nHang up. Call that person on their usual number, or ring someone else in the family. Agree a safe word today.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — grandkid scams & AI family-emergency schemes (consumer.ftc.gov); FBI Elder Fraud. Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #VoiceCloningScam #FamilyEmergencyScam #ConsumerTips",
+          "title": null,
+          "firstComment": null,
+          "boardId": null,
+          "options": {
+            "instagram": {
+              "aiGenerated": true,
+              "publishAs": "feed"
+            }
+          }
+        }
+      ]
+    },
+    "routed": "draft"
+  },
+  "update": {
+    "post": {
+      "id": "2a10ab81-4269-439e-8521-5e034e19e9b8",
+      "status": "draft",
+      "caption": "“Grandma, it's me. I'm in trouble. Please send money… don't tell Mum.”\n\nPanic + secrecy + money right now = three things that stop you from checking. The caller may wait for you to guess a name, and software can copy a real voice from a short recording.\n\nHang up. Call that person on their usual number, or ring someone else in the family. Agree a safe word today.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — grandkid scams & AI family-emergency schemes (consumer.ftc.gov); FBI Elder Fraud. Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #VoiceCloningScam #FamilyEmergencyScam #ConsumerTips",
+      "title": null,
+      "firstComment": null,
+      "linkUrl": null,
+      "mediaAssetIds": [
+        "3214604d-c96e-4dcb-9b2d-6a9e2ad0a2a6"
+      ],
+      "scheduledAt": null,
+      "proposedPublishAt": null,
+      "publishedAt": null,
+      "attentionResolvedAt": null,
+      "createdAt": "2026-12-22T23:51:31.414Z",
+      "updatedAt": "2026-12-23T12:55:41.128Z",
+      "createdVia": {
+        "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+        "name": "Claude Code kids-channel"
+      },
+      "channels": [
+        {
+          "accountId": "a008b60e-c274-418d-b21c-70bd9c9ee86f",
+          "platform": "instagram",
+          "handle": "daily_news_003",
+          "status": "draft",
+          "scheduledAt": null,
+          "publishedAt": null,
+          "url": null,
+          "error": null,
+          "warnings": [],
+          "queuePosition": null,
+          "queueId": null,
+          "caption": "“Grandma, it's me. I'm in trouble. Please send money… don't tell Mum.”\n\nPanic + secrecy + money right now = three things that stop you from checking. The caller may wait for you to guess a name, and software can copy a real voice from a short recording.\n\nHang up. Call that person on their usual number, or ring someone else in the family. Agree a safe word today.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — grandkid scams & AI family-emergency schemes (consumer.ftc.gov); FBI Elder Fraud. Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #VoiceCloningScam #FamilyEmergencyScam #ConsumerTips",
+          "title": null,
+          "firstComment": null,
+          "boardId": null,
+          "options": {
+            "instagram": {
+              "aiGenerated": true,
+              "publishAs": "feed"
+            }
+          }
+        }
+      ]
+    },
+    "routed": "draft"
+  },
+  "schedule": {
+    "post": {
+      "id": "2a10ab81-4269-439e-8521-5e034e19e9b8",
+      "status": "scheduled",
+      "caption": "“Grandma, it's me. I'm in trouble. Please send money… don't tell Mum.”\n\nPanic + secrecy + money right now = three things that stop you from checking. The caller may wait for you to guess a name, and software can copy a real voice from a short recording.\n\nHang up. Call that person on their usual number, or ring someone else in the family. Agree a safe word today.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — grandkid scams & AI family-emergency schemes (consumer.ftc.gov); FBI Elder Fraud. Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #VoiceCloningScam #FamilyEmergencyScam #ConsumerTips",
+      "title": null,
+      "firstComment": null,
+      "linkUrl": null,
+      "mediaAssetIds": [
+        "3214604d-c96e-4dcb-9b2d-6a9e2ad0a2a6"
+      ],
+      "scheduledAt": "2026-12-25T17:00:00.000Z",
+      "proposedPublishAt": null,
+      "publishedAt": null,
+      "attentionResolvedAt": null,
+      "createdAt": "2026-12-22T23:51:31.414Z",
+      "updatedAt": "2026-12-23T12:55:42.078Z",
+      "createdVia": {
+        "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+        "name": "Claude Code kids-channel"
+      },
+      "channels": [
+        {
+          "accountId": "a008b60e-c274-418d-b21c-70bd9c9ee86f",
+          "platform": "instagram",
+          "handle": "daily_news_003",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-25T17:00:00.000Z",
+          "publishedAt": null,
+          "url": null,
+          "error": null,
+          "warnings": [],
+          "queuePosition": null,
+          "queueId": null,
+          "caption": "“Grandma, it's me. I'm in trouble. Please send money… don't tell Mum.”\n\nPanic + secrecy + money right now = three things that stop you from checking. The caller may wait for you to guess a name, and software can copy a real voice from a short recording.\n\nHang up. Call that person on their usual number, or ring someone else in the family. Agree a safe word today.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — grandkid scams & AI family-emergency schemes (consumer.ftc.gov); FBI Elder Fraud. Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #VoiceCloningScam #FamilyEmergencyScam #ConsumerTips",
+          "title": null,
+          "firstComment": null,
+          "boardId": null,
+          "options": {
+            "instagram": {
+              "aiGenerated": true,
+              "publishAs": "feed"
+            }
+          }
+        }
+      ]
+    },
+    "routed": "enacted"
+  },
+  "readback": {
+    "id": "2a10ab81-4269-439e-8521-5e034e19e9b8",
+    "status": "scheduled",
+    "caption": "“Grandma, it's me. I'm in trouble. Please send money… don't tell Mum.”\n\nPanic + secrecy + money right now = three things that stop you from checking. The caller may wait for you to guess a name, and software can copy a real voice from a short recording.\n\nHang up. Call that person on their usual number, or ring someone else in the family. Agree a safe word today.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — grandkid scams & AI family-emergency schemes (consumer.ftc.gov); FBI Elder Fraud. Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #VoiceCloningScam #FamilyEmergencyScam #ConsumerTips",
+    "title": null,
+    "firstComment": null,
+    "linkUrl": null,
+    "mediaAssetIds": [
+      "3214604d-c96e-4dcb-9b2d-6a9e2ad0a2a6"
+    ],
+    "scheduledAt": "2026-12-25T17:00:00.000Z",
+    "proposedPublishAt": null,
+    "publishedAt": null,
+    "attentionResolvedAt": null,
+    "createdAt": "2026-12-22T23:51:31.414Z",
+    "updatedAt": "2026-12-23T12:55:42.078Z",
+    "createdVia": {
+      "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+      "name": "Claude Code kids-channel"
+    },
+    "channels": [
+      {
+        "accountId": "a008b60e-c274-418d-b21c-70bd9c9ee86f",
+        "platform": "instagram",
+        "handle": "daily_news_003",
+        "status": "scheduled",
+        "scheduledAt": "2026-12-25T17:00:00.000Z",
+        "publishedAt": null,
+        "url": null,
+        "error": null,
+        "warnings": [],
+        "queuePosition": null,
+        "queueId": null,
+        "caption": "“Grandma, it's me. I'm in trouble. Please send money… don't tell Mum.”\n\nPanic + secrecy + money right now = three things that stop you from checking. The caller may wait for you to guess a name, and software can copy a real voice from a short recording.\n\nHang up. Call that person on their usual number, or ring someone else in the family. Agree a safe word today.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — grandkid scams & AI family-emergency schemes (consumer.ftc.gov); FBI Elder Fraud. Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #VoiceCloningScam #FamilyEmergencyScam #ConsumerTips",
+        "title": null,
+        "firstComment": null,
+        "boardId": null,
+        "options": {
+          "instagram": {
+            "aiGenerated": true,
+            "publishAs": "feed"
+          }
+        }
+      }
+    ]
+  }
+}

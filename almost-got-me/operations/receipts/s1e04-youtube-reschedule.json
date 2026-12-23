@@ -1,0 +1,283 @@
+{
+  "at": "2026-12-23T12:55:53.576Z",
+  "platform": "youtube",
+  "postId": "16cd48a7-03f1-48fb-bd80-1af8bf57ea2f",
+  "from": "2026-12-27T21:00:00.000Z",
+  "to": "2026-12-26T22:00:00+01:00",
+  "before": {
+    "status": "scheduled",
+    "scheduledAt": "2026-12-27T21:00:00.000Z",
+    "mediaAssetIds": [
+      "d403bfbf-848b-45e7-9352-7c99324c965f"
+    ]
+  },
+  "cancel": {
+    "post": {
+      "id": "16cd48a7-03f1-48fb-bd80-1af8bf57ea2f",
+      "status": "draft",
+      "caption": "A giant cheque squeezes through Nora's door — with far too many zeros. Slick says he refunded too much and begs her to send the difference back. Should she?\n\nThis is the overpayment fake check scam. A fake cheque can show up in your account before the bank discovers it's fake — sometimes weeks later. The money you send back is real and gone.\n\nDon't send anything. Contact your bank yourself, using the number on your card or statement, and wait until they confirm what actually happened.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nOfficial source: U.S. FTC Consumer Advice — \"How To Spot, Avoid, and Report Fake Check Scams\" (https://consumer.ftc.gov/articles/how-spot-avoid-and-report-fake-check-scams) and \"Selling stuff online? Here's how to avoid a scam\" (https://consumer.ftc.gov/consumer-alerts/2022/07/selling-stuff-online-heres-how-avoid-scam). Accessed 23 Dec 2026.\n\n#AlmostGotMe #Shorts #ScamAwareness #FakeCheckScam",
+      "title": null,
+      "firstComment": null,
+      "linkUrl": null,
+      "mediaAssetIds": [
+        "d403bfbf-848b-45e7-9352-7c99324c965f"
+      ],
+      "scheduledAt": null,
+      "proposedPublishAt": null,
+      "publishedAt": null,
+      "attentionResolvedAt": null,
+      "createdAt": "2026-12-23T01:15:47.981Z",
+      "updatedAt": "2026-12-23T12:55:54.127Z",
+      "createdVia": {
+        "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+        "name": "Claude Code kids-channel"
+      },
+      "channels": [
+        {
+          "accountId": "5bfaf9bb-2c5e-42b7-8864-7e6221a97212",
+          "platform": "youtube",
+          "handle": "WonderSprouts",
+          "status": "draft",
+          "scheduledAt": null,
+          "publishedAt": null,
+          "url": null,
+          "error": null,
+          "warnings": [],
+          "queuePosition": null,
+          "queueId": null,
+          "caption": "A giant cheque squeezes through Nora's door — with far too many zeros. Slick says he refunded too much and begs her to send the difference back. Should she?\n\nThis is the overpayment fake check scam. A fake cheque can show up in your account before the bank discovers it's fake — sometimes weeks later. The money you send back is real and gone.\n\nDon't send anything. Contact your bank yourself, using the number on your card or statement, and wait until they confirm what actually happened.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nOfficial source: U.S. FTC Consumer Advice — \"How To Spot, Avoid, and Report Fake Check Scams\" (https://consumer.ftc.gov/articles/how-spot-avoid-and-report-fake-check-scams) and \"Selling stuff online? Here's how to avoid a scam\" (https://consumer.ftc.gov/consumer-alerts/2022/07/selling-stuff-online-heres-how-avoid-scam). Accessed 23 Dec 2026.\n\n#AlmostGotMe #Shorts #ScamAwareness #FakeCheckScam",
+          "title": "A Fake Cheque With Extra Zeros? The Overpayment Scam | Almost Got Me #Shorts",
+          "firstComment": null,
+          "boardId": null,
+          "options": {
+            "youtube": {
+              "privacyStatus": "public",
+              "madeForKids": false,
+              "containsSyntheticMedia": true,
+              "tags": [
+                "almost got me",
+                "scam awareness",
+                "fake check scam",
+                "overpayment scam",
+                "refund scam",
+                "fake cheque",
+                "consumer protection",
+                "ftc consumer advice",
+                "scam explained",
+                "money traps",
+                "animated explainer",
+                "shorts"
+              ],
+              "categoryId": "27",
+              "thumbnail": {
+                "assetId": "b83da1f1-adf1-49a8-80c6-8c092f2775b7"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "routed": "draft"
+  },
+  "update": {
+    "post": {
+      "id": "16cd48a7-03f1-48fb-bd80-1af8bf57ea2f",
+      "status": "draft",
+      "caption": "A giant cheque squeezes through Nora's door — with far too many zeros. Slick says he refunded too much and begs her to send the difference back. Should she?\n\nThis is the overpayment fake check scam. A fake cheque can show up in your account before the bank discovers it's fake — sometimes weeks later. The money you send back is real and gone.\n\nDon't send anything. Contact your bank yourself, using the number on your card or statement, and wait until they confirm what actually happened.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nOfficial source: U.S. FTC Consumer Advice — \"How To Spot, Avoid, and Report Fake Check Scams\" (https://consumer.ftc.gov/articles/how-spot-avoid-and-report-fake-check-scams) and \"Selling stuff online? Here's how to avoid a scam\" (https://consumer.ftc.gov/consumer-alerts/2022/07/selling-stuff-online-heres-how-avoid-scam). Accessed 23 Dec 2026.\n\n#AlmostGotMe #Shorts #ScamAwareness #FakeCheckScam",
+      "title": "A Fake Cheque With Extra Zeros? The Overpayment Scam | Almost Got Me #Shorts",
+      "firstComment": null,
+      "linkUrl": null,
+      "mediaAssetIds": [
+        "d403bfbf-848b-45e7-9352-7c99324c965f"
+      ],
+      "scheduledAt": null,
+      "proposedPublishAt": null,
+      "publishedAt": null,
+      "attentionResolvedAt": null,
+      "createdAt": "2026-12-23T01:15:47.981Z",
+      "updatedAt": "2026-12-23T12:55:54.449Z",
+      "createdVia": {
+        "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+        "name": "Claude Code kids-channel"
+      },
+      "channels": [
+        {
+          "accountId": "5bfaf9bb-2c5e-42b7-8864-7e6221a97212",
+          "platform": "youtube",
+          "handle": "WonderSprouts",
+          "status": "draft",
+          "scheduledAt": null,
+          "publishedAt": null,
+          "url": null,
+          "error": null,
+          "warnings": [],
+          "queuePosition": null,
+          "queueId": null,
+          "caption": "A giant cheque squeezes through Nora's door — with far too many zeros. Slick says he refunded too much and begs her to send the difference back. Should she?\n\nThis is the overpayment fake check scam. A fake cheque can show up in your account before the bank discovers it's fake — sometimes weeks later. The money you send back is real and gone.\n\nDon't send anything. Contact your bank yourself, using the number on your card or statement, and wait until they confirm what actually happened.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nOfficial source: U.S. FTC Consumer Advice — \"How To Spot, Avoid, and Report Fake Check Scams\" (https://consumer.ftc.gov/articles/how-spot-avoid-and-report-fake-check-scams) and \"Selling stuff online? Here's how to avoid a scam\" (https://consumer.ftc.gov/consumer-alerts/2022/07/selling-stuff-online-heres-how-avoid-scam). Accessed 23 Dec 2026.\n\n#AlmostGotMe #Shorts #ScamAwareness #FakeCheckScam",
+          "title": "A Fake Cheque With Extra Zeros? The Overpayment Scam | Almost Got Me #Shorts",
+          "firstComment": null,
+          "boardId": null,
+          "options": {
+            "youtube": {
+              "privacyStatus": "public",
+              "madeForKids": false,
+              "containsSyntheticMedia": true,
+              "tags": [
+                "almost got me",
+                "scam awareness",
+                "fake check scam",
+                "overpayment scam",
+                "refund scam",
+                "fake cheque",
+                "consumer protection",
+                "ftc consumer advice",
+                "scam explained",
+                "money traps",
+                "animated explainer",
+                "shorts"
+              ],
+              "categoryId": "27",
+              "thumbnail": {
+                "assetId": "b83da1f1-adf1-49a8-80c6-8c092f2775b7"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "routed": "draft"
+  },
+  "schedule": {
+    "post": {
+      "id": "16cd48a7-03f1-48fb-bd80-1af8bf57ea2f",
+      "status": "scheduled",
+      "caption": "A giant cheque squeezes through Nora's door — with far too many zeros. Slick says he refunded too much and begs her to send the difference back. Should she?\n\nThis is the overpayment fake check scam. A fake cheque can show up in your account before the bank discovers it's fake — sometimes weeks later. The money you send back is real and gone.\n\nDon't send anything. Contact your bank yourself, using the number on your card or statement, and wait until they confirm what actually happened.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nOfficial source: U.S. FTC Consumer Advice — \"How To Spot, Avoid, and Report Fake Check Scams\" (https://consumer.ftc.gov/articles/how-spot-avoid-and-report-fake-check-scams) and \"Selling stuff online? Here's how to avoid a scam\" (https://consumer.ftc.gov/consumer-alerts/2022/07/selling-stuff-online-heres-how-avoid-scam). Accessed 23 Dec 2026.\n\n#AlmostGotMe #Shorts #ScamAwareness #FakeCheckScam",
+      "title": "A Fake Cheque With Extra Zeros? The Overpayment Scam | Almost Got Me #Shorts",
+      "firstComment": null,
+      "linkUrl": null,
+      "mediaAssetIds": [
+        "d403bfbf-848b-45e7-9352-7c99324c965f"
+      ],
+      "scheduledAt": "2026-12-26T21:00:00.000Z",
+      "proposedPublishAt": null,
+      "publishedAt": null,
+      "attentionResolvedAt": null,
+      "createdAt": "2026-12-23T01:15:47.981Z",
+      "updatedAt": "2026-12-23T12:55:55.558Z",
+      "createdVia": {
+        "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+        "name": "Claude Code kids-channel"
+      },
+      "channels": [
+        {
+          "accountId": "5bfaf9bb-2c5e-42b7-8864-7e6221a97212",
+          "platform": "youtube",
+          "handle": "WonderSprouts",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-26T21:00:00.000Z",
+          "publishedAt": null,
+          "url": null,
+          "error": null,
+          "warnings": [],
+          "queuePosition": null,
+          "queueId": null,
+          "caption": "A giant cheque squeezes through Nora's door — with far too many zeros. Slick says he refunded too much and begs her to send the difference back. Should she?\n\nThis is the overpayment fake check scam. A fake cheque can show up in your account before the bank discovers it's fake — sometimes weeks later. The money you send back is real and gone.\n\nDon't send anything. Contact your bank yourself, using the number on your card or statement, and wait until they confirm what actually happened.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nOfficial source: U.S. FTC Consumer Advice — \"How To Spot, Avoid, and Report Fake Check Scams\" (https://consumer.ftc.gov/articles/how-spot-avoid-and-report-fake-check-scams) and \"Selling stuff online? Here's how to avoid a scam\" (https://consumer.ftc.gov/consumer-alerts/2022/07/selling-stuff-online-heres-how-avoid-scam). Accessed 23 Dec 2026.\n\n#AlmostGotMe #Shorts #ScamAwareness #FakeCheckScam",
+          "title": "A Fake Cheque With Extra Zeros? The Overpayment Scam | Almost Got Me #Shorts",
+          "firstComment": null,
+          "boardId": null,
+          "options": {
+            "youtube": {
+              "privacyStatus": "public",
+              "madeForKids": false,
+              "containsSyntheticMedia": true,
+              "tags": [
+                "almost got me",
+                "scam awareness",
+                "fake check scam",
+                "overpayment scam",
+                "refund scam",
+                "fake cheque",
+                "consumer protection",
+                "ftc consumer advice",
+                "scam explained",
+                "money traps",
+                "animated explainer",
+                "shorts"
+              ],
+              "categoryId": "27",
+              "thumbnail": {
+                "assetId": "b83da1f1-adf1-49a8-80c6-8c092f2775b7"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "routed": "enacted"
+  },
+  "readback": {
+    "id": "16cd48a7-03f1-48fb-bd80-1af8bf57ea2f",
+    "status": "scheduled",
+    "caption": "A giant cheque squeezes through Nora's door — with far too many zeros. Slick says he refunded too much and begs her to send the difference back. Should she?\n\nThis is the overpayment fake check scam. A fake cheque can show up in your account before the bank discovers it's fake — sometimes weeks later. The money you send back is real and gone.\n\nDon't send anything. Contact your bank yourself, using the number on your card or statement, and wait until they confirm what actually happened.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nOfficial source: U.S. FTC Consumer Advice — \"How To Spot, Avoid, and Report Fake Check Scams\" (https://consumer.ftc.gov/articles/how-spot-avoid-and-report-fake-check-scams) and \"Selling stuff online? Here's how to avoid a scam\" (https://consumer.ftc.gov/consumer-alerts/2022/07/selling-stuff-online-heres-how-avoid-scam). Accessed 23 Dec 2026.\n\n#AlmostGotMe #Shorts #ScamAwareness #FakeCheckScam",
+    "title": "A Fake Cheque With Extra Zeros? The Overpayment Scam | Almost Got Me #Shorts",
+    "firstComment": null,
+    "linkUrl": null,
+    "mediaAssetIds": [
+      "d403bfbf-848b-45e7-9352-7c99324c965f"
+    ],
+    "scheduledAt": "2026-12-26T21:00:00.000Z",
+    "proposedPublishAt": null,
+    "publishedAt": null,
+    "attentionResolvedAt": null,
+    "createdAt": "2026-12-23T01:15:47.981Z",
+    "updatedAt": "2026-12-23T12:55:55.558Z",
+    "createdVia": {
+      "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+      "name": "Claude Code kids-channel"
+    },
+    "channels": [
+      {
+        "accountId": "5bfaf9bb-2c5e-42b7-8864-7e6221a97212",
+        "platform": "youtube",
+        "handle": "WonderSprouts",
+        "status": "scheduled",
+        "scheduledAt": "2026-12-26T21:00:00.000Z",
+        "publishedAt": null,
+        "url": null,
+        "error": null,
+        "warnings": [],
+        "queuePosition": null,
+        "queueId": null,
+        "caption": "A giant cheque squeezes through Nora's door — with far too many zeros. Slick says he refunded too much and begs her to send the difference back. Should she?\n\nThis is the overpayment fake check scam. A fake cheque can show up in your account before the bank discovers it's fake — sometimes weeks later. The money you send back is real and gone.\n\nDon't send anything. Contact your bank yourself, using the number on your card or statement, and wait until they confirm what actually happened.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nOfficial source: U.S. FTC Consumer Advice — \"How To Spot, Avoid, and Report Fake Check Scams\" (https://consumer.ftc.gov/articles/how-spot-avoid-and-report-fake-check-scams) and \"Selling stuff online? Here's how to avoid a scam\" (https://consumer.ftc.gov/consumer-alerts/2022/07/selling-stuff-online-heres-how-avoid-scam). Accessed 23 Dec 2026.\n\n#AlmostGotMe #Shorts #ScamAwareness #FakeCheckScam",
+        "title": "A Fake Cheque With Extra Zeros? The Overpayment Scam | Almost Got Me #Shorts",
+        "firstComment": null,
+        "boardId": null,
+        "options": {
+          "youtube": {
+            "privacyStatus": "public",
+            "madeForKids": false,
+            "containsSyntheticMedia": true,
+            "tags": [
+              "almost got me",
+              "scam awareness",
+              "fake check scam",
+              "overpayment scam",
+              "refund scam",
+              "fake cheque",
+              "consumer protection",
+              "ftc consumer advice",
+              "scam explained",
+              "money traps",
+              "animated explainer",
+              "shorts"
+            ],
+            "categoryId": "27",
+            "thumbnail": {
+              "assetId": "b83da1f1-adf1-49a8-80c6-8c092f2775b7"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

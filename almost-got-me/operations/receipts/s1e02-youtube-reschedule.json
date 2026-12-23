@@ -1,0 +1,283 @@
+{
+  "at": "2026-12-23T12:55:34.894Z",
+  "platform": "youtube",
+  "postId": "5d08830a-30dc-4b77-9fe7-648fa4194b88",
+  "from": "2026-12-25T21:00:00.000Z",
+  "to": "2026-12-24T22:00:00+01:00",
+  "before": {
+    "status": "scheduled",
+    "scheduledAt": "2026-12-25T21:00:00.000Z",
+    "mediaAssetIds": [
+      "42ba66bc-e4c3-43fe-be3d-e49ae0ba1ad5"
+    ]
+  },
+  "cancel": {
+    "post": {
+      "id": "5d08830a-30dc-4b77-9fe7-648fa4194b88",
+      "status": "draft",
+      "caption": "\"Urgent favour. Buy five gift cards. Tell no one.\" It sounds like the boss — but look at what he's asking for: urgent, secret, and paid in gift cards.\n\nScammers impersonate bosses and ask employees to buy gift cards in a hurry and send photos of the numbers. Once those numbers are sent, the money is very hard to get back.\n\nStop. Call your boss on a number you ALREADY have, or walk over and ask. One awkward question beats five empty cards.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — \"No, that's not your boss asking you to buy gift cards\" (https://consumer.ftc.gov/consumer-alerts/2026/01/no-thats-not-your-boss-asking-you-buy-gift-cards) and \"Avoid gift card scams this Mother's Day\" (https://consumer.ftc.gov/consumer-alerts/2025/05/avoid-gift-card-scams-mothers-day). Accessed 23 Dec 2026.\n\n#AlmostGotMe #Shorts #ScamAwareness #GiftCardScam",
+      "title": "A 'Boss' Text Asking for Gift Cards? The 3 Red Flags | Almost Got Me #Shorts",
+      "firstComment": null,
+      "linkUrl": null,
+      "mediaAssetIds": [
+        "42ba66bc-e4c3-43fe-be3d-e49ae0ba1ad5"
+      ],
+      "scheduledAt": null,
+      "proposedPublishAt": null,
+      "publishedAt": null,
+      "attentionResolvedAt": null,
+      "createdAt": "2026-12-22T23:28:01.645Z",
+      "updatedAt": "2026-12-23T12:55:35.528Z",
+      "createdVia": {
+        "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+        "name": "Claude Code kids-channel"
+      },
+      "channels": [
+        {
+          "accountId": "5bfaf9bb-2c5e-42b7-8864-7e6221a97212",
+          "platform": "youtube",
+          "handle": "WonderSprouts",
+          "status": "draft",
+          "scheduledAt": null,
+          "publishedAt": null,
+          "url": null,
+          "error": null,
+          "warnings": [],
+          "queuePosition": null,
+          "queueId": null,
+          "caption": "\"Urgent favour. Buy five gift cards. Tell no one.\" It sounds like the boss — but look at what he's asking for: urgent, secret, and paid in gift cards.\n\nScammers impersonate bosses and ask employees to buy gift cards in a hurry and send photos of the numbers. Once those numbers are sent, the money is very hard to get back.\n\nStop. Call your boss on a number you ALREADY have, or walk over and ask. One awkward question beats five empty cards.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — \"No, that's not your boss asking you to buy gift cards\" (https://consumer.ftc.gov/consumer-alerts/2026/01/no-thats-not-your-boss-asking-you-buy-gift-cards) and \"Avoid gift card scams this Mother's Day\" (https://consumer.ftc.gov/consumer-alerts/2025/05/avoid-gift-card-scams-mothers-day). Accessed 23 Dec 2026.\n\n#AlmostGotMe #Shorts #ScamAwareness #GiftCardScam",
+          "title": "A 'Boss' Text Asking for Gift Cards? The 3 Red Flags | Almost Got Me #Shorts",
+          "firstComment": null,
+          "boardId": null,
+          "options": {
+            "youtube": {
+              "privacyStatus": "public",
+              "madeForKids": false,
+              "containsSyntheticMedia": true,
+              "tags": [
+                "almost got me",
+                "scam awareness",
+                "gift card scam",
+                "boss impersonation",
+                "boss text scam",
+                "gift card text scam",
+                "consumer protection",
+                "ftc consumer advice",
+                "scam explained",
+                "money traps",
+                "animated explainer",
+                "shorts"
+              ],
+              "categoryId": "27",
+              "thumbnail": {
+                "assetId": "a03347f2-41fd-42ff-bf8a-4f13b452c7f9"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "routed": "draft"
+  },
+  "update": {
+    "post": {
+      "id": "5d08830a-30dc-4b77-9fe7-648fa4194b88",
+      "status": "draft",
+      "caption": "\"Urgent favour. Buy five gift cards. Tell no one.\" It sounds like the boss — but look at what he's asking for: urgent, secret, and paid in gift cards.\n\nScammers impersonate bosses and ask employees to buy gift cards in a hurry and send photos of the numbers. Once those numbers are sent, the money is very hard to get back.\n\nStop. Call your boss on a number you ALREADY have, or walk over and ask. One awkward question beats five empty cards.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — \"No, that's not your boss asking you to buy gift cards\" (https://consumer.ftc.gov/consumer-alerts/2026/01/no-thats-not-your-boss-asking-you-buy-gift-cards) and \"Avoid gift card scams this Mother's Day\" (https://consumer.ftc.gov/consumer-alerts/2025/05/avoid-gift-card-scams-mothers-day). Accessed 23 Dec 2026.\n\n#AlmostGotMe #Shorts #ScamAwareness #GiftCardScam",
+      "title": "A 'Boss' Text Asking for Gift Cards? The 3 Red Flags | Almost Got Me #Shorts",
+      "firstComment": null,
+      "linkUrl": null,
+      "mediaAssetIds": [
+        "42ba66bc-e4c3-43fe-be3d-e49ae0ba1ad5"
+      ],
+      "scheduledAt": null,
+      "proposedPublishAt": null,
+      "publishedAt": null,
+      "attentionResolvedAt": null,
+      "createdAt": "2026-12-22T23:28:01.645Z",
+      "updatedAt": "2026-12-23T12:55:36.047Z",
+      "createdVia": {
+        "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+        "name": "Claude Code kids-channel"
+      },
+      "channels": [
+        {
+          "accountId": "5bfaf9bb-2c5e-42b7-8864-7e6221a97212",
+          "platform": "youtube",
+          "handle": "WonderSprouts",
+          "status": "draft",
+          "scheduledAt": null,
+          "publishedAt": null,
+          "url": null,
+          "error": null,
+          "warnings": [],
+          "queuePosition": null,
+          "queueId": null,
+          "caption": "\"Urgent favour. Buy five gift cards. Tell no one.\" It sounds like the boss — but look at what he's asking for: urgent, secret, and paid in gift cards.\n\nScammers impersonate bosses and ask employees to buy gift cards in a hurry and send photos of the numbers. Once those numbers are sent, the money is very hard to get back.\n\nStop. Call your boss on a number you ALREADY have, or walk over and ask. One awkward question beats five empty cards.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — \"No, that's not your boss asking you to buy gift cards\" (https://consumer.ftc.gov/consumer-alerts/2026/01/no-thats-not-your-boss-asking-you-buy-gift-cards) and \"Avoid gift card scams this Mother's Day\" (https://consumer.ftc.gov/consumer-alerts/2025/05/avoid-gift-card-scams-mothers-day). Accessed 23 Dec 2026.\n\n#AlmostGotMe #Shorts #ScamAwareness #GiftCardScam",
+          "title": "A 'Boss' Text Asking for Gift Cards? The 3 Red Flags | Almost Got Me #Shorts",
+          "firstComment": null,
+          "boardId": null,
+          "options": {
+            "youtube": {
+              "privacyStatus": "public",
+              "madeForKids": false,
+              "containsSyntheticMedia": true,
+              "tags": [
+                "almost got me",
+                "scam awareness",
+                "gift card scam",
+                "boss impersonation",
+                "boss text scam",
+                "gift card text scam",
+                "consumer protection",
+                "ftc consumer advice",
+                "scam explained",
+                "money traps",
+                "animated explainer",
+                "shorts"
+              ],
+              "categoryId": "27",
+              "thumbnail": {
+                "assetId": "a03347f2-41fd-42ff-bf8a-4f13b452c7f9"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "routed": "draft"
+  },
+  "schedule": {
+    "post": {
+      "id": "5d08830a-30dc-4b77-9fe7-648fa4194b88",
+      "status": "scheduled",
+      "caption": "\"Urgent favour. Buy five gift cards. Tell no one.\" It sounds like the boss — but look at what he's asking for: urgent, secret, and paid in gift cards.\n\nScammers impersonate bosses and ask employees to buy gift cards in a hurry and send photos of the numbers. Once those numbers are sent, the money is very hard to get back.\n\nStop. Call your boss on a number you ALREADY have, or walk over and ask. One awkward question beats five empty cards.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — \"No, that's not your boss asking you to buy gift cards\" (https://consumer.ftc.gov/consumer-alerts/2026/01/no-thats-not-your-boss-asking-you-buy-gift-cards) and \"Avoid gift card scams this Mother's Day\" (https://consumer.ftc.gov/consumer-alerts/2025/05/avoid-gift-card-scams-mothers-day). Accessed 23 Dec 2026.\n\n#AlmostGotMe #Shorts #ScamAwareness #GiftCardScam",
+      "title": "A 'Boss' Text Asking for Gift Cards? The 3 Red Flags | Almost Got Me #Shorts",
+      "firstComment": null,
+      "linkUrl": null,
+      "mediaAssetIds": [
+        "42ba66bc-e4c3-43fe-be3d-e49ae0ba1ad5"
+      ],
+      "scheduledAt": "2026-12-24T21:00:00.000Z",
+      "proposedPublishAt": null,
+      "publishedAt": null,
+      "attentionResolvedAt": null,
+      "createdAt": "2026-12-22T23:28:01.645Z",
+      "updatedAt": "2026-12-23T12:55:37.403Z",
+      "createdVia": {
+        "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+        "name": "Claude Code kids-channel"
+      },
+      "channels": [
+        {
+          "accountId": "5bfaf9bb-2c5e-42b7-8864-7e6221a97212",
+          "platform": "youtube",
+          "handle": "WonderSprouts",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-24T21:00:00.000Z",
+          "publishedAt": null,
+          "url": null,
+          "error": null,
+          "warnings": [],
+          "queuePosition": null,
+          "queueId": null,
+          "caption": "\"Urgent favour. Buy five gift cards. Tell no one.\" It sounds like the boss — but look at what he's asking for: urgent, secret, and paid in gift cards.\n\nScammers impersonate bosses and ask employees to buy gift cards in a hurry and send photos of the numbers. Once those numbers are sent, the money is very hard to get back.\n\nStop. Call your boss on a number you ALREADY have, or walk over and ask. One awkward question beats five empty cards.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — \"No, that's not your boss asking you to buy gift cards\" (https://consumer.ftc.gov/consumer-alerts/2026/01/no-thats-not-your-boss-asking-you-buy-gift-cards) and \"Avoid gift card scams this Mother's Day\" (https://consumer.ftc.gov/consumer-alerts/2025/05/avoid-gift-card-scams-mothers-day). Accessed 23 Dec 2026.\n\n#AlmostGotMe #Shorts #ScamAwareness #GiftCardScam",
+          "title": "A 'Boss' Text Asking for Gift Cards? The 3 Red Flags | Almost Got Me #Shorts",
+          "firstComment": null,
+          "boardId": null,
+          "options": {
+            "youtube": {
+              "privacyStatus": "public",
+              "madeForKids": false,
+              "containsSyntheticMedia": true,
+              "tags": [
+                "almost got me",
+                "scam awareness",
+                "gift card scam",
+                "boss impersonation",
+                "boss text scam",
+                "gift card text scam",
+                "consumer protection",
+                "ftc consumer advice",
+                "scam explained",
+                "money traps",
+                "animated explainer",
+                "shorts"
+              ],
+              "categoryId": "27",
+              "thumbnail": {
+                "assetId": "a03347f2-41fd-42ff-bf8a-4f13b452c7f9"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "routed": "enacted"
+  },
+  "readback": {
+    "id": "5d08830a-30dc-4b77-9fe7-648fa4194b88",
+    "status": "scheduled",
+    "caption": "\"Urgent favour. Buy five gift cards. Tell no one.\" It sounds like the boss — but look at what he's asking for: urgent, secret, and paid in gift cards.\n\nScammers impersonate bosses and ask employees to buy gift cards in a hurry and send photos of the numbers. Once those numbers are sent, the money is very hard to get back.\n\nStop. Call your boss on a number you ALREADY have, or walk over and ask. One awkward question beats five empty cards.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — \"No, that's not your boss asking you to buy gift cards\" (https://consumer.ftc.gov/consumer-alerts/2026/01/no-thats-not-your-boss-asking-you-buy-gift-cards) and \"Avoid gift card scams this Mother's Day\" (https://consumer.ftc.gov/consumer-alerts/2025/05/avoid-gift-card-scams-mothers-day). Accessed 23 Dec 2026.\n\n#AlmostGotMe #Shorts #ScamAwareness #GiftCardScam",
+    "title": "A 'Boss' Text Asking for Gift Cards? The 3 Red Flags | Almost Got Me #Shorts",
+    "firstComment": null,
+    "linkUrl": null,
+    "mediaAssetIds": [
+      "42ba66bc-e4c3-43fe-be3d-e49ae0ba1ad5"
+    ],
+    "scheduledAt": "2026-12-24T21:00:00.000Z",
+    "proposedPublishAt": null,
+    "publishedAt": null,
+    "attentionResolvedAt": null,
+    "createdAt": "2026-12-22T23:28:01.645Z",
+    "updatedAt": "2026-12-23T12:55:37.403Z",
+    "createdVia": {
+      "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+      "name": "Claude Code kids-channel"
+    },
+    "channels": [
+      {
+        "accountId": "5bfaf9bb-2c5e-42b7-8864-7e6221a97212",
+        "platform": "youtube",
+        "handle": "WonderSprouts",
+        "status": "scheduled",
+        "scheduledAt": "2026-12-24T21:00:00.000Z",
+        "publishedAt": null,
+        "url": null,
+        "error": null,
+        "warnings": [],
+        "queuePosition": null,
+        "queueId": null,
+        "caption": "\"Urgent favour. Buy five gift cards. Tell no one.\" It sounds like the boss — but look at what he's asking for: urgent, secret, and paid in gift cards.\n\nScammers impersonate bosses and ask employees to buy gift cards in a hurry and send photos of the numbers. Once those numbers are sent, the money is very hard to get back.\n\nStop. Call your boss on a number you ALREADY have, or walk over and ask. One awkward question beats five empty cards.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — \"No, that's not your boss asking you to buy gift cards\" (https://consumer.ftc.gov/consumer-alerts/2026/01/no-thats-not-your-boss-asking-you-buy-gift-cards) and \"Avoid gift card scams this Mother's Day\" (https://consumer.ftc.gov/consumer-alerts/2025/05/avoid-gift-card-scams-mothers-day). Accessed 23 Dec 2026.\n\n#AlmostGotMe #Shorts #ScamAwareness #GiftCardScam",
+        "title": "A 'Boss' Text Asking for Gift Cards? The 3 Red Flags | Almost Got Me #Shorts",
+        "firstComment": null,
+        "boardId": null,
+        "options": {
+          "youtube": {
+            "privacyStatus": "public",
+            "madeForKids": false,
+            "containsSyntheticMedia": true,
+            "tags": [
+              "almost got me",
+              "scam awareness",
+              "gift card scam",
+              "boss impersonation",
+              "boss text scam",
+              "gift card text scam",
+              "consumer protection",
+              "ftc consumer advice",
+              "scam explained",
+              "money traps",
+              "animated explainer",
+              "shorts"
+            ],
+            "categoryId": "27",
+            "thumbnail": {
+              "assetId": "a03347f2-41fd-42ff-bf8a-4f13b452c7f9"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

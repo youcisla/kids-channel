@@ -5,7 +5,7 @@
   "style": "satire-punch-explainer",
   "styleKey": "A",
   "format": "short",
-  "scheduleDateLocal": "2026-12-24",
+  "scheduleDateLocal": "2026-12-23",
   "timezone": "Europe/Paris",
   "videoFile": "episodes/s1e01/out/video_v2.mp4",
   "source": {
@@ -17,7 +17,7 @@
   "platforms": {
     "facebook": {
       "accountId": "5bf7dd9d-ad2a-4e08-a95a-b6c97510b189",
-      "scheduledAt": "2026-12-24T15:00:00+01:00",
+      "scheduledAt": "2026-12-23T15:00:00+01:00",
       "idempotencyKey": "agm-s1e01-parcel-facebook-2026-12-24",
       "title": "A 'parcel stuck' text asking for £1.99? Don't tap the link. | Almost Got Me",
       "caption": "\"Your parcel is stuck. Pay one tiny fee... and it's yours.\" That's a delivery-text scam.\n\nNora IS waiting for shoes, so the text feels perfectly timed. But they didn't know — they send the same message to thousands of people and wait for someone expecting a box. The link looks close enough. The fee looks small enough. Then the page wants her card number.\n\nPause right there: a surprise text, a little panic, and a link asking you to pay. Don't tap it. Open the delivery company's own app, or type their website yourself, and check your parcel there.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — \"Think that text message is from USPS? It could be a scam\" (https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam). Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #DeliveryScam",
@@ -39,7 +39,7 @@
     },
     "instagram": {
       "accountId": "a008b60e-c274-418d-b21c-70bd9c9ee86f",
-      "scheduledAt": "2026-12-24T18:00:00+01:00",
+      "scheduledAt": "2026-12-23T18:00:00+01:00",
       "idempotencyKey": "agm-s1e01-parcel-instagram-2026-12-24",
       "title": "Tiny fee. Big trap. | Almost Got Me",
       "caption": "\"Your parcel is stuck. Pay one tiny fee.\"\n\nA surprise text + a little panic + a link asking you to pay = the whole costume. They didn't know Nora was waiting for shoes — they sent the same message to thousands of people.\n\nDon't tap it. Open the delivery company's own app, or type their website yourself, and look for your parcel there.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — Think that text message is from USPS? It could be a scam (consumer.ftc.gov). Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #Smishing #DeliveryScam #ConsumerTips",
@@ -60,7 +60,7 @@
     },
     "tiktok": {
       "accountId": "0c9351b6-4005-4c84-87b9-08bf54c27b22",
-      "scheduledAt": "2026-12-24T19:00:00+01:00",
+      "scheduledAt": "2026-12-23T19:00:00+01:00",
       "idempotencyKey": "agm-s1e01-parcel-tiktok-2026-12-24",
       "title": "POV: your parcel is 'stuck' | Almost Got Me",
       "caption": "POV: a text says your parcel is stuck and asks for a tiny fee.\n\nThey didn't know you were waiting for a delivery — they sent the same message to thousands of people. Don't tap the link. Open the carrier's own app or type their website yourself.\n\nSource: U.S. FTC Consumer Advice — \"Think that text message is from USPS? It could be a scam\" (https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam). Accessed 23 Dec 2026. Educational only.\n\n#AlmostGotMe #ScamAwareness #Smishing #DeliveryScam #ScamTok",
@@ -90,7 +90,7 @@
     },
     "youtube": {
       "accountId": "5bfaf9bb-2c5e-42b7-8864-7e6221a97212",
-      "scheduledAt": "2026-12-24T22:00:00+01:00",
+      "scheduledAt": "2026-12-23T22:00:00+01:00",
       "idempotencyKey": "agm-s1e01-parcel-youtube-2026-12-24",
       "title": "Your Parcel Is 'Stuck'? The 'Tiny Fee' Text, Explained | Almost Got Me #Shorts",
       "caption": "\"Your parcel is stuck. Pay one tiny fee.\" That's a delivery-text scam.\n\nNora IS waiting for shoes, so the text lands at the perfect moment. But they didn't know — they send the same message to thousands of people and wait for someone expecting a box. The link looks close enough. The fee looks small enough. Then the page wants her card number.\n\nPause right there: a surprise text, a little panic, and a link asking you to pay. Don't tap it. Open the delivery company's own app, or type their website yourself, and check your parcel there.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — \"Think that text message is from USPS? It could be a scam\" (https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam). Accessed 23 Dec 2026.\n\n#AlmostGotMe #Shorts #ScamAwareness #DeliveryScam",

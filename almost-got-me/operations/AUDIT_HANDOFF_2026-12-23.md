@@ -4,6 +4,8 @@ Purpose: hand-off of everything produced for "Almost Got Me" (v2 rules) so an in
 
 Repo: `kids-channel` (GitHub `youcisla/kids-channel`, branch `master`). Project folder: `almost-got-me/`. Nothing in this handoff is secret; no API keys, tokens or credentials are stored in the repo.
 
+> **UPDATE 2026-12-23 ~13:05 UTC — P1 RESOLVED (schedule now starts today).** Owner replied *"Start today"*. E01 moved from 24 Dec to **today 23 Dec** (FB 15:00, IG 18:00, TT 19:00, YT 22:00 Paris); E02 moved 25→24 Dec; E03 moved 26→25 Dec; E04 moved 27→26 Dec. L1 (Sun 27 Dec 16:00) and E05 (28 Dec) / E06 (29 Dec) are unchanged. Same post IDs, same media assets, same copy; only `scheduledAt` changed via `pipeline/reschedule_episode.mjs` (get → cancel → update draft → schedule → get). Receipts `operations/receipts/<ep>-<platform>-reschedule.json`; ledger rows updated (date, scheduled_at, notes); `publication.json` + `spec.json` dates updated. Re-listed on Brightbean after the change: 28 posts, 7 per account, all `scheduled`, no duplicates. Idempotency keys still contain the original dates (kept so post identity/ledger stays traceable).
+
 ---
 
 ## 0. TL;DR for the auditor
@@ -11,7 +13,7 @@ Repo: `kids-channel` (GitHub `youcisla/kids-channel`, branch `master`). Project 
 - 7 productions were built / rebuilt under v2 rules (3D cast, ElevenLabs v2 voice, real-audio timing, HyperFrames render): S1E01–S1E06 (9:16 shorts) and L1 (16:9 long episode).
 - S1E01–S1E03 are **remakes** that replaced the earlier v1-era scheduled posts **in place** (same post IDs, new media). S1E04, L1, S1E05, S1E06 are new posts.
 - 28 posts (7 productions x 4 platforms) exist in Brightbean with status `scheduled`, verified by API readback on 2026-12-23. **None is published/live yet.**
-- **OPEN FINDING P1 — schedule start date.** Everything starts 2026-12-24 15:00 Paris (earliest: S1E01 Facebook). The user stated on 2026-12-23: *"you had to start from today"*. The schedule was **not** changed by the handoff author. Auditor / owner must decide: reschedule so the first posts land today (23 Dec, e.g. S1E01 at 15:00/18:00/19:00/22:00 Paris — still reachable if done before 13:00 UTC) or publish immediately.
+- **P1 (schedule start date) — RESOLVED 2026-12-23 ~13:05 UTC.** Originally everything started 2026-12-24 15:00 Paris; the owner said it had to start today and then confirmed *"Start today"*. E01 is now scheduled **today 23 Dec** 15:00/18:00/19:00/22:00 Paris; E02→24 Dec, E03→25 Dec, E04→26 Dec; L1 stays Sun 27 Dec 16:00; E05 28 Dec; E06 29 Dec. Auditor: verify the new times/receipts (§4, §7).
 - Everything that belongs to Almost Got Me is committed and pushed to GitHub. The rendered MP4s are **not** in git (ignored `**/out/`, `**/*.mp4`); they live on Brightbean media and on the local disk (`almost-got-me/episodes/<ep>/out/video_v2.mp4`), and Brightbean holds the uploaded media assets listed in §4.
 - Audio has only been **measured**, never auditioned by a human/model. Official-source facts were verified through web-search summaries because direct page fetches were blocked in the environment (§8).
 
@@ -98,7 +100,7 @@ Not in git (ignored): `**/out/` (renders, master.wav, stems, srt, audio_report.j
 | Frame uniqueness (2 fps, 60×107 gray diff) | E05: min consec 1.41, min 6 s-apart 5.73; E06: min consec 2.59, min 6 s-apart 6.23, min 12 s-apart 18.31 | inline numpy over `ffmpeg fps=2,scale=60:107 -f rawvideo` |
 | DOM audit (Playwright, every cue) | E05: 19 cues, max caption width 818.7 px, 0 overlaps (caption/footer/stamp/chapter), 0 stamp issues, 0 page errors. E06: 19 cues, max 827.6 px, 0 overlaps, 0 page errors. | inline Playwright script saved in `tmp/e05_audit.log`, `tmp/e06_audit.log` (tmp is gitignored) |
 | Visual stills / final frames | Contact sheets and final-MP4 frames visually inspected in session; frames matched stills | `tmp/e05_stills/`, `tmp/e06_stills/`, `tmp/e05_vidframes/`, `tmp/e06_vidframes/` (gitignored) |
-| Brightbean readback (list) | 28 posts open, all `scheduled`, 7 per account, each episode once per platform, no duplicates | `tmp/e05_verify.mjs` (gitignored, generic for all accounts), run 2026-12-23 |
+| Brightbean readback (list) | 28 posts open, all `scheduled`, 7 per account, each episode once per platform, no duplicates. Re-checked after the 23 Dec reschedule: E01 23 Dec, E02 24, E03 25, E04 26, L1 27, E05 28, E06 29 | `tmp/e05_verify.mjs` (gitignored, generic for all accounts), run 2026-12-23 before and after reschedule |
 | Secrets scan of staged text files | 0 hits (`sk_…`, `eyJ…`, `xi-api-key`, `Bearer …`, `ELEVENLABS_API_KEY`) | inline regex over staged files before each commit |
 | Git | `HEAD == origin/master == 67d9d70` at handoff; only untracked left in `almost-got-me/` is `.claude-flow/` | `git status`, `git rev-parse` |
 
@@ -110,41 +112,41 @@ Not verified (see §8): audio content by listening, raw official-source page tex
 
 Source of truth: `almost-got-me/operations/ledger.csv` (28 rows), `almost-got-me/operations/media.json`, `almost-got-me/operations/receipts/` (78 JSON files incl. create + readback + upload per episode). Scheduled times below are UTC from the ledger; Paris = UTC+1 in December.
 
-### S1E01 — The Parcel That Wasn't (remake; replaced v1 posts in place; idempotency prefix `agm-s1e01-parcel-…-2026-12-24`), media asset `07b8e4d3-7be1-4161-ba6d-649b69c59e81`
+### S1E01 — The Parcel That Wasn't (remake; replaced v1 posts in place; rescheduled to 2026-12-23; key prefix `agm-s1e01-parcel-…-2026-12-24` unchanged), media asset `07b8e4d3-7be1-4161-ba6d-649b69c59e81`
 
 | Platform | Post ID | Scheduled (UTC → Paris) | Cover / options |
 |---|---|---|---|
-| Facebook | `03fee463-a763-4b42-8bf8-9f08138ee625` | 2026-12-24 14:00Z → 15:00 | covers/facebook.jpg; publishAs reel, aiGenerated |
-| Instagram | `cb967d83-bd49-4379-9b74-8273013b2602` | 2026-12-24 17:00Z → 18:00 | covers/instagram.jpg; publishAs feed, aiGenerated |
-| TikTok | `6a930d2f-3f5a-436f-bbb5-43cf9292a04f` | 2026-12-24 18:00Z → 19:00 | covers/tiktok.jpg; coverMs 59000 |
-| YouTube | `56b6dd26-b7d5-4dea-9637-72376713bc2f` | 2026-12-24 21:00Z → 22:00 | covers/youtube.jpg; thumbnail asset `5d8026a7-63ca-46b3-9d28-8865f8ddf0fe`; madeForKids=false; synthetic media flagged |
+| Facebook | `03fee463-a763-4b42-8bf8-9f08138ee625` | 2026-12-23 14:00Z → 15:00 | covers/facebook.jpg; publishAs reel, aiGenerated |
+| Instagram | `cb967d83-bd49-4379-9b74-8273013b2602` | 2026-12-23 17:00Z → 18:00 | covers/instagram.jpg; publishAs feed, aiGenerated |
+| TikTok | `6a930d2f-3f5a-436f-bbb5-43cf9292a04f` | 2026-12-23 18:00Z → 19:00 | covers/tiktok.jpg; coverMs 59000 |
+| YouTube | `56b6dd26-b7d5-4dea-9637-72376713bc2f` | 2026-12-23 21:00Z → 22:00 | covers/youtube.jpg; thumbnail asset `5d8026a7-63ca-46b3-9d28-8865f8ddf0fe`; madeForKids=false; synthetic media flagged |
 
-### S1E02 — The Boss Who Wasn't (remake; replaced in place; prefix `agm-s1e02-boss-…-2026-12-25`), media `42ba66bc-e4c3-43fe-be3d-e49ae0ba1ad5`
-
-| Platform | Post ID | Scheduled (UTC → Paris) | Cover / options |
-|---|---|---|---|
-| Facebook | `1ec2e7fa-542f-49a3-8e70-4e7ba72851e2` | 2026-12-25 14:00Z → 15:00 | facebook.jpg; reel, aiGenerated |
-| Instagram | `b3967357-b829-4130-8502-41756d9d17ab` | 2026-12-25 17:00Z → 18:00 | instagram.jpg; feed, aiGenerated |
-| TikTok | `4b8243b0-b902-4d45-b606-cb629fae7e2e` | 2026-12-25 18:00Z → 19:00 | tiktok.jpg; coverMs 59000 |
-| YouTube | `5d08830a-30dc-4b77-9fe7-648fa4194b88` | 2026-12-25 21:00Z → 22:00 | youtube.jpg; thumbnail `a03347f2-41fd-42ff-bf8a-4f13b452c7f9` |
-
-### S1E03 — Grandma, It's Me (remake; replaced in place; prefix `agm-s1e03-grandma-…-2026-12-26`), media `3214604d-c96e-4dcb-9b2d-6a9e2ad0a2a6`
+### S1E02 — The Boss Who Wasn't (remake; replaced in place; rescheduled to 2026-12-24; key prefix `agm-s1e02-boss-…-2026-12-25` unchanged), media `42ba66bc-e4c3-43fe-be3d-e49ae0ba1ad5`
 
 | Platform | Post ID | Scheduled (UTC → Paris) | Cover / options |
 |---|---|---|---|
-| Facebook | `80d2faa4-6529-418f-99d5-de522add142c` | 2026-12-26 14:00Z → 15:00 | facebook.jpg; reel, aiGenerated |
-| Instagram | `2a10ab81-4269-439e-8521-5e034e19e9b8` | 2026-12-26 17:00Z → 18:00 | instagram.jpg; feed, aiGenerated |
-| TikTok | `d9a99d41-397e-4843-99b1-6c68f376528b` | 2026-12-26 18:00Z → 19:00 | tiktok.jpg; coverMs 59500 |
-| YouTube | `9505f219-0b08-4700-87db-30fc8f06ca46` | 2026-12-26 21:00Z → 22:00 | youtube.jpg; thumbnail `822e6fb3-9f9f-4832-9e0e-545ff742fde4` |
+| Facebook | `1ec2e7fa-542f-49a3-8e70-4e7ba72851e2` | 2026-12-24 14:00Z → 15:00 | facebook.jpg; reel, aiGenerated |
+| Instagram | `b3967357-b829-4130-8502-41756d9d17ab` | 2026-12-24 17:00Z → 18:00 | instagram.jpg; feed, aiGenerated |
+| TikTok | `4b8243b0-b902-4d45-b606-cb629fae7e2e` | 2026-12-24 18:00Z → 19:00 | tiktok.jpg; coverMs 59000 |
+| YouTube | `5d08830a-30dc-4b77-9fe7-648fa4194b88` | 2026-12-24 21:00Z → 22:00 | youtube.jpg; thumbnail `a03347f2-41fd-42ff-bf8a-4f13b452c7f9` |
 
-### S1E04 — The Refund With Extra Zeros (prefix `agm-s1e04-refund-…-2026-12-27`), media `d403bfbf-848b-45e7-9352-7c99324c965f`
+### S1E03 — Grandma, It's Me (remake; replaced in place; rescheduled to 2026-12-25; key prefix `agm-s1e03-grandma-…-2026-12-26` unchanged), media `3214604d-c96e-4dcb-9b2d-6a9e2ad0a2a6`
 
 | Platform | Post ID | Scheduled (UTC → Paris) | Cover / options |
 |---|---|---|---|
-| Facebook | `3361f66c-6add-41f5-aa41-d1aff9f28903` | 2026-12-27 14:00Z → 15:00 | facebook.jpg; reel, aiGenerated |
-| Instagram | `6da3d010-073b-47ec-bac1-6989a871945f` | 2026-12-27 17:00Z → 18:00 | instagram.jpg; feed, aiGenerated |
-| TikTok | `e462b135-0aa7-44b1-9892-6e5a34dc59bf` | 2026-12-27 18:00Z → 19:00 | tiktok.jpg; coverMs 38900 |
-| YouTube | `16cd48a7-03f1-48fb-bd80-1af8bf57ea2f` | 2026-12-27 21:00Z → 22:00 | youtube.jpg; thumbnail `b83da1f1-adf1-49a8-80c6-8c092f2775b7` |
+| Facebook | `80d2faa4-6529-418f-99d5-de522add142c` | 2026-12-25 14:00Z → 15:00 | facebook.jpg; reel, aiGenerated |
+| Instagram | `2a10ab81-4269-439e-8521-5e034e19e9b8` | 2026-12-25 17:00Z → 18:00 | instagram.jpg; feed, aiGenerated |
+| TikTok | `d9a99d41-397e-4843-99b1-6c68f376528b` | 2026-12-25 18:00Z → 19:00 | tiktok.jpg; coverMs 59500 |
+| YouTube | `9505f219-0b08-4700-87db-30fc8f06ca46` | 2026-12-25 21:00Z → 22:00 | youtube.jpg; thumbnail `822e6fb3-9f9f-4832-9e0e-545ff742fde4` |
+
+### S1E04 — The Refund With Extra Zeros (rescheduled to 2026-12-26; key prefix `agm-s1e04-refund-…-2026-12-27` unchanged), media `d403bfbf-848b-45e7-9352-7c99324c965f`
+
+| Platform | Post ID | Scheduled (UTC → Paris) | Cover / options |
+|---|---|---|---|
+| Facebook | `3361f66c-6add-41f5-aa41-d1aff9f28903` | 2026-12-26 14:00Z → 15:00 | facebook.jpg; reel, aiGenerated |
+| Instagram | `6da3d010-073b-47ec-bac1-6989a871945f` | 2026-12-26 17:00Z → 18:00 | instagram.jpg; feed, aiGenerated |
+| TikTok | `e462b135-0aa7-44b1-9892-6e5a34dc59bf` | 2026-12-26 18:00Z → 19:00 | tiktok.jpg; coverMs 38900 |
+| YouTube | `16cd48a7-03f1-48fb-bd80-1af8bf57ea2f` | 2026-12-26 21:00Z → 22:00 | youtube.jpg; thumbnail `b83da1f1-adf1-49a8-80c6-8c092f2775b7` |
 
 ### L1 — The Holiday Trap Marathon (long, 16:9; prefix `agm-l1-holiday-…-2026-12-27`), media `f6423d7a-49f0-489f-ac9b-f4e22bbaea6a`
 
@@ -183,6 +185,7 @@ All committed under `almost-got-me/`:
 
 - `pipeline/publish_episode.mjs` — duration preflight for shorts widened from 65–80 s to 62–85 s; added `format: "long"` support (1920×1080, 240–300 s, YouTube short-duration check skipped, "animated long episode" alt text).
 - `pipeline/replace_episode.mjs` — **new**: in-place replacement of already-scheduled posts (uploads v2 media under new media key, cancel → update_draft → schedule → get per platform; writes replace receipts; updates ledger row keeping post_id/idempotency_key; updates media.json). Preflight currently only accepts short 1080×1920 62–85 s.
+- `pipeline/reschedule_episode.mjs` — **new (2026-12-23)**: date-only reschedule of already-scheduled posts in place (get → cancel → update draft with existing media/copy/options → schedule at new time → get readback; writes `*-reschedule.json` receipts; updates ledger date/scheduled_at/notes; keeps post IDs and idempotency keys). Requires the new `scheduledAt` to be ≥ 5 minutes in the future.
 - `lib3d/cast3d.js` — walk cycle (`walk` param, lateral sway, shoes), Slick scale/head placement touched (committed earlier with the trait gate).
 - `lib3d/trait_sheet.html`, `pipeline/check_cast3d.py`, `design/cast3d_sheet.jpg` — 3D cast trait gate (11 traits: Nora amber face, dark bun, two gold pins, teal glasses, teal coat, coral tote; Slick violet body, rubbery arms, coral bow tie, smile mask, red string).
 - `episodes/<ep>/hf/stage.js` + `hf/index.html`, `covers.html`, `spec.json`, `timing.json`, `publication.json`, `audio/eleven_v2/*` for E01–E06, L1 as listed in §2.
@@ -229,16 +232,22 @@ Also stored in each episode's `spec.json` (`research.sources` / `topic.keyFacts`
 
 ---
 
-## 7. Why the platforms look empty right now (and P1)
+## 7. Schedule start date (P1) — resolved
 
-- Brightbean returns all 28 posts in status `scheduled`; the earliest is S1E01 Facebook at 2026-12-24 14:00 UTC (15:00 Paris). The platforms only receive a post at its scheduled time, so public profiles are empty until then. This was re-queried on 2026-12-23 ~12:35 UTC.
-- **P1 — user says publishing should have started today (2026-12-23).** It does not. Decision needed by owner/auditor:
-  1. Reschedule S1E01 (and possibly shift the rest back one day) to 2026-12-23 15:00/18:00/19:00/22:00 Paris (still in the future if done before 14:00 UTC today). Tools: `social_cancel_post` / `social_update_draft` / `social_schedule_post` per post, similar to `replace_episode.mjs`; or
-  2. Publish S1E01 immediately now and leave the rest scheduled; or
-  3. Keep the 24–29 Dec schedule unchanged.
-- The handoff author did **not** modify any schedule (no external side effects were taken in this handoff turn).
-
----
+- **Before:** the earliest post was 2026-12-24 14:00 UTC (S1E01 Facebook, 15:00 Paris), so all profiles were empty on 23 Dec.
+- **Owner decision (2026-12-23 ~12:55 UTC):** *"Start today"*.
+- **Action taken (~13:00 UTC):** `pipeline/reschedule_episode.mjs` was run with `--yes` for `episodes/s1e01` … `episodes/s1e04` (get → cancel → update draft with the existing media/copy/options → schedule at new time → get readback). No media was re-uploaded; post IDs did not change. Receipts: `operations/receipts/<ep>-<platform>-reschedule.json` (16 files).
+- **New calendar (Europe/Paris; FB 15:00, IG 18:00, TikTok 19:00, YouTube 22:00 unless noted):**
+  - Wed 23 Dec — S1E01 (four posts; UTC 14:00 / 17:00 / 18:00 / 21:00)
+  - Thu 24 Dec — S1E02
+  - Fri 25 Dec — S1E03
+  - Sat 26 Dec — S1E04
+  - Sun 27 Dec — L1 long episode at 16:00 (all four; unchanged)
+  - Mon 28 Dec — S1E05 (unchanged)
+  - Tue 29 Dec — S1E06 (unchanged)
+- Post-reschedule Brightbean list readback (23 Dec ~13:05 UTC): 28 open posts, all `scheduled`, 7 per account, no duplicates.
+- Idempotency keys were intentionally left as originally generated (they embed the old dates, e.g. `…-2026-12-24`); ledger rows now carry the new `date` / `scheduled_at` plus note `rescheduled to <date> (was <old>); original idempotency key kept`.
+- Platforms still receive each post at its scheduled minute; the public profiles will fill from 23 Dec 15:00 Paris onward. Auditors should check after each slot that the platform actually shows the post and that the ledger row can be marked `published`.
 
 ## 8. Known limitations / not verified
 
@@ -269,7 +278,8 @@ Use this as the working list. "Evidence" column says where to look; do not trust
 - [ ] Query `social_list_posts` per account (status `draft,pending_approval,approved,queued,scheduled,publishing`) — expect 7 posts per account, all `scheduled` as in §4; `tmp/e05_verify.mjs` does this (needs `~/.claude.json` Brightbean config; never print its token).
 - [ ] For each post `social_get_post`: verify status, scheduled time, caption/title match `publication.json`, media asset id matches §4, cover/thumbnail set (YouTube thumbnail asset, TikTok coverMs), options (aiGenerated flag, madeForKids false, synthetic media true), no duplicates.
 - [ ] Confirm the S1E01–S1E03 post IDs are the same as the original scheduled posts and their media was swapped to the v2 assets (`operations/receipts/s1e01-*-replace.json` etc.).
-- [ ] Resolve **P1** (schedule start date): decide and, if instructed, reschedule/publish; then re-read back and update `ledger.csv` + receipts.
+- [x] **P1** resolved: E01–E04 rescheduled one day earlier (E01 live-from 23 Dec); verify new `scheduledAt`s, 16 `*-reschedule.json` receipts and updated ledger rows; confirm post IDs/media/copy unchanged.
+- [ ] After each slot (first: 23 Dec 15:00 Paris): confirm the post actually published on the platform; update ledger status from `scheduled` to `published`.
 
 ### C. Rendered videos (local `out/video_v2.mp4` or Brightbean media)
 - [ ] `ffprobe`: 1080×1920 (L1 1920×1080), 30 fps, AAC 48 kHz stereo, shorts 62–85 s, L1 240–300 s.

@@ -196,7 +196,7 @@
  "publication": {
   "approvalRequired": false,
   "status": "scheduled",
-  "scheduleDateLocal": "2026-12-24",
+  "scheduleDateLocal": "2026-12-23",
   "timezone": "Europe/Paris",
   "targets": {
    "facebook": {

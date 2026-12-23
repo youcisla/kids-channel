@@ -1,0 +1,207 @@
+{
+  "at": "2026-12-23T12:55:47.447Z",
+  "platform": "facebook",
+  "postId": "3361f66c-6add-41f5-aa41-d1aff9f28903",
+  "from": "2026-12-27T14:00:00.000Z",
+  "to": "2026-12-26T15:00:00+01:00",
+  "before": {
+    "status": "scheduled",
+    "scheduledAt": "2026-12-27T14:00:00.000Z",
+    "mediaAssetIds": [
+      "d403bfbf-848b-45e7-9352-7c99324c965f"
+    ]
+  },
+  "cancel": {
+    "post": {
+      "id": "3361f66c-6add-41f5-aa41-d1aff9f28903",
+      "status": "draft",
+      "caption": "\"We refunded you. Oh no — we sent far too much.\" That's the overpayment fake check scam.\n\nThe cheque looks real. Your bank shows the money. Then the \"sender\" asks for the extra back. Weeks later the cheque can bounce — and the money you sent is gone.\n\nDon't send anything. Call your bank using the number on your card and wait until they confirm what actually happened.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — \"How To Spot, Avoid, and Report Fake Check Scams\" (https://consumer.ftc.gov/articles/how-spot-avoid-and-report-fake-check-scams) and \"Selling stuff online? Here's how to avoid a scam\" (https://consumer.ftc.gov/consumer-alerts/2022/07/selling-stuff-online-heres-how-avoid-scam). Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #FakeCheckScam",
+      "title": null,
+      "firstComment": null,
+      "linkUrl": null,
+      "mediaAssetIds": [
+        "d403bfbf-848b-45e7-9352-7c99324c965f"
+      ],
+      "scheduledAt": null,
+      "proposedPublishAt": null,
+      "publishedAt": null,
+      "attentionResolvedAt": null,
+      "createdAt": "2026-12-23T01:15:42.948Z",
+      "updatedAt": "2026-12-23T12:55:47.982Z",
+      "createdVia": {
+        "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+        "name": "Claude Code kids-channel"
+      },
+      "channels": [
+        {
+          "accountId": "5bf7dd9d-ad2a-4e08-a95a-b6c97510b189",
+          "platform": "facebook",
+          "handle": "Daily News",
+          "status": "draft",
+          "scheduledAt": null,
+          "publishedAt": null,
+          "url": null,
+          "error": null,
+          "warnings": [],
+          "queuePosition": null,
+          "queueId": null,
+          "caption": "\"We refunded you. Oh no — we sent far too much.\" That's the overpayment fake check scam.\n\nThe cheque looks real. Your bank shows the money. Then the \"sender\" asks for the extra back. Weeks later the cheque can bounce — and the money you sent is gone.\n\nDon't send anything. Call your bank using the number on your card and wait until they confirm what actually happened.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — \"How To Spot, Avoid, and Report Fake Check Scams\" (https://consumer.ftc.gov/articles/how-spot-avoid-and-report-fake-check-scams) and \"Selling stuff online? Here's how to avoid a scam\" (https://consumer.ftc.gov/consumer-alerts/2022/07/selling-stuff-online-heres-how-avoid-scam). Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #FakeCheckScam",
+          "title": null,
+          "firstComment": null,
+          "boardId": null,
+          "options": {
+            "facebook": {
+              "publishAs": "reel",
+              "aiGenerated": true
+            }
+          }
+        }
+      ]
+    },
+    "routed": "draft"
+  },
+  "update": {
+    "post": {
+      "id": "3361f66c-6add-41f5-aa41-d1aff9f28903",
+      "status": "draft",
+      "caption": "\"We refunded you. Oh no — we sent far too much.\" That's the overpayment fake check scam.\n\nThe cheque looks real. Your bank shows the money. Then the \"sender\" asks for the extra back. Weeks later the cheque can bounce — and the money you sent is gone.\n\nDon't send anything. Call your bank using the number on your card and wait until they confirm what actually happened.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — \"How To Spot, Avoid, and Report Fake Check Scams\" (https://consumer.ftc.gov/articles/how-spot-avoid-and-report-fake-check-scams) and \"Selling stuff online? Here's how to avoid a scam\" (https://consumer.ftc.gov/consumer-alerts/2022/07/selling-stuff-online-heres-how-avoid-scam). Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #FakeCheckScam",
+      "title": null,
+      "firstComment": null,
+      "linkUrl": null,
+      "mediaAssetIds": [
+        "d403bfbf-848b-45e7-9352-7c99324c965f"
+      ],
+      "scheduledAt": null,
+      "proposedPublishAt": null,
+      "publishedAt": null,
+      "attentionResolvedAt": null,
+      "createdAt": "2026-12-23T01:15:42.948Z",
+      "updatedAt": "2026-12-23T12:55:48.248Z",
+      "createdVia": {
+        "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+        "name": "Claude Code kids-channel"
+      },
+      "channels": [
+        {
+          "accountId": "5bf7dd9d-ad2a-4e08-a95a-b6c97510b189",
+          "platform": "facebook",
+          "handle": "Daily News",
+          "status": "draft",
+          "scheduledAt": null,
+          "publishedAt": null,
+          "url": null,
+          "error": null,
+          "warnings": [],
+          "queuePosition": null,
+          "queueId": null,
+          "caption": "\"We refunded you. Oh no — we sent far too much.\" That's the overpayment fake check scam.\n\nThe cheque looks real. Your bank shows the money. Then the \"sender\" asks for the extra back. Weeks later the cheque can bounce — and the money you sent is gone.\n\nDon't send anything. Call your bank using the number on your card and wait until they confirm what actually happened.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — \"How To Spot, Avoid, and Report Fake Check Scams\" (https://consumer.ftc.gov/articles/how-spot-avoid-and-report-fake-check-scams) and \"Selling stuff online? Here's how to avoid a scam\" (https://consumer.ftc.gov/consumer-alerts/2022/07/selling-stuff-online-heres-how-avoid-scam). Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #FakeCheckScam",
+          "title": null,
+          "firstComment": null,
+          "boardId": null,
+          "options": {
+            "facebook": {
+              "publishAs": "reel",
+              "aiGenerated": true
+            }
+          }
+        }
+      ]
+    },
+    "routed": "draft"
+  },
+  "schedule": {
+    "post": {
+      "id": "3361f66c-6add-41f5-aa41-d1aff9f28903",
+      "status": "scheduled",
+      "caption": "\"We refunded you. Oh no — we sent far too much.\" That's the overpayment fake check scam.\n\nThe cheque looks real. Your bank shows the money. Then the \"sender\" asks for the extra back. Weeks later the cheque can bounce — and the money you sent is gone.\n\nDon't send anything. Call your bank using the number on your card and wait until they confirm what actually happened.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — \"How To Spot, Avoid, and Report Fake Check Scams\" (https://consumer.ftc.gov/articles/how-spot-avoid-and-report-fake-check-scams) and \"Selling stuff online? Here's how to avoid a scam\" (https://consumer.ftc.gov/consumer-alerts/2022/07/selling-stuff-online-heres-how-avoid-scam). Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #FakeCheckScam",
+      "title": null,
+      "firstComment": null,
+      "linkUrl": null,
+      "mediaAssetIds": [
+        "d403bfbf-848b-45e7-9352-7c99324c965f"
+      ],
+      "scheduledAt": "2026-12-26T14:00:00.000Z",
+      "proposedPublishAt": null,
+      "publishedAt": null,
+      "attentionResolvedAt": null,
+      "createdAt": "2026-12-23T01:15:42.948Z",
+      "updatedAt": "2026-12-23T12:55:49.184Z",
+      "createdVia": {
+        "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+        "name": "Claude Code kids-channel"
+      },
+      "channels": [
+        {
+          "accountId": "5bf7dd9d-ad2a-4e08-a95a-b6c97510b189",
+          "platform": "facebook",
+          "handle": "Daily News",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-26T14:00:00.000Z",
+          "publishedAt": null,
+          "url": null,
+          "error": null,
+          "warnings": [],
+          "queuePosition": null,
+          "queueId": null,
+          "caption": "\"We refunded you. Oh no — we sent far too much.\" That's the overpayment fake check scam.\n\nThe cheque looks real. Your bank shows the money. Then the \"sender\" asks for the extra back. Weeks later the cheque can bounce — and the money you sent is gone.\n\nDon't send anything. Call your bank using the number on your card and wait until they confirm what actually happened.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — \"How To Spot, Avoid, and Report Fake Check Scams\" (https://consumer.ftc.gov/articles/how-spot-avoid-and-report-fake-check-scams) and \"Selling stuff online? Here's how to avoid a scam\" (https://consumer.ftc.gov/consumer-alerts/2022/07/selling-stuff-online-heres-how-avoid-scam). Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #FakeCheckScam",
+          "title": null,
+          "firstComment": null,
+          "boardId": null,
+          "options": {
+            "facebook": {
+              "publishAs": "reel",
+              "aiGenerated": true
+            }
+          }
+        }
+      ]
+    },
+    "routed": "enacted"
+  },
+  "readback": {
+    "id": "3361f66c-6add-41f5-aa41-d1aff9f28903",
+    "status": "scheduled",
+    "caption": "\"We refunded you. Oh no — we sent far too much.\" That's the overpayment fake check scam.\n\nThe cheque looks real. Your bank shows the money. Then the \"sender\" asks for the extra back. Weeks later the cheque can bounce — and the money you sent is gone.\n\nDon't send anything. Call your bank using the number on your card and wait until they confirm what actually happened.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — \"How To Spot, Avoid, and Report Fake Check Scams\" (https://consumer.ftc.gov/articles/how-spot-avoid-and-report-fake-check-scams) and \"Selling stuff online? Here's how to avoid a scam\" (https://consumer.ftc.gov/consumer-alerts/2022/07/selling-stuff-online-heres-how-avoid-scam). Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #FakeCheckScam",
+    "title": null,
+    "firstComment": null,
+    "linkUrl": null,
+    "mediaAssetIds": [
+      "d403bfbf-848b-45e7-9352-7c99324c965f"
+    ],
+    "scheduledAt": "2026-12-26T14:00:00.000Z",
+    "proposedPublishAt": null,
+    "publishedAt": null,
+    "attentionResolvedAt": null,
+    "createdAt": "2026-12-23T01:15:42.948Z",
+    "updatedAt": "2026-12-23T12:55:49.184Z",
+    "createdVia": {
+      "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+      "name": "Claude Code kids-channel"
+    },
+    "channels": [
+      {
+        "accountId": "5bf7dd9d-ad2a-4e08-a95a-b6c97510b189",
+        "platform": "facebook",
+        "handle": "Daily News",
+        "status": "scheduled",
+        "scheduledAt": "2026-12-26T14:00:00.000Z",
+        "publishedAt": null,
+        "url": null,
+        "error": null,
+        "warnings": [],
+        "queuePosition": null,
+        "queueId": null,
+        "caption": "\"We refunded you. Oh no — we sent far too much.\" That's the overpayment fake check scam.\n\nThe cheque looks real. Your bank shows the money. Then the \"sender\" asks for the extra back. Weeks later the cheque can bounce — and the money you sent is gone.\n\nDon't send anything. Call your bank using the number on your card and wait until they confirm what actually happened.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — \"How To Spot, Avoid, and Report Fake Check Scams\" (https://consumer.ftc.gov/articles/how-spot-avoid-and-report-fake-check-scams) and \"Selling stuff online? Here's how to avoid a scam\" (https://consumer.ftc.gov/consumer-alerts/2022/07/selling-stuff-online-heres-how-avoid-scam). Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #FakeCheckScam",
+        "title": null,
+        "firstComment": null,
+        "boardId": null,
+        "options": {
+          "facebook": {
+            "publishAs": "reel",
+            "aiGenerated": true
+          }
+        }
+      }
+    ]
+  }
+}
