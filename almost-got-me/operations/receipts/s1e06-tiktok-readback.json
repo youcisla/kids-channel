@@ -1,0 +1,58 @@
+{
+  "at": "2026-12-23T11:45:58.737Z",
+  "platform": "tiktok",
+  "response": {
+    "id": "8d1530f2-cf55-43bb-87ed-7dc3f84af0bc",
+    "status": "scheduled",
+    "caption": "POV: a text says you've won a prize — just pay a small processing fee.\n\nIt's a prize scam. Real prizes are free, and you can't win a contest you never entered. Don't pay, don't reply, delete it. If a company you know is named, look them up yourself and contact them through their real website.\n\nSource: U.S. FTC Consumer Advice — \"Fake Prize, Sweepstakes, and Lottery Scams\" (https://consumer.ftc.gov/articles/fake-prize-sweepstakes-and-lottery-scams). Accessed 23 Dec 2026. Educational only.\n\n#AlmostGotMe #ScamAwareness #PrizeScam #ScamTok",
+    "title": null,
+    "firstComment": null,
+    "linkUrl": null,
+    "mediaAssetIds": [
+      "7c339a4f-76dc-4096-9c61-fdbc4a261dc4"
+    ],
+    "scheduledAt": "2026-12-29T18:00:00.000Z",
+    "proposedPublishAt": null,
+    "publishedAt": null,
+    "attentionResolvedAt": null,
+    "createdAt": "2026-12-23T11:45:57.463Z",
+    "updatedAt": "2026-12-23T11:45:58.469Z",
+    "createdVia": {
+      "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+      "name": "Claude Code kids-channel"
+    },
+    "channels": [
+      {
+        "accountId": "0c9351b6-4005-4c84-87b9-08bf54c27b22",
+        "platform": "tiktok",
+        "handle": "WonderSprouts",
+        "status": "scheduled",
+        "scheduledAt": "2026-12-29T18:00:00.000Z",
+        "publishedAt": null,
+        "url": null,
+        "error": null,
+        "warnings": [],
+        "queuePosition": null,
+        "queueId": null,
+        "caption": "POV: a text says you've won a prize — just pay a small processing fee.\n\nIt's a prize scam. Real prizes are free, and you can't win a contest you never entered. Don't pay, don't reply, delete it. If a company you know is named, look them up yourself and contact them through their real website.\n\nSource: U.S. FTC Consumer Advice — \"Fake Prize, Sweepstakes, and Lottery Scams\" (https://consumer.ftc.gov/articles/fake-prize-sweepstakes-and-lottery-scams). Accessed 23 Dec 2026. Educational only.\n\n#AlmostGotMe #ScamAwareness #PrizeScam #ScamTok",
+        "title": null,
+        "firstComment": null,
+        "boardId": null,
+        "options": {
+          "tiktok": {
+            "privacyLevel": "PUBLIC_TO_EVERYONE",
+            "allowComment": true,
+            "allowDuet": true,
+            "allowStitch": true,
+            "disclose": false,
+            "brandOrganic": false,
+            "brandContent": false,
+            "aiGenerated": true,
+            "coverMs": 58500,
+            "autoAddMusic": false
+          }
+        }
+      }
+    ]
+  }
+}

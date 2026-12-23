@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-23T11:45:55.826Z",
+  "platform": "facebook",
+  "response": {
+    "id": "49545af7-3c49-4763-b0d7-5b586a6a9afc",
+    "status": "scheduled",
+    "caption": "\"Congratulations! You've WON! Just pay a small processing fee.\" That's a prize scam.\n\nNora has won a contest she has never heard of. Slick rolls out a golden trophy with a drum roll, confetti, and a certificate... then there's a fee. Then a delivery charge. Then a tax that absolutely must be paid today. Every time she pays, one more tiny step appears between her and the prize.\n\nCheck the small print: you're being asked to pay to receive something free — and how did you win something you never entered? Real prizes are free.\n\nDon't pay, don't reply, delete it. If a company you know is named, look them up yourself and contact them through their real website.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — \"Fake Prize, Sweepstakes, and Lottery Scams\" (https://consumer.ftc.gov/articles/fake-prize-sweepstakes-and-lottery-scams). Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #PrizeScam #SweepstakesScam",
+    "title": null,
+    "firstComment": null,
+    "linkUrl": null,
+    "mediaAssetIds": [
+      "7c339a4f-76dc-4096-9c61-fdbc4a261dc4"
+    ],
+    "scheduledAt": "2026-12-29T14:00:00.000Z",
+    "proposedPublishAt": null,
+    "publishedAt": null,
+    "attentionResolvedAt": null,
+    "createdAt": "2026-12-23T11:45:55.305Z",
+    "updatedAt": "2026-12-23T11:45:55.652Z",
+    "createdVia": {
+      "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+      "name": "Claude Code kids-channel"
+    },
+    "channels": [
+      {
+        "accountId": "5bf7dd9d-ad2a-4e08-a95a-b6c97510b189",
+        "platform": "facebook",
+        "handle": "Daily News",
+        "status": "scheduled",
+        "scheduledAt": "2026-12-29T14:00:00.000Z",
+        "publishedAt": null,
+        "url": null,
+        "error": null,
+        "warnings": [],
+        "queuePosition": null,
+        "queueId": null,
+        "caption": "\"Congratulations! You've WON! Just pay a small processing fee.\" That's a prize scam.\n\nNora has won a contest she has never heard of. Slick rolls out a golden trophy with a drum roll, confetti, and a certificate... then there's a fee. Then a delivery charge. Then a tax that absolutely must be paid today. Every time she pays, one more tiny step appears between her and the prize.\n\nCheck the small print: you're being asked to pay to receive something free — and how did you win something you never entered? Real prizes are free.\n\nDon't pay, don't reply, delete it. If a company you know is named, look them up yourself and contact them through their real website.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — \"Fake Prize, Sweepstakes, and Lottery Scams\" (https://consumer.ftc.gov/articles/fake-prize-sweepstakes-and-lottery-scams). Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #PrizeScam #SweepstakesScam",
+        "title": null,
+        "firstComment": null,
+        "boardId": null,
+        "options": {
+          "facebook": {
+            "publishAs": "reel",
+            "aiGenerated": true
+          }
+        }
+      }
+    ]
+  }
+}

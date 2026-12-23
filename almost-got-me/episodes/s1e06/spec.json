@@ -1,0 +1,211 @@
+{
+ "schemaVersion": "2.0",
+ "productionId": "agm-s1e06-prize",
+ "episodeId": "s1e06",
+ "season": 1,
+ "episodeNumber": 6,
+ "format": "short",
+ "brand": "Almost Got Me",
+ "title": "The Prize You Never Entered | Almost Got Me",
+ "language": "en",
+ "style": "casually-minimal-doodle",
+ "styleKey": "B",
+ "audience": {
+  "minAge": 18,
+  "maxAge": 99,
+  "madeForKids": false
+ },
+ "topic": {
+  "category": "scams",
+  "subcategory": "prize, sweepstakes and lottery scams",
+  "title": "The Prize You Never Entered",
+  "sourceOrg": "U.S. Federal Trade Commission (FTC) Consumer Advice",
+  "tell": "You're being asked to pay to receive something free — and how did you win something you never entered?",
+  "action": "Don't pay, don't reply, delete it. If a company you know is named, contact them through their real website.",
+  "keyFacts": [
+   "Fake prize and sweepstakes notices say you have won a contest you never entered; legitimate sweepstakes require you to enter.",
+   "Scammers ask you to pay fees — processing, shipping, taxes, customs — before you can get the prize. Real prizes are free, and asking for payment to claim a prize is always a scam.",
+   "Fees escalate: paying one just brings another demand, and the prize never exists.",
+   "Do not pay or reply to the message. If a well-known company is named, look up the company yourself and contact them directly. Report scams to ReportFraud.ftc.gov."
+  ]
+ },
+ "cast": [
+  "nora",
+  "slick"
+ ],
+ "render": {
+  "aspect": "9:16",
+  "aspects": [
+   "9:16"
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "captions": "burned_in+srt"
+ },
+ "audio": {
+  "profile": "music_voice_sfx",
+  "defaultMood": "mystery",
+  "voices": {
+   "narrator": {
+    "engine": "elevenlabs",
+    "voice": "VCgLBmBjldJmfphyB8sZ",
+    "speed": 1.0,
+    "pitch": 1.0,
+    "model": "eleven_v4",
+    "stability": 0.5,
+    "similarity": 0.75,
+    "source": "ElevenLabs API v2 (tts_eleven.py)"
+   }
+  }
+ },
+ "research": {
+  "sources": [
+   {
+    "publisher": "U.S. Federal Trade Commission (FTC) Consumer Advice",
+    "title": "Fake Prize, Sweepstakes, and Lottery Scams",
+    "url": "https://consumer.ftc.gov/articles/fake-prize-sweepstakes-and-lottery-scams",
+    "accessed": "2026-12-23"
+   }
+  ],
+  "disclaimer": "Educational only. Not financial or investment advice. No real person or brand is depicted as a villain."
+ },
+ "scenes": [
+  {
+   "id": "s1_hook",
+   "type": "story",
+   "environment": "prize_doodle",
+   "music": {
+    "mood": "mischief"
+   },
+   "leadIn": 1.2,
+   "tailGap": 1.2,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "01_hook",
+     "speaker": "narrator",
+     "text": "Congratulations! You've WON! Just pay a small processing fee."
+    }
+   ]
+  },
+  {
+   "id": "s2_chase",
+   "type": "story",
+   "environment": "prize_doodle",
+   "music": {
+    "mood": "curious"
+   },
+   "leadIn": 1.2,
+   "tailGap": 1.2,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "02_chase",
+     "speaker": "narrator",
+     "text": "Nora has won a contest she has never heard of. Lucky her."
+    }
+   ]
+  },
+  {
+   "id": "s3_chase",
+   "type": "story",
+   "environment": "prize_doodle",
+   "music": {
+    "mood": "curious"
+   },
+   "leadIn": 1.2,
+   "tailGap": 1.2,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "03_chase",
+     "speaker": "narrator",
+     "text": "Slick rolls out a golden trophy with a drum roll. There's confetti. There's a certificate. There's... a fee. Then a delivery charge. Then a tax that absolutely must be paid today. Winning is getting expensive. Every time Nora pays, one more tiny step appears between her and the prize."
+    }
+   ]
+  },
+  {
+   "id": "s4_tell",
+   "type": "story",
+   "environment": "prize_doodle",
+   "music": {
+    "mood": "action"
+   },
+   "leadIn": 1.2,
+   "tailGap": 1.2,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "04_tell",
+     "speaker": "narrator",
+     "text": "Check the small print on that trophy. You're being asked to pay to receive something free. And how did you win something you never entered?"
+    }
+   ]
+  },
+  {
+   "id": "s5_action",
+   "type": "story",
+   "environment": "prize_doodle",
+   "music": {
+    "mood": "action"
+   },
+   "leadIn": 1.2,
+   "tailGap": 1.2,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "05_action",
+     "speaker": "narrator",
+     "text": "Don't pay, don't reply, delete it. If a company you know is named, contact them through their real website."
+    }
+   ]
+  },
+  {
+   "id": "s6_cta",
+   "type": "story",
+   "environment": "prize_doodle",
+   "music": {
+    "mood": "playful"
+   },
+   "leadIn": 1.2,
+   "tailGap": 2.4,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "06_cta",
+     "speaker": "narrator",
+     "text": "Your trophy's a painted bin, Slick. Send this to your luckiest friend."
+    }
+   ]
+  }
+ ],
+ "sfxCues": [],
+ "publication": {
+  "approvalRequired": false,
+  "status": "scheduled",
+  "scheduleDateLocal": "2026-12-29",
+  "timezone": "Europe/Paris",
+  "targets": {
+   "facebook": {
+    "time": "15:00"
+   },
+   "instagram": {
+    "time": "18:00"
+   },
+   "tiktok": {
+    "time": "19:00"
+   },
+   "youtube": {
+    "time": "22:00"
+   }
+  },
+  "description": "\"Congratulations! You've WON! Just pay a small processing fee.\" That's a prize scam.\n\nNora has won a contest she has never heard of. Slick rolls out a golden trophy with a drum roll, confetti, and a certificate... then there's a fee. Then a delivery charge. Then a tax that absolutely must be paid today. Every time Nora pays, one more tiny step appears between her and the prize.\n\nCheck the small print: you're being asked to pay to receive something free — and how did you win something you never entered? Real prizes are free.\n\nDon't pay, don't reply, delete it. If a company you know is named, look them up yourself and contact them through their real website.\n\nEducational only. Not financial or investment advice. No real person or brand is depicted as a villain.\n\nOfficial source: U.S. Federal Trade Commission (FTC) Consumer Advice - \"Fake Prize, Sweepstakes, and Lottery Scams\": https://consumer.ftc.gov/articles/fake-prize-sweepstakes-and-lottery-scams . Accessed 23 Dec 2026.\n\nAlmost Got Me - cartoon explainers about scams and money traps."
+ }
+}

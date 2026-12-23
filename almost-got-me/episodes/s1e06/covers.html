@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Almost Got Me · S1E06 · Covers</title>
+<style>
+  @font-face{font-family:'Fredoka';src:url('/assets/Fredoka.ttf') format('truetype');font-weight:300 700;font-display:block}
+  *{box-sizing:border-box}
+  html,body{margin:0;background:#f7f4eb;font-family:Fredoka,'Trebuchet MS',sans-serif}
+  body.yt{width:1280px;height:720px;overflow:hidden}
+  .stage{position:relative;overflow:hidden;background:#f7f4eb}
+  .stage.v{width:1080px;height:1920px}
+  .stage.yt{width:1280px;height:720px;display:none}
+  body.yt .stage.v{display:none} body.yt .stage.yt{display:block}
+  .border{position:absolute;inset:18px;border:6px solid #111;z-index:5}
+  .stage.v .bg{position:absolute;inset:0;background:url('covers/still.jpg') 50% 50%/cover no-repeat;filter:brightness(1.04) saturate(1.04)}
+  .stage.v .shade{position:absolute;inset:0;background:linear-gradient(180deg,#f7f4eb 0%,#f7f4eb 27%,rgba(247,244,235,.97) 31%,rgba(247,244,235,.5) 36%,rgba(247,244,235,0) 42%,rgba(247,244,235,0) 80%,rgba(247,244,235,.88) 89%,#f7f4eb 100%)}
+  .top{position:absolute;top:38px;left:52px;right:52px;display:flex;justify-content:space-between;align-items:flex-start;z-index:6}
+  .brand{display:flex;flex-direction:column;gap:4px}
+  .brand .row{display:flex;align-items:center;gap:13px;color:#111;font:700 30px Georgia,serif;letter-spacing:.07em}
+  .dot{width:18px;height:18px;border-radius:50%;background:#e5483b;border:4px solid #111}
+  .brand .sub{font:700 18px Consolas,monospace;color:#2f80ed;letter-spacing:.1em}
+  .ribbon{background:#fff;color:#111;border:4px solid #111;box-shadow:5px 5px 0 #111;padding:8px 16px;font:700 19px Georgia,serif;transform:rotate(1.3deg);white-space:nowrap}
+  .vcopy{position:absolute;top:132px;left:50px;right:50px;z-index:6}
+  .kick{display:inline-block;font:700 22px Consolas,monospace;letter-spacing:.09em;color:#e5483b;background:#fff;border:3px solid #111;box-shadow:4px 4px 0 #111;padding:6px 14px;margin-bottom:12px}
+  .vcopy h1{margin:0;font:700 82px/.97 Fredoka,sans-serif;color:#111;letter-spacing:-.01em}
+  .vcopy h1 .red{display:block;color:#e5483b;font-size:92px;line-height:.92;margin-top:6px}
+  .vcopy .sub{font:italic 400 30px/1.2 Georgia,serif;color:#333;margin-top:10px}
+  .vstamp{position:absolute;right:44px;top:620px;z-index:6;border:5px solid #111;color:#111;background:#ffd43b;font:700 36px Fredoka,sans-serif;padding:8px 20px;transform:rotate(4deg);box-shadow:5px 5px 0 #111;white-space:nowrap}
+  .vhook{position:absolute;left:50px;right:50px;bottom:128px;z-index:6;background:#fff;color:#111;border:5px solid #111;box-shadow:9px 9px 0 #111;padding:18px 26px 20px;transform:rotate(-1deg)}
+  .vhook .a{font:700 21px Consolas,monospace;letter-spacing:.09em;color:#e5483b}
+  .vhook .b{font:700 54px/1.03 Fredoka,sans-serif;margin-top:4px}
+  .vhook .b span{color:#2f80ed}
+  .vhook .c{font:italic 400 27px Georgia,serif;color:#444;margin-top:5px}
+  .vfoot{position:absolute;left:50px;right:50px;bottom:44px;z-index:6;text-align:center;color:#333;font:600 21px Fredoka,sans-serif}
+  .yt .bg{position:absolute;right:0;top:0;width:760px;height:720px;background:url('covers/still_wide.jpg') 50% 52%/cover no-repeat}
+  .yt .shade{position:absolute;inset:0;background:linear-gradient(90deg,#f7f4eb 0%,#f7f4eb 34%,#f7f4eb 43%,rgba(247,244,235,.35) 52%,rgba(247,244,235,0) 62%)}
+  .yt .top{top:24px;left:40px;right:40px}
+  .yt .brand .row{font-size:23px}.yt .brand .sub{font-size:14px}.yt .dot{width:14px;height:14px;border-width:3px}
+  .yt .ribbon{font-size:16px;padding:6px 12px}
+  .ytcopy{position:absolute;left:44px;top:88px;width:640px;z-index:6}
+  .ytcopy .kick{font-size:17px;padding:5px 10px;margin-bottom:10px;border-width:2px;box-shadow:3px 3px 0 #111}
+  .ytcopy h1{margin:0;font:700 58px/.96 Fredoka,sans-serif;color:#111}
+  .ytcopy h1 .red{display:block;color:#e5483b;font-size:58px;line-height:.94;margin-top:4px}
+  .ytcopy .sub{font:italic 400 24px/1.2 Georgia,serif;color:#333;margin-top:10px}
+  .ythook{display:inline-block;margin-top:14px;background:#fff;color:#111;border:3px solid #111;box-shadow:5px 5px 0 #111;padding:10px 16px;font:700 28px/1.15 Fredoka,sans-serif;transform:rotate(-1deg);max-width:620px}
+  .ythook span{color:#2f80ed}
+  .ytfoot{position:absolute;left:44px;bottom:24px;width:600px;color:#333;font:600 16px Fredoka,sans-serif;z-index:6}
+</style>
+</head>
+<body>
+<div class="stage v">
+  <div class="bg"></div><div class="shade"></div><div class="border"></div>
+  <div class="top">
+    <div class="brand"><div class="row"><span class="dot"></span>ALMOST GOT ME</div><div class="sub">S1E06 · DEADPAN DOODLE · 3D CAST</div></div>
+    <div class="ribbon">THE PRIZE YOU NEVER ENTERED</div>
+  </div>
+  <div class="vcopy">
+    <div class="kick">A PRIZE &amp; SWEEPSTAKES SCAM, EXPLAINED</div>
+    <h1>“CONGRATS!<br>YOU'VE WON!”<span class="red">YOU NEVER ENTERED.</span></h1>
+    <div class="sub">A golden trophy, a tiny fee — and one more step.</div>
+  </div>
+  <div class="vstamp">PAY TO GET IT FREE?</div>
+  <div class="vhook">
+    <div class="a">THE TELL</div>
+    <div class="b" id="vhb">Real prizes <span>are free.</span></div>
+    <div class="c">Don’t pay. Don’t reply. Delete it.</div>
+  </div>
+  <div class="vfoot">Based on U.S. FTC Consumer Advice on prize &amp; sweepstakes scams · Educational only</div>
+</div>
+<div class="stage yt">
+  <div class="bg"></div><div class="shade"></div><div class="border"></div>
+  <div class="top">
+    <div class="brand"><div class="row"><span class="dot"></span>ALMOST GOT ME</div><div class="sub">S1E06 · DEADPAN DOODLE · 3D CAST</div></div>
+    <div class="ribbon">THE PRIZE YOU NEVER ENTERED</div>
+  </div>
+  <div class="ytcopy">
+    <div class="kick">A PRIZE &amp; SWEEPSTAKES SCAM, EXPLAINED</div>
+    <h1>“CONGRATS! YOU'VE WON!”<span class="red">YOU NEVER ENTERED.</span></h1>
+    <div class="sub">Fees, charges, taxes — then one more tiny step. Real prizes are free.</div>
+    <div class="ythook">Don’t pay. <span>Don’t reply. Delete it.</span></div>
+  </div>
+  <div class="ytfoot">Based on U.S. FTC Consumer Advice on prize &amp; sweepstakes scams · Educational only</div>
+</div>
+<script>
+  const p = new URLSearchParams(location.search).get('p') || 'facebook';
+  if (p === 'youtube') document.body.classList.add('yt');
+  if (p === 'tiktok') document.getElementById('vhb').innerHTML = 'POV: you won a contest <span>you never entered.</span>';
+  if (p === 'instagram') document.getElementById('vhb').innerHTML = 'A “small processing fee”? <span>For a free prize?</span>';
+</script>
+</body>
+</html>

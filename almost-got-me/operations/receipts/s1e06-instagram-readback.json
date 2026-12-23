@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-23T11:45:57.010Z",
+  "platform": "instagram",
+  "response": {
+    "id": "0806cddf-b384-4bd1-a59b-19a6d7647c53",
+    "status": "scheduled",
+    "caption": "\"Congratulations! You've WON! Just pay a small processing fee.\"\n\nA fake prize notice + a golden trophy + a fee... then a delivery charge... then a tax 'that absolutely must be paid today'. Every time Nora pays, one more tiny step appears between her and the prize.\n\nThe tell: real prizes are free, and you can't win a contest you never entered. Don't pay, don't reply, delete it. If a company you know is named, find them yourself and contact them through their real website.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — Fake Prize, Sweepstakes, and Lottery Scams (consumer.ftc.gov). Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #PrizeScam #SweepstakesScam #ConsumerTips",
+    "title": null,
+    "firstComment": null,
+    "linkUrl": null,
+    "mediaAssetIds": [
+      "7c339a4f-76dc-4096-9c61-fdbc4a261dc4"
+    ],
+    "scheduledAt": "2026-12-29T17:00:00.000Z",
+    "proposedPublishAt": null,
+    "publishedAt": null,
+    "attentionResolvedAt": null,
+    "createdAt": "2026-12-23T11:45:56.247Z",
+    "updatedAt": "2026-12-23T11:45:56.777Z",
+    "createdVia": {
+      "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+      "name": "Claude Code kids-channel"
+    },
+    "channels": [
+      {
+        "accountId": "a008b60e-c274-418d-b21c-70bd9c9ee86f",
+        "platform": "instagram",
+        "handle": "daily_news_003",
+        "status": "scheduled",
+        "scheduledAt": "2026-12-29T17:00:00.000Z",
+        "publishedAt": null,
+        "url": null,
+        "error": null,
+        "warnings": [],
+        "queuePosition": null,
+        "queueId": null,
+        "caption": "\"Congratulations! You've WON! Just pay a small processing fee.\"\n\nA fake prize notice + a golden trophy + a fee... then a delivery charge... then a tax 'that absolutely must be paid today'. Every time Nora pays, one more tiny step appears between her and the prize.\n\nThe tell: real prizes are free, and you can't win a contest you never entered. Don't pay, don't reply, delete it. If a company you know is named, find them yourself and contact them through their real website.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — Fake Prize, Sweepstakes, and Lottery Scams (consumer.ftc.gov). Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #PrizeScam #SweepstakesScam #ConsumerTips",
+        "title": null,
+        "firstComment": null,
+        "boardId": null,
+        "options": {
+          "instagram": {
+            "aiGenerated": true,
+            "publishAs": "feed"
+          }
+        }
+      }
+    ]
+  }
+}

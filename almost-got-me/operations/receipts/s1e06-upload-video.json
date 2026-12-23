@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-23T11:45:54.437Z",
+  "sha256": "aaf92d8d616c10b59e76f99e9bd0206c1af7f82cfea9210fcfc3b0b04fcab03b",
+  "mediaAssetId": "7c339a4f-76dc-4096-9c61-fdbc4a261dc4",
+  "response": {
+    "id": "7c339a4f-76dc-4096-9c61-fdbc4a261dc4",
+    "mediaType": "video",
+    "contentType": "video/mp4",
+    "sizeBytes": 68242848,
+    "width": 1080,
+    "height": 1920,
+    "durationSec": 64,
+    "altText": "Almost Got Me animated short: The Prize You Never Entered",
+    "processingStatus": "pending",
+    "uploadedAt": "2026-12-23T11:45:49.862Z",
+    "createdAt": "2026-12-23T11:45:22.064Z"
+  }
+}
