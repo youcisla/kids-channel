@@ -1,0 +1,25 @@
+<!doctype html><meta charset="utf-8"><style>body{margin:0;background:#f6ead2}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+<canvas id="c"></canvas><script type="module">
+import * as THREE from 'three';import {makeNora,makeSlick} from './cast3d.js';
+const W=1280,H=960,r=new THREE.WebGLRenderer({canvas:c,antialias:true,preserveDrawingBuffer:true});r.setSize(W,H);r.setClearColor(0xf6ead2);
+const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(26,W/H,.1,60);
+scene.add(new THREE.HemisphereLight(0xffffff,0x9d86b8,1.5));const d=new THREE.DirectionalLight(0xfff2dd,1.8);d.position.set(-3,5,6);scene.add(d);
+const nora=makeNora(),slick=makeSlick();nora.position.x=-1.55;slick.position.x=1.55;nora.rotation.y=.18;slick.rotation.y=-.18;scene.add(nora,slick);
+for(const x of [-1.55,1.55]){const s=new THREE.Mesh(new THREE.CircleGeometry(.95,48),new THREE.MeshBasicMaterial({color:0xe4cfa9}));s.rotation.x=-Math.PI/2;s.scale.y=.45;s.position.set(x,0,0);scene.add(s);}
+cam.position.set(0,2.9,13.2);cam.lookAt(0,2.25,0);
+const E=(t,a,b)=>THREE.MathUtils.smoothstep(t,a,b),L=THREE.MathUtils.lerp,mix=(a,b,k)=>a.map((v,i)=>L(v,b[i],k));
+const acts={ hero:[{handR:[1.0,2.05,.6],lidL:.28,lidR:.12,smile:.25,brow:.4,tilt:-.25,lookX:.5},{handR:[.75,2.0,.5],handL:[-1.4,2.9,.2]}],
+ shock:[{handL:[-1.15,2.5,.3],handR:[1.15,2.5,.3],brow:1.4,open:.9,smile:-.35,lidL:0,squash:-.35,lean:.08},{handL:[-1.55,3.1,.3],handR:[-.9,3.5,.7],maskSlip:.05,lidL:.62,lidR:.55,smile:.9,open:.35,lean:-.14,headTilt:-.12}],
+ busted:[{handL:[-.75,1.35,.55],handR:[.75,1.35,.55],lidL:.42,smile:.9,tilt:-.5,headTilt:.1,lookX:.7},{maskSlip:1,handL:[-1.1,1.6,.3],handR:[1.1,1.6,.3],bendL:-.4,bendR:-.4,lidL:.05,lidR:.05,smile:-.8,open:.3,tilt:-1,brow:1,squash:.45,lookX:-.6}]};
+window.still=n=>{nora.pose(acts[n][0]);slick.pose(acts[n][1]);r.render(scene,cam);return c.toDataURL('image/jpeg',.93)};
+// 6 s acting test: sneak, shock, mask drops
+window.seek=t=>{const a=E(t,1.3,1.7),b=E(t,3.6,4.1),blink=(t%2.3)<.12?1:0,hop=Math.sin(Math.PI*E(t,1.4,2.0))*.35;
+ const n0=acts.hero[0],n1=acts.shock[0],n2=acts.busted[0],s0={handL:[-1.4,2.2,.2],handR:[-1.1,2.7,.6]},s1=acts.shock[1],s2=acts.busted[1];
+ const blend=(x,y,k,def)=>{const o={};for(const key of new Set([...Object.keys(x),...Object.keys(y)])){const p=x[key]??def[key]??0,q=y[key]??def[key]??0;o[key]=Array.isArray(p)?mix(p,q,k):L(p,q,k);}return o;};
+ const nd={handL:[-.95,1,.25],handR:[.95,1,.25],smile:.3},sd={handL:[-1.25,2.3,.2],handR:[1.25,2.3,.2],bendL:.35,bendR:-.35,lidL:.5,lidR:.42,smile:.55,tilt:.5};
+ const np=blend(blend(n0,n1,a,nd),n2,b,nd),sp=blend(blend(s0,s1,a,sd),s2,b,sd);
+ if(blink){np.lidL=np.lidR=1;} nora.position.y=hop;
+ nora.pose({...np,t});slick.pose({...sp,t});r.render(scene,cam);return c.toDataURL('image/jpeg',.9)};
+document.addEventListener('hf-seek',e=>window.seek(e.detail.time));window.ready=true;
+</script>
