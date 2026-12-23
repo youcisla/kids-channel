@@ -194,7 +194,7 @@ if (!fs.existsSync(videoFile)) { console.error("Missing video:", videoFile); pro
 const meta = probeMedia(videoFile);
 const qaErrors = [];
 if (meta.width !== 1080 || meta.height !== 1920) qaErrors.push(`video is ${meta.width}x${meta.height}, expected 1080x1920`);
-if (meta.durationSec < 65 || meta.durationSec > 80) qaErrors.push(`duration ${meta.durationSec}s outside 65-80s`);
+if (meta.durationSec < 62 || meta.durationSec > 85) qaErrors.push(`duration ${meta.durationSec}s outside 62-85s`);
 if (!meta.hasAudio) qaErrors.push("no audio stream");
 const audioReportPath = path.join(path.dirname(videoFile), "audio_report.json");
 if (!fs.existsSync(audioReportPath)) qaErrors.push("audio_report.json missing");

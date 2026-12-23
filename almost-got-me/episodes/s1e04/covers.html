@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Almost Got Me · S1E04 · Covers</title>
+<style>
+  @font-face{font-family:'Fredoka';src:url('/assets/Fredoka.ttf') format('truetype');font-weight:300 700;font-display:block}
+  *{box-sizing:border-box}
+  html,body{margin:0;background:#0b1729;font-family:Fredoka,'Trebuchet MS',sans-serif}
+  .stage{position:relative;overflow:hidden;background:#14243b}
+  .stage.vertical{width:1080px;height:1920px}
+  .stage.yt{width:1280px;height:720px;display:none}
+  body.yt .stage.vertical{display:none}
+  body.yt .stage.yt{display:block}
+  .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;filter:brightness(1.12) saturate(1.08)}
+  .grid{position:absolute;inset:0;background-image:linear-gradient(rgba(143,231,238,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(143,231,238,.06) 1px,transparent 1px);background-size:72px 72px;pointer-events:none}
+  .vertical .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,17,33,.97) 0%,rgba(10,22,42,.92) 26%,rgba(10,22,42,.25) 44%,rgba(10,22,42,0) 56%,rgba(10,22,42,.35) 78%,rgba(7,17,33,.95) 100%)}
+  .brandrow{position:absolute;top:42px;left:52px;right:52px;display:flex;justify-content:space-between;align-items:center;z-index:5}
+  .brand{display:flex;align-items:center;gap:14px;color:#f8f2e2;font-family:Georgia,serif;font-weight:700;font-size:32px;letter-spacing:.08em}
+  .brand .dot{width:20px;height:20px;border-radius:50%;background:#ff5d47;border:4px solid #131a2b;box-shadow:0 0 0 2px #f8f2e2}
+  .tag{background:#f3e6c9;color:#172033;border:4px solid #0f172a;box-shadow:5px 5px 0 rgba(4,10,20,.5);padding:8px 18px;font-family:Consolas,monospace;font-weight:700;font-size:24px;letter-spacing:.03em;transform:rotate(1.4deg);white-space:nowrap}
+  .vert-copy{position:absolute;top:128px;left:54px;right:54px;z-index:5}
+  .kicker{display:inline-block;font-family:Consolas,monospace;font-weight:700;font-size:27px;letter-spacing:.09em;color:#FFE14D;background:rgba(10,20,38,.72);border:3px solid rgba(255,225,77,.6);padding:7px 16px;margin-bottom:16px}
+  .vert-copy h1{margin:0;color:#f8f2e2;font-weight:700;font-size:112px;line-height:.95;letter-spacing:-.01em;text-shadow:0 6px 22px rgba(0,0,0,.55)}
+  .vert-copy h1 .coral{display:block;color:#ff7059;font-size:86px;margin-top:6px}
+  .vert-copy .sub{font-family:Georgia,serif;font-style:italic;font-size:40px;color:#f3e6c9;margin-top:14px;text-shadow:0 3px 12px rgba(0,0,0,.7)}
+  .stamp{position:absolute;right:44px;top:392px;z-index:6;border:7px solid #ff5d47;color:#ffd9d2;background:rgba(112,20,22,.78);font-family:Georgia,serif;font-weight:700;font-size:40px;letter-spacing:.03em;padding:10px 22px;transform:rotate(5deg);white-space:nowrap;box-shadow:5px 5px 0 rgba(10,8,18,.4)}
+  .hook{position:absolute;left:52px;right:52px;bottom:142px;z-index:6;background:#f3e6c9;color:#172033;border:5px solid #0f172a;box-shadow:10px 10px 0 rgba(4,10,20,.5);padding:22px 30px 24px;transform:rotate(-1.2deg)}
+  .hook .small{font-family:Consolas,monospace;font-weight:700;font-size:24px;letter-spacing:.1em;color:#a52f27}
+  .hook .big{font-weight:700;font-size:53px;line-height:1.06;margin-top:6px}
+  .hook .big .hl{color:#b3271e}
+  .vert-foot{position:absolute;left:52px;right:52px;bottom:46px;z-index:6;color:#dbe5f5;font-size:25px;font-weight:600;text-align:center;text-shadow:0 2px 8px rgba(0,0,0,.8)}
+  .yt .bgimg{left:auto;right:0;width:720px;object-position:50% 52%}
+  .yt .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,20,38,.99) 0%,rgba(9,20,38,.98) 34%,rgba(10,22,42,.95) 42%,rgba(10,22,42,.35) 50%,rgba(10,22,42,0) 58%)}
+  .yt .brandrow{top:30px;left:46px;right:46px}
+  .yt .brand{font-size:25px}.yt .brand .dot{width:16px;height:16px}.yt .tag{font-size:19px;padding:6px 13px;border-width:3px}
+  .yt-copy{position:absolute;left:54px;top:112px;width:560px;z-index:5}
+  .yt-copy .kicker{font-size:20px;padding:5px 12px;margin-bottom:12px;border-width:2px}
+  .yt-copy h1{margin:0;color:#f8f2e2;font-weight:700;font-size:88px;line-height:.95;letter-spacing:-.01em}
+  .yt-copy h1 .coral{display:block;color:#ff7059;font-size:66px;margin-top:4px}
+  .yt-copy .sub{font-family:Georgia,serif;font-style:italic;font-size:32px;color:#f3e6c9;margin-top:12px}
+  .yt-hook{display:inline-block;margin-top:22px;background:#f3e6c9;color:#172033;border:3px solid #0f172a;box-shadow:6px 6px 0 rgba(4,10,20,.5);padding:11px 18px;font-weight:700;font-size:31px;transform:rotate(-1deg)}
+  .yt-hook .hl{color:#b3271e}
+  .yt-foot{position:absolute;left:54px;bottom:30px;width:560px;color:#c9d6ea;font-size:18px;font-weight:600;z-index:5}
+</style>
+</head>
+<body>
+<div class="stage vertical" id="vert">
+  <img class="bgimg" src="covers/still.jpg" alt="">
+  <div class="shade"></div><div class="grid"></div>
+  <div class="brandrow"><div class="brand"><span class="dot"></span>ALMOST GOT ME</div><div class="tag">CASE 04 · FAKE CHEQUE</div></div>
+  <div class="vert-copy">
+    <div class="kicker" id="kicker">THE REFUND WITH EXTRA ZEROS</div>
+    <h1>FAKE CHEQUE.<span class="coral">REAL MONEY GONE.</span></h1>
+    <div class="sub">The refund with extra zeros.</div>
+  </div>
+  <div class="stamp">OVERPAYMENT?</div>
+  <div class="hook">
+    <div class="small">ALMOST GOT ME · DRY Q&amp;A</div>
+    <div class="big" id="hookbig">Would you send the <span class="hl">difference back?</span></div>
+  </div>
+  <div class="vert-foot">Based on U.S. FTC Consumer Advice on fake check scams · Educational only</div>
+</div>
+
+<div class="stage yt" id="yt">
+  <img class="bgimg" src="covers/still.jpg" alt="">
+  <div class="shade"></div>
+  <div class="brandrow"><div class="brand"><span class="dot"></span>ALMOST GOT ME</div><div class="tag">CASE 04 · FAKE CHEQUE</div></div>
+  <div class="yt-copy">
+    <div class="kicker">THE REFUND WITH EXTRA ZEROS</div>
+    <h1>FAKE CHEQUE.<span class="coral">REAL MONEY GONE.</span></h1>
+    <div class="sub">The refund with extra zeros.</div>
+    <div class="yt-hook">Would you send the <span class="hl">difference back?</span></div>
+  </div>
+  <div class="yt-foot">Based on U.S. FTC Consumer Advice on fake check scams · Educational only</div>
+</div>
+<script>
+  const q = new URLSearchParams(location.search);
+  const p = q.get('p') || 'instagram';
+  if (p === 'youtube') document.body.classList.add('yt');
+  if (p === 'tiktok') document.getElementById('hookbig').innerHTML = 'POV: a refund with <span class="hl">extra zeros.</span>';
+  if (p === 'facebook') document.getElementById('hookbig').innerHTML = 'Overpaid by mistake? <span class="hl">Count it again.</span>';
+</script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+[
+ {
+  "id": "01_hook",
+  "tts": "[excited] Good news! We refunded you. [whispers] Oh no... we sent far too much.",
+  "text": "Good news! We refunded you. Oh no... we sent far too much."
+ },
+ {
+  "id": "02_chase",
+  "tts": "A giant cheque squeezes through Nora's door. So many zeros. [curious] Who refunds a toaster with a fortune?",
+  "text": "A giant cheque squeezes through Nora's door. So many zeros. Who refunds a toaster with a fortune?"
+ },
+ {
+  "id": "03_chase",
+  "tts": "Slick looks terribly worried. He says it's his mistake. He might lose his job. Could Nora be an angel and send the difference back? [sighs] Today, please. Nora checks her account and sees the number. It looks real. That's the clever part. A bad cheque can show up before the bank finds out it's fake.",
+  "text": "Slick looks terribly worried. He says it's his mistake. He might lose his job. Could Nora be an angel and send the difference back? Today, please. Nora checks her account and sees the number. It looks real. That's the clever part. A bad cheque can show up before the bank finds out it's fake."
+ },
+ {
+  "id": "04_tell",
+  "tts": "Count it again. Someone overpays you, then asks you to return the extra. The first money can vanish. The money you send is real.",
+  "text": "Count it again. Someone overpays you, then asks you to return the extra. The first money can vanish. The money you send is real."
+ },
+ {
+  "id": "05_action",
+  "tts": "Don't send anything. Contact your bank yourself, using the number on your card, and wait until they confirm what actually happened.",
+  "text": "Don't send anything. Contact your bank yourself, using the number on your card, and wait until they confirm what actually happened."
+ },
+ {
+  "id": "06_cta",
+  "tts": "[laughs] Your cheque just turned into soup, Slick. Save this one.",
+  "text": "Your cheque just turned into soup, Slick. Save this one."
+ }
+]

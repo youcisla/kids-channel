@@ -1,0 +1,5569 @@
+{
+  "schemaVersion": "2.0",
+  "productionId": "agm-s1e04-refund",
+  "duration": 62.53,
+  "fps": 30,
+  "sampleRate": 48000,
+  "scenes": [
+    {
+      "id": "s1_hook",
+      "start": 0.0,
+      "end": 6.93,
+      "environment": "archive_bank"
+    },
+    {
+      "id": "s2_chase",
+      "start": 6.93,
+      "end": 15.8,
+      "environment": "archive_bank"
+    },
+    {
+      "id": "s3_chase",
+      "start": 15.8,
+      "end": 36.19,
+      "environment": "archive_bank"
+    },
+    {
+      "id": "s4_tell",
+      "start": 36.19,
+      "end": 46.34,
+      "environment": "archive_bank"
+    },
+    {
+      "id": "s5_action",
+      "start": 46.34,
+      "end": 55.53,
+      "environment": "archive_bank"
+    },
+    {
+      "id": "s6_cta",
+      "start": 55.53,
+      "end": 62.53,
+      "environment": "archive_bank"
+    }
+  ],
+  "lines": [
+    {
+      "id": "01_hook",
+      "sceneId": "s1_hook",
+      "speaker": "narrator",
+      "text": "Good news! We refunded you. Oh no... we sent far too much.",
+      "start": 0.9,
+      "end": 6.18,
+      "dur": 5.28,
+      "words": [
+        {
+          "text": "Good",
+          "start": 0.98,
+          "end": 1.14
+        },
+        {
+          "text": "news!",
+          "start": 1.22,
+          "end": 1.74
+        },
+        {
+          "text": "We",
+          "start": 1.86,
+          "end": 2.02
+        },
+        {
+          "text": "refunded",
+          "start": 2.18,
+          "end": 2.58
+        },
+        {
+          "text": "you.",
+          "start": 2.66,
+          "end": 3.06
+        },
+        {
+          "text": "Oh",
+          "start": 3.38,
+          "end": 3.54
+        },
+        {
+          "text": "no...",
+          "start": 3.7,
+          "end": 4.5
+        },
+        {
+          "text": "we",
+          "start": 4.58,
+          "end": 4.66
+        },
+        {
+          "text": "sent",
+          "start": 4.74,
+          "end": 4.98
+        },
+        {
+          "text": "far",
+          "start": 5.06,
+          "end": 5.3
+        },
+        {
+          "text": "too",
+          "start": 5.38,
+          "end": 5.46
+        },
+        {
+          "text": "much.",
+          "start": 5.54,
+          "end": 6.26
+        }
+      ],
+      "cues": [
+        {
+          "start": 0.98,
+          "end": 1.74,
+          "text": "Good news!",
+          "words": [
+            {
+              "text": "Good",
+              "start": 0.98,
+              "end": 1.14
+            },
+            {
+              "text": "news!",
+              "start": 1.22,
+              "end": 1.74
+            }
+          ]
+        },
+        {
+          "start": 1.86,
+          "end": 3.06,
+          "text": "We refunded you.",
+          "words": [
+            {
+              "text": "We",
+              "start": 1.86,
+              "end": 2.02
+            },
+            {
+              "text": "refunded",
+              "start": 2.18,
+              "end": 2.58
+            },
+            {
+              "text": "you.",
+              "start": 2.66,
+              "end": 3.06
+            }
+          ]
+        },
+        {
+          "start": 3.38,
+          "end": 4.5,
+          "text": "Oh no...",
+          "words": [
+            {
+              "text": "Oh",
+              "start": 3.38,
+              "end": 3.54
+            },
+            {
+              "text": "no...",
+              "start": 3.7,
+              "end": 4.5
+            }
+          ]
+        },
+        {
+          "start": 4.58,
+          "end": 6.26,
+          "text": "we sent far too much.",
+          "words": [
+            {
+              "text": "we",
+              "start": 4.58,
+              "end": 4.66
+            },
+            {
+              "text": "sent",
+              "start": 4.74,
+              "end": 4.98
+            },
+            {
+              "text": "far",
+              "start": 5.06,
+              "end": 5.3
+            },
+            {
+              "text": "too",
+              "start": 5.38,
+              "end": 5.46
+            },
+            {
+              "text": "much.",
+              "start": 5.54,
+              "end": 6.26
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.513,
+        1.0,
+        0.745,
+        0.721,
+        0.858,
+        0.87,
+        0.861,
+        0.608,
+        0.675,
+        0.356,
+        0.095,
+        0.652,
+        1.0,
+        0.969,
+        0.837,
+        1.0,
+        0.287,
+        1.0,
+        0.762,
+        0.759,
+        0.476,
+        0.586,
+        0.284,
+        0.136,
+        0.023,
+        0.008,
+        0.008,
+        0.008,
+        0.01,
+        0.181,
+        0.287,
+        0.216,
+        0.164,
+        0.205,
+        0.263,
+        0.238,
+        0.185,
+        0.126,
+        0.126,
+        0.11,
+        0.093,
+        0.061,
+        0.045,
+        0.047,
+        0.143,
+        0.476,
+        0.574,
+        0.219,
+        0.184,
+        0.25,
+        0.243,
+        0.244,
+        0.199,
+        0.443,
+        0.165,
+        0.086,
+        0.164,
+        0.16,
+        0.122,
+        0.342,
+        0.283,
+        0.124,
+        0.028
+      ],
+      "timingMethod": "elevenlabs-character-alignment",
+      "chars": [
+        {
+          "ch": "G",
+          "start": 0.98,
+          "end": 1.02
+        },
+        {
+          "ch": "o",
+          "start": 1.02,
+          "end": 1.06
+        },
+        {
+          "ch": "o",
+          "start": 1.06,
+          "end": 1.1
+        },
+        {
+          "ch": "d",
+          "start": 1.1,
+          "end": 1.14
+        },
+        {
+          "ch": "n",
+          "start": 1.22,
+          "end": 1.32
+        },
+        {
+          "ch": "e",
+          "start": 1.32,
+          "end": 1.42
+        },
+        {
+          "ch": "w",
+          "start": 1.42,
+          "end": 1.52
+        },
+        {
+          "ch": "s",
+          "start": 1.52,
+          "end": 1.62
+        },
+        {
+          "ch": "!",
+          "start": 1.62,
+          "end": 1.74
+        },
+        {
+          "ch": "W",
+          "start": 1.86,
+          "end": 1.94
+        },
+        {
+          "ch": "e",
+          "start": 1.94,
+          "end": 2.02
+        },
+        {
+          "ch": "r",
+          "start": 2.18,
+          "end": 2.233
+        },
+        {
+          "ch": "e",
+          "start": 2.233,
+          "end": 2.287
+        },
+        {
+          "ch": "f",
+          "start": 2.287,
+          "end": 2.34
+        },
+        {
+          "ch": "u",
+          "start": 2.34,
+          "end": 2.388
+        },
+        {
+          "ch": "n",
+          "start": 2.388,
+          "end": 2.436
+        },
+        {
+          "ch": "d",
+          "start": 2.436,
+          "end": 2.484
+        },
+        {
+          "ch": "e",
+          "start": 2.484,
+          "end": 2.532
+        },
+        {
+          "ch": "d",
+          "start": 2.532,
+          "end": 2.58
+        },
+        {
+          "ch": "y",
+          "start": 2.66,
+          "end": 2.713
+        },
+        {
+          "ch": "o",
+          "start": 2.713,
+          "end": 2.767
+        },
+        {
+          "ch": "u",
+          "start": 2.767,
+          "end": 2.82
+        },
+        {
+          "ch": ".",
+          "start": 2.82,
+          "end": 3.06
+        },
+        {
+          "ch": "O",
+          "start": 3.38,
+          "end": 3.46
+        },
+        {
+          "ch": "h",
+          "start": 3.46,
+          "end": 3.54
+        },
+        {
+          "ch": "n",
+          "start": 3.7,
+          "end": 3.9
+        },
+        {
+          "ch": "o",
+          "start": 3.9,
+          "end": 4.1
+        },
+        {
+          "ch": ".",
+          "start": 4.1,
+          "end": 4.233
+        },
+        {
+          "ch": ".",
+          "start": 4.233,
+          "end": 4.367
+        },
+        {
+          "ch": ".",
+          "start": 4.367,
+          "end": 4.5
+        },
+        {
+          "ch": "w",
+          "start": 4.58,
+          "end": 4.62
+        },
+        {
+          "ch": "e",
+          "start": 4.62,
+          "end": 4.66
+        },
+        {
+          "ch": "s",
+          "start": 4.74,
+          "end": 4.8
+        },
+        {
+          "ch": "e",
+          "start": 4.8,
+          "end": 4.86
+        },
+        {
+          "ch": "n",
+          "start": 4.86,
+          "end": 4.92
+        },
+        {
+          "ch": "t",
+          "start": 4.92,
+          "end": 4.98
+        },
+        {
+          "ch": "f",
+          "start": 5.06,
+          "end": 5.14
+        },
+        {
+          "ch": "a",
+          "start": 5.14,
+          "end": 5.22
+        },
+        {
+          "ch": "r",
+          "start": 5.22,
+          "end": 5.3
+        },
+        {
+          "ch": "t",
+          "start": 5.38,
+          "end": 5.407
+        },
+        {
+          "ch": "o",
+          "start": 5.407,
+          "end": 5.433
+        },
+        {
+          "ch": "o",
+          "start": 5.433,
+          "end": 5.46
+        },
+        {
+          "ch": "m",
+          "start": 5.54,
+          "end": 5.64
+        },
+        {
+          "ch": "u",
+          "start": 5.64,
+          "end": 5.74
+        },
+        {
+          "ch": "c",
+          "start": 5.74,
+          "end": 5.84
+        },
+        {
+          "ch": "h",
+          "start": 5.84,
+          "end": 5.94
+        },
+        {
+          "ch": ".",
+          "start": 5.94,
+          "end": 6.26
+        }
+      ]
+    },
+    {
+      "id": "02_chase",
+      "sceneId": "s2_chase",
+      "speaker": "narrator",
+      "text": "A giant cheque squeezes through Nora's door. So many zeros. Who refunds a toaster with a fortune?",
+      "start": 7.53,
+      "end": 15.05,
+      "dur": 7.52,
+      "words": [
+        {
+          "text": "A",
+          "start": 7.53,
+          "end": 7.69
+        },
+        {
+          "text": "giant",
+          "start": 7.85,
+          "end": 8.25
+        },
+        {
+          "text": "cheque",
+          "start": 8.41,
+          "end": 8.73
+        },
+        {
+          "text": "squeezes",
+          "start": 8.81,
+          "end": 9.37
+        },
+        {
+          "text": "through",
+          "start": 9.45,
+          "end": 9.61
+        },
+        {
+          "text": "Nora's",
+          "start": 9.65,
+          "end": 9.93
+        },
+        {
+          "text": "door.",
+          "start": 10.01,
+          "end": 10.41
+        },
+        {
+          "text": "So",
+          "start": 10.97,
+          "end": 11.13
+        },
+        {
+          "text": "many",
+          "start": 11.29,
+          "end": 11.45
+        },
+        {
+          "text": "zeros.",
+          "start": 11.61,
+          "end": 12.33
+        },
+        {
+          "text": "Who",
+          "start": 12.858,
+          "end": 12.89
+        },
+        {
+          "text": "refunds",
+          "start": 12.97,
+          "end": 13.29
+        },
+        {
+          "text": "a",
+          "start": 13.37,
+          "end": 13.45
+        },
+        {
+          "text": "toaster",
+          "start": 13.53,
+          "end": 13.93
+        },
+        {
+          "text": "with",
+          "start": 14.01,
+          "end": 14.09
+        },
+        {
+          "text": "a",
+          "start": 14.13,
+          "end": 14.17
+        },
+        {
+          "text": "fortune?",
+          "start": 14.33,
+          "end": 15.13
+        }
+      ],
+      "cues": [
+        {
+          "start": 7.53,
+          "end": 10.41,
+          "text": "A giant cheque squeezes through Nora's door.",
+          "words": [
+            {
+              "text": "A",
+              "start": 7.53,
+              "end": 7.69
+            },
+            {
+              "text": "giant",
+              "start": 7.85,
+              "end": 8.25
+            },
+            {
+              "text": "cheque",
+              "start": 8.41,
+              "end": 8.73
+            },
+            {
+              "text": "squeezes",
+              "start": 8.81,
+              "end": 9.37
+            },
+            {
+              "text": "through",
+              "start": 9.45,
+              "end": 9.61
+            },
+            {
+              "text": "Nora's",
+              "start": 9.65,
+              "end": 9.93
+            },
+            {
+              "text": "door.",
+              "start": 10.01,
+              "end": 10.41
+            }
+          ]
+        },
+        {
+          "start": 10.97,
+          "end": 12.33,
+          "text": "So many zeros.",
+          "words": [
+            {
+              "text": "So",
+              "start": 10.97,
+              "end": 11.13
+            },
+            {
+              "text": "many",
+              "start": 11.29,
+              "end": 11.45
+            },
+            {
+              "text": "zeros.",
+              "start": 11.61,
+              "end": 12.33
+            }
+          ]
+        },
+        {
+          "start": 12.858,
+          "end": 15.13,
+          "text": "Who refunds a toaster with a fortune?",
+          "words": [
+            {
+              "text": "Who",
+              "start": 12.858,
+              "end": 12.89
+            },
+            {
+              "text": "refunds",
+              "start": 12.97,
+              "end": 13.29
+            },
+            {
+              "text": "a",
+              "start": 13.37,
+              "end": 13.45
+            },
+            {
+              "text": "toaster",
+              "start": 13.53,
+              "end": 13.93
+            },
+            {
+              "text": "with",
+              "start": 14.01,
+              "end": 14.09
+            },
+            {
+              "text": "a",
+              "start": 14.13,
+              "end": 14.17
+            },
+            {
+              "text": "fortune?",
+              "start": 14.33,
+              "end": 15.13
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.451,
+        0.565,
+        0.337,
+        0.982,
+        1.0,
+        0.806,
+        0.781,
+        0.73,
+        0.236,
+        0.462,
+        1.0,
+        0.926,
+        0.931,
+        0.457,
+        0.565,
+        0.889,
+        0.772,
+        0.39,
+        0.98,
+        1.0,
+        0.883,
+        0.789,
+        0.541,
+        0.655,
+        0.891,
+        0.808,
+        0.786,
+        0.769,
+        0.593,
+        0.349,
+        0.687,
+        0.59,
+        0.391,
+        0.229,
+        0.13,
+        0.091,
+        0.117,
+        0.106,
+        0.213,
+        0.822,
+        1.0,
+        1.0,
+        0.375,
+        0.641,
+        0.599,
+        0.657,
+        0.83,
+        0.777,
+        0.587,
+        0.67,
+        0.609,
+        0.587,
+        0.727,
+        0.52,
+        0.295,
+        0.423,
+        0.554,
+        0.221,
+        0.02,
+        0.009,
+        0.009,
+        0.008,
+        0.167,
+        0.758,
+        0.777,
+        0.872,
+        0.678,
+        0.394,
+        0.738,
+        0.604,
+        0.702,
+        0.525,
+        0.348,
+        0.763,
+        0.639,
+        0.612,
+        0.681,
+        0.613,
+        0.71,
+        0.654,
+        0.38,
+        0.316,
+        0.567,
+        0.572,
+        0.548,
+        0.462,
+        0.246,
+        0.188,
+        0.064,
+        0.01
+      ],
+      "timingMethod": "elevenlabs-character-alignment",
+      "chars": [
+        {
+          "ch": "A",
+          "start": 7.53,
+          "end": 7.69
+        },
+        {
+          "ch": "g",
+          "start": 7.85,
+          "end": 7.93
+        },
+        {
+          "ch": "i",
+          "start": 7.93,
+          "end": 8.01
+        },
+        {
+          "ch": "a",
+          "start": 8.01,
+          "end": 8.09
+        },
+        {
+          "ch": "n",
+          "start": 8.09,
+          "end": 8.17
+        },
+        {
+          "ch": "t",
+          "start": 8.17,
+          "end": 8.25
+        },
+        {
+          "ch": "c",
+          "start": 8.41,
+          "end": 8.463
+        },
+        {
+          "ch": "h",
+          "start": 8.463,
+          "end": 8.517
+        },
+        {
+          "ch": "e",
+          "start": 8.517,
+          "end": 8.57
+        },
+        {
+          "ch": "q",
+          "start": 8.57,
+          "end": 8.623
+        },
+        {
+          "ch": "u",
+          "start": 8.623,
+          "end": 8.677
+        },
+        {
+          "ch": "e",
+          "start": 8.677,
+          "end": 8.73
+        },
+        {
+          "ch": "s",
+          "start": 8.81,
+          "end": 8.97
+        },
+        {
+          "ch": "q",
+          "start": 8.97,
+          "end": 8.997
+        },
+        {
+          "ch": "u",
+          "start": 8.997,
+          "end": 9.023
+        },
+        {
+          "ch": "e",
+          "start": 9.023,
+          "end": 9.05
+        },
+        {
+          "ch": "e",
+          "start": 9.05,
+          "end": 9.13
+        },
+        {
+          "ch": "z",
+          "start": 9.13,
+          "end": 9.21
+        },
+        {
+          "ch": "e",
+          "start": 9.21,
+          "end": 9.29
+        },
+        {
+          "ch": "s",
+          "start": 9.29,
+          "end": 9.37
+        },
+        {
+          "ch": "t",
+          "start": 9.45,
+          "end": 9.473
+        },
+        {
+          "ch": "h",
+          "start": 9.473,
+          "end": 9.496
+        },
+        {
+          "ch": "r",
+          "start": 9.496,
+          "end": 9.519
+        },
+        {
+          "ch": "o",
+          "start": 9.519,
+          "end": 9.541
+        },
+        {
+          "ch": "u",
+          "start": 9.541,
+          "end": 9.564
+        },
+        {
+          "ch": "g",
+          "start": 9.564,
+          "end": 9.587
+        },
+        {
+          "ch": "h",
+          "start": 9.587,
+          "end": 9.61
+        },
+        {
+          "ch": "N",
+          "start": 9.65,
+          "end": 9.69
+        },
+        {
+          "ch": "o",
+          "start": 9.69,
+          "end": 9.743
+        },
+        {
+          "ch": "r",
+          "start": 9.743,
+          "end": 9.797
+        },
+        {
+          "ch": "a",
+          "start": 9.797,
+          "end": 9.85
+        },
+        {
+          "ch": "'",
+          "start": 9.85,
+          "end": 9.89
+        },
+        {
+          "ch": "s",
+          "start": 9.89,
+          "end": 9.93
+        },
+        {
+          "ch": "d",
+          "start": 10.01,
+          "end": 10.09
+        },
+        {
+          "ch": "o",
+          "start": 10.09,
+          "end": 10.17
+        },
+        {
+          "ch": "o",
+          "start": 10.17,
+          "end": 10.25
+        },
+        {
+          "ch": "r",
+          "start": 10.25,
+          "end": 10.33
+        },
+        {
+          "ch": ".",
+          "start": 10.33,
+          "end": 10.41
+        },
+        {
+          "ch": "S",
+          "start": 10.97,
+          "end": 11.05
+        },
+        {
+          "ch": "o",
+          "start": 11.05,
+          "end": 11.13
+        },
+        {
+          "ch": "m",
+          "start": 11.29,
+          "end": 11.33
+        },
+        {
+          "ch": "a",
+          "start": 11.33,
+          "end": 11.37
+        },
+        {
+          "ch": "n",
+          "start": 11.37,
+          "end": 11.41
+        },
+        {
+          "ch": "y",
+          "start": 11.41,
+          "end": 11.45
+        },
+        {
+          "ch": "z",
+          "start": 11.61,
+          "end": 11.738
+        },
+        {
+          "ch": "e",
+          "start": 11.738,
+          "end": 11.866
+        },
+        {
+          "ch": "r",
+          "start": 11.866,
+          "end": 11.994
+        },
+        {
+          "ch": "o",
+          "start": 11.994,
+          "end": 12.122
+        },
+        {
+          "ch": "s",
+          "start": 12.122,
+          "end": 12.25
+        },
+        {
+          "ch": ".",
+          "start": 12.25,
+          "end": 12.33
+        },
+        {
+          "ch": "W",
+          "start": 12.858,
+          "end": 12.869
+        },
+        {
+          "ch": "h",
+          "start": 12.869,
+          "end": 12.879
+        },
+        {
+          "ch": "o",
+          "start": 12.879,
+          "end": 12.89
+        },
+        {
+          "ch": "r",
+          "start": 12.97,
+          "end": 13.023
+        },
+        {
+          "ch": "e",
+          "start": 13.023,
+          "end": 13.077
+        },
+        {
+          "ch": "f",
+          "start": 13.077,
+          "end": 13.13
+        },
+        {
+          "ch": "u",
+          "start": 13.13,
+          "end": 13.17
+        },
+        {
+          "ch": "n",
+          "start": 13.17,
+          "end": 13.21
+        },
+        {
+          "ch": "d",
+          "start": 13.21,
+          "end": 13.25
+        },
+        {
+          "ch": "s",
+          "start": 13.25,
+          "end": 13.29
+        },
+        {
+          "ch": "a",
+          "start": 13.37,
+          "end": 13.45
+        },
+        {
+          "ch": "t",
+          "start": 13.53,
+          "end": 13.61
+        },
+        {
+          "ch": "o",
+          "start": 13.61,
+          "end": 13.69
+        },
+        {
+          "ch": "a",
+          "start": 13.69,
+          "end": 13.738
+        },
+        {
+          "ch": "s",
+          "start": 13.738,
+          "end": 13.786
+        },
+        {
+          "ch": "t",
+          "start": 13.786,
+          "end": 13.834
+        },
+        {
+          "ch": "e",
+          "start": 13.834,
+          "end": 13.882
+        },
+        {
+          "ch": "r",
+          "start": 13.882,
+          "end": 13.93
+        },
+        {
+          "ch": "w",
+          "start": 14.01,
+          "end": 14.03
+        },
+        {
+          "ch": "i",
+          "start": 14.03,
+          "end": 14.05
+        },
+        {
+          "ch": "t",
+          "start": 14.05,
+          "end": 14.07
+        },
+        {
+          "ch": "h",
+          "start": 14.07,
+          "end": 14.09
+        },
+        {
+          "ch": "a",
+          "start": 14.13,
+          "end": 14.17
+        },
+        {
+          "ch": "f",
+          "start": 14.33,
+          "end": 14.399
+        },
+        {
+          "ch": "o",
+          "start": 14.399,
+          "end": 14.467
+        },
+        {
+          "ch": "r",
+          "start": 14.467,
+          "end": 14.536
+        },
+        {
+          "ch": "t",
+          "start": 14.536,
+          "end": 14.604
+        },
+        {
+          "ch": "u",
+          "start": 14.604,
+          "end": 14.673
+        },
+        {
+          "ch": "n",
+          "start": 14.673,
+          "end": 14.741
+        },
+        {
+          "ch": "e",
+          "start": 14.741,
+          "end": 14.81
+        },
+        {
+          "ch": "?",
+          "start": 14.81,
+          "end": 15.13
+        }
+      ]
+    },
+    {
+      "id": "03_chase",
+      "sceneId": "s3_chase",
+      "speaker": "narrator",
+      "text": "Slick looks terribly worried. He says it's his mistake. He might lose his job. Could Nora be an angel and send the difference back? Today, please. Nora checks her account and sees the number. It looks real. That's the clever part. A bad cheque can show up before the bank finds out it's fake.",
+      "start": 16.4,
+      "end": 35.44,
+      "dur": 19.04,
+      "words": [
+        {
+          "text": "Slick",
+          "start": 16.4,
+          "end": 16.8
+        },
+        {
+          "text": "looks",
+          "start": 17.0,
+          "end": 17.2
+        },
+        {
+          "text": "terribly",
+          "start": 17.36,
+          "end": 17.84
+        },
+        {
+          "text": "worried.",
+          "start": 17.92,
+          "end": 18.32
+        },
+        {
+          "text": "He",
+          "start": 18.72,
+          "end": 18.88
+        },
+        {
+          "text": "says",
+          "start": 18.96,
+          "end": 19.04
+        },
+        {
+          "text": "it's",
+          "start": 19.08,
+          "end": 19.28
+        },
+        {
+          "text": "his",
+          "start": 19.36,
+          "end": 19.44
+        },
+        {
+          "text": "mistake.",
+          "start": 19.52,
+          "end": 20.2
+        },
+        {
+          "text": "He",
+          "start": 20.32,
+          "end": 20.4
+        },
+        {
+          "text": "might",
+          "start": 20.48,
+          "end": 20.64
+        },
+        {
+          "text": "lose",
+          "start": 20.72,
+          "end": 20.8
+        },
+        {
+          "text": "his",
+          "start": 20.88,
+          "end": 20.96
+        },
+        {
+          "text": "job.",
+          "start": 21.04,
+          "end": 21.52
+        },
+        {
+          "text": "Could",
+          "start": 22.0,
+          "end": 22.16
+        },
+        {
+          "text": "Nora",
+          "start": 22.2,
+          "end": 22.48
+        },
+        {
+          "text": "be",
+          "start": 22.52,
+          "end": 22.56
+        },
+        {
+          "text": "an",
+          "start": 22.64,
+          "end": 22.8
+        },
+        {
+          "text": "angel",
+          "start": 22.88,
+          "end": 23.28
+        },
+        {
+          "text": "and",
+          "start": 23.36,
+          "end": 23.44
+        },
+        {
+          "text": "send",
+          "start": 23.52,
+          "end": 23.68
+        },
+        {
+          "text": "the",
+          "start": 23.72,
+          "end": 23.76
+        },
+        {
+          "text": "difference",
+          "start": 23.84,
+          "end": 24.16
+        },
+        {
+          "text": "back?",
+          "start": 24.24,
+          "end": 24.693
+        },
+        {
+          "text": "Today,",
+          "start": 25.68,
+          "end": 26.16
+        },
+        {
+          "text": "please.",
+          "start": 26.24,
+          "end": 26.96
+        },
+        {
+          "text": "Nora",
+          "start": 27.2,
+          "end": 27.52
+        },
+        {
+          "text": "checks",
+          "start": 27.64,
+          "end": 27.76
+        },
+        {
+          "text": "her",
+          "start": 27.84,
+          "end": 27.92
+        },
+        {
+          "text": "account",
+          "start": 28.12,
+          "end": 28.32
+        },
+        {
+          "text": "and",
+          "start": 28.44,
+          "end": 28.56
+        },
+        {
+          "text": "sees",
+          "start": 28.6,
+          "end": 28.8
+        },
+        {
+          "text": "the",
+          "start": 28.84,
+          "end": 28.88
+        },
+        {
+          "text": "number.",
+          "start": 28.96,
+          "end": 29.48
+        },
+        {
+          "text": "It",
+          "start": 29.68,
+          "end": 29.76
+        },
+        {
+          "text": "looks",
+          "start": 29.84,
+          "end": 30.0
+        },
+        {
+          "text": "real.",
+          "start": 30.08,
+          "end": 30.6
+        },
+        {
+          "text": "That's",
+          "start": 30.8,
+          "end": 31.0
+        },
+        {
+          "text": "the",
+          "start": 31.04,
+          "end": 31.12
+        },
+        {
+          "text": "clever",
+          "start": 31.2,
+          "end": 31.44
+        },
+        {
+          "text": "part.",
+          "start": 31.52,
+          "end": 31.84
+        },
+        {
+          "text": "A",
+          "start": 32.16,
+          "end": 32.32
+        },
+        {
+          "text": "bad",
+          "start": 32.44,
+          "end": 32.56
+        },
+        {
+          "text": "cheque",
+          "start": 32.64,
+          "end": 32.88
+        },
+        {
+          "text": "can",
+          "start": 32.96,
+          "end": 33.12
+        },
+        {
+          "text": "show",
+          "start": 33.2,
+          "end": 33.28
+        },
+        {
+          "text": "up",
+          "start": 33.36,
+          "end": 33.44
+        },
+        {
+          "text": "before",
+          "start": 33.52,
+          "end": 33.92
+        },
+        {
+          "text": "the",
+          "start": 33.96,
+          "end": 34.0
+        },
+        {
+          "text": "bank",
+          "start": 34.08,
+          "end": 34.24
+        },
+        {
+          "text": "finds",
+          "start": 34.32,
+          "end": 34.587
+        },
+        {
+          "text": "out",
+          "start": 34.613,
+          "end": 34.64
+        },
+        {
+          "text": "it's",
+          "start": 34.72,
+          "end": 34.88
+        },
+        {
+          "text": "fake.",
+          "start": 35.08,
+          "end": 35.52
+        }
+      ],
+      "cues": [
+        {
+          "start": 16.4,
+          "end": 18.32,
+          "text": "Slick looks terribly worried.",
+          "words": [
+            {
+              "text": "Slick",
+              "start": 16.4,
+              "end": 16.8
+            },
+            {
+              "text": "looks",
+              "start": 17.0,
+              "end": 17.2
+            },
+            {
+              "text": "terribly",
+              "start": 17.36,
+              "end": 17.84
+            },
+            {
+              "text": "worried.",
+              "start": 17.92,
+              "end": 18.32
+            }
+          ]
+        },
+        {
+          "start": 18.72,
+          "end": 20.2,
+          "text": "He says it's his mistake.",
+          "words": [
+            {
+              "text": "He",
+              "start": 18.72,
+              "end": 18.88
+            },
+            {
+              "text": "says",
+              "start": 18.96,
+              "end": 19.04
+            },
+            {
+              "text": "it's",
+              "start": 19.08,
+              "end": 19.28
+            },
+            {
+              "text": "his",
+              "start": 19.36,
+              "end": 19.44
+            },
+            {
+              "text": "mistake.",
+              "start": 19.52,
+              "end": 20.2
+            }
+          ]
+        },
+        {
+          "start": 20.32,
+          "end": 21.52,
+          "text": "He might lose his job.",
+          "words": [
+            {
+              "text": "He",
+              "start": 20.32,
+              "end": 20.4
+            },
+            {
+              "text": "might",
+              "start": 20.48,
+              "end": 20.64
+            },
+            {
+              "text": "lose",
+              "start": 20.72,
+              "end": 20.8
+            },
+            {
+              "text": "his",
+              "start": 20.88,
+              "end": 20.96
+            },
+            {
+              "text": "job.",
+              "start": 21.04,
+              "end": 21.52
+            }
+          ]
+        },
+        {
+          "start": 22.0,
+          "end": 24.16,
+          "text": "Could Nora be an angel and send the difference",
+          "words": [
+            {
+              "text": "Could",
+              "start": 22.0,
+              "end": 22.16
+            },
+            {
+              "text": "Nora",
+              "start": 22.2,
+              "end": 22.48
+            },
+            {
+              "text": "be",
+              "start": 22.52,
+              "end": 22.56
+            },
+            {
+              "text": "an",
+              "start": 22.64,
+              "end": 22.8
+            },
+            {
+              "text": "angel",
+              "start": 22.88,
+              "end": 23.28
+            },
+            {
+              "text": "and",
+              "start": 23.36,
+              "end": 23.44
+            },
+            {
+              "text": "send",
+              "start": 23.52,
+              "end": 23.68
+            },
+            {
+              "text": "the",
+              "start": 23.72,
+              "end": 23.76
+            },
+            {
+              "text": "difference",
+              "start": 23.84,
+              "end": 24.16
+            }
+          ]
+        },
+        {
+          "start": 24.24,
+          "end": 24.693,
+          "text": "back?",
+          "words": [
+            {
+              "text": "back?",
+              "start": 24.24,
+              "end": 24.693
+            }
+          ]
+        },
+        {
+          "start": 25.68,
+          "end": 26.96,
+          "text": "Today, please.",
+          "words": [
+            {
+              "text": "Today,",
+              "start": 25.68,
+              "end": 26.16
+            },
+            {
+              "text": "please.",
+              "start": 26.24,
+              "end": 26.96
+            }
+          ]
+        },
+        {
+          "start": 27.2,
+          "end": 29.48,
+          "text": "Nora checks her account and sees the number.",
+          "words": [
+            {
+              "text": "Nora",
+              "start": 27.2,
+              "end": 27.52
+            },
+            {
+              "text": "checks",
+              "start": 27.64,
+              "end": 27.76
+            },
+            {
+              "text": "her",
+              "start": 27.84,
+              "end": 27.92
+            },
+            {
+              "text": "account",
+              "start": 28.12,
+              "end": 28.32
+            },
+            {
+              "text": "and",
+              "start": 28.44,
+              "end": 28.56
+            },
+            {
+              "text": "sees",
+              "start": 28.6,
+              "end": 28.8
+            },
+            {
+              "text": "the",
+              "start": 28.84,
+              "end": 28.88
+            },
+            {
+              "text": "number.",
+              "start": 28.96,
+              "end": 29.48
+            }
+          ]
+        },
+        {
+          "start": 29.68,
+          "end": 30.6,
+          "text": "It looks real.",
+          "words": [
+            {
+              "text": "It",
+              "start": 29.68,
+              "end": 29.76
+            },
+            {
+              "text": "looks",
+              "start": 29.84,
+              "end": 30.0
+            },
+            {
+              "text": "real.",
+              "start": 30.08,
+              "end": 30.6
+            }
+          ]
+        },
+        {
+          "start": 30.8,
+          "end": 31.84,
+          "text": "That's the clever part.",
+          "words": [
+            {
+              "text": "That's",
+              "start": 30.8,
+              "end": 31.0
+            },
+            {
+              "text": "the",
+              "start": 31.04,
+              "end": 31.12
+            },
+            {
+              "text": "clever",
+              "start": 31.2,
+              "end": 31.44
+            },
+            {
+              "text": "part.",
+              "start": 31.52,
+              "end": 31.84
+            }
+          ]
+        },
+        {
+          "start": 32.16,
+          "end": 34.24,
+          "text": "A bad cheque can show up before the bank",
+          "words": [
+            {
+              "text": "A",
+              "start": 32.16,
+              "end": 32.32
+            },
+            {
+              "text": "bad",
+              "start": 32.44,
+              "end": 32.56
+            },
+            {
+              "text": "cheque",
+              "start": 32.64,
+              "end": 32.88
+            },
+            {
+              "text": "can",
+              "start": 32.96,
+              "end": 33.12
+            },
+            {
+              "text": "show",
+              "start": 33.2,
+              "end": 33.28
+            },
+            {
+              "text": "up",
+              "start": 33.36,
+              "end": 33.44
+            },
+            {
+              "text": "before",
+              "start": 33.52,
+              "end": 33.92
+            },
+            {
+              "text": "the",
+              "start": 33.96,
+              "end": 34.0
+            },
+            {
+              "text": "bank",
+              "start": 34.08,
+              "end": 34.24
+            }
+          ]
+        },
+        {
+          "start": 34.32,
+          "end": 35.52,
+          "text": "finds out it's fake.",
+          "words": [
+            {
+              "text": "finds",
+              "start": 34.32,
+              "end": 34.587
+            },
+            {
+              "text": "out",
+              "start": 34.613,
+              "end": 34.64
+            },
+            {
+              "text": "it's",
+              "start": 34.72,
+              "end": 34.88
+            },
+            {
+              "text": "fake.",
+              "start": 35.08,
+              "end": 35.52
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.372,
+        0.761,
+        0.463,
+        1.0,
+        0.258,
+        0.667,
+        0.59,
+        0.873,
+        0.268,
+        0.544,
+        0.655,
+        0.626,
+        0.766,
+        0.86,
+        0.998,
+        0.496,
+        0.819,
+        0.55,
+        0.655,
+        0.659,
+        0.524,
+        0.413,
+        0.218,
+        0.094,
+        0.133,
+        0.15,
+        0.137,
+        0.106,
+        0.817,
+        0.941,
+        0.861,
+        0.94,
+        0.777,
+        0.677,
+        0.45,
+        1.0,
+        0.893,
+        0.915,
+        0.859,
+        0.778,
+        0.608,
+        0.689,
+        0.401,
+        0.29,
+        0.228,
+        0.098,
+        0.105,
+        0.323,
+        1.0,
+        1.0,
+        0.677,
+        0.797,
+        0.929,
+        1.0,
+        0.93,
+        0.489,
+        0.947,
+        0.591,
+        0.744,
+        0.333,
+        0.281,
+        0.245,
+        0.121,
+        0.126,
+        0.108,
+        0.092,
+        0.093,
+        0.316,
+        0.924,
+        0.824,
+        0.843,
+        0.721,
+        0.61,
+        0.674,
+        0.955,
+        0.689,
+        0.129,
+        0.481,
+        0.788,
+        0.831,
+        0.739,
+        0.769,
+        0.613,
+        0.657,
+        0.522,
+        0.607,
+        0.731,
+        0.769,
+        0.696,
+        0.651,
+        0.413,
+        0.649,
+        0.52,
+        0.276,
+        0.587,
+        0.538,
+        0.442,
+        0.258,
+        0.129,
+        0.024,
+        0.009,
+        0.071,
+        0.256,
+        0.314,
+        0.29,
+        0.231,
+        0.179,
+        0.144,
+        0.131,
+        0.142,
+        0.082,
+        0.506,
+        0.592,
+        0.546,
+        0.795,
+        0.851,
+        0.666,
+        0.223,
+        0.474,
+        0.456,
+        0.469,
+        0.446,
+        0.416,
+        0.41,
+        0.123,
+        0.013,
+        0.009,
+        0.009,
+        0.009,
+        0.048,
+        0.908,
+        1.0,
+        0.84,
+        0.555,
+        1.0,
+        0.979,
+        0.875,
+        0.873,
+        0.99,
+        0.388,
+        0.733,
+        0.788,
+        0.572,
+        0.189,
+        0.705,
+        0.662,
+        0.699,
+        0.919,
+        0.694,
+        0.689,
+        0.681,
+        0.679,
+        0.394,
+        0.339,
+        0.166,
+        0.093,
+        0.08,
+        0.077,
+        0.072,
+        0.43,
+        0.588,
+        0.944,
+        0.719,
+        0.59,
+        0.827,
+        0.965,
+        0.725,
+        0.26,
+        0.11,
+        0.074,
+        0.072,
+        0.075,
+        0.317,
+        0.947,
+        0.62,
+        0.592,
+        0.826,
+        0.374,
+        1.0,
+        0.773,
+        1.0,
+        0.3,
+        0.692,
+        0.416,
+        0.109,
+        0.139,
+        0.158,
+        0.192,
+        0.266,
+        0.459,
+        0.748,
+        0.925,
+        1.0,
+        0.771,
+        0.663,
+        1.0,
+        0.821,
+        0.459,
+        0.377,
+        0.916,
+        1.0,
+        0.967,
+        0.914,
+        0.946,
+        0.216,
+        0.839,
+        0.478,
+        0.371,
+        0.835,
+        0.846,
+        0.832,
+        0.789,
+        0.851,
+        0.827,
+        0.423,
+        0.682,
+        0.818,
+        0.679,
+        0.85,
+        0.699,
+        0.469,
+        0.623,
+        0.445,
+        0.743,
+        0.468,
+        0.188,
+        0.177,
+        0.043
+      ],
+      "timingMethod": "elevenlabs-character-alignment",
+      "chars": [
+        {
+          "ch": "S",
+          "start": 16.4,
+          "end": 16.56
+        },
+        {
+          "ch": "l",
+          "start": 16.56,
+          "end": 16.62
+        },
+        {
+          "ch": "i",
+          "start": 16.62,
+          "end": 16.68
+        },
+        {
+          "ch": "c",
+          "start": 16.68,
+          "end": 16.74
+        },
+        {
+          "ch": "k",
+          "start": 16.74,
+          "end": 16.8
+        },
+        {
+          "ch": "l",
+          "start": 17.0,
+          "end": 17.04
+        },
+        {
+          "ch": "o",
+          "start": 17.04,
+          "end": 17.08
+        },
+        {
+          "ch": "o",
+          "start": 17.08,
+          "end": 17.12
+        },
+        {
+          "ch": "k",
+          "start": 17.12,
+          "end": 17.16
+        },
+        {
+          "ch": "s",
+          "start": 17.16,
+          "end": 17.2
+        },
+        {
+          "ch": "t",
+          "start": 17.36,
+          "end": 17.413
+        },
+        {
+          "ch": "e",
+          "start": 17.413,
+          "end": 17.467
+        },
+        {
+          "ch": "r",
+          "start": 17.467,
+          "end": 17.52
+        },
+        {
+          "ch": "r",
+          "start": 17.52,
+          "end": 17.584
+        },
+        {
+          "ch": "i",
+          "start": 17.584,
+          "end": 17.648
+        },
+        {
+          "ch": "b",
+          "start": 17.648,
+          "end": 17.712
+        },
+        {
+          "ch": "l",
+          "start": 17.712,
+          "end": 17.776
+        },
+        {
+          "ch": "y",
+          "start": 17.776,
+          "end": 17.84
+        },
+        {
+          "ch": "w",
+          "start": 17.92,
+          "end": 17.947
+        },
+        {
+          "ch": "o",
+          "start": 17.947,
+          "end": 17.973
+        },
+        {
+          "ch": "r",
+          "start": 17.973,
+          "end": 18.0
+        },
+        {
+          "ch": "r",
+          "start": 18.0,
+          "end": 18.06
+        },
+        {
+          "ch": "i",
+          "start": 18.06,
+          "end": 18.12
+        },
+        {
+          "ch": "e",
+          "start": 18.12,
+          "end": 18.18
+        },
+        {
+          "ch": "d",
+          "start": 18.18,
+          "end": 18.24
+        },
+        {
+          "ch": ".",
+          "start": 18.24,
+          "end": 18.32
+        },
+        {
+          "ch": "H",
+          "start": 18.72,
+          "end": 18.8
+        },
+        {
+          "ch": "e",
+          "start": 18.8,
+          "end": 18.88
+        },
+        {
+          "ch": "s",
+          "start": 18.96,
+          "end": 18.98
+        },
+        {
+          "ch": "a",
+          "start": 18.98,
+          "end": 19.0
+        },
+        {
+          "ch": "y",
+          "start": 19.0,
+          "end": 19.02
+        },
+        {
+          "ch": "s",
+          "start": 19.02,
+          "end": 19.04
+        },
+        {
+          "ch": "i",
+          "start": 19.08,
+          "end": 19.1
+        },
+        {
+          "ch": "t",
+          "start": 19.1,
+          "end": 19.12
+        },
+        {
+          "ch": "'",
+          "start": 19.12,
+          "end": 19.2
+        },
+        {
+          "ch": "s",
+          "start": 19.2,
+          "end": 19.28
+        },
+        {
+          "ch": "h",
+          "start": 19.36,
+          "end": 19.387
+        },
+        {
+          "ch": "i",
+          "start": 19.387,
+          "end": 19.413
+        },
+        {
+          "ch": "s",
+          "start": 19.413,
+          "end": 19.44
+        },
+        {
+          "ch": "m",
+          "start": 19.52,
+          "end": 19.58
+        },
+        {
+          "ch": "i",
+          "start": 19.58,
+          "end": 19.64
+        },
+        {
+          "ch": "s",
+          "start": 19.64,
+          "end": 19.7
+        },
+        {
+          "ch": "t",
+          "start": 19.7,
+          "end": 19.76
+        },
+        {
+          "ch": "a",
+          "start": 19.76,
+          "end": 19.867
+        },
+        {
+          "ch": "k",
+          "start": 19.867,
+          "end": 19.973
+        },
+        {
+          "ch": "e",
+          "start": 19.973,
+          "end": 20.08
+        },
+        {
+          "ch": ".",
+          "start": 20.08,
+          "end": 20.2
+        },
+        {
+          "ch": "H",
+          "start": 20.32,
+          "end": 20.36
+        },
+        {
+          "ch": "e",
+          "start": 20.36,
+          "end": 20.4
+        },
+        {
+          "ch": "m",
+          "start": 20.48,
+          "end": 20.512
+        },
+        {
+          "ch": "i",
+          "start": 20.512,
+          "end": 20.544
+        },
+        {
+          "ch": "g",
+          "start": 20.544,
+          "end": 20.576
+        },
+        {
+          "ch": "h",
+          "start": 20.576,
+          "end": 20.608
+        },
+        {
+          "ch": "t",
+          "start": 20.608,
+          "end": 20.64
+        },
+        {
+          "ch": "l",
+          "start": 20.72,
+          "end": 20.74
+        },
+        {
+          "ch": "o",
+          "start": 20.74,
+          "end": 20.76
+        },
+        {
+          "ch": "s",
+          "start": 20.76,
+          "end": 20.78
+        },
+        {
+          "ch": "e",
+          "start": 20.78,
+          "end": 20.8
+        },
+        {
+          "ch": "h",
+          "start": 20.88,
+          "end": 20.907
+        },
+        {
+          "ch": "i",
+          "start": 20.907,
+          "end": 20.933
+        },
+        {
+          "ch": "s",
+          "start": 20.933,
+          "end": 20.96
+        },
+        {
+          "ch": "j",
+          "start": 21.04,
+          "end": 21.173
+        },
+        {
+          "ch": "o",
+          "start": 21.173,
+          "end": 21.307
+        },
+        {
+          "ch": "b",
+          "start": 21.307,
+          "end": 21.44
+        },
+        {
+          "ch": ".",
+          "start": 21.44,
+          "end": 21.52
+        },
+        {
+          "ch": "C",
+          "start": 22.0,
+          "end": 22.032
+        },
+        {
+          "ch": "o",
+          "start": 22.032,
+          "end": 22.064
+        },
+        {
+          "ch": "u",
+          "start": 22.064,
+          "end": 22.096
+        },
+        {
+          "ch": "l",
+          "start": 22.096,
+          "end": 22.128
+        },
+        {
+          "ch": "d",
+          "start": 22.128,
+          "end": 22.16
+        },
+        {
+          "ch": "N",
+          "start": 22.2,
+          "end": 22.24
+        },
+        {
+          "ch": "o",
+          "start": 22.24,
+          "end": 22.32
+        },
+        {
+          "ch": "r",
+          "start": 22.32,
+          "end": 22.4
+        },
+        {
+          "ch": "a",
+          "start": 22.4,
+          "end": 22.48
+        },
+        {
+          "ch": "b",
+          "start": 22.52,
+          "end": 22.54
+        },
+        {
+          "ch": "e",
+          "start": 22.54,
+          "end": 22.56
+        },
+        {
+          "ch": "a",
+          "start": 22.64,
+          "end": 22.72
+        },
+        {
+          "ch": "n",
+          "start": 22.72,
+          "end": 22.8
+        },
+        {
+          "ch": "a",
+          "start": 22.88,
+          "end": 22.96
+        },
+        {
+          "ch": "n",
+          "start": 22.96,
+          "end": 23.04
+        },
+        {
+          "ch": "g",
+          "start": 23.04,
+          "end": 23.12
+        },
+        {
+          "ch": "e",
+          "start": 23.12,
+          "end": 23.2
+        },
+        {
+          "ch": "l",
+          "start": 23.2,
+          "end": 23.28
+        },
+        {
+          "ch": "a",
+          "start": 23.36,
+          "end": 23.387
+        },
+        {
+          "ch": "n",
+          "start": 23.387,
+          "end": 23.413
+        },
+        {
+          "ch": "d",
+          "start": 23.413,
+          "end": 23.44
+        },
+        {
+          "ch": "s",
+          "start": 23.52,
+          "end": 23.56
+        },
+        {
+          "ch": "e",
+          "start": 23.56,
+          "end": 23.6
+        },
+        {
+          "ch": "n",
+          "start": 23.6,
+          "end": 23.64
+        },
+        {
+          "ch": "d",
+          "start": 23.64,
+          "end": 23.68
+        },
+        {
+          "ch": "t",
+          "start": 23.72,
+          "end": 23.733
+        },
+        {
+          "ch": "h",
+          "start": 23.733,
+          "end": 23.747
+        },
+        {
+          "ch": "e",
+          "start": 23.747,
+          "end": 23.76
+        },
+        {
+          "ch": "d",
+          "start": 23.84,
+          "end": 23.872
+        },
+        {
+          "ch": "i",
+          "start": 23.872,
+          "end": 23.904
+        },
+        {
+          "ch": "f",
+          "start": 23.904,
+          "end": 23.936
+        },
+        {
+          "ch": "f",
+          "start": 23.936,
+          "end": 23.968
+        },
+        {
+          "ch": "e",
+          "start": 23.968,
+          "end": 24.0
+        },
+        {
+          "ch": "r",
+          "start": 24.0,
+          "end": 24.032
+        },
+        {
+          "ch": "e",
+          "start": 24.032,
+          "end": 24.064
+        },
+        {
+          "ch": "n",
+          "start": 24.064,
+          "end": 24.096
+        },
+        {
+          "ch": "c",
+          "start": 24.096,
+          "end": 24.128
+        },
+        {
+          "ch": "e",
+          "start": 24.128,
+          "end": 24.16
+        },
+        {
+          "ch": "b",
+          "start": 24.24,
+          "end": 24.32
+        },
+        {
+          "ch": "a",
+          "start": 24.32,
+          "end": 24.4
+        },
+        {
+          "ch": "c",
+          "start": 24.4,
+          "end": 24.48
+        },
+        {
+          "ch": "k",
+          "start": 24.48,
+          "end": 24.56
+        },
+        {
+          "ch": "?",
+          "start": 24.56,
+          "end": 24.693
+        },
+        {
+          "ch": "T",
+          "start": 25.68,
+          "end": 25.76
+        },
+        {
+          "ch": "o",
+          "start": 25.76,
+          "end": 25.84
+        },
+        {
+          "ch": "d",
+          "start": 25.84,
+          "end": 25.92
+        },
+        {
+          "ch": "a",
+          "start": 25.92,
+          "end": 26.0
+        },
+        {
+          "ch": "y",
+          "start": 26.0,
+          "end": 26.08
+        },
+        {
+          "ch": ",",
+          "start": 26.08,
+          "end": 26.16
+        },
+        {
+          "ch": "p",
+          "start": 26.24,
+          "end": 26.32
+        },
+        {
+          "ch": "l",
+          "start": 26.32,
+          "end": 26.4
+        },
+        {
+          "ch": "e",
+          "start": 26.4,
+          "end": 26.48
+        },
+        {
+          "ch": "a",
+          "start": 26.48,
+          "end": 26.56
+        },
+        {
+          "ch": "s",
+          "start": 26.56,
+          "end": 26.64
+        },
+        {
+          "ch": "e",
+          "start": 26.64,
+          "end": 26.72
+        },
+        {
+          "ch": ".",
+          "start": 26.72,
+          "end": 26.96
+        },
+        {
+          "ch": "N",
+          "start": 27.2,
+          "end": 27.28
+        },
+        {
+          "ch": "o",
+          "start": 27.28,
+          "end": 27.36
+        },
+        {
+          "ch": "r",
+          "start": 27.36,
+          "end": 27.44
+        },
+        {
+          "ch": "a",
+          "start": 27.44,
+          "end": 27.52
+        },
+        {
+          "ch": "c",
+          "start": 27.64,
+          "end": 27.66
+        },
+        {
+          "ch": "h",
+          "start": 27.66,
+          "end": 27.68
+        },
+        {
+          "ch": "e",
+          "start": 27.68,
+          "end": 27.7
+        },
+        {
+          "ch": "c",
+          "start": 27.7,
+          "end": 27.72
+        },
+        {
+          "ch": "k",
+          "start": 27.72,
+          "end": 27.74
+        },
+        {
+          "ch": "s",
+          "start": 27.74,
+          "end": 27.76
+        },
+        {
+          "ch": "h",
+          "start": 27.84,
+          "end": 27.867
+        },
+        {
+          "ch": "e",
+          "start": 27.867,
+          "end": 27.893
+        },
+        {
+          "ch": "r",
+          "start": 27.893,
+          "end": 27.92
+        },
+        {
+          "ch": "a",
+          "start": 28.12,
+          "end": 28.149
+        },
+        {
+          "ch": "c",
+          "start": 28.149,
+          "end": 28.177
+        },
+        {
+          "ch": "c",
+          "start": 28.177,
+          "end": 28.206
+        },
+        {
+          "ch": "o",
+          "start": 28.206,
+          "end": 28.234
+        },
+        {
+          "ch": "u",
+          "start": 28.234,
+          "end": 28.263
+        },
+        {
+          "ch": "n",
+          "start": 28.263,
+          "end": 28.291
+        },
+        {
+          "ch": "t",
+          "start": 28.291,
+          "end": 28.32
+        },
+        {
+          "ch": "a",
+          "start": 28.44,
+          "end": 28.48
+        },
+        {
+          "ch": "n",
+          "start": 28.48,
+          "end": 28.52
+        },
+        {
+          "ch": "d",
+          "start": 28.52,
+          "end": 28.56
+        },
+        {
+          "ch": "s",
+          "start": 28.6,
+          "end": 28.62
+        },
+        {
+          "ch": "e",
+          "start": 28.62,
+          "end": 28.64
+        },
+        {
+          "ch": "e",
+          "start": 28.64,
+          "end": 28.72
+        },
+        {
+          "ch": "s",
+          "start": 28.72,
+          "end": 28.8
+        },
+        {
+          "ch": "t",
+          "start": 28.84,
+          "end": 28.853
+        },
+        {
+          "ch": "h",
+          "start": 28.853,
+          "end": 28.867
+        },
+        {
+          "ch": "e",
+          "start": 28.867,
+          "end": 28.88
+        },
+        {
+          "ch": "n",
+          "start": 28.96,
+          "end": 29.013
+        },
+        {
+          "ch": "u",
+          "start": 29.013,
+          "end": 29.067
+        },
+        {
+          "ch": "m",
+          "start": 29.067,
+          "end": 29.12
+        },
+        {
+          "ch": "b",
+          "start": 29.12,
+          "end": 29.173
+        },
+        {
+          "ch": "e",
+          "start": 29.173,
+          "end": 29.227
+        },
+        {
+          "ch": "r",
+          "start": 29.227,
+          "end": 29.28
+        },
+        {
+          "ch": ".",
+          "start": 29.28,
+          "end": 29.48
+        },
+        {
+          "ch": "I",
+          "start": 29.68,
+          "end": 29.72
+        },
+        {
+          "ch": "t",
+          "start": 29.72,
+          "end": 29.76
+        },
+        {
+          "ch": "l",
+          "start": 29.84,
+          "end": 29.872
+        },
+        {
+          "ch": "o",
+          "start": 29.872,
+          "end": 29.904
+        },
+        {
+          "ch": "o",
+          "start": 29.904,
+          "end": 29.936
+        },
+        {
+          "ch": "k",
+          "start": 29.936,
+          "end": 29.968
+        },
+        {
+          "ch": "s",
+          "start": 29.968,
+          "end": 30.0
+        },
+        {
+          "ch": "r",
+          "start": 30.08,
+          "end": 30.16
+        },
+        {
+          "ch": "e",
+          "start": 30.16,
+          "end": 30.24
+        },
+        {
+          "ch": "a",
+          "start": 30.24,
+          "end": 30.32
+        },
+        {
+          "ch": "l",
+          "start": 30.32,
+          "end": 30.4
+        },
+        {
+          "ch": ".",
+          "start": 30.4,
+          "end": 30.6
+        },
+        {
+          "ch": "T",
+          "start": 30.8,
+          "end": 30.84
+        },
+        {
+          "ch": "h",
+          "start": 30.84,
+          "end": 30.88
+        },
+        {
+          "ch": "a",
+          "start": 30.88,
+          "end": 30.92
+        },
+        {
+          "ch": "t",
+          "start": 30.92,
+          "end": 30.96
+        },
+        {
+          "ch": "'",
+          "start": 30.96,
+          "end": 30.98
+        },
+        {
+          "ch": "s",
+          "start": 30.98,
+          "end": 31.0
+        },
+        {
+          "ch": "t",
+          "start": 31.04,
+          "end": 31.067
+        },
+        {
+          "ch": "h",
+          "start": 31.067,
+          "end": 31.093
+        },
+        {
+          "ch": "e",
+          "start": 31.093,
+          "end": 31.12
+        },
+        {
+          "ch": "c",
+          "start": 31.2,
+          "end": 31.227
+        },
+        {
+          "ch": "l",
+          "start": 31.227,
+          "end": 31.253
+        },
+        {
+          "ch": "e",
+          "start": 31.253,
+          "end": 31.28
+        },
+        {
+          "ch": "v",
+          "start": 31.28,
+          "end": 31.333
+        },
+        {
+          "ch": "e",
+          "start": 31.333,
+          "end": 31.387
+        },
+        {
+          "ch": "r",
+          "start": 31.387,
+          "end": 31.44
+        },
+        {
+          "ch": "p",
+          "start": 31.52,
+          "end": 31.58
+        },
+        {
+          "ch": "a",
+          "start": 31.58,
+          "end": 31.64
+        },
+        {
+          "ch": "r",
+          "start": 31.64,
+          "end": 31.7
+        },
+        {
+          "ch": "t",
+          "start": 31.7,
+          "end": 31.76
+        },
+        {
+          "ch": ".",
+          "start": 31.76,
+          "end": 31.84
+        },
+        {
+          "ch": "A",
+          "start": 32.16,
+          "end": 32.32
+        },
+        {
+          "ch": "b",
+          "start": 32.44,
+          "end": 32.48
+        },
+        {
+          "ch": "a",
+          "start": 32.48,
+          "end": 32.52
+        },
+        {
+          "ch": "d",
+          "start": 32.52,
+          "end": 32.56
+        },
+        {
+          "ch": "c",
+          "start": 32.64,
+          "end": 32.693
+        },
+        {
+          "ch": "h",
+          "start": 32.693,
+          "end": 32.747
+        },
+        {
+          "ch": "e",
+          "start": 32.747,
+          "end": 32.8
+        },
+        {
+          "ch": "q",
+          "start": 32.8,
+          "end": 32.827
+        },
+        {
+          "ch": "u",
+          "start": 32.827,
+          "end": 32.853
+        },
+        {
+          "ch": "e",
+          "start": 32.853,
+          "end": 32.88
+        },
+        {
+          "ch": "c",
+          "start": 32.96,
+          "end": 33.013
+        },
+        {
+          "ch": "a",
+          "start": 33.013,
+          "end": 33.067
+        },
+        {
+          "ch": "n",
+          "start": 33.067,
+          "end": 33.12
+        },
+        {
+          "ch": "s",
+          "start": 33.2,
+          "end": 33.22
+        },
+        {
+          "ch": "h",
+          "start": 33.22,
+          "end": 33.24
+        },
+        {
+          "ch": "o",
+          "start": 33.24,
+          "end": 33.26
+        },
+        {
+          "ch": "w",
+          "start": 33.26,
+          "end": 33.28
+        },
+        {
+          "ch": "u",
+          "start": 33.36,
+          "end": 33.4
+        },
+        {
+          "ch": "p",
+          "start": 33.4,
+          "end": 33.44
+        },
+        {
+          "ch": "b",
+          "start": 33.52,
+          "end": 33.587
+        },
+        {
+          "ch": "e",
+          "start": 33.587,
+          "end": 33.653
+        },
+        {
+          "ch": "f",
+          "start": 33.653,
+          "end": 33.72
+        },
+        {
+          "ch": "o",
+          "start": 33.72,
+          "end": 33.787
+        },
+        {
+          "ch": "r",
+          "start": 33.787,
+          "end": 33.853
+        },
+        {
+          "ch": "e",
+          "start": 33.853,
+          "end": 33.92
+        },
+        {
+          "ch": "t",
+          "start": 33.96,
+          "end": 33.973
+        },
+        {
+          "ch": "h",
+          "start": 33.973,
+          "end": 33.987
+        },
+        {
+          "ch": "e",
+          "start": 33.987,
+          "end": 34.0
+        },
+        {
+          "ch": "b",
+          "start": 34.08,
+          "end": 34.12
+        },
+        {
+          "ch": "a",
+          "start": 34.12,
+          "end": 34.16
+        },
+        {
+          "ch": "n",
+          "start": 34.16,
+          "end": 34.2
+        },
+        {
+          "ch": "k",
+          "start": 34.2,
+          "end": 34.24
+        },
+        {
+          "ch": "f",
+          "start": 34.32,
+          "end": 34.38
+        },
+        {
+          "ch": "i",
+          "start": 34.38,
+          "end": 34.44
+        },
+        {
+          "ch": "n",
+          "start": 34.44,
+          "end": 34.5
+        },
+        {
+          "ch": "d",
+          "start": 34.5,
+          "end": 34.56
+        },
+        {
+          "ch": "s",
+          "start": 34.56,
+          "end": 34.587
+        },
+        {
+          "ch": "o",
+          "start": 34.613,
+          "end": 34.622
+        },
+        {
+          "ch": "u",
+          "start": 34.622,
+          "end": 34.631
+        },
+        {
+          "ch": "t",
+          "start": 34.631,
+          "end": 34.64
+        },
+        {
+          "ch": "i",
+          "start": 34.72,
+          "end": 34.76
+        },
+        {
+          "ch": "t",
+          "start": 34.76,
+          "end": 34.8
+        },
+        {
+          "ch": "'",
+          "start": 34.8,
+          "end": 34.84
+        },
+        {
+          "ch": "s",
+          "start": 34.84,
+          "end": 34.88
+        },
+        {
+          "ch": "f",
+          "start": 35.08,
+          "end": 35.13
+        },
+        {
+          "ch": "a",
+          "start": 35.13,
+          "end": 35.18
+        },
+        {
+          "ch": "k",
+          "start": 35.18,
+          "end": 35.23
+        },
+        {
+          "ch": "e",
+          "start": 35.23,
+          "end": 35.28
+        },
+        {
+          "ch": ".",
+          "start": 35.28,
+          "end": 35.52
+        }
+      ]
+    },
+    {
+      "id": "04_tell",
+      "sceneId": "s4_tell",
+      "speaker": "narrator",
+      "text": "Count it again. Someone overpays you, then asks you to return the extra. The first money can vanish. The money you send is real.",
+      "start": 36.79,
+      "end": 45.59,
+      "dur": 8.8,
+      "words": [
+        {
+          "text": "Count",
+          "start": 36.79,
+          "end": 37.03
+        },
+        {
+          "text": "it",
+          "start": 37.07,
+          "end": 37.11
+        },
+        {
+          "text": "again.",
+          "start": 37.19,
+          "end": 37.75
+        },
+        {
+          "text": "Someone",
+          "start": 37.99,
+          "end": 38.23
+        },
+        {
+          "text": "overpays",
+          "start": 38.39,
+          "end": 39.03
+        },
+        {
+          "text": "you,",
+          "start": 39.11,
+          "end": 39.43
+        },
+        {
+          "text": "then",
+          "start": 39.55,
+          "end": 39.67
+        },
+        {
+          "text": "asks",
+          "start": 39.75,
+          "end": 40.07
+        },
+        {
+          "text": "you",
+          "start": 40.11,
+          "end": 40.15
+        },
+        {
+          "text": "to",
+          "start": 40.23,
+          "end": 40.31
+        },
+        {
+          "text": "return",
+          "start": 40.51,
+          "end": 40.71
+        },
+        {
+          "text": "the",
+          "start": 40.75,
+          "end": 40.79
+        },
+        {
+          "text": "extra.",
+          "start": 40.87,
+          "end": 41.35
+        },
+        {
+          "text": "The",
+          "start": 41.75,
+          "end": 41.83
+        },
+        {
+          "text": "first",
+          "start": 41.91,
+          "end": 42.15
+        },
+        {
+          "text": "money",
+          "start": 42.23,
+          "end": 42.47
+        },
+        {
+          "text": "can",
+          "start": 42.55,
+          "end": 42.71
+        },
+        {
+          "text": "vanish.",
+          "start": 42.79,
+          "end": 43.35
+        },
+        {
+          "text": "The",
+          "start": 43.75,
+          "end": 43.83
+        },
+        {
+          "text": "money",
+          "start": 43.91,
+          "end": 44.07
+        },
+        {
+          "text": "you",
+          "start": 44.15,
+          "end": 44.23
+        },
+        {
+          "text": "send",
+          "start": 44.39,
+          "end": 44.71
+        },
+        {
+          "text": "is",
+          "start": 44.79,
+          "end": 44.95
+        },
+        {
+          "text": "real.",
+          "start": 45.03,
+          "end": 45.67
+        }
+      ],
+      "cues": [
+        {
+          "start": 36.79,
+          "end": 37.75,
+          "text": "Count it again.",
+          "words": [
+            {
+              "text": "Count",
+              "start": 36.79,
+              "end": 37.03
+            },
+            {
+              "text": "it",
+              "start": 37.07,
+              "end": 37.11
+            },
+            {
+              "text": "again.",
+              "start": 37.19,
+              "end": 37.75
+            }
+          ]
+        },
+        {
+          "start": 37.99,
+          "end": 40.79,
+          "text": "Someone overpays you, then asks you to return the",
+          "words": [
+            {
+              "text": "Someone",
+              "start": 37.99,
+              "end": 38.23
+            },
+            {
+              "text": "overpays",
+              "start": 38.39,
+              "end": 39.03
+            },
+            {
+              "text": "you,",
+              "start": 39.11,
+              "end": 39.43
+            },
+            {
+              "text": "then",
+              "start": 39.55,
+              "end": 39.67
+            },
+            {
+              "text": "asks",
+              "start": 39.75,
+              "end": 40.07
+            },
+            {
+              "text": "you",
+              "start": 40.11,
+              "end": 40.15
+            },
+            {
+              "text": "to",
+              "start": 40.23,
+              "end": 40.31
+            },
+            {
+              "text": "return",
+              "start": 40.51,
+              "end": 40.71
+            },
+            {
+              "text": "the",
+              "start": 40.75,
+              "end": 40.79
+            }
+          ]
+        },
+        {
+          "start": 40.87,
+          "end": 41.35,
+          "text": "extra.",
+          "words": [
+            {
+              "text": "extra.",
+              "start": 40.87,
+              "end": 41.35
+            }
+          ]
+        },
+        {
+          "start": 41.75,
+          "end": 43.35,
+          "text": "The first money can vanish.",
+          "words": [
+            {
+              "text": "The",
+              "start": 41.75,
+              "end": 41.83
+            },
+            {
+              "text": "first",
+              "start": 41.91,
+              "end": 42.15
+            },
+            {
+              "text": "money",
+              "start": 42.23,
+              "end": 42.47
+            },
+            {
+              "text": "can",
+              "start": 42.55,
+              "end": 42.71
+            },
+            {
+              "text": "vanish.",
+              "start": 42.79,
+              "end": 43.35
+            }
+          ]
+        },
+        {
+          "start": 43.75,
+          "end": 45.67,
+          "text": "The money you send is real.",
+          "words": [
+            {
+              "text": "The",
+              "start": 43.75,
+              "end": 43.83
+            },
+            {
+              "text": "money",
+              "start": 43.91,
+              "end": 44.07
+            },
+            {
+              "text": "you",
+              "start": 44.15,
+              "end": 44.23
+            },
+            {
+              "text": "send",
+              "start": 44.39,
+              "end": 44.71
+            },
+            {
+              "text": "is",
+              "start": 44.79,
+              "end": 44.95
+            },
+            {
+              "text": "real.",
+              "start": 45.03,
+              "end": 45.67
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.535,
+        1.0,
+        1.0,
+        0.864,
+        0.867,
+        0.586,
+        0.885,
+        0.368,
+        0.209,
+        0.084,
+        0.068,
+        0.057,
+        0.048,
+        0.337,
+        0.831,
+        1.0,
+        0.887,
+        0.718,
+        0.266,
+        1.0,
+        0.783,
+        0.944,
+        0.372,
+        1.0,
+        0.898,
+        0.848,
+        0.58,
+        0.423,
+        0.379,
+        0.484,
+        0.205,
+        0.158,
+        0.71,
+        1.0,
+        0.8,
+        0.462,
+        0.793,
+        0.715,
+        0.657,
+        0.68,
+        0.751,
+        0.501,
+        0.546,
+        0.683,
+        0.716,
+        0.602,
+        0.82,
+        0.651,
+        0.621,
+        0.735,
+        0.435,
+        0.537,
+        0.396,
+        0.249,
+        0.087,
+        0.084,
+        0.081,
+        0.083,
+        0.075,
+        0.387,
+        0.683,
+        0.493,
+        0.942,
+        0.82,
+        0.585,
+        0.701,
+        0.517,
+        0.475,
+        0.378,
+        0.455,
+        0.682,
+        0.435,
+        0.677,
+        0.788,
+        0.452,
+        0.233,
+        0.517,
+        0.452,
+        0.219,
+        0.059,
+        0.059,
+        0.065,
+        0.072,
+        0.394,
+        0.825,
+        0.996,
+        0.853,
+        0.702,
+        0.81,
+        0.783,
+        0.888,
+        0.773,
+        0.945,
+        0.664,
+        0.44,
+        0.303,
+        0.494,
+        0.502,
+        0.438,
+        0.725,
+        0.618,
+        0.295,
+        0.217,
+        0.083,
+        0.024
+      ],
+      "timingMethod": "elevenlabs-character-alignment",
+      "chars": [
+        {
+          "ch": "C",
+          "start": 36.79,
+          "end": 36.934
+        },
+        {
+          "ch": "o",
+          "start": 36.934,
+          "end": 36.958
+        },
+        {
+          "ch": "u",
+          "start": 36.958,
+          "end": 36.982
+        },
+        {
+          "ch": "n",
+          "start": 36.982,
+          "end": 37.006
+        },
+        {
+          "ch": "t",
+          "start": 37.006,
+          "end": 37.03
+        },
+        {
+          "ch": "i",
+          "start": 37.07,
+          "end": 37.09
+        },
+        {
+          "ch": "t",
+          "start": 37.09,
+          "end": 37.11
+        },
+        {
+          "ch": "a",
+          "start": 37.19,
+          "end": 37.254
+        },
+        {
+          "ch": "g",
+          "start": 37.254,
+          "end": 37.318
+        },
+        {
+          "ch": "a",
+          "start": 37.318,
+          "end": 37.382
+        },
+        {
+          "ch": "i",
+          "start": 37.382,
+          "end": 37.446
+        },
+        {
+          "ch": "n",
+          "start": 37.446,
+          "end": 37.51
+        },
+        {
+          "ch": ".",
+          "start": 37.51,
+          "end": 37.75
+        },
+        {
+          "ch": "S",
+          "start": 37.99,
+          "end": 38.024
+        },
+        {
+          "ch": "o",
+          "start": 38.024,
+          "end": 38.059
+        },
+        {
+          "ch": "m",
+          "start": 38.059,
+          "end": 38.093
+        },
+        {
+          "ch": "e",
+          "start": 38.093,
+          "end": 38.127
+        },
+        {
+          "ch": "o",
+          "start": 38.127,
+          "end": 38.161
+        },
+        {
+          "ch": "n",
+          "start": 38.161,
+          "end": 38.196
+        },
+        {
+          "ch": "e",
+          "start": 38.196,
+          "end": 38.23
+        },
+        {
+          "ch": "o",
+          "start": 38.39,
+          "end": 38.47
+        },
+        {
+          "ch": "v",
+          "start": 38.47,
+          "end": 38.55
+        },
+        {
+          "ch": "e",
+          "start": 38.55,
+          "end": 38.63
+        },
+        {
+          "ch": "r",
+          "start": 38.63,
+          "end": 38.71
+        },
+        {
+          "ch": "p",
+          "start": 38.71,
+          "end": 38.87
+        },
+        {
+          "ch": "a",
+          "start": 38.87,
+          "end": 38.923
+        },
+        {
+          "ch": "y",
+          "start": 38.923,
+          "end": 38.977
+        },
+        {
+          "ch": "s",
+          "start": 38.977,
+          "end": 39.03
+        },
+        {
+          "ch": "y",
+          "start": 39.11,
+          "end": 39.137
+        },
+        {
+          "ch": "o",
+          "start": 39.137,
+          "end": 39.163
+        },
+        {
+          "ch": "u",
+          "start": 39.163,
+          "end": 39.19
+        },
+        {
+          "ch": ",",
+          "start": 39.19,
+          "end": 39.43
+        },
+        {
+          "ch": "t",
+          "start": 39.55,
+          "end": 39.58
+        },
+        {
+          "ch": "h",
+          "start": 39.58,
+          "end": 39.61
+        },
+        {
+          "ch": "e",
+          "start": 39.61,
+          "end": 39.64
+        },
+        {
+          "ch": "n",
+          "start": 39.64,
+          "end": 39.67
+        },
+        {
+          "ch": "a",
+          "start": 39.75,
+          "end": 39.83
+        },
+        {
+          "ch": "s",
+          "start": 39.83,
+          "end": 39.91
+        },
+        {
+          "ch": "k",
+          "start": 39.91,
+          "end": 39.99
+        },
+        {
+          "ch": "s",
+          "start": 39.99,
+          "end": 40.07
+        },
+        {
+          "ch": "y",
+          "start": 40.11,
+          "end": 40.123
+        },
+        {
+          "ch": "o",
+          "start": 40.123,
+          "end": 40.137
+        },
+        {
+          "ch": "u",
+          "start": 40.137,
+          "end": 40.15
+        },
+        {
+          "ch": "t",
+          "start": 40.23,
+          "end": 40.27
+        },
+        {
+          "ch": "o",
+          "start": 40.27,
+          "end": 40.31
+        },
+        {
+          "ch": "r",
+          "start": 40.51,
+          "end": 40.543
+        },
+        {
+          "ch": "e",
+          "start": 40.543,
+          "end": 40.577
+        },
+        {
+          "ch": "t",
+          "start": 40.577,
+          "end": 40.61
+        },
+        {
+          "ch": "u",
+          "start": 40.61,
+          "end": 40.643
+        },
+        {
+          "ch": "r",
+          "start": 40.643,
+          "end": 40.677
+        },
+        {
+          "ch": "n",
+          "start": 40.677,
+          "end": 40.71
+        },
+        {
+          "ch": "t",
+          "start": 40.75,
+          "end": 40.763
+        },
+        {
+          "ch": "h",
+          "start": 40.763,
+          "end": 40.777
+        },
+        {
+          "ch": "e",
+          "start": 40.777,
+          "end": 40.79
+        },
+        {
+          "ch": "e",
+          "start": 40.87,
+          "end": 40.95
+        },
+        {
+          "ch": "x",
+          "start": 40.95,
+          "end": 41.03
+        },
+        {
+          "ch": "t",
+          "start": 41.03,
+          "end": 41.11
+        },
+        {
+          "ch": "r",
+          "start": 41.11,
+          "end": 41.19
+        },
+        {
+          "ch": "a",
+          "start": 41.19,
+          "end": 41.27
+        },
+        {
+          "ch": ".",
+          "start": 41.27,
+          "end": 41.35
+        },
+        {
+          "ch": "T",
+          "start": 41.75,
+          "end": 41.777
+        },
+        {
+          "ch": "h",
+          "start": 41.777,
+          "end": 41.803
+        },
+        {
+          "ch": "e",
+          "start": 41.803,
+          "end": 41.83
+        },
+        {
+          "ch": "f",
+          "start": 41.91,
+          "end": 41.958
+        },
+        {
+          "ch": "i",
+          "start": 41.958,
+          "end": 42.006
+        },
+        {
+          "ch": "r",
+          "start": 42.006,
+          "end": 42.054
+        },
+        {
+          "ch": "s",
+          "start": 42.054,
+          "end": 42.102
+        },
+        {
+          "ch": "t",
+          "start": 42.102,
+          "end": 42.15
+        },
+        {
+          "ch": "m",
+          "start": 42.23,
+          "end": 42.278
+        },
+        {
+          "ch": "o",
+          "start": 42.278,
+          "end": 42.326
+        },
+        {
+          "ch": "n",
+          "start": 42.326,
+          "end": 42.374
+        },
+        {
+          "ch": "e",
+          "start": 42.374,
+          "end": 42.422
+        },
+        {
+          "ch": "y",
+          "start": 42.422,
+          "end": 42.47
+        },
+        {
+          "ch": "c",
+          "start": 42.55,
+          "end": 42.603
+        },
+        {
+          "ch": "a",
+          "start": 42.603,
+          "end": 42.657
+        },
+        {
+          "ch": "n",
+          "start": 42.657,
+          "end": 42.71
+        },
+        {
+          "ch": "v",
+          "start": 42.79,
+          "end": 42.87
+        },
+        {
+          "ch": "a",
+          "start": 42.87,
+          "end": 42.95
+        },
+        {
+          "ch": "n",
+          "start": 42.95,
+          "end": 43.03
+        },
+        {
+          "ch": "i",
+          "start": 43.03,
+          "end": 43.11
+        },
+        {
+          "ch": "s",
+          "start": 43.11,
+          "end": 43.19
+        },
+        {
+          "ch": "h",
+          "start": 43.19,
+          "end": 43.27
+        },
+        {
+          "ch": ".",
+          "start": 43.27,
+          "end": 43.35
+        },
+        {
+          "ch": "T",
+          "start": 43.75,
+          "end": 43.777
+        },
+        {
+          "ch": "h",
+          "start": 43.777,
+          "end": 43.803
+        },
+        {
+          "ch": "e",
+          "start": 43.803,
+          "end": 43.83
+        },
+        {
+          "ch": "m",
+          "start": 43.91,
+          "end": 43.942
+        },
+        {
+          "ch": "o",
+          "start": 43.942,
+          "end": 43.974
+        },
+        {
+          "ch": "n",
+          "start": 43.974,
+          "end": 44.006
+        },
+        {
+          "ch": "e",
+          "start": 44.006,
+          "end": 44.038
+        },
+        {
+          "ch": "y",
+          "start": 44.038,
+          "end": 44.07
+        },
+        {
+          "ch": "y",
+          "start": 44.15,
+          "end": 44.177
+        },
+        {
+          "ch": "o",
+          "start": 44.177,
+          "end": 44.203
+        },
+        {
+          "ch": "u",
+          "start": 44.203,
+          "end": 44.23
+        },
+        {
+          "ch": "s",
+          "start": 44.39,
+          "end": 44.47
+        },
+        {
+          "ch": "e",
+          "start": 44.47,
+          "end": 44.55
+        },
+        {
+          "ch": "n",
+          "start": 44.55,
+          "end": 44.63
+        },
+        {
+          "ch": "d",
+          "start": 44.63,
+          "end": 44.71
+        },
+        {
+          "ch": "i",
+          "start": 44.79,
+          "end": 44.87
+        },
+        {
+          "ch": "s",
+          "start": 44.87,
+          "end": 44.95
+        },
+        {
+          "ch": "r",
+          "start": 45.03,
+          "end": 45.11
+        },
+        {
+          "ch": "e",
+          "start": 45.11,
+          "end": 45.19
+        },
+        {
+          "ch": "a",
+          "start": 45.19,
+          "end": 45.27
+        },
+        {
+          "ch": "l",
+          "start": 45.27,
+          "end": 45.35
+        },
+        {
+          "ch": ".",
+          "start": 45.35,
+          "end": 45.67
+        }
+      ]
+    },
+    {
+      "id": "05_action",
+      "sceneId": "s5_action",
+      "speaker": "narrator",
+      "text": "Don't send anything. Contact your bank yourself, using the number on your card, and wait until they confirm what actually happened.",
+      "start": 46.94,
+      "end": 54.78,
+      "dur": 7.84,
+      "words": [
+        {
+          "text": "Don't",
+          "start": 46.94,
+          "end": 47.26
+        },
+        {
+          "text": "send",
+          "start": 47.34,
+          "end": 47.58
+        },
+        {
+          "text": "anything.",
+          "start": 47.82,
+          "end": 48.5
+        },
+        {
+          "text": "Contact",
+          "start": 48.7,
+          "end": 49.1
+        },
+        {
+          "text": "your",
+          "start": 49.18,
+          "end": 49.26
+        },
+        {
+          "text": "bank",
+          "start": 49.38,
+          "end": 49.5
+        },
+        {
+          "text": "yourself,",
+          "start": 49.62,
+          "end": 50.22
+        },
+        {
+          "text": "using",
+          "start": 50.38,
+          "end": 50.54
+        },
+        {
+          "text": "the",
+          "start": 50.58,
+          "end": 50.62
+        },
+        {
+          "text": "number",
+          "start": 50.7,
+          "end": 50.94
+        },
+        {
+          "text": "on",
+          "start": 51.02,
+          "end": 51.1
+        },
+        {
+          "text": "your",
+          "start": 51.18,
+          "end": 51.26
+        },
+        {
+          "text": "card,",
+          "start": 51.34,
+          "end": 51.9
+        },
+        {
+          "text": "and",
+          "start": 51.98,
+          "end": 52.14
+        },
+        {
+          "text": "wait",
+          "start": 52.22,
+          "end": 52.3
+        },
+        {
+          "text": "until",
+          "start": 52.38,
+          "end": 52.62
+        },
+        {
+          "text": "they",
+          "start": 52.78,
+          "end": 52.94
+        },
+        {
+          "text": "confirm",
+          "start": 53.02,
+          "end": 53.42
+        },
+        {
+          "text": "what",
+          "start": 53.54,
+          "end": 53.66
+        },
+        {
+          "text": "actually",
+          "start": 53.9,
+          "end": 54.14
+        },
+        {
+          "text": "happened.",
+          "start": 54.22,
+          "end": 54.78
+        }
+      ],
+      "cues": [
+        {
+          "start": 46.94,
+          "end": 48.5,
+          "text": "Don't send anything.",
+          "words": [
+            {
+              "text": "Don't",
+              "start": 46.94,
+              "end": 47.26
+            },
+            {
+              "text": "send",
+              "start": 47.34,
+              "end": 47.58
+            },
+            {
+              "text": "anything.",
+              "start": 47.82,
+              "end": 48.5
+            }
+          ]
+        },
+        {
+          "start": 48.7,
+          "end": 51.26,
+          "text": "Contact your bank yourself, using the number on your",
+          "words": [
+            {
+              "text": "Contact",
+              "start": 48.7,
+              "end": 49.1
+            },
+            {
+              "text": "your",
+              "start": 49.18,
+              "end": 49.26
+            },
+            {
+              "text": "bank",
+              "start": 49.38,
+              "end": 49.5
+            },
+            {
+              "text": "yourself,",
+              "start": 49.62,
+              "end": 50.22
+            },
+            {
+              "text": "using",
+              "start": 50.38,
+              "end": 50.54
+            },
+            {
+              "text": "the",
+              "start": 50.58,
+              "end": 50.62
+            },
+            {
+              "text": "number",
+              "start": 50.7,
+              "end": 50.94
+            },
+            {
+              "text": "on",
+              "start": 51.02,
+              "end": 51.1
+            },
+            {
+              "text": "your",
+              "start": 51.18,
+              "end": 51.26
+            }
+          ]
+        },
+        {
+          "start": 51.34,
+          "end": 54.78,
+          "text": "card, and wait until they confirm what actually happened.",
+          "words": [
+            {
+              "text": "card,",
+              "start": 51.34,
+              "end": 51.9
+            },
+            {
+              "text": "and",
+              "start": 51.98,
+              "end": 52.14
+            },
+            {
+              "text": "wait",
+              "start": 52.22,
+              "end": 52.3
+            },
+            {
+              "text": "until",
+              "start": 52.38,
+              "end": 52.62
+            },
+            {
+              "text": "they",
+              "start": 52.78,
+              "end": 52.94
+            },
+            {
+              "text": "confirm",
+              "start": 53.02,
+              "end": 53.42
+            },
+            {
+              "text": "what",
+              "start": 53.54,
+              "end": 53.66
+            },
+            {
+              "text": "actually",
+              "start": 53.9,
+              "end": 54.14
+            },
+            {
+              "text": "happened.",
+              "start": 54.22,
+              "end": 54.78
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.436,
+        0.99,
+        0.982,
+        0.361,
+        0.721,
+        0.714,
+        0.863,
+        0.615,
+        0.251,
+        0.063,
+        0.793,
+        0.783,
+        0.696,
+        0.245,
+        0.362,
+        0.166,
+        0.109,
+        0.092,
+        0.062,
+        0.046,
+        0.083,
+        0.479,
+        1.0,
+        0.629,
+        0.81,
+        0.579,
+        0.6,
+        0.709,
+        0.763,
+        0.764,
+        0.36,
+        0.606,
+        0.65,
+        0.78,
+        0.687,
+        0.469,
+        0.213,
+        0.271,
+        0.189,
+        0.422,
+        0.977,
+        1.0,
+        1.0,
+        0.874,
+        0.955,
+        0.872,
+        0.658,
+        0.764,
+        0.574,
+        0.651,
+        0.61,
+        0.38,
+        0.282,
+        0.678,
+        0.654,
+        0.364,
+        0.216,
+        0.102,
+        0.15,
+        0.211,
+        0.312,
+        0.751,
+        0.636,
+        1.0,
+        0.859,
+        0.552,
+        0.623,
+        0.68,
+        0.71,
+        0.492,
+        0.732,
+        1.0,
+        0.667,
+        0.7,
+        0.577,
+        0.342,
+        0.55,
+        0.442,
+        0.494,
+        0.456,
+        0.094,
+        0.564,
+        0.495,
+        0.612,
+        0.497,
+        0.487,
+        0.324,
+        0.521,
+        0.386,
+        0.304,
+        0.277,
+        0.163,
+        0.069,
+        0.016
+      ],
+      "timingMethod": "elevenlabs-character-alignment",
+      "chars": [
+        {
+          "ch": "D",
+          "start": 46.94,
+          "end": 47.047
+        },
+        {
+          "ch": "o",
+          "start": 47.047,
+          "end": 47.073
+        },
+        {
+          "ch": "n",
+          "start": 47.073,
+          "end": 47.1
+        },
+        {
+          "ch": "'",
+          "start": 47.1,
+          "end": 47.18
+        },
+        {
+          "ch": "t",
+          "start": 47.18,
+          "end": 47.26
+        },
+        {
+          "ch": "s",
+          "start": 47.34,
+          "end": 47.4
+        },
+        {
+          "ch": "e",
+          "start": 47.4,
+          "end": 47.46
+        },
+        {
+          "ch": "n",
+          "start": 47.46,
+          "end": 47.52
+        },
+        {
+          "ch": "d",
+          "start": 47.52,
+          "end": 47.58
+        },
+        {
+          "ch": "a",
+          "start": 47.82,
+          "end": 47.88
+        },
+        {
+          "ch": "n",
+          "start": 47.88,
+          "end": 47.94
+        },
+        {
+          "ch": "y",
+          "start": 47.94,
+          "end": 48.0
+        },
+        {
+          "ch": "t",
+          "start": 48.0,
+          "end": 48.06
+        },
+        {
+          "ch": "h",
+          "start": 48.06,
+          "end": 48.12
+        },
+        {
+          "ch": "i",
+          "start": 48.12,
+          "end": 48.18
+        },
+        {
+          "ch": "n",
+          "start": 48.18,
+          "end": 48.24
+        },
+        {
+          "ch": "g",
+          "start": 48.24,
+          "end": 48.3
+        },
+        {
+          "ch": ".",
+          "start": 48.3,
+          "end": 48.5
+        },
+        {
+          "ch": "C",
+          "start": 48.7,
+          "end": 48.757
+        },
+        {
+          "ch": "o",
+          "start": 48.757,
+          "end": 48.814
+        },
+        {
+          "ch": "n",
+          "start": 48.814,
+          "end": 48.871
+        },
+        {
+          "ch": "t",
+          "start": 48.871,
+          "end": 48.929
+        },
+        {
+          "ch": "a",
+          "start": 48.929,
+          "end": 48.986
+        },
+        {
+          "ch": "c",
+          "start": 48.986,
+          "end": 49.043
+        },
+        {
+          "ch": "t",
+          "start": 49.043,
+          "end": 49.1
+        },
+        {
+          "ch": "y",
+          "start": 49.18,
+          "end": 49.2
+        },
+        {
+          "ch": "o",
+          "start": 49.2,
+          "end": 49.22
+        },
+        {
+          "ch": "u",
+          "start": 49.22,
+          "end": 49.24
+        },
+        {
+          "ch": "r",
+          "start": 49.24,
+          "end": 49.26
+        },
+        {
+          "ch": "b",
+          "start": 49.38,
+          "end": 49.41
+        },
+        {
+          "ch": "a",
+          "start": 49.41,
+          "end": 49.44
+        },
+        {
+          "ch": "n",
+          "start": 49.44,
+          "end": 49.47
+        },
+        {
+          "ch": "k",
+          "start": 49.47,
+          "end": 49.5
+        },
+        {
+          "ch": "y",
+          "start": 49.62,
+          "end": 49.65
+        },
+        {
+          "ch": "o",
+          "start": 49.65,
+          "end": 49.68
+        },
+        {
+          "ch": "u",
+          "start": 49.68,
+          "end": 49.71
+        },
+        {
+          "ch": "r",
+          "start": 49.71,
+          "end": 49.74
+        },
+        {
+          "ch": "s",
+          "start": 49.74,
+          "end": 49.82
+        },
+        {
+          "ch": "e",
+          "start": 49.82,
+          "end": 49.9
+        },
+        {
+          "ch": "l",
+          "start": 49.9,
+          "end": 49.98
+        },
+        {
+          "ch": "f",
+          "start": 49.98,
+          "end": 50.06
+        },
+        {
+          "ch": ",",
+          "start": 50.06,
+          "end": 50.22
+        },
+        {
+          "ch": "u",
+          "start": 50.38,
+          "end": 50.412
+        },
+        {
+          "ch": "s",
+          "start": 50.412,
+          "end": 50.444
+        },
+        {
+          "ch": "i",
+          "start": 50.444,
+          "end": 50.476
+        },
+        {
+          "ch": "n",
+          "start": 50.476,
+          "end": 50.508
+        },
+        {
+          "ch": "g",
+          "start": 50.508,
+          "end": 50.54
+        },
+        {
+          "ch": "t",
+          "start": 50.58,
+          "end": 50.593
+        },
+        {
+          "ch": "h",
+          "start": 50.593,
+          "end": 50.607
+        },
+        {
+          "ch": "e",
+          "start": 50.607,
+          "end": 50.62
+        },
+        {
+          "ch": "n",
+          "start": 50.7,
+          "end": 50.74
+        },
+        {
+          "ch": "u",
+          "start": 50.74,
+          "end": 50.78
+        },
+        {
+          "ch": "m",
+          "start": 50.78,
+          "end": 50.82
+        },
+        {
+          "ch": "b",
+          "start": 50.82,
+          "end": 50.86
+        },
+        {
+          "ch": "e",
+          "start": 50.86,
+          "end": 50.9
+        },
+        {
+          "ch": "r",
+          "start": 50.9,
+          "end": 50.94
+        },
+        {
+          "ch": "o",
+          "start": 51.02,
+          "end": 51.06
+        },
+        {
+          "ch": "n",
+          "start": 51.06,
+          "end": 51.1
+        },
+        {
+          "ch": "y",
+          "start": 51.18,
+          "end": 51.2
+        },
+        {
+          "ch": "o",
+          "start": 51.2,
+          "end": 51.22
+        },
+        {
+          "ch": "u",
+          "start": 51.22,
+          "end": 51.24
+        },
+        {
+          "ch": "r",
+          "start": 51.24,
+          "end": 51.26
+        },
+        {
+          "ch": "c",
+          "start": 51.34,
+          "end": 51.42
+        },
+        {
+          "ch": "a",
+          "start": 51.42,
+          "end": 51.5
+        },
+        {
+          "ch": "r",
+          "start": 51.5,
+          "end": 51.58
+        },
+        {
+          "ch": "d",
+          "start": 51.58,
+          "end": 51.66
+        },
+        {
+          "ch": ",",
+          "start": 51.66,
+          "end": 51.9
+        },
+        {
+          "ch": "a",
+          "start": 51.98,
+          "end": 52.033
+        },
+        {
+          "ch": "n",
+          "start": 52.033,
+          "end": 52.087
+        },
+        {
+          "ch": "d",
+          "start": 52.087,
+          "end": 52.14
+        },
+        {
+          "ch": "w",
+          "start": 52.22,
+          "end": 52.24
+        },
+        {
+          "ch": "a",
+          "start": 52.24,
+          "end": 52.26
+        },
+        {
+          "ch": "i",
+          "start": 52.26,
+          "end": 52.28
+        },
+        {
+          "ch": "t",
+          "start": 52.28,
+          "end": 52.3
+        },
+        {
+          "ch": "u",
+          "start": 52.38,
+          "end": 52.428
+        },
+        {
+          "ch": "n",
+          "start": 52.428,
+          "end": 52.476
+        },
+        {
+          "ch": "t",
+          "start": 52.476,
+          "end": 52.524
+        },
+        {
+          "ch": "i",
+          "start": 52.524,
+          "end": 52.572
+        },
+        {
+          "ch": "l",
+          "start": 52.572,
+          "end": 52.62
+        },
+        {
+          "ch": "t",
+          "start": 52.78,
+          "end": 52.82
+        },
+        {
+          "ch": "h",
+          "start": 52.82,
+          "end": 52.86
+        },
+        {
+          "ch": "e",
+          "start": 52.86,
+          "end": 52.9
+        },
+        {
+          "ch": "y",
+          "start": 52.9,
+          "end": 52.94
+        },
+        {
+          "ch": "c",
+          "start": 53.02,
+          "end": 53.077
+        },
+        {
+          "ch": "o",
+          "start": 53.077,
+          "end": 53.134
+        },
+        {
+          "ch": "n",
+          "start": 53.134,
+          "end": 53.191
+        },
+        {
+          "ch": "f",
+          "start": 53.191,
+          "end": 53.249
+        },
+        {
+          "ch": "i",
+          "start": 53.249,
+          "end": 53.306
+        },
+        {
+          "ch": "r",
+          "start": 53.306,
+          "end": 53.363
+        },
+        {
+          "ch": "m",
+          "start": 53.363,
+          "end": 53.42
+        },
+        {
+          "ch": "w",
+          "start": 53.54,
+          "end": 53.57
+        },
+        {
+          "ch": "h",
+          "start": 53.57,
+          "end": 53.6
+        },
+        {
+          "ch": "a",
+          "start": 53.6,
+          "end": 53.63
+        },
+        {
+          "ch": "t",
+          "start": 53.63,
+          "end": 53.66
+        },
+        {
+          "ch": "a",
+          "start": 53.9,
+          "end": 53.93
+        },
+        {
+          "ch": "c",
+          "start": 53.93,
+          "end": 53.96
+        },
+        {
+          "ch": "t",
+          "start": 53.96,
+          "end": 53.99
+        },
+        {
+          "ch": "u",
+          "start": 53.99,
+          "end": 54.02
+        },
+        {
+          "ch": "a",
+          "start": 54.02,
+          "end": 54.05
+        },
+        {
+          "ch": "l",
+          "start": 54.05,
+          "end": 54.08
+        },
+        {
+          "ch": "l",
+          "start": 54.08,
+          "end": 54.11
+        },
+        {
+          "ch": "y",
+          "start": 54.11,
+          "end": 54.14
+        },
+        {
+          "ch": "h",
+          "start": 54.22,
+          "end": 54.3
+        },
+        {
+          "ch": "a",
+          "start": 54.3,
+          "end": 54.327
+        },
+        {
+          "ch": "p",
+          "start": 54.327,
+          "end": 54.353
+        },
+        {
+          "ch": "p",
+          "start": 54.353,
+          "end": 54.38
+        },
+        {
+          "ch": "e",
+          "start": 54.38,
+          "end": 54.42
+        },
+        {
+          "ch": "n",
+          "start": 54.42,
+          "end": 54.46
+        },
+        {
+          "ch": "e",
+          "start": 54.46,
+          "end": 54.5
+        },
+        {
+          "ch": "d",
+          "start": 54.5,
+          "end": 54.54
+        },
+        {
+          "ch": ".",
+          "start": 54.54,
+          "end": 54.78
+        }
+      ]
+    },
+    {
+      "id": "06_cta",
+      "sceneId": "s6_cta",
+      "speaker": "narrator",
+      "text": "Your cheque just turned into soup, Slick. Save this one.",
+      "start": 56.13,
+      "end": 60.53,
+      "dur": 4.4,
+      "words": [
+        {
+          "text": "Your",
+          "start": 57.01,
+          "end": 57.17
+        },
+        {
+          "text": "cheque",
+          "start": 57.33,
+          "end": 57.49
+        },
+        {
+          "text": "just",
+          "start": 57.57,
+          "end": 57.73
+        },
+        {
+          "text": "turned",
+          "start": 57.81,
+          "end": 57.97
+        },
+        {
+          "text": "into",
+          "start": 58.13,
+          "end": 58.29
+        },
+        {
+          "text": "soup,",
+          "start": 58.45,
+          "end": 58.77
+        },
+        {
+          "text": "Slick.",
+          "start": 58.81,
+          "end": 59.57
+        },
+        {
+          "text": "Save",
+          "start": 59.69,
+          "end": 59.81
+        },
+        {
+          "text": "this",
+          "start": 59.89,
+          "end": 60.05
+        },
+        {
+          "text": "one.",
+          "start": 60.13,
+          "end": 60.61
+        }
+      ],
+      "cues": [
+        {
+          "start": 57.01,
+          "end": 59.57,
+          "text": "Your cheque just turned into soup, Slick.",
+          "words": [
+            {
+              "text": "Your",
+              "start": 57.01,
+              "end": 57.17
+            },
+            {
+              "text": "cheque",
+              "start": 57.33,
+              "end": 57.49
+            },
+            {
+              "text": "just",
+              "start": 57.57,
+              "end": 57.73
+            },
+            {
+              "text": "turned",
+              "start": 57.81,
+              "end": 57.97
+            },
+            {
+              "text": "into",
+              "start": 58.13,
+              "end": 58.29
+            },
+            {
+              "text": "soup,",
+              "start": 58.45,
+              "end": 58.77
+            },
+            {
+              "text": "Slick.",
+              "start": 58.81,
+              "end": 59.57
+            }
+          ]
+        },
+        {
+          "start": 59.69,
+          "end": 60.61,
+          "text": "Save this one.",
+          "words": [
+            {
+              "text": "Save",
+              "start": 59.69,
+              "end": 59.81
+            },
+            {
+              "text": "this",
+              "start": 59.89,
+              "end": 60.05
+            },
+            {
+              "text": "one.",
+              "start": 60.13,
+              "end": 60.61
+            }
+          ]
+        }
+      ],
+      "talkEnv": [
+        0.102,
+        0.179,
+        0.173,
+        0.607,
+        0.841,
+        0.122,
+        0.133,
+        0.212,
+        0.228,
+        0.303,
+        0.097,
+        0.492,
+        0.934,
+        0.594,
+        1.0,
+        0.817,
+        0.546,
+        0.535,
+        0.855,
+        0.506,
+        0.787,
+        0.916,
+        0.736,
+        0.466,
+        0.482,
+        0.557,
+        0.681,
+        0.703,
+        0.927,
+        0.983,
+        0.52,
+        0.533,
+        0.48,
+        0.377,
+        0.502,
+        0.264,
+        0.203,
+        0.061,
+        0.07,
+        0.078,
+        0.095,
+        0.56,
+        1.0,
+        1.0,
+        0.498,
+        0.675,
+        0.557,
+        0.371,
+        0.321,
+        0.256,
+        0.223,
+        0.033
+      ],
+      "timingMethod": "elevenlabs-character-alignment",
+      "chars": [
+        {
+          "ch": "Y",
+          "start": 57.01,
+          "end": 57.05
+        },
+        {
+          "ch": "o",
+          "start": 57.05,
+          "end": 57.09
+        },
+        {
+          "ch": "u",
+          "start": 57.09,
+          "end": 57.13
+        },
+        {
+          "ch": "r",
+          "start": 57.13,
+          "end": 57.17
+        },
+        {
+          "ch": "c",
+          "start": 57.33,
+          "end": 57.357
+        },
+        {
+          "ch": "h",
+          "start": 57.357,
+          "end": 57.383
+        },
+        {
+          "ch": "e",
+          "start": 57.383,
+          "end": 57.41
+        },
+        {
+          "ch": "q",
+          "start": 57.41,
+          "end": 57.437
+        },
+        {
+          "ch": "u",
+          "start": 57.437,
+          "end": 57.463
+        },
+        {
+          "ch": "e",
+          "start": 57.463,
+          "end": 57.49
+        },
+        {
+          "ch": "j",
+          "start": 57.57,
+          "end": 57.61
+        },
+        {
+          "ch": "u",
+          "start": 57.61,
+          "end": 57.65
+        },
+        {
+          "ch": "s",
+          "start": 57.65,
+          "end": 57.69
+        },
+        {
+          "ch": "t",
+          "start": 57.69,
+          "end": 57.73
+        },
+        {
+          "ch": "t",
+          "start": 57.81,
+          "end": 57.837
+        },
+        {
+          "ch": "u",
+          "start": 57.837,
+          "end": 57.863
+        },
+        {
+          "ch": "r",
+          "start": 57.863,
+          "end": 57.89
+        },
+        {
+          "ch": "n",
+          "start": 57.89,
+          "end": 57.917
+        },
+        {
+          "ch": "e",
+          "start": 57.917,
+          "end": 57.943
+        },
+        {
+          "ch": "d",
+          "start": 57.943,
+          "end": 57.97
+        },
+        {
+          "ch": "i",
+          "start": 58.13,
+          "end": 58.17
+        },
+        {
+          "ch": "n",
+          "start": 58.17,
+          "end": 58.21
+        },
+        {
+          "ch": "t",
+          "start": 58.21,
+          "end": 58.25
+        },
+        {
+          "ch": "o",
+          "start": 58.25,
+          "end": 58.29
+        },
+        {
+          "ch": "s",
+          "start": 58.45,
+          "end": 58.51
+        },
+        {
+          "ch": "o",
+          "start": 58.51,
+          "end": 58.57
+        },
+        {
+          "ch": "u",
+          "start": 58.57,
+          "end": 58.63
+        },
+        {
+          "ch": "p",
+          "start": 58.63,
+          "end": 58.69
+        },
+        {
+          "ch": ",",
+          "start": 58.69,
+          "end": 58.77
+        },
+        {
+          "ch": "S",
+          "start": 58.81,
+          "end": 58.85
+        },
+        {
+          "ch": "l",
+          "start": 58.85,
+          "end": 58.93
+        },
+        {
+          "ch": "i",
+          "start": 58.93,
+          "end": 59.01
+        },
+        {
+          "ch": "c",
+          "start": 59.01,
+          "end": 59.09
+        },
+        {
+          "ch": "k",
+          "start": 59.09,
+          "end": 59.17
+        },
+        {
+          "ch": ".",
+          "start": 59.17,
+          "end": 59.57
+        },
+        {
+          "ch": "S",
+          "start": 59.69,
+          "end": 59.72
+        },
+        {
+          "ch": "a",
+          "start": 59.72,
+          "end": 59.75
+        },
+        {
+          "ch": "v",
+          "start": 59.75,
+          "end": 59.78
+        },
+        {
+          "ch": "e",
+          "start": 59.78,
+          "end": 59.81
+        },
+        {
+          "ch": "t",
+          "start": 59.89,
+          "end": 59.93
+        },
+        {
+          "ch": "h",
+          "start": 59.93,
+          "end": 59.97
+        },
+        {
+          "ch": "i",
+          "start": 59.97,
+          "end": 60.01
+        },
+        {
+          "ch": "s",
+          "start": 60.01,
+          "end": 60.05
+        },
+        {
+          "ch": "o",
+          "start": 60.13,
+          "end": 60.183
+        },
+        {
+          "ch": "n",
+          "start": 60.183,
+          "end": 60.237
+        },
+        {
+          "ch": "e",
+          "start": 60.237,
+          "end": 60.29
+        },
+        {
+          "ch": ".",
+          "start": 60.29,
+          "end": 60.61
+        }
+      ]
+    }
+  ],
+  "pauses": [],
+  "anchors": {
+    "scenes": {
+      "s1_hook": {
+        "start": 0.0,
+        "end": 6.93
+      },
+      "s2_chase": {
+        "start": 6.93,
+        "end": 15.8
+      },
+      "s3_chase": {
+        "start": 15.8,
+        "end": 36.19
+      },
+      "s4_tell": {
+        "start": 36.19,
+        "end": 46.34
+      },
+      "s5_action": {
+        "start": 46.34,
+        "end": 55.53
+      },
+      "s6_cta": {
+        "start": 55.53,
+        "end": 62.53
+      }
+    },
+    "lines": {
+      "01_hook": {
+        "start": 0.9,
+        "end": 6.18
+      },
+      "02_chase": {
+        "start": 7.53,
+        "end": 15.05
+      },
+      "03_chase": {
+        "start": 16.4,
+        "end": 35.44
+      },
+      "04_tell": {
+        "start": 36.79,
+        "end": 45.59
+      },
+      "05_action": {
+        "start": 46.94,
+        "end": 54.78
+      },
+      "06_cta": {
+        "start": 56.13,
+        "end": 60.53
+      }
+    },
+    "pauses": {}
+  }
+}

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080, height=1920">
+<title>Almost Got Me · S1E04 · The Refund With Extra Zeros</title>
+<script type="importmap">{"imports":{"three":"/lib3d/node_modules/three/build/three.module.js"}}</script>
+<style>
+  @font-face{font-family:'Fredoka';src:url('/assets/Fredoka.ttf') format('truetype');font-weight:300 700;font-display:block}
+  *{box-sizing:border-box}
+  html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#14243b}
+  #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#14243b;font-family:Georgia,'Times New Roman',serif}
+  #stage{position:absolute;left:0;top:0;width:1080px;height:1920px;display:block}
+  #frame{position:absolute;inset:18px;border:2px solid rgba(242,228,196,.22);pointer-events:none;z-index:5}
+  #topbar{position:absolute;top:36px;left:44px;right:44px;display:flex;justify-content:space-between;align-items:flex-start;z-index:12;pointer-events:none}
+  #brand{display:flex;align-items:center;gap:12px;color:#f8f2e2;font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:25px;letter-spacing:.08em;text-shadow:0 2px 8px rgba(0,0,0,.55)}
+  #brand .dot{width:15px;height:15px;border-radius:50%;background:#ff5d47;border:3px solid #131a2b;box-shadow:0 0 0 2px #f8f2e2}
+  #case-tab{background:#f3e6c9;color:#172033;border:4px solid #0f172a;box-shadow:6px 6px 0 rgba(4,10,20,.5);padding:8px 16px;font-family:Consolas,'Courier New',monospace;font-weight:700;font-size:19px;letter-spacing:.03em;transform:rotate(1.4deg);white-space:nowrap}
+  #chapter{position:absolute;top:104px;left:42px;width:760px;background:#f3e6c9;color:#172033;border:4px solid #0f172a;box-shadow:10px 10px 0 rgba(4,10,20,.45);padding:15px 24px 17px;transform:rotate(-.6deg);z-index:11;background-image:repeating-linear-gradient(0deg,rgba(23,32,51,.055) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(23,32,51,.045) 0 1px,transparent 1px 26px)}
+  #chapter-kicker{font-family:Consolas,'Courier New',monospace;font-weight:700;font-size:18px;letter-spacing:.12em;color:#a52f27;text-transform:uppercase}
+  #chapter-title{font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:42px;line-height:1.07;margin-top:6px;letter-spacing:-.01em}
+  #chapter-sub{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-size:22px;line-height:1.25;color:#3f4b64;margin-top:7px}
+  #stamp{position:absolute;left:46px;bottom:392px;z-index:13;padding:10px 22px;border:6px solid #ff5d47;color:#ffd9d2;background:rgba(112,20,22,.72);font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:38px;letter-spacing:.03em;transform:rotate(-4deg);display:none;box-shadow:5px 5px 0 rgba(10,8,18,.4);white-space:nowrap}
+  #captions{position:absolute;left:50%;bottom:266px;transform:translateX(-50%);z-index:20;display:none;max-width:960px;background:rgba(14,23,44,.9);border:3px solid rgba(255,255,255,.16);border-radius:34px;padding:17px 34px 19px;font-family:Fredoka,'Trebuchet MS',sans-serif;font-weight:700;font-size:50px;line-height:1.15;color:#fff;text-align:center;white-space:nowrap;box-shadow:0 10px 24px rgba(0,0,0,.38)}
+  #captions .cw{display:inline-block;margin:0 .11em}
+  #captions .cw.active{color:#FFE14D}
+  #footer{position:absolute;left:0;right:0;bottom:24px;z-index:12;text-align:center;color:#e3e9f5;font-family:Fredoka,'Trebuchet MS',sans-serif;font-weight:600;font-size:18px;line-height:1.38;text-shadow:0 2px 6px rgba(0,0,0,.85);padding:0 34px;opacity:.9;pointer-events:none}
+  #footer .dim{color:#b9c6dd;font-size:17px}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="s1e04" data-start="0" data-duration="62.53" data-width="1080" data-height="1920">
+  <canvas id="stage" width="1080" height="1920"></canvas>
+  <div id="frame"></div>
+  <div id="topbar">
+    <div id="brand"><span class="dot"></span>ALMOST GOT ME</div>
+    <div id="case-tab">CASE 04 · FAKE CHEQUE</div>
+  </div>
+  <div id="chapter">
+    <div id="chapter-kicker">ARCHIVE FILE 04</div>
+    <div id="chapter-title">The Refund With Extra Zeros</div>
+    <div id="chapter-sub">A dry Q&amp;A about a cheque with too many zeros.</div>
+  </div>
+  <div id="stamp"></div>
+  <div id="captions"></div>
+  <div id="footer">
+    Source: U.S. FTC Consumer Advice — “How To Spot, Avoid, and Report Fake Check Scams” · consumer.ftc.gov · accessed 23 Dec 2026<br>
+    <span class="dim">Educational only. Not financial or investment advice. No real brand or person is depicted as a villain.</span>
+  </div>
+</div>
+<script type="module" src="/episodes/s1e04/hf/stage.js"></script>
+</body>
+</html>

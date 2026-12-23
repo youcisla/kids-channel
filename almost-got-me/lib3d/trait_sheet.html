@@ -1,0 +1,12 @@
+<!doctype html><meta charset="utf-8"><style>body{margin:0;background:#102a44}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+<canvas id="c"></canvas><script type="module">
+import * as THREE from 'three';import {makeNora,makeSlick} from './cast3d.js';
+const W=1280,H=960,r=new THREE.WebGLRenderer({canvas:c,antialias:true,preserveDrawingBuffer:true});r.setSize(W,H);r.setClearColor(0x102a44);
+const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(26,W/H,.1,60);
+scene.add(new THREE.HemisphereLight(0xffffff,0x9d86b8,1.5));const d=new THREE.DirectionalLight(0xfff2dd,1.8);d.position.set(-3,5,6);scene.add(d);
+const nora=makeNora(),slick=makeSlick();nora.position.x=-1.55;slick.position.x=1.55;nora.rotation.y=.18;slick.rotation.y=-.18;scene.add(nora,slick);
+cam.position.set(0,2.9,13.2);cam.lookAt(0,2.25,0);
+window.still=()=>{nora.pose({handR:[1.0,2.05,.6],lidL:.28,lidR:.12,smile:.25,brow:.4,tilt:-.25,lookX:.5});slick.pose({handR:[.75,2.0,.5],handL:[-1.4,2.9,.2]});r.render(scene,cam);return c.toDataURL('image/jpeg',.95)};
+document.addEventListener('hf-seek',()=>window.still());window.ready=true;
+</script>

@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-27T18:00:00+01:00",
+  "platform": "instagram",
+  "idempotencyKey": "agm-s1e04-refund-instagram-2026-12-27",
+  "options": {
+    "instagram": {
+      "publishAs": "feed",
+      "aiGenerated": true
+    }
+  },
+  "response": {
+    "post": {
+      "id": "6da3d010-073b-47ec-bac1-6989a871945f",
+      "status": "scheduled",
+      "caption": "A giant cheque with too many zeros? That's the overpayment fake check scam.\n\nThe first money can vanish. The money you send is real. A fake cheque can show up in your account before the bank finds out — sometimes weeks before it bounces.\n\nDon't send anything. Contact your bank yourself, using the number on your card, and wait until they confirm what actually happened.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — How To Spot, Avoid, and Report Fake Check Scams (https://consumer.ftc.gov/articles/how-spot-avoid-and-report-fake-check-scams). Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #FakeCheckScam #OverpaymentScam #ConsumerTips",
+      "title": null,
+      "firstComment": null,
+      "linkUrl": null,
+      "mediaAssetIds": [
+        "d403bfbf-848b-45e7-9352-7c99324c965f"
+      ],
+      "scheduledAt": "2026-12-27T17:00:00.000Z",
+      "proposedPublishAt": null,
+      "publishedAt": null,
+      "attentionResolvedAt": null,
+      "createdAt": "2026-12-23T01:15:44.394Z",
+      "updatedAt": "2026-12-23T01:15:44.939Z",
+      "createdVia": {
+        "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+        "name": "Claude Code kids-channel"
+      },
+      "channels": [
+        {
+          "accountId": "a008b60e-c274-418d-b21c-70bd9c9ee86f",
+          "platform": "instagram",
+          "handle": "daily_news_003",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-27T17:00:00.000Z",
+          "publishedAt": null,
+          "url": null,
+          "error": null,
+          "warnings": [],
+          "queuePosition": null,
+          "queueId": null,
+          "caption": "A giant cheque with too many zeros? That's the overpayment fake check scam.\n\nThe first money can vanish. The money you send is real. A fake cheque can show up in your account before the bank finds out — sometimes weeks before it bounces.\n\nDon't send anything. Contact your bank yourself, using the number on your card, and wait until they confirm what actually happened.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — How To Spot, Avoid, and Report Fake Check Scams (https://consumer.ftc.gov/articles/how-spot-avoid-and-report-fake-check-scams). Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #FakeCheckScam #OverpaymentScam #ConsumerTips",
+          "title": null,
+          "firstComment": null,
+          "boardId": null,
+          "options": {
+            "instagram": {
+              "aiGenerated": true,
+              "publishAs": "feed"
+            }
+          }
+        }
+      ]
+    },
+    "routed": "enacted"
+  }
+}

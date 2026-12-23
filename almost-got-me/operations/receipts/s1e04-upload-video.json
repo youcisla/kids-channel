@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-23T01:15:42.182Z",
+  "sha256": "526a6aee3fb5d1fb8822d553d31cbabbc7f55a7256b9bf64f0da1363958f42a8",
+  "mediaAssetId": "d403bfbf-848b-45e7-9352-7c99324c965f",
+  "response": {
+    "id": "d403bfbf-848b-45e7-9352-7c99324c965f",
+    "mediaType": "video",
+    "contentType": "video/mp4",
+    "sizeBytes": 81957951,
+    "width": 1080,
+    "height": 1920,
+    "durationSec": 62.53,
+    "altText": "Almost Got Me animated short: The Refund With Extra Zeros",
+    "processingStatus": "pending",
+    "uploadedAt": "2026-12-23T01:15:37.568Z",
+    "createdAt": "2026-12-23T01:15:27.114Z"
+  }
+}

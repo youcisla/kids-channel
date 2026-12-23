@@ -1,0 +1,217 @@
+{
+ "schemaVersion": "2.0",
+ "productionId": "agm-s1e04-refund",
+ "episodeId": "s1e04",
+ "season": 1,
+ "episodeNumber": 4,
+ "format": "short",
+ "brand": "Almost Got Me",
+ "title": "The Refund With Extra Zeros | Almost Got Me",
+ "language": "en",
+ "style": "stick-qa-history",
+ "styleKey": "D",
+ "audience": {
+  "minAge": 18,
+  "maxAge": 99,
+  "madeForKids": false
+ },
+ "topic": {
+  "category": "scams",
+  "subcategory": "fake check and overpayment scams",
+  "title": "The Refund With Extra Zeros",
+  "sourceOrg": "U.S. Federal Trade Commission (FTC) Consumer Advice",
+  "tell": "Someone overpays you, then asks you to return the extra. The first money can vanish. The money you send is real.",
+  "action": "Don't send anything. Contact your bank yourself, using the number on your card, and wait until they confirm what actually happened.",
+  "keyFacts": [
+   "Fake checks generally look like real checks.",
+   "Banks must make deposited funds available quickly, but a fake check can take weeks to be discovered.",
+   "By then the scammer has any money sent back, and the victim is stuck repaying the bank.",
+   "Online buyers may accidentally overpay and ask for the difference back; that is a scam."
+  ]
+ },
+ "cast": [
+  "nora",
+  "slick"
+ ],
+ "render": {
+  "aspect": "9:16",
+  "aspects": [
+   "9:16"
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "captions": "burned_in+srt"
+ },
+ "audio": {
+  "profile": "music_voice_sfx",
+  "defaultMood": "curious",
+  "voices": {
+   "narrator": {
+    "engine": "elevenlabs",
+    "voice": "VCgLBmBjldJmfphyB8sZ",
+    "speed": 1.0,
+    "pitch": 1.0,
+    "model": "eleven_v4",
+    "stability": 0.5,
+    "similarity": 0.75,
+    "source": "ElevenLabs API v2 (tts_eleven.py)"
+   }
+  }
+ },
+ "research": {
+  "sources": [
+   {
+    "publisher": "U.S. Federal Trade Commission (Consumer Advice)",
+    "title": "How To Spot, Avoid, and Report Fake Check Scams",
+    "url": "https://consumer.ftc.gov/articles/how-spot-avoid-and-report-fake-check-scams",
+    "accessed": "2026-12-23"
+   },
+   {
+    "publisher": "U.S. Federal Trade Commission (Consumer Advice)",
+    "title": "Selling stuff online? Here's how to avoid a scam",
+    "url": "https://consumer.ftc.gov/consumer-alerts/2022/07/selling-stuff-online-heres-how-avoid-scam",
+    "accessed": "2026-12-23"
+   }
+  ],
+  "disclaimer": "Educational only. Not financial or investment advice. No real person or brand is depicted as a villain."
+ },
+ "scenes": [
+  {
+   "id": "s1_hook",
+   "type": "story",
+   "environment": "archive_bank",
+   "music": {
+    "mood": "mystery"
+   },
+   "leadIn": 0.9,
+   "tailGap": 0.75,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "01_hook",
+     "speaker": "narrator",
+     "text": "Good news! We refunded you. Oh no... we sent far too much."
+    }
+   ]
+  },
+  {
+   "id": "s2_chase",
+   "type": "story",
+   "environment": "archive_bank",
+   "music": {
+    "mood": "curious"
+   },
+   "leadIn": 0.6,
+   "tailGap": 0.75,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "02_chase",
+     "speaker": "narrator",
+     "text": "A giant cheque squeezes through Nora's door. So many zeros. Who refunds a toaster with a fortune?"
+    }
+   ]
+  },
+  {
+   "id": "s3_chase",
+   "type": "story",
+   "environment": "archive_bank",
+   "music": {
+    "mood": "quiz"
+   },
+   "leadIn": 0.6,
+   "tailGap": 0.75,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "03_chase",
+     "speaker": "narrator",
+     "text": "Slick looks terribly worried. He says it's his mistake. He might lose his job. Could Nora be an angel and send the difference back? Today, please. Nora checks her account and sees the number. It looks real. That's the clever part. A bad cheque can show up before the bank finds out it's fake."
+    }
+   ]
+  },
+  {
+   "id": "s4_tell",
+   "type": "story",
+   "environment": "archive_bank",
+   "music": {
+    "mood": "mystery"
+   },
+   "leadIn": 0.6,
+   "tailGap": 0.75,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "04_tell",
+     "speaker": "narrator",
+     "text": "Count it again. Someone overpays you, then asks you to return the extra. The first money can vanish. The money you send is real."
+    }
+   ]
+  },
+  {
+   "id": "s5_action",
+   "type": "story",
+   "environment": "archive_bank",
+   "music": {
+    "mood": "quiz"
+   },
+   "leadIn": 0.6,
+   "tailGap": 0.75,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "05_action",
+     "speaker": "narrator",
+     "text": "Don't send anything. Contact your bank yourself, using the number on your card, and wait until they confirm what actually happened."
+    }
+   ]
+  },
+  {
+   "id": "s6_cta",
+   "type": "story",
+   "environment": "archive_bank",
+   "music": {
+    "mood": "celebrate"
+   },
+   "leadIn": 0.6,
+   "tailGap": 2.0,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "06_cta",
+     "speaker": "narrator",
+     "text": "Your cheque just turned into soup, Slick. Save this one."
+    }
+   ]
+  }
+ ],
+ "sfxCues": [],
+ "publication": {
+  "approvalRequired": false,
+  "status": "scheduled",
+  "scheduleDateLocal": "2026-12-27",
+  "timezone": "Europe/Paris",
+  "targets": {
+   "facebook": {
+    "time": "15:00"
+   },
+   "instagram": {
+    "time": "18:00"
+   },
+   "tiktok": {
+    "time": "19:00"
+   },
+   "youtube": {
+    "time": "22:00"
+   }
+  },
+  "description": "A giant cheque squeezes through Nora's door with far too many zeros. Slick says he refunded too much and begs her to send the difference back. That's the overpayment fake check scam: a fake cheque can show up in your account before the bank discovers it's fake, and the money you send back is real.\n\nDon't send anything. Contact your bank yourself, using the number on your card, and wait until they confirm what actually happened.\n\nEducational only. Not financial or investment advice. No real person or brand is depicted as a villain.\n\nOfficial source: U.S. Federal Trade Commission (FTC) Consumer Advice - \"How To Spot, Avoid, and Report Fake Check Scams\": https://consumer.ftc.gov/articles/how-spot-avoid-and-report-fake-check-scams and \"Selling stuff online? Here's how to avoid a scam\": https://consumer.ftc.gov/consumer-alerts/2022/07/selling-stuff-online-heres-how-avoid-scam . Accessed 23 Dec 2026.\n\nAlmost Got Me - cartoon explainers about scams and money traps."
+ }
+}

@@ -61,8 +61,8 @@ export function makeNora(){
   const coat=[[0,.02],[.66,.04],[.7,.14],[.6,.55],[.46,.98],[.34,1.2],[.12,1.3],[0,1.3]].map(p=>new THREE.Vector2(...p));
   mesh(new THREE.LatheGeometry(coat,48),TEAL,[0,.62,0],body);
   stroke(body,[V(0,.72,.69),V(0,1.2,.59),V(0,1.66,.43)],.016,0xbfeae6);
-  [-1,1].forEach(s=>{const leg=limb(body,HAIR,.105);leg(V(s*.24,.75,0),V(s*.27,.45,.02),V(s*.27,.17,.02));
-    mesh(ball(.21,1,.62,1.4),0x4a3a68,[s*.29,.13,.12],root);});
+  const nLegs=[-1,1].map(s=>{const draw=limb(body,HAIR,.105);draw(V(s*.24,.75,0),V(s*.27,.45,.02),V(s*.27,.17,.02));
+    const shoe=mesh(ball(.21,1,.62,1.4),0x4a3a68,[s*.29,.13,.12],root);return {draw,shoe,s};});
   mesh(new THREE.TorusGeometry(.33,.12,16,40).rotateX(Math.PI/2),GOLD,[0,1.87,0],body);
   const tail=mesh(new THREE.CapsuleGeometry(.11,.42,6,16).scale(1,1,.6),GOLD,[.2,1.55,.5],body);tail.rotation.set(-.3,0,.16);
   body.add(head);head.position.set(0,2.68,0);
@@ -89,10 +89,12 @@ export function makeNora(){
   mesh(new THREE.BoxGeometry(.52,.52,.24,8,8,4),CORAL,null,tote,{ink:0});
   tote.children[0].add(new THREE.LineSegments(new THREE.EdgesGeometry(tote.children[0].geometry,40),new THREE.LineBasicMaterial({color:INK})));
   mesh(new THREE.TorusGeometry(.17,.032,10,32,Math.PI),CORAL,[0,.26,0],tote,{ink:.02});
-  root.pose=({t=0,handL=[-.95,1.0,.25],handR=[.95,1.0,.25],lean=0,headTilt=0,headTurn=0,squash=0,...f}={})=>{
+  root.pose=({t=0,handL=[-.95,1.0,.25],handR=[.95,1.0,.25],lean=0,headTilt=0,headTurn=0,squash=0,walk=null,...f}={})=>{
     const breathe=Math.sin(t*2.4)*.012;
     body.scale.set(1+squash*.12-breathe*.5,1-squash*.14+breathe,1+squash*.12);body.rotation.z=lean;
     head.rotation.set(0,headTurn,headTilt);
+    if(walk!=null)nLegs.forEach(({draw,shoe,s})=>{const ph=walk+(s>0?0:Math.PI),sw=Math.sin(ph),lift=Math.max(0,Math.cos(ph))*.12;
+      draw(V(s*.24,.75,0),V(s*.27,.45,.02+sw*.12),V(s*.27+s*sw*.13,.17+lift,.02+sw*.24));shoe.position.set(s*.29+s*sw*.13,.13+lift,.12+sw*.24);shoe.rotation.x=sw*.25;shoe.rotation.z=s*sw*.12;});
     [handL,handR].forEach((h,i)=>{const {draw,hand,s}=arms[i],a=V(s*.36,1.68,0),c=V(...h);
       draw(a,a.clone().lerp(c,.5).add(V(s*.28,-.16,.05)),c);hand.position.copy(c);});
     tote.position.set(handL[0],handL[1]-.44,handL[2]);
@@ -105,8 +107,8 @@ export function makeSlick(){
   const VIOLET=0x7a4cd8,DEEP=0x4d2c9c,CREAM=0xfff1d8,RED=0xe5483b,CORAL=0xff5d47,GOLD=0xf5b942;
   const torsoP=[[0,0],[.25,.05],[.2,.55],[.36,1.1],[.3,1.3],[.1,1.4],[0,1.4]].map(p=>new THREE.Vector2(...p));
   mesh(new THREE.LatheGeometry(torsoP,40),VIOLET,[0,1.35,0],body);
-  [-1,1].forEach(s=>{limb(body,DEEP,.095)(V(s*.14,1.45,0),V(s*.52,.85,.1),V(s*.34,.16,0));
-    mesh(ball(.19,1.05,.5,1.9),INK,[s*.38,.1,.18],root);});
+  const sLegs=[-1,1].map(s=>{const draw=limb(body,DEEP,.095);draw(V(s*.14,1.45,0),V(s*.52,.85,.1),V(s*.34,.16,0));
+    const shoe=mesh(ball(.19,1.05,.5,1.9),INK,[s*.38,.1,.18],root);return {draw,shoe,s};});
   body.add(head);head.position.set(0,3.4,0);
   const dim=[.6,.7,.58];
   mesh(ball(1,...dim),VIOLET,null,head);
@@ -128,8 +130,10 @@ export function makeSlick(){
   const arms=[-1,1].map(s=>{const draw=limb(body,VIOLET,.085),hand=new THREE.Group();body.add(hand);
     mesh(ball(.17,1,1,.8),CREAM,null,hand);[-.09,.02,.13].forEach((x,i)=>mesh(new THREE.CapsuleGeometry(.047,.12,4,10),CREAM,[x*s,.17-i*.012,0],hand,{ink:.022}));
     return {draw,hand,s};});
-  root.pose=({t=0,handL=[-1.25,2.3,.2],handR=[1.25,2.3,.2],bendL=.35,bendR=-.35,lean=0,headTilt=0,headTurn=0,maskSlip=0,squash=0,...f}={})=>{
+  root.pose=({t=0,handL=[-1.25,2.3,.2],handR=[1.25,2.3,.2],bendL=.35,bendR=-.35,lean=0,headTilt=0,headTurn=0,maskSlip=0,squash=0,walk=null,...f}={})=>{
     body.scale.set(1+squash*.1,1-squash*.12,1+squash*.1);body.rotation.z=lean;head.rotation.set(0,headTurn,headTilt);
+    if(walk!=null)sLegs.forEach(({draw,shoe,s})=>{const ph=walk+(s>0?0:Math.PI),sw=Math.sin(ph),lift=Math.max(0,Math.cos(ph))*.16;
+      draw(V(s*.14,1.45,0),V(s*.45,.82,.1+sw*.12),V(s*.34+s*sw*.12,.16+lift,sw*.28));shoe.position.set(s*.38+s*sw*.12,.1+lift,.18+sw*.28);shoe.rotation.x=sw*.25;shoe.rotation.z=s*sw*.10;});
     [handL,handR].forEach((h,i)=>{const {draw,hand,s}=arms[i],a=V(s*.3,2.48,0),c=V(...h),bend=i?bendR:bendL;
       const wob=Math.sin(t*5+i*2)*.05;draw(a,a.clone().lerp(c,.5).add(V(0,bend+wob,.1)),c);hand.position.copy(c);hand.rotation.z=-s*.5;});
     mask.position.set(maskSlip*.5,-maskSlip*.85,maskSlip*.3);mask.rotation.z=-maskSlip*.7;
