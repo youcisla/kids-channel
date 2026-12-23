@@ -184,7 +184,7 @@ function validate(platform, p, meta) {
   const when = new Date(p.scheduledAt);
   if (!Number.isFinite(when.getTime())) errs.push("bad scheduledAt");
   else if (when.getTime() <= Date.now()) errs.push("scheduledAt is not in the future");
-  if (platform === "youtube" && meta && meta.durationSec > 180) errs.push("youtube short too long");
+  if (platform === "youtube" && meta && meta.format !== "long" && meta.durationSec > 180) errs.push("youtube short too long");
   return errs;
 }
 
@@ -192,9 +192,15 @@ const pub = JSON.parse(fs.readFileSync(path.join(ROOT, PUB_REL), "utf-8"));
 const videoFile = path.join(ROOT, pub.videoFile);
 if (!fs.existsSync(videoFile)) { console.error("Missing video:", videoFile); process.exit(1); }
 const meta = probeMedia(videoFile);
+meta.format = pub.format || "short";
 const qaErrors = [];
-if (meta.width !== 1080 || meta.height !== 1920) qaErrors.push(`video is ${meta.width}x${meta.height}, expected 1080x1920`);
-if (meta.durationSec < 62 || meta.durationSec > 85) qaErrors.push(`duration ${meta.durationSec}s outside 62-85s`);
+if (meta.format === "long") {
+  if (meta.width !== 1920 || meta.height !== 1080) qaErrors.push(`video is ${meta.width}x${meta.height}, expected 1920x1080`);
+  if (meta.durationSec < 240 || meta.durationSec > 300) qaErrors.push(`duration ${meta.durationSec}s outside 240-300s`);
+} else {
+  if (meta.width !== 1080 || meta.height !== 1920) qaErrors.push(`video is ${meta.width}x${meta.height}, expected 1080x1920`);
+  if (meta.durationSec < 62 || meta.durationSec > 85) qaErrors.push(`duration ${meta.durationSec}s outside 62-85s`);
+}
 if (!meta.hasAudio) qaErrors.push("no audio stream");
 const audioReportPath = path.join(path.dirname(videoFile), "audio_report.json");
 if (!fs.existsSync(audioReportPath)) qaErrors.push("audio_report.json missing");
@@ -217,7 +223,7 @@ const sha = sha256File(videoFile);
 let videoAssetId = media[`${pub.productionId}:video:${sha}`];
 if (!videoAssetId) {
   console.log("Uploading video", fs.statSync(videoFile).size, "bytes...");
-  const up = await uploadVideo(videoFile, `Almost Got Me animated short: ${pub.episodeTitle}`, `agm-${pub.episodeId}`);
+  const up = await uploadVideo(videoFile, `Almost Got Me ${meta.format === "long" ? "animated long episode" : "animated short"}: ${pub.episodeTitle}`, `agm-${pub.episodeId}`);
   videoAssetId = mediaAssetIdOf(up);
   if (!videoAssetId) throw new Error("No mediaAssetId returned from video upload: " + JSON.stringify(up.data).slice(0, 500));
   media[`${pub.productionId}:video:${sha}`] = videoAssetId;

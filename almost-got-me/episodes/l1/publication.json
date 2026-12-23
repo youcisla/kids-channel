@@ -1,0 +1,146 @@
+{
+  "episodeId": "l1",
+  "productionId": "agm-l1-holiday",
+  "episodeTitle": "The Holiday Trap Marathon",
+  "style": "satire-punch-explainer",
+  "styleKey": "A",
+  "format": "long",
+  "scheduleDateLocal": "2026-12-27",
+  "timezone": "Europe/Paris",
+  "videoFile": "episodes/l1/out/video.mp4",
+  "source": {
+    "publisher": "U.S. Federal Trade Commission (FTC) Consumer Advice",
+    "title1": "How To Spot, Avoid, and Report Fake Check Scams",
+    "url1": "https://consumer.ftc.gov/articles/how-spot-avoid-and-report-fake-check-scams",
+    "title2": "Don't pay for a prize (scam)",
+    "url2": "https://consumer.ftc.gov/consumer-alerts/2025/06/dont-pay-prize-scam",
+    "title3": "No, that's not your boss asking you to buy gift cards",
+    "url3": "https://consumer.ftc.gov/consumer-alerts/2026/01/no-thats-not-your-boss-asking-you-buy-gift-cards",
+    "title4": "Think that text message is from USPS? It could be a scam",
+    "url4": "https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam",
+    "accessed": "2026-12-23"
+  },
+  "platforms": {
+    "facebook": {
+      "accountId": "5bf7dd9d-ad2a-4e08-a95a-b6c97510b189",
+      "scheduledAt": "2026-12-27T16:00:00+01:00",
+      "idempotencyKey": "agm-l1-holiday-facebook-2026-12-27",
+      "title": "The Holiday Trap Marathon: four traps, one habit | Almost Got Me",
+      "caption": "Four traps. One habit. Nora's holiday errands turn into a 4-minute scam marathon.\n\n00:27 A parcel that's \"stuck\" — just a tiny fee?\n01:14 The boss who needs gift cards — today, and secret.\n01:54 A holiday prize she never entered — pay to collect?\n02:33 A refund with a few zeros too many — send the difference back?\n03:10 Quiz: trap or fine?\n03:39 The one rule: Stop. Check another way. Tell someone.\n\nA fake delivery text, a gift-card impostor, a prize fee and a fake overpayment all use the same squeeze: urgency, secrecy or a strange payment route. Pause and choose a second route yourself.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nOfficial sources: U.S. FTC Consumer Advice — \"How To Spot, Avoid, and Report Fake Check Scams\" (https://consumer.ftc.gov/articles/how-spot-avoid-and-report-fake-check-scams), \"Don't pay for a prize (scam)\" (https://consumer.ftc.gov/consumer-alerts/2025/06/dont-pay-prize-scam), \"No, that's not your boss asking you to buy gift cards\" (https://consumer.ftc.gov/consumer-alerts/2026/01/no-thats-not-your-boss-asking-you-buy-gift-cards), and \"Think that text message is from USPS? It could be a scam\" (https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam). Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #HolidayScams",
+      "tags": [
+        "Almost Got Me",
+        "scam awareness",
+        "holiday scams",
+        "fake check scam",
+        "gift card scam",
+        "prize scam",
+        "delivery scam",
+        "consumer protection"
+      ],
+      "cover": "episodes/l1/covers/facebook.jpg",
+      "options": {
+        "facebook": {
+          "publishAs": "video",
+          "aiGenerated": true
+        }
+      }
+    },
+    "instagram": {
+      "accountId": "a008b60e-c274-418d-b21c-70bd9c9ee86f",
+      "scheduledAt": "2026-12-27T16:00:00+01:00",
+      "idempotencyKey": "agm-l1-holiday-instagram-2026-12-27",
+      "title": "Four traps. One habit. | Almost Got Me",
+      "caption": "Four traps. One habit. A 4-minute holiday scam marathon with Nora and Slick.\n\n01 · A parcel that's \"stuck\" — pay a tiny fee? Check the carrier's own app.\n02 · Your boss needs gift cards — today, and secret? Call the number you already have.\n03 · You've WON a holiday — just pay the fee? Real prizes are free.\n04 · A refund with extra zeros — send the difference back? Don't send anything; call your bank on the number on your card.\n\nQuiz at 03:10: trap or fine?\nThe rule: Stop. Check another way. Tell someone.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSources: U.S. FTC Consumer Advice — How To Spot, Avoid, and Report Fake Check Scams; Don't pay for a prize (scam); No, that's not your boss asking you to buy gift cards; Think that text message is from USPS? It could be a scam (consumer.ftc.gov). Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #HolidayScams #FakeCheckScam #GiftCardScam",
+      "tags": [
+        "#AlmostGotMe",
+        "#ScamAwareness",
+        "#HolidayScams",
+        "#FakeCheckScam",
+        "#GiftCardScam"
+      ],
+      "cover": "episodes/l1/covers/instagram.jpg",
+      "options": {
+        "instagram": {
+          "publishAs": "feed",
+          "aiGenerated": true
+        }
+      }
+    },
+    "tiktok": {
+      "accountId": "0c9351b6-4005-4c84-87b9-08bf54c27b22",
+      "scheduledAt": "2026-12-27T16:00:00+01:00",
+      "idempotencyKey": "agm-l1-holiday-tiktok-2026-12-27",
+      "title": "POV: 4 scam traps before lunch | Almost Got Me",
+      "caption": "POV: your holiday errands turn into four scam traps in one day.\n\nParcel fee? Check the carrier's own app. Boss wants gift cards? Call the number you already know. Won a prize you never entered? Real prizes are free. Refund with extra zeros? Don't send anything — call your bank on the number on your card.\n\nStay for the quiz at 03:10.\n\nSource: U.S. FTC Consumer Advice (consumer.ftc.gov). Accessed 23 Dec 2026. Educational only.\n\n#AlmostGotMe #ScamAwareness #HolidayScams #ScamTok",
+      "tags": [
+        "#AlmostGotMe",
+        "#ScamAwareness",
+        "#HolidayScams",
+        "#ScamTok"
+      ],
+      "cover": "episodes/l1/covers/tiktok.jpg",
+      "coverMs": 235000,
+      "options": {
+        "tiktok": {
+          "privacyLevel": "PUBLIC_TO_EVERYONE",
+          "allowComment": true,
+          "allowDuet": true,
+          "allowStitch": true,
+          "disclose": false,
+          "brandOrganic": false,
+          "brandContent": false,
+          "aiGenerated": true,
+          "coverMs": 235000,
+          "autoAddMusic": false
+        }
+      }
+    },
+    "youtube": {
+      "accountId": "5bfaf9bb-2c5e-42b7-8864-7e6221a97212",
+      "scheduledAt": "2026-12-27T16:00:00+01:00",
+      "idempotencyKey": "agm-l1-holiday-youtube-2026-12-27",
+      "title": "The Holiday Trap Marathon: 4 Holiday Scams in 4 Minutes | Almost Got Me",
+      "caption": "Nora's holiday errands turn into a four-trap marathon: a parcel that needs a tiny fee, a boss who wants gift cards, a holiday prize she never entered, and a refund with far too many zeros. Four traps, one habit — and a quiz at 03:10.\n\n00:00 Cold open — one tap away\n00:27 Trap 1 — the parcel fee\n01:14 Trap 2 — the boss and the gift cards\n01:54 Trap 3 — the prize you never entered\n02:33 Trap 4 — the refund with extra zeros\n03:10 Quiz — trap or fine?\n03:39 The one rule: Stop. Check another way. Tell someone.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nOfficial sources: U.S. FTC Consumer Advice — \"How To Spot, Avoid, and Report Fake Check Scams\" (https://consumer.ftc.gov/articles/how-spot-avoid-and-report-fake-check-scams), \"Don't pay for a prize (scam)\" (https://consumer.ftc.gov/consumer-alerts/2025/06/dont-pay-prize-scam), \"No, that's not your boss asking you to buy gift cards\" (https://consumer.ftc.gov/consumer-alerts/2026/01/no-thats-not-your-boss-asking-you-buy-gift-cards), and \"Think that text message is from USPS? It could be a scam\" (https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam). Accessed 23 Dec 2026.\n\nNext Sunday: L2 — Your Phone Is the Hunting Ground.\n\n#AlmostGotMe #ScamAwareness #HolidayScams",
+      "tags": [
+        "almost got me",
+        "scam awareness",
+        "holiday scams",
+        "fake check scam",
+        "gift card scam",
+        "prize scam",
+        "delivery scam",
+        "fake parcel text",
+        "consumer protection",
+        "ftc consumer advice",
+        "scam explained",
+        "money traps",
+        "animated explainer"
+      ],
+      "cover": "episodes/l1/covers/youtube.jpg",
+      "options": {
+        "youtube": {
+          "privacyStatus": "public",
+          "madeForKids": false,
+          "containsSyntheticMedia": true,
+          "categoryId": "27",
+          "tags": [
+            "almost got me",
+            "scam awareness",
+            "holiday scams",
+            "fake check scam",
+            "gift card scam",
+            "prize scam",
+            "delivery scam",
+            "fake parcel text",
+            "consumer protection",
+            "ftc consumer advice",
+            "scam explained",
+            "money traps",
+            "animated explainer"
+          ],
+          "thumbnail": {}
+        }
+      }
+    }
+  }
+}

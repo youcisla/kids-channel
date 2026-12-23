@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-23T01:54:31.578Z",
+  "sha256": "5b73de0fb868b2468bc06aea2ba017bd9e1916a57dea89c42d25685149bf2ddb",
+  "mediaAssetId": "f6423d7a-49f0-489f-ac9b-f4e22bbaea6a",
+  "response": {
+    "id": "f6423d7a-49f0-489f-ac9b-f4e22bbaea6a",
+    "mediaType": "video",
+    "contentType": "video/mp4",
+    "sizeBytes": 310495984,
+    "width": 1920,
+    "height": 1080,
+    "durationSec": 244.26,
+    "altText": "Almost Got Me animated long episode: The Holiday Trap Marathon",
+    "processingStatus": "pending",
+    "uploadedAt": "2026-12-23T01:54:22.355Z",
+    "createdAt": "2026-12-23T01:53:31.812Z"
+  }
+}

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Almost Got Me · L1 · The Holiday Trap Marathon · Covers</title>
+<style>
+  @font-face{font-family:'Fredoka';src:url('/assets/Fredoka.ttf') format('truetype');font-weight:300 700;font-display:block}
+  *{box-sizing:border-box}
+  html,body{margin:0;background:#0b0908;font-family:Fredoka,'Trebuchet MS',sans-serif}
+  body.yt{width:1280px;height:720px;overflow:hidden}
+  #stage{position:relative;width:1920px;height:1080px;overflow:hidden;background:#0b0908;transform-origin:top left}
+  body.yt #stage{transform:scale(0.6666667)}
+  .bg{position:absolute;inset:0;background:url('covers/still.jpg') 50% 52%/cover no-repeat;filter:brightness(1.08) saturate(1.06)}
+  .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,7,6,.97) 0%,rgba(10,8,7,.94) 34%,rgba(10,8,7,.62) 48%,rgba(10,8,7,.12) 62%,rgba(10,8,7,0) 74%),linear-gradient(0deg,rgba(9,7,6,.55) 0%,rgba(9,7,6,0) 26%),linear-gradient(180deg,rgba(9,7,6,.5) 0%,rgba(9,7,6,0) 22%)}
+  .grid{position:absolute;inset:0;background-image:radial-gradient(rgba(255,240,215,.14) 2px,transparent 2px);background-size:40px 40px;opacity:.5;pointer-events:none}
+  .border{position:absolute;inset:18px;border:5px solid #5fe6ef;box-shadow:inset 0 0 0 8px rgba(11,9,8,.85)}
+  .top{position:absolute;top:38px;left:62px;right:62px;display:flex;justify-content:space-between;align-items:flex-start;z-index:5}
+  .brand{display:flex;flex-direction:column;gap:5px}
+  .brand .row{display:flex;align-items:center;gap:14px;color:#f8f2e2;font:700 34px Georgia,serif;letter-spacing:.08em}
+  .dot{width:20px;height:20px;border-radius:50%;background:#ff5d47;border:4px solid #131a2b;box-shadow:0 0 0 2px #f8f2e2}
+  .brand .sub{font:700 21px Consolas,monospace;color:#5fe6ef;letter-spacing:.12em}
+  .ribbon{background:#f3e6c9;color:#172033;border:4px solid #0f172a;box-shadow:6px 6px 0 rgba(0,0,0,.5);padding:11px 28px;font:700 25px Georgia,serif;transform:rotate(1.2deg);white-space:nowrap}
+  .copy{position:absolute;left:70px;top:196px;width:980px;z-index:5}
+  .kicker{display:inline-block;font:700 27px Consolas,monospace;letter-spacing:.11em;color:#FFE14D;background:rgba(12,10,8,.78);border:3px solid rgba(255,225,77,.6);padding:7px 16px;margin-bottom:16px}
+  h1{margin:0;font-weight:700;font-size:128px;line-height:.92;letter-spacing:-.01em;color:#fff;text-shadow:0 8px 26px rgba(0,0,0,.7)}
+  h1 .y{display:block;color:#FFE14D;font-size:112px;margin-top:4px}
+  .sub{font:italic 400 34px Georgia,serif;color:#f3e6c9;margin-top:16px;text-shadow:0 3px 12px rgba(0,0,0,.8);white-space:nowrap}
+  .chips{position:absolute;left:70px;top:628px;display:flex;gap:14px;z-index:5}
+  .chip{background:#f3e6c9;color:#172033;border:4px solid #0f172a;box-shadow:5px 5px 0 rgba(0,0,0,.45);padding:9px 16px;font:700 26px Consolas,monospace;transform:rotate(-1deg)}
+  .chip:nth-child(2){transform:rotate(1.1deg)}.chip:nth-child(3){transform:rotate(-.7deg)}.chip:nth-child(4){transform:rotate(1.4deg)}
+  .chip b{color:#a52f27;margin-right:6px}
+  .hook{position:absolute;left:70px;top:742px;width:860px;background:rgba(14,11,9,.92);border-left:8px solid #ff5d47;padding:18px 26px 20px;z-index:5}
+  .hook .t{font:700 58px/1.04 Fredoka,sans-serif;color:#fff}
+  .hook .t span{color:#ff7059}
+  .hook .s{font:italic 400 30px Georgia,serif;color:#e6dccb;margin-top:7px}
+  .foot{position:absolute;left:70px;bottom:44px;z-index:5;color:#d8d1c4;font:600 22px Fredoka,sans-serif;text-shadow:0 2px 6px rgba(0,0,0,.9)}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="bg"></div><div class="shade"></div><div class="grid"></div><div class="border"></div>
+  <div class="top">
+    <div class="brand"><div class="row"><span class="dot"></span>ALMOST GOT ME</div><div class="sub">LONG EPISODE · CASE FILE L1 · STYLE A</div></div>
+    <div class="ribbon">THE HOLIDAY TRAP MARATHON</div>
+  </div>
+  <div class="copy">
+    <div class="kicker">A 4-MINUTE HOLIDAY SCAM SPECIAL</div>
+    <h1>FOUR TRAPS.<span class="y">ONE HABIT.</span></h1>
+    <div class="sub" id="sub">A parcel. A boss. A prize. A refund. Stay for the quiz.</div>
+  </div>
+  <div class="chips">
+    <div class="chip"><b>01</b>PARCEL</div><div class="chip"><b>02</b>BOSS</div><div class="chip"><b>03</b>PRIZE</div><div class="chip"><b>04</b>REFUND</div>
+  </div>
+  <div class="hook">
+    <div class="t" id="hookt">Could Slick <span>get you?</span></div>
+    <div class="s">Stop. Check another way. Tell someone.</div>
+  </div>
+  <div class="foot">Based on U.S. FTC Consumer Advice · Educational only</div>
+</div>
+<script>
+  const p = new URLSearchParams(location.search).get('p') || 'facebook';
+  if (p === 'youtube') document.body.classList.add('yt');
+  if (p === 'instagram') document.getElementById('hookt').innerHTML = 'Stay for the <span>quiz.</span>';
+  if (p === 'tiktok') document.getElementById('hookt').innerHTML = 'POV: <span>4 traps</span> before lunch.';
+</script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-23T01:54:34.573Z",
+  "platform": "instagram",
+  "response": {
+    "id": "a1d0b1c1-3e2d-469f-af64-ad3f923a5d7a",
+    "status": "scheduled",
+    "caption": "Four traps. One habit. A 4-minute holiday scam marathon with Nora and Slick.\n\n01 · A parcel that's \"stuck\" — pay a tiny fee? Check the carrier's own app.\n02 · Your boss needs gift cards — today, and secret? Call the number you already have.\n03 · You've WON a holiday — just pay the fee? Real prizes are free.\n04 · A refund with extra zeros — send the difference back? Don't send anything; call your bank on the number on your card.\n\nQuiz at 03:10: trap or fine?\nThe rule: Stop. Check another way. Tell someone.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSources: U.S. FTC Consumer Advice — How To Spot, Avoid, and Report Fake Check Scams; Don't pay for a prize (scam); No, that's not your boss asking you to buy gift cards; Think that text message is from USPS? It could be a scam (consumer.ftc.gov). Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #HolidayScams #FakeCheckScam #GiftCardScam",
+    "title": null,
+    "firstComment": null,
+    "linkUrl": null,
+    "mediaAssetIds": [
+      "f6423d7a-49f0-489f-ac9b-f4e22bbaea6a"
+    ],
+    "scheduledAt": "2026-12-27T15:00:00.000Z",
+    "proposedPublishAt": null,
+    "publishedAt": null,
+    "attentionResolvedAt": null,
+    "createdAt": "2026-12-23T01:54:33.691Z",
+    "updatedAt": "2026-12-23T01:54:34.249Z",
+    "createdVia": {
+      "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+      "name": "Claude Code kids-channel"
+    },
+    "channels": [
+      {
+        "accountId": "a008b60e-c274-418d-b21c-70bd9c9ee86f",
+        "platform": "instagram",
+        "handle": "daily_news_003",
+        "status": "scheduled",
+        "scheduledAt": "2026-12-27T15:00:00.000Z",
+        "publishedAt": null,
+        "url": null,
+        "error": null,
+        "warnings": [],
+        "queuePosition": null,
+        "queueId": null,
+        "caption": "Four traps. One habit. A 4-minute holiday scam marathon with Nora and Slick.\n\n01 · A parcel that's \"stuck\" — pay a tiny fee? Check the carrier's own app.\n02 · Your boss needs gift cards — today, and secret? Call the number you already have.\n03 · You've WON a holiday — just pay the fee? Real prizes are free.\n04 · A refund with extra zeros — send the difference back? Don't send anything; call your bank on the number on your card.\n\nQuiz at 03:10: trap or fine?\nThe rule: Stop. Check another way. Tell someone.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSources: U.S. FTC Consumer Advice — How To Spot, Avoid, and Report Fake Check Scams; Don't pay for a prize (scam); No, that's not your boss asking you to buy gift cards; Think that text message is from USPS? It could be a scam (consumer.ftc.gov). Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #HolidayScams #FakeCheckScam #GiftCardScam",
+        "title": null,
+        "firstComment": null,
+        "boardId": null,
+        "options": {
+          "instagram": {
+            "aiGenerated": true,
+            "publishAs": "feed"
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "at": "2026-12-23T01:54:35.793Z",
+  "platform": "tiktok",
+  "response": {
+    "id": "8d1825be-78f6-4cbf-a26e-83cd76d6ef3e",
+    "status": "scheduled",
+    "caption": "POV: your holiday errands turn into four scam traps in one day.\n\nParcel fee? Check the carrier's own app. Boss wants gift cards? Call the number you already know. Won a prize you never entered? Real prizes are free. Refund with extra zeros? Don't send anything — call your bank on the number on your card.\n\nStay for the quiz at 03:10.\n\nSource: U.S. FTC Consumer Advice (consumer.ftc.gov). Accessed 23 Dec 2026. Educational only.\n\n#AlmostGotMe #ScamAwareness #HolidayScams #ScamTok",
+    "title": null,
+    "firstComment": null,
+    "linkUrl": null,
+    "mediaAssetIds": [
+      "f6423d7a-49f0-489f-ac9b-f4e22bbaea6a"
+    ],
+    "scheduledAt": "2026-12-27T15:00:00.000Z",
+    "proposedPublishAt": null,
+    "publishedAt": null,
+    "attentionResolvedAt": null,
+    "createdAt": "2026-12-23T01:54:34.866Z",
+    "updatedAt": "2026-12-23T01:54:35.492Z",
+    "createdVia": {
+      "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+      "name": "Claude Code kids-channel"
+    },
+    "channels": [
+      {
+        "accountId": "0c9351b6-4005-4c84-87b9-08bf54c27b22",
+        "platform": "tiktok",
+        "handle": "WonderSprouts",
+        "status": "scheduled",
+        "scheduledAt": "2026-12-27T15:00:00.000Z",
+        "publishedAt": null,
+        "url": null,
+        "error": null,
+        "warnings": [],
+        "queuePosition": null,
+        "queueId": null,
+        "caption": "POV: your holiday errands turn into four scam traps in one day.\n\nParcel fee? Check the carrier's own app. Boss wants gift cards? Call the number you already know. Won a prize you never entered? Real prizes are free. Refund with extra zeros? Don't send anything — call your bank on the number on your card.\n\nStay for the quiz at 03:10.\n\nSource: U.S. FTC Consumer Advice (consumer.ftc.gov). Accessed 23 Dec 2026. Educational only.\n\n#AlmostGotMe #ScamAwareness #HolidayScams #ScamTok",
+        "title": null,
+        "firstComment": null,
+        "boardId": null,
+        "options": {
+          "tiktok": {
+            "privacyLevel": "PUBLIC_TO_EVERYONE",
+            "allowComment": true,
+            "allowDuet": true,
+            "allowStitch": true,
+            "disclose": false,
+            "brandOrganic": false,
+            "brandContent": false,
+            "aiGenerated": true,
+            "coverMs": 235000,
+            "autoAddMusic": false
+          }
+        }
+      }
+    ]
+  }
+}

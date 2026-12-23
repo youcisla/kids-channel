@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1920, height=1080">
+<title>Almost Got Me · L1 · The Holiday Trap Marathon</title>
+<script type="importmap">{"imports":{"three":"/lib3d/node_modules/three/build/three.module.js"}}</script>
+<style>
+  @font-face{font-family:'Fredoka';src:url('/assets/Fredoka.ttf') format('truetype');font-weight:300 700;font-display:block}
+  *{box-sizing:border-box}
+  html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#0b0908}
+  #root{position:relative;width:1920px;height:1080px;overflow:hidden;background:#0b0908;font-family:Fredoka,'Trebuchet MS',sans-serif}
+  #stage{position:absolute;left:0;top:0;width:1920px;height:1080px;display:block}
+  #frame{position:absolute;inset:18px;border:5px solid #5fe6ef;box-shadow:inset 0 0 0 2px rgba(11,9,8,.9),0 0 0 2px rgba(95,230,239,.25);pointer-events:none;z-index:6}
+  #frame:after{content:'';position:absolute;inset:8px;border:2px dashed rgba(95,230,239,.35)}
+  #topbar{position:absolute;top:34px;left:58px;right:58px;display:flex;justify-content:space-between;align-items:flex-start;z-index:12;pointer-events:none}
+  #brand{display:flex;flex-direction:column;gap:4px}
+  #brand .row{display:flex;align-items:center;gap:14px;color:#f8f2e2;font-family:Georgia,serif;font-weight:700;font-size:32px;letter-spacing:.08em;text-shadow:0 2px 10px rgba(0,0,0,.7)}
+  #brand .dot{width:20px;height:20px;border-radius:50%;background:#ff5d47;border:4px solid #131a2b;box-shadow:0 0 0 2px #f8f2e2}
+  #brand .sub{font:700 19px Consolas,'Courier New',monospace;color:#5fe6ef;letter-spacing:.12em}
+  #ribbon{background:#f3e6c9;color:#172033;border:4px solid #0f172a;box-shadow:6px 6px 0 rgba(0,0,0,.5);padding:10px 26px;font:700 24px Georgia,serif;letter-spacing:.02em;transform:rotate(1.2deg);white-space:nowrap;position:relative}
+  #chapter{position:absolute;top:94px;left:58px;width:1040px;z-index:11;padding:7px 22px 9px 20px;border-left:7px solid #5fe6ef;background:rgba(10,8,7,.9);box-shadow:0 8px 22px rgba(0,0,0,.4);pointer-events:none}
+  #chapter-kicker{font:700 20px Consolas,'Courier New',monospace;letter-spacing:.1em;color:#FFE14D;text-shadow:0 2px 6px rgba(0,0,0,.8)}
+  #chapter-title{font:700 44px/1.05 Fredoka,'Trebuchet MS',sans-serif;color:#fff;margin-top:4px;text-shadow:0 3px 12px rgba(0,0,0,.8)}
+  #chapter-sub{font:italic 400 23px/1.22 Georgia,serif;color:#e6dccb;margin-top:5px;text-shadow:0 2px 8px rgba(0,0,0,.85)}
+  #stamp{position:absolute;left:58px;bottom:224px;z-index:13;padding:10px 26px;border:6px solid #ff5d47;color:#ffd9d2;background:rgba(82,18,16,.82);font:700 40px Georgia,serif;letter-spacing:.03em;transform:rotate(-3.5deg);display:none;box-shadow:6px 6px 0 rgba(0,0,0,.45);white-space:nowrap}
+  #captions{position:absolute;left:50%;bottom:94px;transform:translateX(-50%);z-index:20;display:none;max-width:1680px;background:rgba(9,8,8,.88);border:3px solid rgba(255,255,255,.16);border-radius:30px;padding:12px 30px 14px;font-family:Fredoka,'Trebuchet MS',sans-serif;font-weight:700;font-size:44px;line-height:1.12;color:#fff;text-align:center;white-space:nowrap;box-shadow:0 10px 26px rgba(0,0,0,.45)}
+  #captions .cw{display:inline-block;margin:0 .10em}
+  #captions .cw.active{color:#FFE14D}
+  #footer{position:absolute;left:0;right:0;bottom:18px;z-index:12;text-align:center;color:#d8d1c4;font:600 16px/1.22 Fredoka,'Trebuchet MS',sans-serif;text-shadow:0 2px 5px rgba(0,0,0,.95);padding:0 40px;opacity:.88;pointer-events:none}
+  #footer .dim{color:#aaa394;font-size:15px}
+  #quiz{position:absolute;top:110px;left:50%;transform:translateX(-50%);width:1600px;display:none;grid-template-columns:repeat(3,1fr);gap:20px;z-index:14;pointer-events:none}
+  .qcard{background:rgba(18,14,11,.9);border:3px solid rgba(255,255,255,.2);border-radius:14px;padding:14px 20px 12px;min-height:246px;color:#f8f3e8;opacity:.45;transform:scale(.97);position:relative}
+  .qcard.active{opacity:1;transform:scale(1);border-color:#5fe6ef;box-shadow:0 0 0 3px rgba(95,230,239,.22),0 12px 30px rgba(0,0,0,.55);background:rgba(24,19,15,.97)}
+  .qcard .qtag{font:700 19px Consolas,'Courier New',monospace;color:#FFE14D;letter-spacing:.1em}
+  .qcard .qmsg{font:700 33px/1.14 Fredoka,'Trebuchet MS',sans-serif;margin-top:6px}
+  .qcard .verdict{display:none;margin-top:10px;font:700 46px Fredoka,'Trebuchet MS',sans-serif;letter-spacing:.02em}
+  .qcard .why{display:none;font:600 22px/1.2 Fredoka,'Trebuchet MS',sans-serif;color:#eee2cc;margin-top:4px}
+  .qcard.trap .verdict{display:block;color:#ff7059}.qcard.fine .verdict{display:block;color:#5ee08a}
+  .qcard.trap .why,.qcard.fine .why{display:block}
+  #rule{position:absolute;top:118px;left:50%;transform:translateX(-50%);display:none;gap:24px;z-index:14;pointer-events:none}
+  .rcard{background:#f3e6c9;color:#172033;border:5px solid #0f172a;box-shadow:8px 8px 0 rgba(0,0,0,.45);padding:14px 28px 16px;transform:rotate(-1.2deg);opacity:.38}
+  .rcard.active{opacity:1;background:#FFE14D;transform:rotate(0deg) scale(1.03)}
+  .rcard .rn{font:700 19px Consolas,'Courier New',monospace;color:#a52f27;letter-spacing:.08em}
+  .rcard .rt{font:700 44px Fredoka,'Trebuchet MS',sans-serif;line-height:1.06;white-space:nowrap}
+  #endcard{position:absolute;top:116px;left:50%;transform:translateX(-50%);width:1420px;display:none;background:rgba(14,11,9,.93);border:4px solid #5fe6ef;box-shadow:8px 8px 0 rgba(0,0,0,.55);padding:16px 36px 18px;text-align:center;z-index:15;pointer-events:none}
+  #endcard .ek{font:700 22px Consolas,'Courier New',monospace;color:#FFE14D;letter-spacing:.12em}
+  #endcard .et{font:700 50px/1.06 Fredoka,'Trebuchet MS',sans-serif;color:#fff;margin-top:4px}
+  #endcard .es{font:italic 400 27px Georgia,serif;color:#e6dccb;margin-top:4px}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="l1" data-start="0" data-duration="244.26" data-width="1920" data-height="1080">
+  <canvas id="stage" width="1920" height="1080"></canvas>
+  <div id="frame"></div>
+  <div id="topbar">
+    <div id="brand">
+      <div class="row"><span class="dot"></span>ALMOST GOT ME</div>
+      <div class="sub">CASE FILE L1 · SATIRE PUNCH · 16:9</div>
+    </div>
+    <div id="ribbon">THE HOLIDAY TRAP MARATHON</div>
+  </div>
+  <div id="chapter">
+    <div id="chapter-kicker">COLD OPEN · L1</div>
+    <div id="chapter-title">One tap away from losing her holiday money.</div>
+    <div id="chapter-sub">A holiday marathon in four traps — and one tiny habit that beats them all.</div>
+  </div>
+  <div id="quiz"></div>
+  <div id="rule"></div>
+  <div id="endcard">
+    <div class="ek">NEXT SUNDAY · L2</div>
+    <div class="et">YOUR PHONE IS THE HUNTING GROUND</div>
+    <div class="es">Subscribe — and send this to someone doing their holiday shopping.</div>
+  </div>
+  <div id="stamp"></div>
+  <div id="captions"></div>
+  <div id="footer">
+    Source: U.S. FTC Consumer Advice — fake check scams, prize fees, gift-card impostors, delivery texts · consumer.ftc.gov · accessed 23 Dec 2026<br>
+    <span class="dim">Educational only. Not financial or investment advice. No real brand or person is depicted as a villain.</span>
+  </div>
+</div>
+<script type="module" src="/episodes/l1/hf/stage.js"></script>
+</body>
+</html>

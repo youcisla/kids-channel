@@ -1,0 +1,375 @@
+{
+ "schemaVersion": "2.0",
+ "productionId": "agm-l1-holiday",
+ "episodeId": "l1",
+ "season": 1,
+ "episodeNumber": 1,
+ "format": "long",
+ "brand": "Almost Got Me",
+ "title": "The Holiday Trap Marathon | Almost Got Me",
+ "language": "en",
+ "style": "satire-punch-explainer",
+ "styleKey": "A",
+ "audience": {
+  "minAge": 18,
+  "maxAge": 99,
+  "madeForKids": false
+ },
+ "topic": {
+  "category": "scams",
+  "subcategory": "holiday scam marathon: delivery fee, gift card impostor, prize fee, fake refund",
+  "title": "The Holiday Trap Marathon",
+  "sourceOrg": "U.S. Federal Trade Commission (FTC) Consumer Advice",
+  "tell": "Stop. Check another way. Tell someone.",
+  "action": "You don't need to know every scam. You need a pause and a second route that you choose yourself.",
+  "keyFacts": [
+   "Unexpected delivery texts that demand a small fee are a common parcel scam; check in the carrier's own app or on the tracking number you already have.",
+   "Bosses and managers do not ask staff to buy gift cards and send photos of the card numbers; call the person on a number you already know.",
+   "Real prizes are free. If you have to pay a processing, booking, or tax fee to collect a prize, it is a scam.",
+   "Money that shows in your account can be faked or reversed; money you send back is real and gone. Don't send anything; call your bank on the number on your card.",
+   "Not every message is a trap: the giveaway is a demand for money, secrecy, or a strange payment route."
+  ]
+ },
+ "cast": [
+  "nora",
+  "slick"
+ ],
+ "render": {
+  "aspect": "16:9",
+  "aspects": [
+   "16:9"
+  ],
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "captions": "burned_in+srt"
+ },
+ "audio": {
+  "profile": "music_voice_sfx",
+  "defaultMood": "curious",
+  "voices": {
+   "narrator": {
+    "engine": "elevenlabs",
+    "voice": "VCgLBmBjldJmfphyB8sZ",
+    "speed": 1.0,
+    "pitch": 1.0,
+    "model": "eleven_v4",
+    "stability": 0.5,
+    "similarity": 0.75,
+    "source": "ElevenLabs API v2 (tts_eleven.py)"
+   }
+  }
+ },
+ "research": {
+  "sources": [
+   {
+    "publisher": "U.S. Federal Trade Commission (FTC) Consumer Advice",
+    "title": "Think that text message is from USPS? It could be a scam",
+    "url": "https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam",
+    "accessed": "2026-12-23"
+   },
+   {
+    "publisher": "U.S. Federal Trade Commission (FTC) Consumer Advice",
+    "title": "No, that's not your boss asking you to buy gift cards",
+    "url": "https://consumer.ftc.gov/consumer-alerts/2026/01/no-thats-not-your-boss-asking-you-buy-gift-cards",
+    "accessed": "2026-12-23"
+   },
+   {
+    "publisher": "U.S. Federal Trade Commission (FTC) Consumer Advice",
+    "title": "Avoid gift card scams this Mother's Day",
+    "url": "https://consumer.ftc.gov/consumer-alerts/2025/05/avoid-gift-card-scams-mothers-day",
+    "accessed": "2026-12-23"
+   },
+   {
+    "publisher": "U.S. Federal Trade Commission (FTC) Consumer Advice",
+    "title": "Don't pay for a prize (scam)",
+    "url": "https://consumer.ftc.gov/consumer-alerts/2025/06/dont-pay-prize-scam",
+    "accessed": "2026-12-23"
+   },
+   {
+    "publisher": "U.S. Federal Trade Commission (FTC) Consumer Advice",
+    "title": "How To Spot, Avoid, and Report Fake Check Scams",
+    "url": "https://consumer.ftc.gov/articles/how-spot-avoid-and-report-fake-check-scams",
+    "accessed": "2026-12-23"
+   },
+   {
+    "publisher": "U.S. Federal Trade Commission (FTC) Consumer Advice",
+    "title": "Selling stuff online? Here's how to avoid a scam",
+    "url": "https://consumer.ftc.gov/consumer-alerts/2022/07/selling-stuff-online-heres-how-avoid-scam",
+    "accessed": "2026-12-23"
+   }
+  ],
+  "disclaimer": "Educational only. Not financial or investment advice. No real person or brand is depicted as a villain."
+ },
+ "scenes": [
+  {
+   "id": "s1_hook",
+   "type": "story",
+   "environment": "holiday_workshop",
+   "music": {
+    "mood": "mystery"
+   },
+   "leadIn": 1.4,
+   "tailGap": 1.2,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "01_hook",
+     "speaker": "narrator",
+     "text": "Nora is one tap away from losing her holiday money. Let's rewind."
+    }
+   ]
+  },
+  {
+   "id": "s2_promise",
+   "type": "story",
+   "environment": "holiday_workshop",
+   "music": {
+    "mood": "curious"
+   },
+   "leadIn": 1.2,
+   "tailGap": 1.2,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "02_promise",
+     "speaker": "narrator",
+     "text": "Four traps are waiting for her today. A parcel, a boss, a prize and a refund. Each one looks different. Each one has a giveaway. And at the end, one small habit beats all four. Stay for the quiz, and see whether Slick could get you."
+    }
+   ]
+  },
+  {
+   "id": "s3_parcel",
+   "type": "story",
+   "environment": "holiday_workshop",
+   "music": {
+    "mood": "curious"
+   },
+   "leadIn": 1.2,
+   "tailGap": 1.2,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "03_chase",
+     "speaker": "narrator",
+     "text": "It's nine in the morning. Nora is waiting for shoes, and her phone says the parcel is stuck. Just a tiny fee. You know that feeling. You ARE expecting something, so the message doesn't feel random. It feels late. But Slick has no idea what Nora ordered. He sends the same words to thousands of people and lets coincidence do the work. The page he links to has a logo, a tracking number and a friendly button. Her thumb hovers."
+    }
+   ]
+  },
+  {
+   "id": "s4_parcel_tell",
+   "type": "story",
+   "environment": "holiday_workshop",
+   "music": {
+    "mood": "action"
+   },
+   "leadIn": 1.2,
+   "tailGap": 1.2,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "04_tell",
+     "speaker": "narrator",
+     "text": "Here's the clue. She didn't go looking for this page. It came looking for her, with a fee attached. Nora closes the message, opens the delivery company's own app, and there's her parcel... on its way. No fee. No problem."
+    }
+   ]
+  },
+  {
+   "id": "s5_boss",
+   "type": "story",
+   "environment": "holiday_workshop",
+   "music": {
+    "mood": "curious"
+   },
+   "leadIn": 1.2,
+   "tailGap": 1.2,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "05_chase",
+     "speaker": "narrator",
+     "text": "She barely sits down when her boss writes. He's in a meeting. He needs gift cards for a client, today, and it's a surprise, so don't mention it. Nora wants to look reliable. That's what makes this one work. It isn't greed. It's politeness. She's at the card rack, loading her arms, while Slick cheers her on from behind a display."
+    }
+   ]
+  },
+  {
+   "id": "s6_boss_tell",
+   "type": "story",
+   "environment": "holiday_workshop",
+   "music": {
+    "mood": "action"
+   },
+   "leadIn": 1.2,
+   "tailGap": 1.2,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "06_tell",
+     "speaker": "narrator",
+     "text": "Urgent. Secret. Gift cards. A real workplace doesn't need you to photograph card numbers and send them to a chat. Nora rings her boss on the number saved months ago. He answers from the dentist. He has no idea what she's talking about."
+    }
+   ]
+  },
+  {
+   "id": "s7_prize",
+   "type": "story",
+   "environment": "holiday_workshop",
+   "music": {
+    "mood": "curious"
+   },
+   "leadIn": 1.2,
+   "tailGap": 1.2,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "07_chase",
+     "speaker": "narrator",
+     "text": "Lunchtime, and fireworks. Nora has WON a holiday. She doesn't remember entering, but look at that certificate. There's only a processing fee. Then a booking fee. Then a tax. Free holidays are surprisingly expensive. Each payment is small enough to say yes to, and each yes makes the next one harder to refuse, because she's already put money in."
+    }
+   ]
+  },
+  {
+   "id": "s8_prize_tell",
+   "type": "story",
+   "environment": "holiday_workshop",
+   "music": {
+    "mood": "action"
+   },
+   "leadIn": 1.2,
+   "tailGap": 1.2,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "08_tell",
+     "speaker": "narrator",
+     "text": "If you must pay to collect a prize, stop. If you never entered, stop sooner. Nora stops counting what she has already spent, and starts counting what she's about to lose. She deletes it."
+    }
+   ]
+  },
+  {
+   "id": "s9_refund",
+   "type": "story",
+   "environment": "holiday_workshop",
+   "music": {
+    "mood": "curious"
+   },
+   "leadIn": 1.2,
+   "tailGap": 1.2,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "09_chase",
+     "speaker": "narrator",
+     "text": "Evening. A message says a shop refunded her, but with a few zeros too many. The person sounds frightened. It's their first week. Could she send the difference back tonight? Now Slick is using her kindness. She can even see the money in her account, or something that looks like it."
+    }
+   ]
+  },
+  {
+   "id": "s10_refund_tell",
+   "type": "story",
+   "environment": "holiday_workshop",
+   "music": {
+    "mood": "action"
+   },
+   "leadIn": 1.2,
+   "tailGap": 1.2,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "10_tell",
+     "speaker": "narrator",
+     "text": "Seeing a number isn't the same as keeping it. Payments can be faked or reversed, while the money you send is gone. Nora doesn't send anything. She calls her bank on the number on her card, and lets them sort out what, if anything, arrived."
+    }
+   ]
+  },
+  {
+   "id": "s11_quiz",
+   "type": "story",
+   "environment": "holiday_workshop",
+   "music": {
+    "mood": "playful"
+   },
+   "leadIn": 1.2,
+   "tailGap": 1.2,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "11_quiz",
+     "speaker": "narrator",
+     "text": "Quiz time. Message one: your parcel needs a fee, tap here. Trap or fine? Trap. Check in the carrier's own app. Message two: your manager asks you to bring the printed report to the meeting. Fine. No money, no secret, no strange payment. Not every message is a trap. Message three: you've won, pay the delivery charge. Trap, obviously. Sorry, Slick."
+    }
+   ]
+  },
+  {
+   "id": "s12_rule",
+   "type": "story",
+   "environment": "holiday_workshop",
+   "music": {
+    "mood": "warm"
+   },
+   "leadIn": 1.2,
+   "tailGap": 1.2,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "12_rule",
+     "speaker": "narrator",
+     "text": "Here's Nora's rule. Stop. Check another way. Tell someone. You don't need to know every scam. You only need a pause, and a second route that YOU choose."
+    }
+   ]
+  },
+  {
+   "id": "s13_cta",
+   "type": "story",
+   "environment": "holiday_workshop",
+   "music": {
+    "mood": "playful"
+   },
+   "leadIn": 1.2,
+   "tailGap": 2.3,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "13_cta",
+     "speaker": "narrator",
+     "text": "Slick has wrapped himself in his own ribbon. Next Sunday, your phone becomes the hunting ground. Subscribe, and send this to someone doing their holiday shopping."
+    }
+   ]
+  }
+ ],
+ "sfxCues": [],
+ "publication": {
+  "approvalRequired": false,
+  "status": "scheduled",
+  "scheduleDateLocal": "2026-12-27",
+  "timezone": "Europe/Paris",
+  "targets": {
+   "facebook": {
+    "time": "16:00"
+   },
+   "instagram": {
+    "time": "16:00"
+   },
+   "tiktok": {
+    "time": "16:00"
+   },
+   "youtube": {
+    "time": "16:00"
+   }
+  },
+  "description": "Nora's holiday errands turn into a four-trap scam marathon: a parcel that needs a tiny fee, a boss who wants gift cards, a holiday prize she never entered, and a refund with far too many zeros. Four traps, one habit — and a quiz at 03:10.\n\nStop. Check another way. Tell someone. You don't need to know every scam. You only need a pause, and a second route that you choose yourself.\n\nEducational only. Not financial or investment advice. No real person or brand is depicted as a villain.\n\nOfficial sources: U.S. Federal Trade Commission (FTC) Consumer Advice - \"How To Spot, Avoid, and Report Fake Check Scams\": https://consumer.ftc.gov/articles/how-spot-avoid-and-report-fake-check-scams ; \"Don't pay for a prize (scam)\": https://consumer.ftc.gov/consumer-alerts/2025/06/dont-pay-prize-scam ; \"No, that's not your boss asking you to buy gift cards\": https://consumer.ftc.gov/consumer-alerts/2026/01/no-thats-not-your-boss-asking-you-buy-gift-cards ; \"Think that text message is from USPS? It could be a scam\": https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam . Accessed 23 Dec 2026.\n\nAlmost Got Me - cartoon explainers about scams and money traps. Next Sunday: L2 - Your Phone Is the Hunting Ground."
+ }
+}
