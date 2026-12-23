@@ -5,9 +5,15 @@ Its narration lines are replaced by speech_shorts.txt and speech_long.txt.
 
 ## Keep doing
 Verify each scam against an official source before rendering. Produce one episode at a time, gate it,
-schedule it on all four platforms, read it back, ledger it, commit and push. No approval needed,
-except the one below. Posting times (Paris): Facebook 15:00, Instagram 18:00, TikTok 19:00,
-YouTube 22:00, long episodes Sunday 16:00. Never leave duplicates scheduled. Never commit a key.
+keep the post as a DRAFT in Brightbean, read it back, ledger it, commit and push.
+
+**STOP ORDER (owner, 2026-12-23 14:27 UTC): nothing may be scheduled or published until the owner
+writes "APPROVED" with the episode number (e.g. "APPROVED S1E01"). Until then every post stays a draft:
+never schedule, re-schedule, replace or publish; never delete posts.** On 2026-12-23 all 27 scheduled
+Almost Got Me posts were cancelled back to draft (see almost-got-me/operations/CANCELLATION_2026-12-23.md);
+S1E01 Facebook had already published at 14:05 UTC and remains live. Once the owner writes
+"APPROVED <episode>", schedule only that episode. Posting times (Paris): Facebook 15:00, Instagram 18:00,
+TikTok 19:00, YouTube 22:00, long episodes Sunday 16:00. Never leave duplicates scheduled. Never commit a key.
 
 ## Voice
 Follow VOICE_GUIDE.md. Generate with almost-got-me/pipeline/tts_eleven.py (try --dry-run first).
@@ -28,7 +34,8 @@ close-ups every 2-4 s and 9:16 framing. The four styles now change staging only,
 Keep the trait gate, updated for 3D.
 
 ## Order of work
-1. Make S1E04 with new voice and characters. Show it to me. This is the only approval.
-2. Then re-make S1E01-E03. Replace each scheduled post only if the new one passes all gates in time.
-3. Make L1 before Sunday 27 Dec 16:00. If it cannot pass the gates, move it, don't cut corners.
-4. Continue in date order, two days ahead of the calendar.
+1. Build and gate episodes; leave each episode's four posts as drafts in Brightbean.
+2. Wait for the owner to write "APPROVED <episode>". Only then schedule that episode's four posts;
+   read back, ledger and push.
+3. Nothing is scheduled, re-scheduled, replaced or published without that written approval. Never delete posts.
+4. Continue in date order once approved.

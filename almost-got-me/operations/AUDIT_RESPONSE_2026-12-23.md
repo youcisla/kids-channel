@@ -1,5 +1,8 @@
 # Almost Got Me — Audit Response & Progress Handoff (2026-12-23)
 
+
+> **UPDATE 2026-12-23 ~14:30 UTC — schedules cancelled by owner stop order.** All 27 scheduled Almost Got Me posts were cancelled back to draft; S1E01 Facebook had already published (14:05 UTC). The §1/§2 schedule tables below describe the state *before* that stop order — see `CANCELLATION_2026-12-23.md` for current status. From now on nothing is scheduled until the owner writes `APPROVED <episode>`.
+
 Snapshot written ~14:35 UTC (Brightbean readback at 2026-12-23T14:21:14.330Z). Everything needed to review is in git:
 the auditor's report (`AUDIT_2026-12-23.md`, copied verbatim into this folder), the pre-audit handoff
 (`AUDIT_HANDOFF_2026-12-23.md`), the live post snapshot (`scheduled_posts_snapshot_2026-12-23.json`),
