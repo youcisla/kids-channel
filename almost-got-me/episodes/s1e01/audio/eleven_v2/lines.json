@@ -1,0 +1,32 @@
+[
+ {
+  "id": "01_hook",
+  "tts": "Your parcel is stuck. [mischievously] Pay one tiny fee... and it's yours.",
+  "text": "Your parcel is stuck. Pay one tiny fee... and it's yours."
+ },
+ {
+  "id": "02_chase",
+  "tts": "Nora IS waiting for shoes. So when the text lands, it feels perfectly timed. [curious] How did they know? They didn't.",
+  "text": "Nora IS waiting for shoes. So when the text lands, it feels perfectly timed. How did they know? They didn't."
+ },
+ {
+  "id": "03_chase",
+  "tts": "They send that message to thousands of people, and simply wait for someone who's expecting a box. [sighs] Today, that's Nora. The link looks close enough. The fee looks small enough. Small fee... big problem. Because the page wants her card number.",
+  "text": "They send that message to thousands of people, and simply wait for someone who's expecting a box. Today, that's Nora. The link looks close enough. The fee looks small enough. Small fee... big problem. Because the page wants her card number."
+ },
+ {
+  "id": "04_tell",
+  "tts": "Pause right there. A surprise text, a little bit of panic, and a link asking you to pay. That's the whole costume.",
+  "text": "Pause right there. A surprise text, a little bit of panic, and a link asking you to pay. That's the whole costume."
+ },
+ {
+  "id": "05_action",
+  "tts": "So don't tap it. Open the delivery company's own app, or type their website yourself, and look for your parcel there.",
+  "text": "So don't tap it. Open the delivery company's own app, or type their website yourself, and look for your parcel there."
+ },
+ {
+  "id": "06_cta",
+  "tts": "[laughs] Slick, your box has legs. Send this to someone who's always waiting for a delivery.",
+  "text": "Slick, your box has legs. Send this to someone who's always waiting for a delivery."
+ }
+]

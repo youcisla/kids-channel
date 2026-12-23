@@ -7,23 +7,28 @@
   "format": "short",
   "scheduleDateLocal": "2026-12-24",
   "timezone": "Europe/Paris",
-  "videoFile": "episodes/s1e01/out/video.mp4",
+  "videoFile": "episodes/s1e01/out/video_v2.mp4",
   "source": {
     "publisher": "U.S. Federal Trade Commission (FTC) Consumer Advice",
     "title1": "Think that text message is from USPS? It could be a scam",
     "url1": "https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam",
-    "title2": "Is that unexpected text a scam?",
-    "url2": "https://consumer.ftc.gov/consumer-alerts/2025/04/unexpected-text-scam",
-    "accessed": "2026-12-22"
+    "accessed": "2026-12-23"
   },
   "platforms": {
     "facebook": {
       "accountId": "5bf7dd9d-ad2a-4e08-a95a-b6c97510b189",
       "scheduledAt": "2026-12-24T15:00:00+01:00",
       "idempotencyKey": "agm-s1e01-parcel-facebook-2026-12-24",
-      "title": "That parcel text? Don't tap the link. | Almost Got Me",
-      "caption": "That parcel text? Don't tap the link.\n\nA surprise \"delivery\" message says your parcel is stuck and asks for a tiny fee. The giveaway: it wants you to pay through a link.\n\nDon't tap. Open the carrier's own app or website and check there.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nOfficial source: U.S. FTC Consumer Advice — \"Think that text message is from USPS? It could be a scam\" (https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam) and \"Is that unexpected text a scam?\" (https://consumer.ftc.gov/consumer-alerts/2025/04/unexpected-text-scam), accessed 22 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #DeliveryScam",
-      "tags": ["Almost Got Me", "scam awareness", "delivery scam", "parcel scam", "smishing", "consumer protection"],
+      "title": "A 'parcel stuck' text asking for £1.99? Don't tap the link. | Almost Got Me",
+      "caption": "\"Your parcel is stuck. Pay one tiny fee... and it's yours.\" That's a delivery-text scam.\n\nNora IS waiting for shoes, so the text feels perfectly timed. But they didn't know — they send the same message to thousands of people and wait for someone expecting a box. The link looks close enough. The fee looks small enough. Then the page wants her card number.\n\nPause right there: a surprise text, a little panic, and a link asking you to pay. Don't tap it. Open the delivery company's own app, or type their website yourself, and check your parcel there.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — \"Think that text message is from USPS? It could be a scam\" (https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam). Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #DeliveryScam",
+      "tags": [
+        "Almost Got Me",
+        "scam awareness",
+        "delivery scam",
+        "parcel scam",
+        "smishing",
+        "consumer protection"
+      ],
       "cover": "episodes/s1e01/covers/facebook.jpg",
       "options": {
         "facebook": {
@@ -37,8 +42,14 @@
       "scheduledAt": "2026-12-24T18:00:00+01:00",
       "idempotencyKey": "agm-s1e01-parcel-instagram-2026-12-24",
       "title": "Tiny fee. Big trap. | Almost Got Me",
-      "caption": "Tiny fee. Big trap.\n\nA surprise text says your parcel is stuck and asks you to pay through a link. That's the tell.\n\nDon't tap. Open the carrier's own app or website and check there.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nOfficial source: U.S. FTC Consumer Advice — consumer.ftc.gov: \"Think that text message is from USPS? It could be a scam\" and \"Is that unexpected text a scam?\" (accessed 22 Dec 2026).\n\n#AlmostGotMe #ScamAwareness #Smishing #DeliveryScam #ConsumerTips",
-      "tags": ["#AlmostGotMe", "#ScamAwareness", "#Smishing", "#DeliveryScam", "#ConsumerTips"],
+      "caption": "\"Your parcel is stuck. Pay one tiny fee.\"\n\nA surprise text + a little panic + a link asking you to pay = the whole costume. They didn't know Nora was waiting for shoes — they sent the same message to thousands of people.\n\nDon't tap it. Open the delivery company's own app, or type their website yourself, and look for your parcel there.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — Think that text message is from USPS? It could be a scam (consumer.ftc.gov). Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #Smishing #DeliveryScam #ConsumerTips",
+      "tags": [
+        "#AlmostGotMe",
+        "#ScamAwareness",
+        "#Smishing",
+        "#DeliveryScam",
+        "#ConsumerTips"
+      ],
       "cover": "episodes/s1e01/covers/instagram.jpg",
       "options": {
         "instagram": {
@@ -52,10 +63,16 @@
       "scheduledAt": "2026-12-24T19:00:00+01:00",
       "idempotencyKey": "agm-s1e01-parcel-tiktok-2026-12-24",
       "title": "POV: your parcel is 'stuck' | Almost Got Me",
-      "caption": "POV: your parcel is \"stuck\" and a text wants a \"tiny fee\".\n\nDon't tap the link. Open the carrier's own app or website and check there.\n\nSource: U.S. FTC Consumer Advice (consumer.ftc.gov), accessed 22 Dec 2026. Educational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\n#AlmostGotMe #ScamAwareness #Smishing #DeliveryScam #ScamTok",
-      "tags": ["#AlmostGotMe", "#ScamAwareness", "#Smishing", "#DeliveryScam", "#ScamTok"],
+      "caption": "POV: a text says your parcel is stuck and asks for a tiny fee.\n\nThey didn't know you were waiting for a delivery — they sent the same message to thousands of people. Don't tap the link. Open the carrier's own app or type their website yourself.\n\nSource: U.S. FTC Consumer Advice — \"Think that text message is from USPS? It could be a scam\" (https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam). Accessed 23 Dec 2026. Educational only.\n\n#AlmostGotMe #ScamAwareness #Smishing #DeliveryScam #ScamTok",
+      "tags": [
+        "#AlmostGotMe",
+        "#ScamAwareness",
+        "#Smishing",
+        "#DeliveryScam",
+        "#ScamTok"
+      ],
       "cover": "episodes/s1e01/covers/tiktok.jpg",
-      "coverMs": 1200,
+      "coverMs": 59000,
       "options": {
         "tiktok": {
           "privacyLevel": "PUBLIC_TO_EVERYONE",
@@ -66,7 +83,7 @@
           "brandOrganic": false,
           "brandContent": false,
           "aiGenerated": true,
-          "coverMs": 1200,
+          "coverMs": 59000,
           "autoAddMusic": false
         }
       }
@@ -76,8 +93,22 @@
       "scheduledAt": "2026-12-24T22:00:00+01:00",
       "idempotencyKey": "agm-s1e01-parcel-youtube-2026-12-24",
       "title": "Your Parcel Is 'Stuck'? The 'Tiny Fee' Text, Explained | Almost Got Me #Shorts",
-      "caption": "Nora is waiting for shoes when a surprise text says her parcel is stuck and asks for a tiny fee through a link. Here's the giveaway — and the one thing to do.\n\nEducational only. Not financial or investment advice. No real person or brand is depicted as a villain.\n\nOfficial source: U.S. Federal Trade Commission (FTC) Consumer Advice — \"Think that text message is from USPS? It could be a scam\": https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam and \"Is that unexpected text a scam?\": https://consumer.ftc.gov/consumer-alerts/2025/04/unexpected-text-scam (accessed 22 Dec 2026).\n\nAlmost Got Me — cartoon explainers about scams and money traps.\n\n#AlmostGotMe #Shorts #ScamAwareness #DeliveryScam",
-      "tags": ["almost got me", "scam awareness", "parcel scam", "delivery scam text", "smishing", "fake delivery text", "unexpected text scam", "consumer protection", "ftc consumer advice", "scam explained", "money traps", "animated explainer", "shorts"],
+      "caption": "\"Your parcel is stuck. Pay one tiny fee.\" That's a delivery-text scam.\n\nNora IS waiting for shoes, so the text lands at the perfect moment. But they didn't know — they send the same message to thousands of people and wait for someone expecting a box. The link looks close enough. The fee looks small enough. Then the page wants her card number.\n\nPause right there: a surprise text, a little panic, and a link asking you to pay. Don't tap it. Open the delivery company's own app, or type their website yourself, and check your parcel there.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — \"Think that text message is from USPS? It could be a scam\" (https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam). Accessed 23 Dec 2026.\n\n#AlmostGotMe #Shorts #ScamAwareness #DeliveryScam",
+      "tags": [
+        "almost got me",
+        "scam awareness",
+        "parcel scam",
+        "delivery scam text",
+        "smishing",
+        "fake delivery text",
+        "unexpected text scam",
+        "consumer protection",
+        "ftc consumer advice",
+        "scam explained",
+        "money traps",
+        "animated explainer",
+        "shorts"
+      ],
       "cover": "episodes/s1e01/covers/youtube.jpg",
       "options": {
         "youtube": {
@@ -85,10 +116,31 @@
           "madeForKids": false,
           "containsSyntheticMedia": true,
           "categoryId": "27",
-          "tags": ["almost got me", "scam awareness", "parcel scam", "delivery scam text", "smishing", "fake delivery text", "unexpected text scam", "consumer protection", "ftc consumer advice", "scam explained", "money traps", "animated explainer", "shorts"],
+          "tags": [
+            "almost got me",
+            "scam awareness",
+            "parcel scam",
+            "delivery scam text",
+            "smishing",
+            "fake delivery text",
+            "unexpected text scam",
+            "consumer protection",
+            "ftc consumer advice",
+            "scam explained",
+            "money traps",
+            "animated explainer",
+            "shorts"
+          ],
           "thumbnail": {}
         }
       }
     }
+  },
+  "remake": {
+    "version": 2,
+    "voice": "eleven_v4 VCgLBmBjldJmfphyB8sZ",
+    "cast": "lib3d Nora + Slick",
+    "style": "satire-punch-explainer",
+    "replaces": "v1 scheduled posts"
   }
 }

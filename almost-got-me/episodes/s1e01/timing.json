@@ -1,1195 +1,5854 @@
 {
-  "schemaVersion": "2.0",
-  "productionId": "agm-s1e01-parcel",
-  "duration": 68.085,
-  "fps": 30,
-  "sampleRate": 48000,
-  "scenes": [
-    {
-      "id": "s1_hook",
-      "start": 0.0,
-      "end": 7.811,
-      "environment": "satire_page"
-    },
-    {
-      "id": "s2_chase",
-      "start": 7.811,
-      "end": 26.353,
-      "environment": "satire_page"
-    },
-    {
-      "id": "s3_tell",
-      "start": 26.353,
-      "end": 39.015,
-      "environment": "satire_page"
-    },
-    {
-      "id": "s4_action",
-      "start": 39.015,
-      "end": 51.977,
-      "environment": "satire_page"
-    },
-    {
-      "id": "s5_gag_cta",
-      "start": 51.977,
-      "end": 68.085,
-      "environment": "satire_page"
-    }
-  ],
-  "lines": [
-    {
-      "id": "01_hook",
-      "sceneId": "s1_hook",
-      "speaker": "narrator",
-      "text": "Your parcel is stuck. Pay a tiny fee now.",
-      "start": 0.15,
-      "end": 3.311,
-      "dur": 3.161,
-      "words": [
-        {
-          "text": "Your",
-          "start": 0.2,
-          "end": 0.565
-        },
-        {
-          "text": "parcel",
-          "start": 0.565,
-          "end": 1.111
-        },
-        {
-          "text": "is",
-          "start": 1.111,
-          "end": 1.294
-        },
-        {
-          "text": "stuck.",
-          "start": 1.294,
-          "end": 1.877
-        },
-        {
-          "text": "Pay",
-          "start": 1.877,
-          "end": 2.151
-        },
-        {
-          "text": "a",
-          "start": 2.151,
-          "end": 2.242
-        },
-        {
-          "text": "tiny",
-          "start": 2.242,
-          "end": 2.606
-        },
-        {
-          "text": "fee",
-          "start": 2.606,
-          "end": 2.88
-        },
-        {
-          "text": "now.",
-          "start": 2.88,
-          "end": 3.281
-        }
-      ],
-      "cues": [
-        {
-          "start": 0.2,
-          "end": 1.867,
-          "text": "Your parcel is stuck.",
-          "words": [
-            {
-              "text": "Your",
-              "start": 0.2,
-              "end": 0.565
-            },
-            {
-              "text": "parcel",
-              "start": 0.565,
-              "end": 1.111
-            },
-            {
-              "text": "is",
-              "start": 1.111,
-              "end": 1.294
-            },
-            {
-              "text": "stuck.",
-              "start": 1.294,
-              "end": 1.877
-            }
-          ]
-        },
-        {
-          "start": 1.877,
-          "end": 3.311,
-          "text": "Pay a tiny fee now.",
-          "words": [
-            {
-              "text": "Pay",
-              "start": 1.877,
-              "end": 2.151
-            },
-            {
-              "text": "a",
-              "start": 2.151,
-              "end": 2.242
-            },
-            {
-              "text": "tiny",
-              "start": 2.242,
-              "end": 2.606
-            },
-            {
-              "text": "fee",
-              "start": 2.606,
-              "end": 2.88
-            },
-            {
-              "text": "now.",
-              "start": 2.88,
-              "end": 3.281
-            }
-          ]
-        }
-      ],
-      "talkEnv": [
-        0.31,
-        1.0,
-        0.473,
-        1.0,
-        0.992,
-        0.846,
-        0.746,
-        0.834,
-        0.771,
-        0.935,
-        0.883,
-        0.582,
-        0.933,
-        0.335,
-        0.249,
-        0.285,
-        0.179,
-        0.103,
-        0.079,
-        0.365,
-        0.836,
-        0.868,
-        0.714,
-        0.596,
-        0.529,
-        0.815,
-        0.88,
-        0.885,
-        0.43,
-        0.687,
-        0.859,
-        0.578,
-        0.658,
-        0.618,
-        0.305,
-        0.257,
-        0.083
-      ],
-      "timingMethod": "char-weight-estimate",
-      "emote": "hook"
-    },
-    {
-      "id": "02_chase",
-      "sceneId": "s2_chase",
-      "speaker": "narrator",
-      "text": "Nora is waiting for shoes. Slick knows it, because nearly everyone is waiting for something.",
-      "start": 8.311,
-      "end": 13.953,
-      "dur": 5.642,
-      "words": [
-        {
-          "text": "Nora",
-          "start": 8.361,
-          "end": 8.642
-        },
-        {
-          "text": "is",
-          "start": 8.642,
-          "end": 8.782
-        },
-        {
-          "text": "waiting",
-          "start": 8.782,
-          "end": 9.274
-        },
-        {
-          "text": "for",
-          "start": 9.274,
-          "end": 9.485
-        },
-        {
-          "text": "shoes.",
-          "start": 9.485,
-          "end": 9.934
-        },
-        {
-          "text": "Slick",
-          "start": 9.934,
-          "end": 10.285
-        },
-        {
-          "text": "knows",
-          "start": 10.285,
-          "end": 10.637
-        },
-        {
-          "text": "it,",
-          "start": 10.637,
-          "end": 10.875
-        },
-        {
-          "text": "because",
-          "start": 10.875,
-          "end": 11.367
-        },
-        {
-          "text": "nearly",
-          "start": 11.367,
-          "end": 11.788
-        },
-        {
-          "text": "everyone",
-          "start": 11.788,
-          "end": 12.35
-        },
-        {
-          "text": "is",
-          "start": 12.35,
-          "end": 12.491
-        },
-        {
-          "text": "waiting",
-          "start": 12.491,
-          "end": 12.982
-        },
-        {
-          "text": "for",
-          "start": 12.982,
-          "end": 13.193
-        },
-        {
-          "text": "something.",
-          "start": 13.193,
-          "end": 13.923
-        }
-      ],
-      "cues": [
-        {
-          "start": 8.361,
-          "end": 9.924,
-          "text": "Nora is waiting for shoes.",
-          "words": [
-            {
-              "text": "Nora",
-              "start": 8.361,
-              "end": 8.642
-            },
-            {
-              "text": "is",
-              "start": 8.642,
-              "end": 8.782
-            },
-            {
-              "text": "waiting",
-              "start": 8.782,
-              "end": 9.274
-            },
-            {
-              "text": "for",
-              "start": 9.274,
-              "end": 9.485
-            },
-            {
-              "text": "shoes.",
-              "start": 9.485,
-              "end": 9.934
-            }
-          ]
-        },
-        {
-          "start": 9.934,
-          "end": 10.865,
-          "text": "Slick knows it,",
-          "words": [
-            {
-              "text": "Slick",
-              "start": 9.934,
-              "end": 10.285
-            },
-            {
-              "text": "knows",
-              "start": 10.285,
-              "end": 10.637
-            },
-            {
-              "text": "it,",
-              "start": 10.637,
-              "end": 10.875
-            }
-          ]
-        },
-        {
-          "start": 10.875,
-          "end": 13.183,
-          "text": "because nearly everyone is waiting for",
-          "words": [
-            {
-              "text": "because",
-              "start": 10.875,
-              "end": 11.367
-            },
-            {
-              "text": "nearly",
-              "start": 11.367,
-              "end": 11.788
-            },
-            {
-              "text": "everyone",
-              "start": 11.788,
-              "end": 12.35
-            },
-            {
-              "text": "is",
-              "start": 12.35,
-              "end": 12.491
-            },
-            {
-              "text": "waiting",
-              "start": 12.491,
-              "end": 12.982
-            },
-            {
-              "text": "for",
-              "start": 12.982,
-              "end": 13.193
-            }
-          ]
-        },
-        {
-          "start": 13.193,
-          "end": 13.953,
-          "text": "something.",
-          "words": [
-            {
-              "text": "something.",
-              "start": 13.193,
-              "end": 13.923
-            }
-          ]
-        }
-      ],
-      "talkEnv": [
-        0.286,
-        0.846,
-        1.0,
-        1.0,
-        0.793,
-        0.614,
-        0.732,
-        0.714,
-        0.784,
-        1.0,
-        0.752,
-        0.456,
-        0.549,
-        0.612,
-        0.713,
-        0.646,
-        0.416,
-        0.267,
-        0.382,
-        0.348,
-        0.11,
-        0.075,
-        0.071,
-        0.229,
-        0.632,
-        0.779,
-        0.691,
-        0.817,
-        0.881,
-        0.884,
-        0.572,
-        0.409,
-        0.239,
-        0.091,
-        0.073,
-        0.067,
-        0.086,
-        0.791,
-        0.713,
-        1.0,
-        0.601,
-        0.759,
-        0.938,
-        0.826,
-        0.843,
-        0.229,
-        0.532,
-        0.745,
-        0.703,
-        1.0,
-        0.777,
-        0.515,
-        0.367,
-        0.535,
-        0.574,
-        0.803,
-        0.707,
-        0.465,
-        0.384,
-        0.626,
-        0.63,
-        0.674,
-        0.514,
-        0.327,
-        0.257,
-        0.239,
-        0.044
-      ],
-      "timingMethod": "char-weight-estimate",
-      "emote": "chase"
-    },
-    {
-      "id": "03_tell",
-      "sceneId": "s3_tell",
-      "speaker": "narrator",
-      "text": "Here's the giveaway: A surprise text asks you to pay through a link.",
-      "start": 28.053,
-      "end": 32.415,
-      "dur": 4.362,
-      "words": [
-        {
-          "text": "Here's",
-          "start": 28.103,
-          "end": 28.487
-        },
-        {
-          "text": "the",
-          "start": 28.487,
-          "end": 28.717
-        },
-        {
-          "text": "giveaway:",
-          "start": 28.717,
-          "end": 29.438
-        },
-        {
-          "text": "A",
-          "start": 29.438,
-          "end": 29.515
-        },
-        {
-          "text": "surprise",
-          "start": 29.515,
-          "end": 30.129
-        },
-        {
-          "text": "text",
-          "start": 30.129,
-          "end": 30.436
-        },
-        {
-          "text": "asks",
-          "start": 30.436,
-          "end": 30.743
-        },
-        {
-          "text": "you",
-          "start": 30.743,
-          "end": 30.973
-        },
-        {
-          "text": "to",
-          "start": 30.973,
-          "end": 31.127
-        },
-        {
-          "text": "pay",
-          "start": 31.127,
-          "end": 31.357
-        },
-        {
-          "text": "through",
-          "start": 31.357,
-          "end": 31.894
-        },
-        {
-          "text": "a",
-          "start": 31.894,
-          "end": 31.971
-        },
-        {
-          "text": "link.",
-          "start": 31.971,
-          "end": 32.385
-        }
-      ],
-      "cues": [
-        {
-          "start": 28.103,
-          "end": 29.428,
-          "text": "Here's the giveaway:",
-          "words": [
-            {
-              "text": "Here's",
-              "start": 28.103,
-              "end": 28.487
-            },
-            {
-              "text": "the",
-              "start": 28.487,
-              "end": 28.717
-            },
-            {
-              "text": "giveaway:",
-              "start": 28.717,
-              "end": 29.438
-            }
-          ]
-        },
-        {
-          "start": 29.438,
-          "end": 31.884,
-          "text": "A surprise text asks you to pay through",
-          "words": [
-            {
-              "text": "A",
-              "start": 29.438,
-              "end": 29.515
-            },
-            {
-              "text": "surprise",
-              "start": 29.515,
-              "end": 30.129
-            },
-            {
-              "text": "text",
-              "start": 30.129,
-              "end": 30.436
-            },
-            {
-              "text": "asks",
-              "start": 30.436,
-              "end": 30.743
-            },
-            {
-              "text": "you",
-              "start": 30.743,
-              "end": 30.973
-            },
-            {
-              "text": "to",
-              "start": 30.973,
-              "end": 31.127
-            },
-            {
-              "text": "pay",
-              "start": 31.127,
-              "end": 31.357
-            },
-            {
-              "text": "through",
-              "start": 31.357,
-              "end": 31.894
-            }
-          ]
-        },
-        {
-          "start": 31.894,
-          "end": 32.415,
-          "text": "a link.",
-          "words": [
-            {
-              "text": "a",
-              "start": 31.894,
-              "end": 31.971
-            },
-            {
-              "text": "link.",
-              "start": 31.971,
-              "end": 32.385
-            }
-          ]
-        }
-      ],
-      "talkEnv": [
-        0.164,
-        1.0,
-        1.0,
-        0.615,
-        0.896,
-        0.973,
-        0.672,
-        0.571,
-        0.394,
-        0.28,
-        0.114,
-        0.039,
-        0.008,
-        0.008,
-        0.008,
-        0.025,
-        0.646,
-        0.888,
-        0.751,
-        0.835,
-        0.76,
-        0.727,
-        0.613,
-        0.262,
-        0.449,
-        0.992,
-        0.521,
-        0.6,
-        0.486,
-        0.328,
-        0.172,
-        0.756,
-        0.685,
-        0.806,
-        0.636,
-        0.62,
-        0.833,
-        0.651,
-        0.252,
-        1.0,
-        0.859,
-        0.718,
-        0.399,
-        0.315,
-        0.591,
-        0.61,
-        0.551,
-        0.596,
-        0.271,
-        0.216,
-        0.16,
-        0.066
-      ],
-      "timingMethod": "char-weight-estimate",
-      "emote": "tell"
-    },
-    {
-      "id": "04_action",
-      "sceneId": "s4_action",
-      "speaker": "narrator",
-      "text": "Don't tap. Open the carrier's own app or website and check there.",
-      "start": 40.515,
-      "end": 44.877,
-      "dur": 4.362,
-      "words": [
-        {
-          "text": "Don't",
-          "start": 40.565,
-          "end": 40.889
-        },
-        {
-          "text": "tap.",
-          "start": 40.889,
-          "end": 41.246
-        },
-        {
-          "text": "Open",
-          "start": 41.246,
-          "end": 41.571
-        },
-        {
-          "text": "the",
-          "start": 41.571,
-          "end": 41.814
-        },
-        {
-          "text": "carrier's",
-          "start": 41.814,
-          "end": 42.463
-        },
-        {
-          "text": "own",
-          "start": 42.463,
-          "end": 42.706
-        },
-        {
-          "text": "app",
-          "start": 42.706,
-          "end": 42.95
-        },
-        {
-          "text": "or",
-          "start": 42.95,
-          "end": 43.112
-        },
-        {
-          "text": "website",
-          "start": 43.112,
-          "end": 43.68
-        },
-        {
-          "text": "and",
-          "start": 43.68,
-          "end": 43.923
-        },
-        {
-          "text": "check",
-          "start": 43.923,
-          "end": 44.328
-        },
-        {
-          "text": "there.",
-          "start": 44.328,
-          "end": 44.847
-        }
-      ],
-      "cues": [
-        {
-          "start": 40.565,
-          "end": 41.236,
-          "text": "Don't tap.",
-          "words": [
-            {
-              "text": "Don't",
-              "start": 40.565,
-              "end": 40.889
-            },
-            {
-              "text": "tap.",
-              "start": 40.889,
-              "end": 41.246
-            }
-          ]
-        },
-        {
-          "start": 41.246,
-          "end": 43.67,
-          "text": "Open the carrier's own app or website",
-          "words": [
-            {
-              "text": "Open",
-              "start": 41.246,
-              "end": 41.571
-            },
-            {
-              "text": "the",
-              "start": 41.571,
-              "end": 41.814
-            },
-            {
-              "text": "carrier's",
-              "start": 41.814,
-              "end": 42.463
-            },
-            {
-              "text": "own",
-              "start": 42.463,
-              "end": 42.706
-            },
-            {
-              "text": "app",
-              "start": 42.706,
-              "end": 42.95
-            },
-            {
-              "text": "or",
-              "start": 42.95,
-              "end": 43.112
-            },
-            {
-              "text": "website",
-              "start": 43.112,
-              "end": 43.68
-            }
-          ]
-        },
-        {
-          "start": 43.68,
-          "end": 44.877,
-          "text": "and check there.",
-          "words": [
-            {
-              "text": "and",
-              "start": 43.68,
-              "end": 43.923
-            },
-            {
-              "text": "check",
-              "start": 43.923,
-              "end": 44.328
-            },
-            {
-              "text": "there.",
-              "start": 44.328,
-              "end": 44.847
-            }
-          ]
-        }
-      ],
-      "talkEnv": [
-        0.423,
-        0.917,
-        1.0,
-        0.446,
-        0.576,
-        0.516,
-        0.795,
-        0.327,
-        0.115,
-        0.489,
-        0.248,
-        0.125,
-        0.089,
-        0.115,
-        0.699,
-        1.0,
-        0.996,
-        0.781,
-        0.718,
-        0.445,
-        0.949,
-        0.884,
-        0.913,
-        0.843,
-        0.442,
-        0.395,
-        0.905,
-        1.0,
-        0.638,
-        0.515,
-        0.593,
-        0.478,
-        0.561,
-        0.687,
-        0.745,
-        0.899,
-        0.683,
-        0.611,
-        0.498,
-        0.498,
-        0.21,
-        0.441,
-        0.535,
-        0.704,
-        0.842,
-        0.207,
-        0.841,
-        0.808,
-        0.31,
-        0.192,
-        0.076,
-        0.018
-      ],
-      "timingMethod": "char-weight-estimate",
-      "emote": "action"
-    },
-    {
-      "id": "05_cta",
-      "sceneId": "s5_gag_cta",
-      "speaker": "narrator",
-      "text": "Follow Almost Got Me for the next trap.",
-      "start": 59.977,
-      "end": 62.485,
-      "dur": 2.508,
-      "words": [
-        {
-          "text": "Follow",
-          "start": 60.027,
-          "end": 60.477
-        },
-        {
-          "text": "Almost",
-          "start": 60.477,
-          "end": 60.926
-        },
-        {
-          "text": "Got",
-          "start": 60.926,
-          "end": 61.151
-        },
-        {
-          "text": "Me",
-          "start": 61.151,
-          "end": 61.301
-        },
-        {
-          "text": "for",
-          "start": 61.301,
-          "end": 61.526
-        },
-        {
-          "text": "the",
-          "start": 61.526,
-          "end": 61.75
-        },
-        {
-          "text": "next",
-          "start": 61.75,
-          "end": 62.05
-        },
-        {
-          "text": "trap.",
-          "start": 62.05,
-          "end": 62.455
-        }
-      ],
-      "cues": [
-        {
-          "start": 60.027,
-          "end": 62.485,
-          "text": "Follow Almost Got Me for the next trap.",
-          "words": [
-            {
-              "text": "Follow",
-              "start": 60.027,
-              "end": 60.477
-            },
-            {
-              "text": "Almost",
-              "start": 60.477,
-              "end": 60.926
-            },
-            {
-              "text": "Got",
-              "start": 60.926,
-              "end": 61.151
-            },
-            {
-              "text": "Me",
-              "start": 61.151,
-              "end": 61.301
-            },
-            {
-              "text": "for",
-              "start": 61.301,
-              "end": 61.526
-            },
-            {
-              "text": "the",
-              "start": 61.526,
-              "end": 61.75
-            },
-            {
-              "text": "next",
-              "start": 61.75,
-              "end": 62.05
-            },
-            {
-              "text": "trap.",
-              "start": 62.05,
-              "end": 62.455
-            }
-          ]
-        }
-      ],
-      "talkEnv": [
-        0.144,
-        0.737,
-        1.0,
-        0.942,
-        0.96,
-        0.392,
-        0.97,
-        0.952,
-        0.901,
-        0.823,
-        0.509,
-        1.0,
-        0.844,
-        0.295,
-        0.308,
-        0.216,
-        0.114,
-        0.313,
-        0.778,
-        0.827,
-        0.842,
-        0.726,
-        0.669,
-        0.448,
-        0.457,
-        0.277,
-        0.14,
-        0.423,
-        0.157,
-        0.037
-      ],
-      "timingMethod": "char-weight-estimate",
-      "emote": "cta"
-    }
-  ],
-  "pauses": [
-    {
-      "id": "s1_hook_g1",
-      "sceneId": "s1_hook",
-      "start": 3.611,
-      "end": 7.611,
-      "prompt": " ",
-      "hint": " "
-    },
-    {
-      "id": "s2_chase_g1",
-      "sceneId": "s2_chase",
-      "start": 14.303,
-      "end": 19.503,
-      "prompt": " ",
-      "hint": " "
-    },
-    {
-      "id": "s2_chase_g2",
-      "sceneId": "s2_chase",
-      "start": 19.503,
-      "end": 21.903,
-      "prompt": " ",
-      "hint": " "
-    },
-    {
-      "id": "s2_chase_g3",
-      "sceneId": "s2_chase",
-      "start": 21.903,
-      "end": 26.103,
-      "prompt": " ",
-      "hint": " "
-    },
-    {
-      "id": "s3_tell_g1",
-      "sceneId": "s3_tell",
-      "start": 26.853,
-      "end": 28.053,
-      "prompt": " ",
-      "hint": " "
-    },
-    {
-      "id": "s3_tell_g2",
-      "sceneId": "s3_tell",
-      "start": 32.765,
-      "end": 38.765,
-      "prompt": " ",
-      "hint": " "
-    },
-    {
-      "id": "s4_action_g1",
-      "sceneId": "s4_action",
-      "start": 39.515,
-      "end": 40.515,
-      "prompt": " ",
-      "hint": " "
-    },
-    {
-      "id": "s4_action_g2",
-      "sceneId": "s4_action",
-      "start": 45.227,
-      "end": 51.727,
-      "prompt": " ",
-      "hint": " "
-    },
-    {
-      "id": "s5_gag_cta_g1",
-      "sceneId": "s5_gag_cta",
-      "start": 52.477,
-      "end": 59.977,
-      "prompt": " ",
-      "hint": " "
-    },
-    {
-      "id": "s5_gag_cta_g2",
-      "sceneId": "s5_gag_cta",
-      "start": 62.835,
-      "end": 66.235,
-      "prompt": " ",
-      "hint": " "
-    }
-  ],
-  "anchors": {
-    "scenes": {
-      "s1_hook": {
-        "start": 0.0,
-        "end": 7.811
-      },
-      "s2_chase": {
-        "start": 7.811,
-        "end": 26.353
-      },
-      "s3_tell": {
-        "start": 26.353,
-        "end": 39.015
-      },
-      "s4_action": {
-        "start": 39.015,
-        "end": 51.977
-      },
-      "s5_gag_cta": {
-        "start": 51.977,
-        "end": 68.085
-      }
-    },
-    "lines": {
-      "01_hook": {
-        "start": 0.15,
-        "end": 3.311
-      },
-      "02_chase": {
-        "start": 8.311,
-        "end": 13.953
-      },
-      "03_tell": {
-        "start": 28.053,
-        "end": 32.415
-      },
-      "04_action": {
-        "start": 40.515,
-        "end": 44.877
-      },
-      "05_cta": {
-        "start": 59.977,
-        "end": 62.485
-      }
-    },
-    "pauses": {
-      "s1_hook_g1": {
-        "start": 3.611,
-        "end": 7.611
-      },
-      "s2_chase_g1": {
-        "start": 14.303,
-        "end": 19.503
-      },
-      "s2_chase_g2": {
-        "start": 19.503,
-        "end": 21.903
-      },
-      "s2_chase_g3": {
-        "start": 21.903,
-        "end": 26.103
-      },
-      "s3_tell_g1": {
-        "start": 26.853,
-        "end": 28.053
-      },
-      "s3_tell_g2": {
-        "start": 32.765,
-        "end": 38.765
-      },
-      "s4_action_g1": {
-        "start": 39.515,
-        "end": 40.515
-      },
-      "s4_action_g2": {
-        "start": 45.227,
-        "end": 51.727
-      },
-      "s5_gag_cta_g1": {
-        "start": 52.477,
-        "end": 59.977
-      },
-      "s5_gag_cta_g2": {
-        "start": 62.835,
-        "end": 66.235
-      }
-    }
+ "schemaVersion": "2.0",
+ "productionId": "agm-s1e01-parcel",
+ "duration": 65.44,
+ "fps": 30,
+ "sampleRate": 48000,
+ "scenes": [
+  {
+   "id": "s1_hook",
+   "start": 0.0,
+   "end": 7.6,
+   "environment": "parcel_corner"
+  },
+  {
+   "id": "s2_chase",
+   "start": 7.6,
+   "end": 17.52,
+   "environment": "parcel_corner"
+  },
+  {
+   "id": "s3_chase",
+   "start": 17.52,
+   "end": 36.56,
+   "environment": "parcel_corner"
+  },
+  {
+   "id": "s4_tell",
+   "start": 36.56,
+   "end": 46.56,
+   "environment": "parcel_corner"
+  },
+  {
+   "id": "s5_action",
+   "start": 46.56,
+   "end": 55.76,
+   "environment": "parcel_corner"
+  },
+  {
+   "id": "s6_cta",
+   "start": 55.76,
+   "end": 65.44,
+   "environment": "parcel_corner"
   }
+ ],
+ "lines": [
+  {
+   "id": "01_hook",
+   "sceneId": "s1_hook",
+   "speaker": "narrator",
+   "text": "Your parcel is stuck. Pay one tiny fee... and it's yours.",
+   "start": 1.2,
+   "end": 6.4,
+   "dur": 5.2,
+   "words": [
+    {
+     "text": "Your",
+     "start": 1.2,
+     "end": 1.44
+    },
+    {
+     "text": "parcel",
+     "start": 1.68,
+     "end": 1.92
+    },
+    {
+     "text": "is",
+     "start": 2.0,
+     "end": 2.08
+    },
+    {
+     "text": "stuck.",
+     "start": 2.2,
+     "end": 2.8
+    },
+    {
+     "text": "Pay",
+     "start": 3.246,
+     "end": 3.28
+    },
+    {
+     "text": "one",
+     "start": 3.44,
+     "end": 3.76
+    },
+    {
+     "text": "tiny",
+     "start": 3.92,
+     "end": 4.32
+    },
+    {
+     "text": "fee...",
+     "start": 4.48,
+     "end": 5.2
+    },
+    {
+     "text": "and",
+     "start": 5.28,
+     "end": 5.36
+    },
+    {
+     "text": "it's",
+     "start": 5.44,
+     "end": 5.6
+    },
+    {
+     "text": "yours.",
+     "start": 5.68,
+     "end": 6.48
+    }
+   ],
+   "cues": [
+    {
+     "id": "01_hook_c01",
+     "start": 1.2,
+     "end": 5.2,
+     "text": "Your parcel is stuck. Pay one tiny fee...",
+     "words": [
+      {
+       "text": "Your",
+       "start": 1.2,
+       "end": 1.44
+      },
+      {
+       "text": "parcel",
+       "start": 1.68,
+       "end": 1.92
+      },
+      {
+       "text": "is",
+       "start": 2.0,
+       "end": 2.08
+      },
+      {
+       "text": "stuck.",
+       "start": 2.2,
+       "end": 2.8
+      },
+      {
+       "text": "Pay",
+       "start": 3.246,
+       "end": 3.28
+      },
+      {
+       "text": "one",
+       "start": 3.44,
+       "end": 3.76
+      },
+      {
+       "text": "tiny",
+       "start": 3.92,
+       "end": 4.32
+      },
+      {
+       "text": "fee...",
+       "start": 4.48,
+       "end": 5.2
+      }
+     ]
+    },
+    {
+     "id": "01_hook_c02",
+     "start": 5.28,
+     "end": 6.48,
+     "text": "and it's yours.",
+     "words": [
+      {
+       "text": "and",
+       "start": 5.28,
+       "end": 5.36
+      },
+      {
+       "text": "it's",
+       "start": 5.44,
+       "end": 5.6
+      },
+      {
+       "text": "yours.",
+       "start": 5.68,
+       "end": 6.48
+      }
+     ]
+    }
+   ],
+   "talkEnv": [
+    0.118,
+    1.0,
+    0.472,
+    1.0,
+    0.994,
+    0.927,
+    0.999,
+    0.844,
+    0.63,
+    0.648,
+    1.0,
+    0.921,
+    0.439,
+    1.0,
+    0.659,
+    0.277,
+    0.346,
+    0.273,
+    0.202,
+    0.119,
+    0.073,
+    0.075,
+    0.634,
+    0.789,
+    0.892,
+    0.739,
+    0.549,
+    0.771,
+    0.706,
+    0.512,
+    0.527,
+    0.364,
+    0.424,
+    0.364,
+    0.787,
+    0.741,
+    0.723,
+    0.536,
+    0.396,
+    0.428,
+    0.971,
+    0.539,
+    0.484,
+    0.624,
+    0.555,
+    0.095,
+    0.074,
+    0.093,
+    0.536,
+    0.715,
+    0.756,
+    0.583,
+    0.794,
+    0.827,
+    0.531,
+    0.363,
+    0.23,
+    0.211,
+    0.354,
+    0.441,
+    0.265,
+    0.061
+   ],
+   "timingMethod": "elevenlabs-character-alignment",
+   "chars": [
+    {
+     "ch": "Y",
+     "start": 1.2,
+     "end": 1.35
+    },
+    {
+     "ch": "o",
+     "start": 1.35,
+     "end": 1.38
+    },
+    {
+     "ch": "u",
+     "start": 1.38,
+     "end": 1.41
+    },
+    {
+     "ch": "r",
+     "start": 1.41,
+     "end": 1.44
+    },
+    {
+     "ch": " ",
+     "start": 6.48,
+     "end": 6.48
+    },
+    {
+     "ch": "p",
+     "start": 1.68,
+     "end": 1.72
+    },
+    {
+     "ch": "a",
+     "start": 1.72,
+     "end": 1.76
+    },
+    {
+     "ch": "r",
+     "start": 1.76,
+     "end": 1.8
+    },
+    {
+     "ch": "c",
+     "start": 1.8,
+     "end": 1.84
+    },
+    {
+     "ch": "e",
+     "start": 1.84,
+     "end": 1.88
+    },
+    {
+     "ch": "l",
+     "start": 1.88,
+     "end": 1.92
+    },
+    {
+     "ch": " ",
+     "start": 6.48,
+     "end": 6.48
+    },
+    {
+     "ch": "i",
+     "start": 2.0,
+     "end": 2.04
+    },
+    {
+     "ch": "s",
+     "start": 2.04,
+     "end": 2.08
+    },
+    {
+     "ch": " ",
+     "start": 6.48,
+     "end": 6.48
+    },
+    {
+     "ch": "s",
+     "start": 2.2,
+     "end": 2.26
+    },
+    {
+     "ch": "t",
+     "start": 2.26,
+     "end": 2.32
+    },
+    {
+     "ch": "u",
+     "start": 2.32,
+     "end": 2.427
+    },
+    {
+     "ch": "c",
+     "start": 2.427,
+     "end": 2.533
+    },
+    {
+     "ch": "k",
+     "start": 2.533,
+     "end": 2.64
+    },
+    {
+     "ch": ".",
+     "start": 2.64,
+     "end": 2.8
+    },
+    {
+     "ch": " ",
+     "start": 6.48,
+     "end": 6.48
+    },
+    {
+     "ch": "P",
+     "start": 3.246,
+     "end": 3.257
+    },
+    {
+     "ch": "a",
+     "start": 3.257,
+     "end": 3.269
+    },
+    {
+     "ch": "y",
+     "start": 3.269,
+     "end": 3.28
+    },
+    {
+     "ch": " ",
+     "start": 6.48,
+     "end": 6.48
+    },
+    {
+     "ch": "o",
+     "start": 3.44,
+     "end": 3.547
+    },
+    {
+     "ch": "n",
+     "start": 3.547,
+     "end": 3.653
+    },
+    {
+     "ch": "e",
+     "start": 3.653,
+     "end": 3.76
+    },
+    {
+     "ch": " ",
+     "start": 6.48,
+     "end": 6.48
+    },
+    {
+     "ch": "t",
+     "start": 3.92,
+     "end": 4.02
+    },
+    {
+     "ch": "i",
+     "start": 4.02,
+     "end": 4.12
+    },
+    {
+     "ch": "n",
+     "start": 4.12,
+     "end": 4.22
+    },
+    {
+     "ch": "y",
+     "start": 4.22,
+     "end": 4.32
+    },
+    {
+     "ch": " ",
+     "start": 6.48,
+     "end": 6.48
+    },
+    {
+     "ch": "f",
+     "start": 4.48,
+     "end": 4.613
+    },
+    {
+     "ch": "e",
+     "start": 4.613,
+     "end": 4.747
+    },
+    {
+     "ch": "e",
+     "start": 4.747,
+     "end": 4.88
+    },
+    {
+     "ch": ".",
+     "start": 4.88,
+     "end": 4.987
+    },
+    {
+     "ch": ".",
+     "start": 4.987,
+     "end": 5.093
+    },
+    {
+     "ch": ".",
+     "start": 5.093,
+     "end": 5.2
+    },
+    {
+     "ch": " ",
+     "start": 6.48,
+     "end": 6.48
+    },
+    {
+     "ch": "a",
+     "start": 5.28,
+     "end": 5.307
+    },
+    {
+     "ch": "n",
+     "start": 5.307,
+     "end": 5.333
+    },
+    {
+     "ch": "d",
+     "start": 5.333,
+     "end": 5.36
+    },
+    {
+     "ch": " ",
+     "start": 6.48,
+     "end": 6.48
+    },
+    {
+     "ch": "i",
+     "start": 5.44,
+     "end": 5.48
+    },
+    {
+     "ch": "t",
+     "start": 5.48,
+     "end": 5.52
+    },
+    {
+     "ch": "'",
+     "start": 5.52,
+     "end": 5.56
+    },
+    {
+     "ch": "s",
+     "start": 5.56,
+     "end": 5.6
+    },
+    {
+     "ch": " ",
+     "start": 6.48,
+     "end": 6.48
+    },
+    {
+     "ch": "y",
+     "start": 5.68,
+     "end": 5.92
+    },
+    {
+     "ch": "o",
+     "start": 5.92,
+     "end": 5.98
+    },
+    {
+     "ch": "u",
+     "start": 5.98,
+     "end": 6.04
+    },
+    {
+     "ch": "r",
+     "start": 6.04,
+     "end": 6.1
+    },
+    {
+     "ch": "s",
+     "start": 6.1,
+     "end": 6.16
+    },
+    {
+     "ch": ".",
+     "start": 6.16,
+     "end": 6.48
+    }
+   ]
+  },
+  {
+   "id": "02_chase",
+   "sceneId": "s2_chase",
+   "speaker": "narrator",
+   "text": "Nora IS waiting for shoes. So when the text lands, it feels perfectly timed. How did they know? They didn't.",
+   "start": 8.8,
+   "end": 16.32,
+   "dur": 7.52,
+   "words": [
+    {
+     "text": "Nora",
+     "start": 8.8,
+     "end": 9.12
+    },
+    {
+     "text": "IS",
+     "start": 9.2,
+     "end": 9.36
+    },
+    {
+     "text": "waiting",
+     "start": 9.44,
+     "end": 9.68
+    },
+    {
+     "text": "for",
+     "start": 9.76,
+     "end": 9.84
+    },
+    {
+     "text": "shoes.",
+     "start": 9.92,
+     "end": 10.6
+    },
+    {
+     "text": "So",
+     "start": 10.8,
+     "end": 10.88
+    },
+    {
+     "text": "when",
+     "start": 10.96,
+     "end": 11.04
+    },
+    {
+     "text": "the",
+     "start": 11.08,
+     "end": 11.12
+    },
+    {
+     "text": "text",
+     "start": 11.2,
+     "end": 11.44
+    },
+    {
+     "text": "lands,",
+     "start": 11.52,
+     "end": 12.0
+    },
+    {
+     "text": "it",
+     "start": 12.08,
+     "end": 12.16
+    },
+    {
+     "text": "feels",
+     "start": 12.2,
+     "end": 12.4
+    },
+    {
+     "text": "perfectly",
+     "start": 12.56,
+     "end": 13.04
+    },
+    {
+     "text": "timed.",
+     "start": 13.12,
+     "end": 13.68
+    },
+    {
+     "text": "How",
+     "start": 14.16,
+     "end": 14.24
+    },
+    {
+     "text": "did",
+     "start": 14.32,
+     "end": 14.4
+    },
+    {
+     "text": "they",
+     "start": 14.48,
+     "end": 14.56
+    },
+    {
+     "text": "know?",
+     "start": 14.64,
+     "end": 15.24
+    },
+    {
+     "text": "They",
+     "start": 15.52,
+     "end": 15.68
+    },
+    {
+     "text": "didn't.",
+     "start": 15.8,
+     "end": 16.4
+    }
+   ],
+   "cues": [
+    {
+     "id": "02_chase_c01",
+     "start": 8.8,
+     "end": 10.6,
+     "text": "Nora IS waiting for shoes.",
+     "words": [
+      {
+       "text": "Nora",
+       "start": 8.8,
+       "end": 9.12
+      },
+      {
+       "text": "IS",
+       "start": 9.2,
+       "end": 9.36
+      },
+      {
+       "text": "waiting",
+       "start": 9.44,
+       "end": 9.68
+      },
+      {
+       "text": "for",
+       "start": 9.76,
+       "end": 9.84
+      },
+      {
+       "text": "shoes.",
+       "start": 9.92,
+       "end": 10.6
+      }
+     ]
+    },
+    {
+     "id": "02_chase_c02",
+     "start": 10.8,
+     "end": 13.68,
+     "text": "So when the text lands, it feels perfectly timed.",
+     "words": [
+      {
+       "text": "So",
+       "start": 10.8,
+       "end": 10.88
+      },
+      {
+       "text": "when",
+       "start": 10.96,
+       "end": 11.04
+      },
+      {
+       "text": "the",
+       "start": 11.08,
+       "end": 11.12
+      },
+      {
+       "text": "text",
+       "start": 11.2,
+       "end": 11.44
+      },
+      {
+       "text": "lands,",
+       "start": 11.52,
+       "end": 12.0
+      },
+      {
+       "text": "it",
+       "start": 12.08,
+       "end": 12.16
+      },
+      {
+       "text": "feels",
+       "start": 12.2,
+       "end": 12.4
+      },
+      {
+       "text": "perfectly",
+       "start": 12.56,
+       "end": 13.04
+      },
+      {
+       "text": "timed.",
+       "start": 13.12,
+       "end": 13.68
+      }
+     ]
+    },
+    {
+     "id": "02_chase_c03",
+     "start": 14.16,
+     "end": 16.4,
+     "text": "How did they know? They didn't.",
+     "words": [
+      {
+       "text": "How",
+       "start": 14.16,
+       "end": 14.24
+      },
+      {
+       "text": "did",
+       "start": 14.32,
+       "end": 14.4
+      },
+      {
+       "text": "they",
+       "start": 14.48,
+       "end": 14.56
+      },
+      {
+       "text": "know?",
+       "start": 14.64,
+       "end": 15.24
+      },
+      {
+       "text": "They",
+       "start": 15.52,
+       "end": 15.68
+      },
+      {
+       "text": "didn't.",
+       "start": 15.8,
+       "end": 16.4
+      }
+     ]
+    }
+   ],
+   "talkEnv": [
+    0.705,
+    1.0,
+    0.974,
+    0.751,
+    0.681,
+    0.573,
+    0.666,
+    0.594,
+    0.901,
+    0.839,
+    0.661,
+    0.289,
+    0.594,
+    0.734,
+    0.592,
+    0.699,
+    0.457,
+    0.248,
+    0.332,
+    0.264,
+    0.068,
+    0.047,
+    0.049,
+    0.643,
+    1.0,
+    1.0,
+    1.0,
+    0.964,
+    0.514,
+    0.781,
+    0.63,
+    0.531,
+    0.633,
+    0.829,
+    1.0,
+    0.673,
+    0.535,
+    0.472,
+    0.157,
+    0.507,
+    0.404,
+    0.688,
+    0.666,
+    0.408,
+    0.081,
+    0.903,
+    0.605,
+    0.558,
+    0.626,
+    0.453,
+    0.734,
+    0.484,
+    0.465,
+    0.461,
+    0.386,
+    0.531,
+    0.227,
+    0.205,
+    0.064,
+    0.08,
+    0.07,
+    0.059,
+    0.046,
+    0.213,
+    0.649,
+    0.789,
+    0.659,
+    0.462,
+    0.749,
+    0.729,
+    0.744,
+    0.476,
+    0.528,
+    0.283,
+    0.124,
+    0.055,
+    0.048,
+    0.042,
+    0.043,
+    0.075,
+    0.403,
+    0.639,
+    0.393,
+    0.899,
+    0.699,
+    0.61,
+    0.232,
+    0.281,
+    0.213,
+    0.032
+   ],
+   "timingMethod": "elevenlabs-character-alignment",
+   "chars": [
+    {
+     "ch": "N",
+     "start": 8.8,
+     "end": 8.88
+    },
+    {
+     "ch": "o",
+     "start": 8.88,
+     "end": 8.96
+    },
+    {
+     "ch": "r",
+     "start": 8.96,
+     "end": 9.04
+    },
+    {
+     "ch": "a",
+     "start": 9.04,
+     "end": 9.12
+    },
+    {
+     "ch": " ",
+     "start": 16.4,
+     "end": 16.4
+    },
+    {
+     "ch": "I",
+     "start": 9.2,
+     "end": 9.28
+    },
+    {
+     "ch": "S",
+     "start": 9.28,
+     "end": 9.36
+    },
+    {
+     "ch": " ",
+     "start": 16.4,
+     "end": 16.4
+    },
+    {
+     "ch": "w",
+     "start": 9.44,
+     "end": 9.474
+    },
+    {
+     "ch": "a",
+     "start": 9.474,
+     "end": 9.509
+    },
+    {
+     "ch": "i",
+     "start": 9.509,
+     "end": 9.543
+    },
+    {
+     "ch": "t",
+     "start": 9.543,
+     "end": 9.577
+    },
+    {
+     "ch": "i",
+     "start": 9.577,
+     "end": 9.611
+    },
+    {
+     "ch": "n",
+     "start": 9.611,
+     "end": 9.646
+    },
+    {
+     "ch": "g",
+     "start": 9.646,
+     "end": 9.68
+    },
+    {
+     "ch": " ",
+     "start": 16.4,
+     "end": 16.4
+    },
+    {
+     "ch": "f",
+     "start": 9.76,
+     "end": 9.787
+    },
+    {
+     "ch": "o",
+     "start": 9.787,
+     "end": 9.813
+    },
+    {
+     "ch": "r",
+     "start": 9.813,
+     "end": 9.84
+    },
+    {
+     "ch": " ",
+     "start": 16.4,
+     "end": 16.4
+    },
+    {
+     "ch": "s",
+     "start": 9.92,
+     "end": 9.96
+    },
+    {
+     "ch": "h",
+     "start": 9.96,
+     "end": 10.0
+    },
+    {
+     "ch": "o",
+     "start": 10.0,
+     "end": 10.133
+    },
+    {
+     "ch": "e",
+     "start": 10.133,
+     "end": 10.267
+    },
+    {
+     "ch": "s",
+     "start": 10.267,
+     "end": 10.4
+    },
+    {
+     "ch": ".",
+     "start": 10.4,
+     "end": 10.6
+    },
+    {
+     "ch": " ",
+     "start": 16.4,
+     "end": 16.4
+    },
+    {
+     "ch": "S",
+     "start": 10.8,
+     "end": 10.84
+    },
+    {
+     "ch": "o",
+     "start": 10.84,
+     "end": 10.88
+    },
+    {
+     "ch": " ",
+     "start": 16.4,
+     "end": 16.4
+    },
+    {
+     "ch": "w",
+     "start": 10.96,
+     "end": 10.98
+    },
+    {
+     "ch": "h",
+     "start": 10.98,
+     "end": 11.0
+    },
+    {
+     "ch": "e",
+     "start": 11.0,
+     "end": 11.02
+    },
+    {
+     "ch": "n",
+     "start": 11.02,
+     "end": 11.04
+    },
+    {
+     "ch": " ",
+     "start": 16.4,
+     "end": 16.4
+    },
+    {
+     "ch": "t",
+     "start": 11.08,
+     "end": 11.093
+    },
+    {
+     "ch": "h",
+     "start": 11.093,
+     "end": 11.107
+    },
+    {
+     "ch": "e",
+     "start": 11.107,
+     "end": 11.12
+    },
+    {
+     "ch": " ",
+     "start": 16.4,
+     "end": 16.4
+    },
+    {
+     "ch": "t",
+     "start": 11.2,
+     "end": 11.26
+    },
+    {
+     "ch": "e",
+     "start": 11.26,
+     "end": 11.32
+    },
+    {
+     "ch": "x",
+     "start": 11.32,
+     "end": 11.38
+    },
+    {
+     "ch": "t",
+     "start": 11.38,
+     "end": 11.44
+    },
+    {
+     "ch": " ",
+     "start": 16.4,
+     "end": 16.4
+    },
+    {
+     "ch": "l",
+     "start": 11.52,
+     "end": 11.6
+    },
+    {
+     "ch": "a",
+     "start": 11.6,
+     "end": 11.68
+    },
+    {
+     "ch": "n",
+     "start": 11.68,
+     "end": 11.76
+    },
+    {
+     "ch": "d",
+     "start": 11.76,
+     "end": 11.84
+    },
+    {
+     "ch": "s",
+     "start": 11.84,
+     "end": 11.92
+    },
+    {
+     "ch": ",",
+     "start": 11.92,
+     "end": 12.0
+    },
+    {
+     "ch": " ",
+     "start": 16.4,
+     "end": 16.4
+    },
+    {
+     "ch": "i",
+     "start": 12.08,
+     "end": 12.12
+    },
+    {
+     "ch": "t",
+     "start": 12.12,
+     "end": 12.16
+    },
+    {
+     "ch": " ",
+     "start": 16.4,
+     "end": 16.4
+    },
+    {
+     "ch": "f",
+     "start": 12.2,
+     "end": 12.22
+    },
+    {
+     "ch": "e",
+     "start": 12.22,
+     "end": 12.24
+    },
+    {
+     "ch": "e",
+     "start": 12.24,
+     "end": 12.293
+    },
+    {
+     "ch": "l",
+     "start": 12.293,
+     "end": 12.347
+    },
+    {
+     "ch": "s",
+     "start": 12.347,
+     "end": 12.4
+    },
+    {
+     "ch": " ",
+     "start": 16.4,
+     "end": 16.4
+    },
+    {
+     "ch": "p",
+     "start": 12.56,
+     "end": 12.617
+    },
+    {
+     "ch": "e",
+     "start": 12.617,
+     "end": 12.674
+    },
+    {
+     "ch": "r",
+     "start": 12.674,
+     "end": 12.731
+    },
+    {
+     "ch": "f",
+     "start": 12.731,
+     "end": 12.789
+    },
+    {
+     "ch": "e",
+     "start": 12.789,
+     "end": 12.846
+    },
+    {
+     "ch": "c",
+     "start": 12.846,
+     "end": 12.903
+    },
+    {
+     "ch": "t",
+     "start": 12.903,
+     "end": 12.96
+    },
+    {
+     "ch": "l",
+     "start": 12.96,
+     "end": 13.0
+    },
+    {
+     "ch": "y",
+     "start": 13.0,
+     "end": 13.04
+    },
+    {
+     "ch": " ",
+     "start": 16.4,
+     "end": 16.4
+    },
+    {
+     "ch": "t",
+     "start": 13.12,
+     "end": 13.227
+    },
+    {
+     "ch": "i",
+     "start": 13.227,
+     "end": 13.333
+    },
+    {
+     "ch": "m",
+     "start": 13.333,
+     "end": 13.44
+    },
+    {
+     "ch": "e",
+     "start": 13.44,
+     "end": 13.52
+    },
+    {
+     "ch": "d",
+     "start": 13.52,
+     "end": 13.6
+    },
+    {
+     "ch": ".",
+     "start": 13.6,
+     "end": 13.68
+    },
+    {
+     "ch": " ",
+     "start": 16.4,
+     "end": 16.4
+    },
+    {
+     "ch": "H",
+     "start": 14.16,
+     "end": 14.187
+    },
+    {
+     "ch": "o",
+     "start": 14.187,
+     "end": 14.213
+    },
+    {
+     "ch": "w",
+     "start": 14.213,
+     "end": 14.24
+    },
+    {
+     "ch": " ",
+     "start": 16.4,
+     "end": 16.4
+    },
+    {
+     "ch": "d",
+     "start": 14.32,
+     "end": 14.347
+    },
+    {
+     "ch": "i",
+     "start": 14.347,
+     "end": 14.373
+    },
+    {
+     "ch": "d",
+     "start": 14.373,
+     "end": 14.4
+    },
+    {
+     "ch": " ",
+     "start": 16.4,
+     "end": 16.4
+    },
+    {
+     "ch": "t",
+     "start": 14.48,
+     "end": 14.5
+    },
+    {
+     "ch": "h",
+     "start": 14.5,
+     "end": 14.52
+    },
+    {
+     "ch": "e",
+     "start": 14.52,
+     "end": 14.54
+    },
+    {
+     "ch": "y",
+     "start": 14.54,
+     "end": 14.56
+    },
+    {
+     "ch": " ",
+     "start": 16.4,
+     "end": 16.4
+    },
+    {
+     "ch": "k",
+     "start": 14.64,
+     "end": 14.72
+    },
+    {
+     "ch": "n",
+     "start": 14.72,
+     "end": 14.8
+    },
+    {
+     "ch": "o",
+     "start": 14.8,
+     "end": 14.88
+    },
+    {
+     "ch": "w",
+     "start": 14.88,
+     "end": 14.96
+    },
+    {
+     "ch": "?",
+     "start": 14.96,
+     "end": 15.24
+    },
+    {
+     "ch": " ",
+     "start": 16.4,
+     "end": 16.4
+    },
+    {
+     "ch": "T",
+     "start": 15.52,
+     "end": 15.56
+    },
+    {
+     "ch": "h",
+     "start": 15.56,
+     "end": 15.6
+    },
+    {
+     "ch": "e",
+     "start": 15.6,
+     "end": 15.64
+    },
+    {
+     "ch": "y",
+     "start": 15.64,
+     "end": 15.68
+    },
+    {
+     "ch": " ",
+     "start": 16.4,
+     "end": 16.4
+    },
+    {
+     "ch": "d",
+     "start": 15.8,
+     "end": 15.83
+    },
+    {
+     "ch": "i",
+     "start": 15.83,
+     "end": 15.86
+    },
+    {
+     "ch": "d",
+     "start": 15.86,
+     "end": 15.89
+    },
+    {
+     "ch": "n",
+     "start": 15.89,
+     "end": 15.92
+    },
+    {
+     "ch": "'",
+     "start": 15.92,
+     "end": 16.04
+    },
+    {
+     "ch": "t",
+     "start": 16.04,
+     "end": 16.16
+    },
+    {
+     "ch": ".",
+     "start": 16.16,
+     "end": 16.4
+    }
+   ]
+  },
+  {
+   "id": "03_chase",
+   "sceneId": "s3_chase",
+   "speaker": "narrator",
+   "text": "They send that message to thousands of people, and simply wait for someone who's expecting a box. Today, that's Nora. The link looks close enough. The fee looks small enough. Small fee... big problem. Because the page wants her card number.",
+   "start": 18.72,
+   "end": 35.36,
+   "dur": 16.64,
+   "words": [
+    {
+     "text": "They",
+     "start": 18.72,
+     "end": 18.88
+    },
+    {
+     "text": "send",
+     "start": 18.96,
+     "end": 19.12
+    },
+    {
+     "text": "that",
+     "start": 19.2,
+     "end": 19.28
+    },
+    {
+     "text": "message",
+     "start": 19.36,
+     "end": 19.68
+    },
+    {
+     "text": "to",
+     "start": 19.76,
+     "end": 20.0
+    },
+    {
+     "text": "thousands",
+     "start": 20.08,
+     "end": 20.48
+    },
+    {
+     "text": "of",
+     "start": 20.56,
+     "end": 20.64
+    },
+    {
+     "text": "people,",
+     "start": 20.72,
+     "end": 21.28
+    },
+    {
+     "text": "and",
+     "start": 21.36,
+     "end": 21.44
+    },
+    {
+     "text": "simply",
+     "start": 21.52,
+     "end": 21.76
+    },
+    {
+     "text": "wait",
+     "start": 21.92,
+     "end": 22.08
+    },
+    {
+     "text": "for",
+     "start": 22.16,
+     "end": 22.24
+    },
+    {
+     "text": "someone",
+     "start": 22.32,
+     "end": 22.56
+    },
+    {
+     "text": "who's",
+     "start": 22.6,
+     "end": 22.72
+    },
+    {
+     "text": "expecting",
+     "start": 22.8,
+     "end": 23.2
+    },
+    {
+     "text": "a",
+     "start": 23.24,
+     "end": 23.28
+    },
+    {
+     "text": "box.",
+     "start": 23.52,
+     "end": 23.96
+    },
+    {
+     "text": "Today,",
+     "start": 25.16,
+     "end": 25.76
+    },
+    {
+     "text": "that's",
+     "start": 25.84,
+     "end": 26.0
+    },
+    {
+     "text": "Nora.",
+     "start": 26.08,
+     "end": 26.48
+    },
+    {
+     "text": "The",
+     "start": 26.96,
+     "end": 27.0
+    },
+    {
+     "text": "link",
+     "start": 27.04,
+     "end": 27.28
+    },
+    {
+     "text": "looks",
+     "start": 27.44,
+     "end": 27.6
+    },
+    {
+     "text": "close",
+     "start": 27.72,
+     "end": 27.84
+    },
+    {
+     "text": "enough.",
+     "start": 27.92,
+     "end": 28.4
+    },
+    {
+     "text": "The",
+     "start": 28.72,
+     "end": 28.8
+    },
+    {
+     "text": "fee",
+     "start": 28.88,
+     "end": 29.12
+    },
+    {
+     "text": "looks",
+     "start": 29.2,
+     "end": 29.36
+    },
+    {
+     "text": "small",
+     "start": 29.48,
+     "end": 29.6
+    },
+    {
+     "text": "enough.",
+     "start": 29.68,
+     "end": 30.08
+    },
+    {
+     "text": "Small",
+     "start": 30.56,
+     "end": 30.88
+    },
+    {
+     "text": "fee...",
+     "start": 31.04,
+     "end": 32.0
+    },
+    {
+     "text": "big",
+     "start": 32.12,
+     "end": 32.24
+    },
+    {
+     "text": "problem.",
+     "start": 32.48,
+     "end": 32.8
+    },
+    {
+     "text": "Because",
+     "start": 33.2,
+     "end": 33.44
+    },
+    {
+     "text": "the",
+     "start": 33.52,
+     "end": 33.6
+    },
+    {
+     "text": "page",
+     "start": 33.8,
+     "end": 34.0
+    },
+    {
+     "text": "wants",
+     "start": 34.08,
+     "end": 34.24
+    },
+    {
+     "text": "her",
+     "start": 34.32,
+     "end": 34.4
+    },
+    {
+     "text": "card",
+     "start": 34.48,
+     "end": 34.72
+    },
+    {
+     "text": "number.",
+     "start": 34.8,
+     "end": 35.44
+    }
+   ],
+   "cues": [
+    {
+     "id": "03_chase_c01",
+     "start": 18.72,
+     "end": 21.76,
+     "text": "They send that message to thousands of people, and simply",
+     "words": [
+      {
+       "text": "They",
+       "start": 18.72,
+       "end": 18.88
+      },
+      {
+       "text": "send",
+       "start": 18.96,
+       "end": 19.12
+      },
+      {
+       "text": "that",
+       "start": 19.2,
+       "end": 19.28
+      },
+      {
+       "text": "message",
+       "start": 19.36,
+       "end": 19.68
+      },
+      {
+       "text": "to",
+       "start": 19.76,
+       "end": 20.0
+      },
+      {
+       "text": "thousands",
+       "start": 20.08,
+       "end": 20.48
+      },
+      {
+       "text": "of",
+       "start": 20.56,
+       "end": 20.64
+      },
+      {
+       "text": "people,",
+       "start": 20.72,
+       "end": 21.28
+      },
+      {
+       "text": "and",
+       "start": 21.36,
+       "end": 21.44
+      },
+      {
+       "text": "simply",
+       "start": 21.52,
+       "end": 21.76
+      }
+     ]
+    },
+    {
+     "id": "03_chase_c02",
+     "start": 21.92,
+     "end": 23.96,
+     "text": "wait for someone who's expecting a box.",
+     "words": [
+      {
+       "text": "wait",
+       "start": 21.92,
+       "end": 22.08
+      },
+      {
+       "text": "for",
+       "start": 22.16,
+       "end": 22.24
+      },
+      {
+       "text": "someone",
+       "start": 22.32,
+       "end": 22.56
+      },
+      {
+       "text": "who's",
+       "start": 22.6,
+       "end": 22.72
+      },
+      {
+       "text": "expecting",
+       "start": 22.8,
+       "end": 23.2
+      },
+      {
+       "text": "a",
+       "start": 23.24,
+       "end": 23.28
+      },
+      {
+       "text": "box.",
+       "start": 23.52,
+       "end": 23.96
+      }
+     ]
+    },
+    {
+     "id": "03_chase_c03",
+     "start": 25.16,
+     "end": 28.4,
+     "text": "Today, that's Nora. The link looks close enough.",
+     "words": [
+      {
+       "text": "Today,",
+       "start": 25.16,
+       "end": 25.76
+      },
+      {
+       "text": "that's",
+       "start": 25.84,
+       "end": 26.0
+      },
+      {
+       "text": "Nora.",
+       "start": 26.08,
+       "end": 26.48
+      },
+      {
+       "text": "The",
+       "start": 26.96,
+       "end": 27.0
+      },
+      {
+       "text": "link",
+       "start": 27.04,
+       "end": 27.28
+      },
+      {
+       "text": "looks",
+       "start": 27.44,
+       "end": 27.6
+      },
+      {
+       "text": "close",
+       "start": 27.72,
+       "end": 27.84
+      },
+      {
+       "text": "enough.",
+       "start": 27.92,
+       "end": 28.4
+      }
+     ]
+    },
+    {
+     "id": "03_chase_c04",
+     "start": 28.72,
+     "end": 30.08,
+     "text": "The fee looks small enough.",
+     "words": [
+      {
+       "text": "The",
+       "start": 28.72,
+       "end": 28.8
+      },
+      {
+       "text": "fee",
+       "start": 28.88,
+       "end": 29.12
+      },
+      {
+       "text": "looks",
+       "start": 29.2,
+       "end": 29.36
+      },
+      {
+       "text": "small",
+       "start": 29.48,
+       "end": 29.6
+      },
+      {
+       "text": "enough.",
+       "start": 29.68,
+       "end": 30.08
+      }
+     ]
+    },
+    {
+     "id": "03_chase_c05",
+     "start": 30.56,
+     "end": 34.72,
+     "text": "Small fee... big problem. Because the page wants her card",
+     "words": [
+      {
+       "text": "Small",
+       "start": 30.56,
+       "end": 30.88
+      },
+      {
+       "text": "fee...",
+       "start": 31.04,
+       "end": 32.0
+      },
+      {
+       "text": "big",
+       "start": 32.12,
+       "end": 32.24
+      },
+      {
+       "text": "problem.",
+       "start": 32.48,
+       "end": 32.8
+      },
+      {
+       "text": "Because",
+       "start": 33.2,
+       "end": 33.44
+      },
+      {
+       "text": "the",
+       "start": 33.52,
+       "end": 33.6
+      },
+      {
+       "text": "page",
+       "start": 33.8,
+       "end": 34.0
+      },
+      {
+       "text": "wants",
+       "start": 34.08,
+       "end": 34.24
+      },
+      {
+       "text": "her",
+       "start": 34.32,
+       "end": 34.4
+      },
+      {
+       "text": "card",
+       "start": 34.48,
+       "end": 34.72
+      }
+     ]
+    },
+    {
+     "id": "03_chase_c06",
+     "start": 34.8,
+     "end": 35.44,
+     "text": "number.",
+     "words": [
+      {
+       "text": "number.",
+       "start": 34.8,
+       "end": 35.44
+      }
+     ]
+    }
+   ],
+   "talkEnv": [
+    0.135,
+    1.0,
+    0.839,
+    0.885,
+    0.904,
+    0.854,
+    0.7,
+    0.737,
+    0.861,
+    0.64,
+    0.828,
+    0.618,
+    0.523,
+    0.726,
+    0.327,
+    0.271,
+    0.515,
+    0.683,
+    0.872,
+    0.934,
+    0.94,
+    0.721,
+    0.657,
+    0.285,
+    0.693,
+    0.655,
+    0.277,
+    0.382,
+    0.22,
+    0.109,
+    0.115,
+    0.443,
+    0.57,
+    0.736,
+    0.822,
+    0.361,
+    1.0,
+    0.745,
+    0.6,
+    1.0,
+    0.548,
+    0.544,
+    0.746,
+    0.641,
+    0.612,
+    0.602,
+    0.651,
+    0.687,
+    0.683,
+    0.626,
+    0.525,
+    0.571,
+    0.223,
+    0.59,
+    0.73,
+    0.834,
+    0.79,
+    0.383,
+    0.188,
+    0.547,
+    0.351,
+    0.084,
+    0.014,
+    0.009,
+    0.009,
+    0.072,
+    0.352,
+    0.442,
+    0.388,
+    0.301,
+    0.203,
+    0.161,
+    0.131,
+    0.118,
+    0.191,
+    0.485,
+    0.698,
+    1.0,
+    1.0,
+    0.882,
+    0.706,
+    0.316,
+    0.234,
+    0.152,
+    0.097,
+    0.651,
+    0.483,
+    0.627,
+    0.717,
+    0.618,
+    0.456,
+    0.373,
+    0.244,
+    0.092,
+    0.03,
+    0.009,
+    0.009,
+    0.009,
+    0.186,
+    0.811,
+    0.972,
+    0.814,
+    0.333,
+    0.884,
+    0.598,
+    0.883,
+    0.574,
+    0.371,
+    1.0,
+    0.761,
+    0.65,
+    0.499,
+    0.589,
+    0.531,
+    0.397,
+    0.383,
+    0.2,
+    0.188,
+    0.087,
+    0.099,
+    0.597,
+    0.503,
+    0.47,
+    0.947,
+    0.9,
+    0.859,
+    0.555,
+    0.825,
+    0.648,
+    0.688,
+    0.541,
+    0.47,
+    0.509,
+    0.741,
+    0.334,
+    0.319,
+    0.161,
+    0.024,
+    0.009,
+    0.009,
+    0.026,
+    0.343,
+    0.612,
+    0.611,
+    0.881,
+    0.949,
+    0.677,
+    0.432,
+    0.941,
+    1.0,
+    0.936,
+    0.809,
+    0.664,
+    0.357,
+    0.25,
+    0.167,
+    0.105,
+    0.095,
+    0.044,
+    0.398,
+    0.806,
+    0.653,
+    0.317,
+    0.741,
+    0.693,
+    0.324,
+    0.32,
+    0.291,
+    0.194,
+    0.104,
+    0.021,
+    0.009,
+    0.009,
+    0.251,
+    0.798,
+    1.0,
+    0.653,
+    0.835,
+    0.427,
+    0.999,
+    1.0,
+    1.0,
+    0.924,
+    0.597,
+    0.715,
+    0.825,
+    0.738,
+    0.55,
+    0.341,
+    0.426,
+    0.965,
+    0.901,
+    0.546,
+    0.489,
+    0.317,
+    0.397,
+    0.273,
+    0.108,
+    0.035
+   ],
+   "timingMethod": "elevenlabs-character-alignment",
+   "chars": [
+    {
+     "ch": "T",
+     "start": 18.72,
+     "end": 18.82
+    },
+    {
+     "ch": "h",
+     "start": 18.82,
+     "end": 18.84
+    },
+    {
+     "ch": "e",
+     "start": 18.84,
+     "end": 18.86
+    },
+    {
+     "ch": "y",
+     "start": 18.86,
+     "end": 18.88
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "s",
+     "start": 18.96,
+     "end": 19.0
+    },
+    {
+     "ch": "e",
+     "start": 19.0,
+     "end": 19.04
+    },
+    {
+     "ch": "n",
+     "start": 19.04,
+     "end": 19.08
+    },
+    {
+     "ch": "d",
+     "start": 19.08,
+     "end": 19.12
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "t",
+     "start": 19.2,
+     "end": 19.22
+    },
+    {
+     "ch": "h",
+     "start": 19.22,
+     "end": 19.24
+    },
+    {
+     "ch": "a",
+     "start": 19.24,
+     "end": 19.26
+    },
+    {
+     "ch": "t",
+     "start": 19.26,
+     "end": 19.28
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "m",
+     "start": 19.36,
+     "end": 19.406
+    },
+    {
+     "ch": "e",
+     "start": 19.406,
+     "end": 19.451
+    },
+    {
+     "ch": "s",
+     "start": 19.451,
+     "end": 19.497
+    },
+    {
+     "ch": "s",
+     "start": 19.497,
+     "end": 19.543
+    },
+    {
+     "ch": "a",
+     "start": 19.543,
+     "end": 19.589
+    },
+    {
+     "ch": "g",
+     "start": 19.589,
+     "end": 19.634
+    },
+    {
+     "ch": "e",
+     "start": 19.634,
+     "end": 19.68
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "t",
+     "start": 19.76,
+     "end": 19.88
+    },
+    {
+     "ch": "o",
+     "start": 19.88,
+     "end": 20.0
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "t",
+     "start": 20.08,
+     "end": 20.12
+    },
+    {
+     "ch": "h",
+     "start": 20.12,
+     "end": 20.16
+    },
+    {
+     "ch": "o",
+     "start": 20.16,
+     "end": 20.206
+    },
+    {
+     "ch": "u",
+     "start": 20.206,
+     "end": 20.251
+    },
+    {
+     "ch": "s",
+     "start": 20.251,
+     "end": 20.297
+    },
+    {
+     "ch": "a",
+     "start": 20.297,
+     "end": 20.343
+    },
+    {
+     "ch": "n",
+     "start": 20.343,
+     "end": 20.389
+    },
+    {
+     "ch": "d",
+     "start": 20.389,
+     "end": 20.434
+    },
+    {
+     "ch": "s",
+     "start": 20.434,
+     "end": 20.48
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "o",
+     "start": 20.56,
+     "end": 20.6
+    },
+    {
+     "ch": "f",
+     "start": 20.6,
+     "end": 20.64
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "p",
+     "start": 20.72,
+     "end": 20.773
+    },
+    {
+     "ch": "e",
+     "start": 20.773,
+     "end": 20.827
+    },
+    {
+     "ch": "o",
+     "start": 20.827,
+     "end": 20.88
+    },
+    {
+     "ch": "p",
+     "start": 20.88,
+     "end": 20.933
+    },
+    {
+     "ch": "l",
+     "start": 20.933,
+     "end": 20.987
+    },
+    {
+     "ch": "e",
+     "start": 20.987,
+     "end": 21.04
+    },
+    {
+     "ch": ",",
+     "start": 21.04,
+     "end": 21.28
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "a",
+     "start": 21.36,
+     "end": 21.387
+    },
+    {
+     "ch": "n",
+     "start": 21.387,
+     "end": 21.413
+    },
+    {
+     "ch": "d",
+     "start": 21.413,
+     "end": 21.44
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "s",
+     "start": 21.52,
+     "end": 21.547
+    },
+    {
+     "ch": "i",
+     "start": 21.547,
+     "end": 21.573
+    },
+    {
+     "ch": "m",
+     "start": 21.573,
+     "end": 21.6
+    },
+    {
+     "ch": "p",
+     "start": 21.6,
+     "end": 21.653
+    },
+    {
+     "ch": "l",
+     "start": 21.653,
+     "end": 21.707
+    },
+    {
+     "ch": "y",
+     "start": 21.707,
+     "end": 21.76
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "w",
+     "start": 21.92,
+     "end": 21.96
+    },
+    {
+     "ch": "a",
+     "start": 21.96,
+     "end": 22.0
+    },
+    {
+     "ch": "i",
+     "start": 22.0,
+     "end": 22.04
+    },
+    {
+     "ch": "t",
+     "start": 22.04,
+     "end": 22.08
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "f",
+     "start": 22.16,
+     "end": 22.187
+    },
+    {
+     "ch": "o",
+     "start": 22.187,
+     "end": 22.213
+    },
+    {
+     "ch": "r",
+     "start": 22.213,
+     "end": 22.24
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "s",
+     "start": 22.32,
+     "end": 22.354
+    },
+    {
+     "ch": "o",
+     "start": 22.354,
+     "end": 22.389
+    },
+    {
+     "ch": "m",
+     "start": 22.389,
+     "end": 22.423
+    },
+    {
+     "ch": "e",
+     "start": 22.423,
+     "end": 22.457
+    },
+    {
+     "ch": "o",
+     "start": 22.457,
+     "end": 22.491
+    },
+    {
+     "ch": "n",
+     "start": 22.491,
+     "end": 22.526
+    },
+    {
+     "ch": "e",
+     "start": 22.526,
+     "end": 22.56
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "w",
+     "start": 22.6,
+     "end": 22.613
+    },
+    {
+     "ch": "h",
+     "start": 22.613,
+     "end": 22.627
+    },
+    {
+     "ch": "o",
+     "start": 22.627,
+     "end": 22.64
+    },
+    {
+     "ch": "'",
+     "start": 22.64,
+     "end": 22.68
+    },
+    {
+     "ch": "s",
+     "start": 22.68,
+     "end": 22.72
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "e",
+     "start": 22.8,
+     "end": 22.853
+    },
+    {
+     "ch": "x",
+     "start": 22.853,
+     "end": 22.907
+    },
+    {
+     "ch": "p",
+     "start": 22.907,
+     "end": 22.96
+    },
+    {
+     "ch": "e",
+     "start": 22.96,
+     "end": 23.013
+    },
+    {
+     "ch": "c",
+     "start": 23.013,
+     "end": 23.067
+    },
+    {
+     "ch": "t",
+     "start": 23.067,
+     "end": 23.12
+    },
+    {
+     "ch": "i",
+     "start": 23.12,
+     "end": 23.147
+    },
+    {
+     "ch": "n",
+     "start": 23.147,
+     "end": 23.173
+    },
+    {
+     "ch": "g",
+     "start": 23.173,
+     "end": 23.2
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "a",
+     "start": 23.24,
+     "end": 23.28
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "b",
+     "start": 23.52,
+     "end": 23.6
+    },
+    {
+     "ch": "o",
+     "start": 23.6,
+     "end": 23.68
+    },
+    {
+     "ch": "x",
+     "start": 23.68,
+     "end": 23.76
+    },
+    {
+     "ch": ".",
+     "start": 23.76,
+     "end": 23.96
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "T",
+     "start": 25.16,
+     "end": 25.2
+    },
+    {
+     "ch": "o",
+     "start": 25.2,
+     "end": 25.24
+    },
+    {
+     "ch": "d",
+     "start": 25.24,
+     "end": 25.28
+    },
+    {
+     "ch": "a",
+     "start": 25.28,
+     "end": 25.32
+    },
+    {
+     "ch": "y",
+     "start": 25.32,
+     "end": 25.36
+    },
+    {
+     "ch": ",",
+     "start": 25.36,
+     "end": 25.76
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "t",
+     "start": 25.84,
+     "end": 25.86
+    },
+    {
+     "ch": "h",
+     "start": 25.86,
+     "end": 25.88
+    },
+    {
+     "ch": "a",
+     "start": 25.88,
+     "end": 25.9
+    },
+    {
+     "ch": "t",
+     "start": 25.9,
+     "end": 25.92
+    },
+    {
+     "ch": "'",
+     "start": 25.92,
+     "end": 25.96
+    },
+    {
+     "ch": "s",
+     "start": 25.96,
+     "end": 26.0
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "N",
+     "start": 26.08,
+     "end": 26.16
+    },
+    {
+     "ch": "o",
+     "start": 26.16,
+     "end": 26.24
+    },
+    {
+     "ch": "r",
+     "start": 26.24,
+     "end": 26.32
+    },
+    {
+     "ch": "a",
+     "start": 26.32,
+     "end": 26.4
+    },
+    {
+     "ch": ".",
+     "start": 26.4,
+     "end": 26.48
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "T",
+     "start": 26.96,
+     "end": 26.973
+    },
+    {
+     "ch": "h",
+     "start": 26.973,
+     "end": 26.987
+    },
+    {
+     "ch": "e",
+     "start": 26.987,
+     "end": 27.0
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "l",
+     "start": 27.04,
+     "end": 27.1
+    },
+    {
+     "ch": "i",
+     "start": 27.1,
+     "end": 27.16
+    },
+    {
+     "ch": "n",
+     "start": 27.16,
+     "end": 27.22
+    },
+    {
+     "ch": "k",
+     "start": 27.22,
+     "end": 27.28
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "l",
+     "start": 27.44,
+     "end": 27.472
+    },
+    {
+     "ch": "o",
+     "start": 27.472,
+     "end": 27.504
+    },
+    {
+     "ch": "o",
+     "start": 27.504,
+     "end": 27.536
+    },
+    {
+     "ch": "k",
+     "start": 27.536,
+     "end": 27.568
+    },
+    {
+     "ch": "s",
+     "start": 27.568,
+     "end": 27.6
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "c",
+     "start": 27.72,
+     "end": 27.744
+    },
+    {
+     "ch": "l",
+     "start": 27.744,
+     "end": 27.768
+    },
+    {
+     "ch": "o",
+     "start": 27.768,
+     "end": 27.792
+    },
+    {
+     "ch": "s",
+     "start": 27.792,
+     "end": 27.816
+    },
+    {
+     "ch": "e",
+     "start": 27.816,
+     "end": 27.84
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "e",
+     "start": 27.92,
+     "end": 28.0
+    },
+    {
+     "ch": "n",
+     "start": 28.0,
+     "end": 28.08
+    },
+    {
+     "ch": "o",
+     "start": 28.08,
+     "end": 28.14
+    },
+    {
+     "ch": "u",
+     "start": 28.14,
+     "end": 28.2
+    },
+    {
+     "ch": "g",
+     "start": 28.2,
+     "end": 28.26
+    },
+    {
+     "ch": "h",
+     "start": 28.26,
+     "end": 28.32
+    },
+    {
+     "ch": ".",
+     "start": 28.32,
+     "end": 28.4
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "T",
+     "start": 28.72,
+     "end": 28.747
+    },
+    {
+     "ch": "h",
+     "start": 28.747,
+     "end": 28.773
+    },
+    {
+     "ch": "e",
+     "start": 28.773,
+     "end": 28.8
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "f",
+     "start": 28.88,
+     "end": 28.96
+    },
+    {
+     "ch": "e",
+     "start": 28.96,
+     "end": 29.04
+    },
+    {
+     "ch": "e",
+     "start": 29.04,
+     "end": 29.12
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "l",
+     "start": 29.2,
+     "end": 29.232
+    },
+    {
+     "ch": "o",
+     "start": 29.232,
+     "end": 29.264
+    },
+    {
+     "ch": "o",
+     "start": 29.264,
+     "end": 29.296
+    },
+    {
+     "ch": "k",
+     "start": 29.296,
+     "end": 29.328
+    },
+    {
+     "ch": "s",
+     "start": 29.328,
+     "end": 29.36
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "s",
+     "start": 29.48,
+     "end": 29.504
+    },
+    {
+     "ch": "m",
+     "start": 29.504,
+     "end": 29.528
+    },
+    {
+     "ch": "a",
+     "start": 29.528,
+     "end": 29.552
+    },
+    {
+     "ch": "l",
+     "start": 29.552,
+     "end": 29.576
+    },
+    {
+     "ch": "l",
+     "start": 29.576,
+     "end": 29.6
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "e",
+     "start": 29.68,
+     "end": 29.72
+    },
+    {
+     "ch": "n",
+     "start": 29.72,
+     "end": 29.76
+    },
+    {
+     "ch": "o",
+     "start": 29.76,
+     "end": 29.82
+    },
+    {
+     "ch": "u",
+     "start": 29.82,
+     "end": 29.88
+    },
+    {
+     "ch": "g",
+     "start": 29.88,
+     "end": 29.94
+    },
+    {
+     "ch": "h",
+     "start": 29.94,
+     "end": 30.0
+    },
+    {
+     "ch": ".",
+     "start": 30.0,
+     "end": 30.08
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "S",
+     "start": 30.56,
+     "end": 30.624
+    },
+    {
+     "ch": "m",
+     "start": 30.624,
+     "end": 30.688
+    },
+    {
+     "ch": "a",
+     "start": 30.688,
+     "end": 30.752
+    },
+    {
+     "ch": "l",
+     "start": 30.752,
+     "end": 30.816
+    },
+    {
+     "ch": "l",
+     "start": 30.816,
+     "end": 30.88
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "f",
+     "start": 31.04,
+     "end": 31.173
+    },
+    {
+     "ch": "e",
+     "start": 31.173,
+     "end": 31.307
+    },
+    {
+     "ch": "e",
+     "start": 31.307,
+     "end": 31.44
+    },
+    {
+     "ch": ".",
+     "start": 31.44,
+     "end": 31.627
+    },
+    {
+     "ch": ".",
+     "start": 31.627,
+     "end": 31.813
+    },
+    {
+     "ch": ".",
+     "start": 31.813,
+     "end": 32.0
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "b",
+     "start": 32.12,
+     "end": 32.16
+    },
+    {
+     "ch": "i",
+     "start": 32.16,
+     "end": 32.2
+    },
+    {
+     "ch": "g",
+     "start": 32.2,
+     "end": 32.24
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "p",
+     "start": 32.48,
+     "end": 32.514
+    },
+    {
+     "ch": "r",
+     "start": 32.514,
+     "end": 32.549
+    },
+    {
+     "ch": "o",
+     "start": 32.549,
+     "end": 32.583
+    },
+    {
+     "ch": "b",
+     "start": 32.583,
+     "end": 32.617
+    },
+    {
+     "ch": "l",
+     "start": 32.617,
+     "end": 32.651
+    },
+    {
+     "ch": "e",
+     "start": 32.651,
+     "end": 32.686
+    },
+    {
+     "ch": "m",
+     "start": 32.686,
+     "end": 32.72
+    },
+    {
+     "ch": ".",
+     "start": 32.72,
+     "end": 32.8
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "B",
+     "start": 33.2,
+     "end": 33.234
+    },
+    {
+     "ch": "e",
+     "start": 33.234,
+     "end": 33.269
+    },
+    {
+     "ch": "c",
+     "start": 33.269,
+     "end": 33.303
+    },
+    {
+     "ch": "a",
+     "start": 33.303,
+     "end": 33.337
+    },
+    {
+     "ch": "u",
+     "start": 33.337,
+     "end": 33.371
+    },
+    {
+     "ch": "s",
+     "start": 33.371,
+     "end": 33.406
+    },
+    {
+     "ch": "e",
+     "start": 33.406,
+     "end": 33.44
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "t",
+     "start": 33.52,
+     "end": 33.547
+    },
+    {
+     "ch": "h",
+     "start": 33.547,
+     "end": 33.573
+    },
+    {
+     "ch": "e",
+     "start": 33.573,
+     "end": 33.6
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "p",
+     "start": 33.8,
+     "end": 33.85
+    },
+    {
+     "ch": "a",
+     "start": 33.85,
+     "end": 33.9
+    },
+    {
+     "ch": "g",
+     "start": 33.9,
+     "end": 33.95
+    },
+    {
+     "ch": "e",
+     "start": 33.95,
+     "end": 34.0
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "w",
+     "start": 34.08,
+     "end": 34.16
+    },
+    {
+     "ch": "a",
+     "start": 34.16,
+     "end": 34.18
+    },
+    {
+     "ch": "n",
+     "start": 34.18,
+     "end": 34.2
+    },
+    {
+     "ch": "t",
+     "start": 34.2,
+     "end": 34.22
+    },
+    {
+     "ch": "s",
+     "start": 34.22,
+     "end": 34.24
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "h",
+     "start": 34.32,
+     "end": 34.347
+    },
+    {
+     "ch": "e",
+     "start": 34.347,
+     "end": 34.373
+    },
+    {
+     "ch": "r",
+     "start": 34.373,
+     "end": 34.4
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "c",
+     "start": 34.48,
+     "end": 34.54
+    },
+    {
+     "ch": "a",
+     "start": 34.54,
+     "end": 34.6
+    },
+    {
+     "ch": "r",
+     "start": 34.6,
+     "end": 34.66
+    },
+    {
+     "ch": "d",
+     "start": 34.66,
+     "end": 34.72
+    },
+    {
+     "ch": " ",
+     "start": 35.44,
+     "end": 35.44
+    },
+    {
+     "ch": "n",
+     "start": 34.8,
+     "end": 34.84
+    },
+    {
+     "ch": "u",
+     "start": 34.84,
+     "end": 34.88
+    },
+    {
+     "ch": "m",
+     "start": 34.88,
+     "end": 34.92
+    },
+    {
+     "ch": "b",
+     "start": 34.92,
+     "end": 34.96
+    },
+    {
+     "ch": "e",
+     "start": 34.96,
+     "end": 35.0
+    },
+    {
+     "ch": "r",
+     "start": 35.0,
+     "end": 35.04
+    },
+    {
+     "ch": ".",
+     "start": 35.04,
+     "end": 35.44
+    }
+   ]
+  },
+  {
+   "id": "04_tell",
+   "sceneId": "s4_tell",
+   "speaker": "narrator",
+   "text": "Pause right there. A surprise text, a little bit of panic, and a link asking you to pay. That's the whole costume.",
+   "start": 37.76,
+   "end": 45.36,
+   "dur": 7.6,
+   "words": [
+    {
+     "text": "Pause",
+     "start": 37.76,
+     "end": 38.08
+    },
+    {
+     "text": "right",
+     "start": 38.2,
+     "end": 38.32
+    },
+    {
+     "text": "there.",
+     "start": 38.44,
+     "end": 38.64
+    },
+    {
+     "text": "A",
+     "start": 39.04,
+     "end": 39.12
+    },
+    {
+     "text": "surprise",
+     "start": 39.24,
+     "end": 39.6
+    },
+    {
+     "text": "text,",
+     "start": 39.68,
+     "end": 40.4
+    },
+    {
+     "text": "a",
+     "start": 40.44,
+     "end": 40.48
+    },
+    {
+     "text": "little",
+     "start": 40.64,
+     "end": 40.8
+    },
+    {
+     "text": "bit",
+     "start": 40.84,
+     "end": 40.88
+    },
+    {
+     "text": "of",
+     "start": 40.96,
+     "end": 41.04
+    },
+    {
+     "text": "panic,",
+     "start": 41.12,
+     "end": 41.68
+    },
+    {
+     "text": "and",
+     "start": 41.8,
+     "end": 41.92
+    },
+    {
+     "text": "a",
+     "start": 42.0,
+     "end": 42.08
+    },
+    {
+     "text": "link",
+     "start": 42.16,
+     "end": 42.4
+    },
+    {
+     "text": "asking",
+     "start": 42.48,
+     "end": 42.8
+    },
+    {
+     "text": "you",
+     "start": 42.88,
+     "end": 42.96
+    },
+    {
+     "text": "to",
+     "start": 43.0,
+     "end": 43.04
+    },
+    {
+     "text": "pay.",
+     "start": 43.12,
+     "end": 43.44
+    },
+    {
+     "text": "That's",
+     "start": 43.92,
+     "end": 44.16
+    },
+    {
+     "text": "the",
+     "start": 44.24,
+     "end": 44.32
+    },
+    {
+     "text": "whole",
+     "start": 44.44,
+     "end": 44.56
+    },
+    {
+     "text": "costume.",
+     "start": 44.64,
+     "end": 45.44
+    }
+   ],
+   "cues": [
+    {
+     "id": "04_tell_c01",
+     "start": 37.76,
+     "end": 41.04,
+     "text": "Pause right there. A surprise text, a little bit of",
+     "words": [
+      {
+       "text": "Pause",
+       "start": 37.76,
+       "end": 38.08
+      },
+      {
+       "text": "right",
+       "start": 38.2,
+       "end": 38.32
+      },
+      {
+       "text": "there.",
+       "start": 38.44,
+       "end": 38.64
+      },
+      {
+       "text": "A",
+       "start": 39.04,
+       "end": 39.12
+      },
+      {
+       "text": "surprise",
+       "start": 39.24,
+       "end": 39.6
+      },
+      {
+       "text": "text,",
+       "start": 39.68,
+       "end": 40.4
+      },
+      {
+       "text": "a",
+       "start": 40.44,
+       "end": 40.48
+      },
+      {
+       "text": "little",
+       "start": 40.64,
+       "end": 40.8
+      },
+      {
+       "text": "bit",
+       "start": 40.84,
+       "end": 40.88
+      },
+      {
+       "text": "of",
+       "start": 40.96,
+       "end": 41.04
+      }
+     ]
+    },
+    {
+     "id": "04_tell_c02",
+     "start": 41.12,
+     "end": 43.44,
+     "text": "panic, and a link asking you to pay.",
+     "words": [
+      {
+       "text": "panic,",
+       "start": 41.12,
+       "end": 41.68
+      },
+      {
+       "text": "and",
+       "start": 41.8,
+       "end": 41.92
+      },
+      {
+       "text": "a",
+       "start": 42.0,
+       "end": 42.08
+      },
+      {
+       "text": "link",
+       "start": 42.16,
+       "end": 42.4
+      },
+      {
+       "text": "asking",
+       "start": 42.48,
+       "end": 42.8
+      },
+      {
+       "text": "you",
+       "start": 42.88,
+       "end": 42.96
+      },
+      {
+       "text": "to",
+       "start": 43.0,
+       "end": 43.04
+      },
+      {
+       "text": "pay.",
+       "start": 43.12,
+       "end": 43.44
+      }
+     ]
+    },
+    {
+     "id": "04_tell_c03",
+     "start": 43.92,
+     "end": 45.44,
+     "text": "That's the whole costume.",
+     "words": [
+      {
+       "text": "That's",
+       "start": 43.92,
+       "end": 44.16
+      },
+      {
+       "text": "the",
+       "start": 44.24,
+       "end": 44.32
+      },
+      {
+       "text": "whole",
+       "start": 44.44,
+       "end": 44.56
+      },
+      {
+       "text": "costume.",
+       "start": 44.64,
+       "end": 45.44
+      }
+     ]
+    }
+   ],
+   "talkEnv": [
+    0.515,
+    1.0,
+    1.0,
+    0.898,
+    0.967,
+    1.0,
+    0.314,
+    0.622,
+    0.389,
+    0.269,
+    0.168,
+    0.096,
+    0.076,
+    0.067,
+    0.056,
+    0.297,
+    0.806,
+    0.818,
+    0.281,
+    0.701,
+    0.899,
+    0.86,
+    0.722,
+    0.613,
+    0.9,
+    0.743,
+    0.467,
+    0.763,
+    0.45,
+    0.446,
+    0.229,
+    0.192,
+    0.45,
+    0.436,
+    0.577,
+    0.751,
+    0.632,
+    1.0,
+    0.864,
+    0.206,
+    0.854,
+    0.96,
+    0.8,
+    0.781,
+    0.282,
+    0.345,
+    0.214,
+    0.44,
+    0.772,
+    0.785,
+    0.403,
+    0.581,
+    0.616,
+    0.888,
+    0.991,
+    0.621,
+    0.321,
+    0.744,
+    0.718,
+    0.47,
+    0.727,
+    0.712,
+    0.718,
+    0.423,
+    0.669,
+    0.676,
+    0.35,
+    0.206,
+    0.073,
+    0.096,
+    0.08,
+    0.086,
+    0.072,
+    0.403,
+    0.713,
+    0.969,
+    0.709,
+    0.763,
+    0.912,
+    0.274,
+    1.0,
+    0.851,
+    0.391,
+    0.831,
+    0.667,
+    0.64,
+    0.447,
+    0.385,
+    0.241,
+    0.105,
+    0.022
+   ],
+   "timingMethod": "elevenlabs-character-alignment",
+   "chars": [
+    {
+     "ch": "P",
+     "start": 37.76,
+     "end": 37.952
+    },
+    {
+     "ch": "a",
+     "start": 37.952,
+     "end": 37.984
+    },
+    {
+     "ch": "u",
+     "start": 37.984,
+     "end": 38.016
+    },
+    {
+     "ch": "s",
+     "start": 38.016,
+     "end": 38.048
+    },
+    {
+     "ch": "e",
+     "start": 38.048,
+     "end": 38.08
+    },
+    {
+     "ch": " ",
+     "start": 45.44,
+     "end": 45.44
+    },
+    {
+     "ch": "r",
+     "start": 38.2,
+     "end": 38.224
+    },
+    {
+     "ch": "i",
+     "start": 38.224,
+     "end": 38.248
+    },
+    {
+     "ch": "g",
+     "start": 38.248,
+     "end": 38.272
+    },
+    {
+     "ch": "h",
+     "start": 38.272,
+     "end": 38.296
+    },
+    {
+     "ch": "t",
+     "start": 38.296,
+     "end": 38.32
+    },
+    {
+     "ch": " ",
+     "start": 45.44,
+     "end": 45.44
+    },
+    {
+     "ch": "t",
+     "start": 38.44,
+     "end": 38.464
+    },
+    {
+     "ch": "h",
+     "start": 38.464,
+     "end": 38.488
+    },
+    {
+     "ch": "e",
+     "start": 38.488,
+     "end": 38.512
+    },
+    {
+     "ch": "r",
+     "start": 38.512,
+     "end": 38.536
+    },
+    {
+     "ch": "e",
+     "start": 38.536,
+     "end": 38.56
+    },
+    {
+     "ch": ".",
+     "start": 38.56,
+     "end": 38.64
+    },
+    {
+     "ch": " ",
+     "start": 45.44,
+     "end": 45.44
+    },
+    {
+     "ch": "A",
+     "start": 39.04,
+     "end": 39.12
+    },
+    {
+     "ch": " ",
+     "start": 45.44,
+     "end": 45.44
+    },
+    {
+     "ch": "s",
+     "start": 39.24,
+     "end": 39.28
+    },
+    {
+     "ch": "u",
+     "start": 39.28,
+     "end": 39.32
+    },
+    {
+     "ch": "r",
+     "start": 39.32,
+     "end": 39.36
+    },
+    {
+     "ch": "p",
+     "start": 39.36,
+     "end": 39.408
+    },
+    {
+     "ch": "r",
+     "start": 39.408,
+     "end": 39.456
+    },
+    {
+     "ch": "i",
+     "start": 39.456,
+     "end": 39.504
+    },
+    {
+     "ch": "s",
+     "start": 39.504,
+     "end": 39.552
+    },
+    {
+     "ch": "e",
+     "start": 39.552,
+     "end": 39.6
+    },
+    {
+     "ch": " ",
+     "start": 45.44,
+     "end": 45.44
+    },
+    {
+     "ch": "t",
+     "start": 39.68,
+     "end": 39.8
+    },
+    {
+     "ch": "e",
+     "start": 39.8,
+     "end": 39.92
+    },
+    {
+     "ch": "x",
+     "start": 39.92,
+     "end": 40.04
+    },
+    {
+     "ch": "t",
+     "start": 40.04,
+     "end": 40.16
+    },
+    {
+     "ch": ",",
+     "start": 40.16,
+     "end": 40.4
+    },
+    {
+     "ch": " ",
+     "start": 45.44,
+     "end": 45.44
+    },
+    {
+     "ch": "a",
+     "start": 40.44,
+     "end": 40.48
+    },
+    {
+     "ch": " ",
+     "start": 45.44,
+     "end": 45.44
+    },
+    {
+     "ch": "l",
+     "start": 40.64,
+     "end": 40.667
+    },
+    {
+     "ch": "i",
+     "start": 40.667,
+     "end": 40.693
+    },
+    {
+     "ch": "t",
+     "start": 40.693,
+     "end": 40.72
+    },
+    {
+     "ch": "t",
+     "start": 40.72,
+     "end": 40.747
+    },
+    {
+     "ch": "l",
+     "start": 40.747,
+     "end": 40.773
+    },
+    {
+     "ch": "e",
+     "start": 40.773,
+     "end": 40.8
+    },
+    {
+     "ch": " ",
+     "start": 45.44,
+     "end": 45.44
+    },
+    {
+     "ch": "b",
+     "start": 40.84,
+     "end": 40.853
+    },
+    {
+     "ch": "i",
+     "start": 40.853,
+     "end": 40.867
+    },
+    {
+     "ch": "t",
+     "start": 40.867,
+     "end": 40.88
+    },
+    {
+     "ch": " ",
+     "start": 45.44,
+     "end": 45.44
+    },
+    {
+     "ch": "o",
+     "start": 40.96,
+     "end": 41.0
+    },
+    {
+     "ch": "f",
+     "start": 41.0,
+     "end": 41.04
+    },
+    {
+     "ch": " ",
+     "start": 45.44,
+     "end": 45.44
+    },
+    {
+     "ch": "p",
+     "start": 41.12,
+     "end": 41.2
+    },
+    {
+     "ch": "a",
+     "start": 41.2,
+     "end": 41.28
+    },
+    {
+     "ch": "n",
+     "start": 41.28,
+     "end": 41.36
+    },
+    {
+     "ch": "i",
+     "start": 41.36,
+     "end": 41.44
+    },
+    {
+     "ch": "c",
+     "start": 41.44,
+     "end": 41.52
+    },
+    {
+     "ch": ",",
+     "start": 41.52,
+     "end": 41.68
+    },
+    {
+     "ch": " ",
+     "start": 45.44,
+     "end": 45.44
+    },
+    {
+     "ch": "a",
+     "start": 41.8,
+     "end": 41.84
+    },
+    {
+     "ch": "n",
+     "start": 41.84,
+     "end": 41.88
+    },
+    {
+     "ch": "d",
+     "start": 41.88,
+     "end": 41.92
+    },
+    {
+     "ch": " ",
+     "start": 45.44,
+     "end": 45.44
+    },
+    {
+     "ch": "a",
+     "start": 42.0,
+     "end": 42.08
+    },
+    {
+     "ch": " ",
+     "start": 45.44,
+     "end": 45.44
+    },
+    {
+     "ch": "l",
+     "start": 42.16,
+     "end": 42.22
+    },
+    {
+     "ch": "i",
+     "start": 42.22,
+     "end": 42.28
+    },
+    {
+     "ch": "n",
+     "start": 42.28,
+     "end": 42.34
+    },
+    {
+     "ch": "k",
+     "start": 42.34,
+     "end": 42.4
+    },
+    {
+     "ch": " ",
+     "start": 45.44,
+     "end": 45.44
+    },
+    {
+     "ch": "a",
+     "start": 42.48,
+     "end": 42.533
+    },
+    {
+     "ch": "s",
+     "start": 42.533,
+     "end": 42.587
+    },
+    {
+     "ch": "k",
+     "start": 42.587,
+     "end": 42.64
+    },
+    {
+     "ch": "i",
+     "start": 42.64,
+     "end": 42.693
+    },
+    {
+     "ch": "n",
+     "start": 42.693,
+     "end": 42.747
+    },
+    {
+     "ch": "g",
+     "start": 42.747,
+     "end": 42.8
+    },
+    {
+     "ch": " ",
+     "start": 45.44,
+     "end": 45.44
+    },
+    {
+     "ch": "y",
+     "start": 42.88,
+     "end": 42.907
+    },
+    {
+     "ch": "o",
+     "start": 42.907,
+     "end": 42.933
+    },
+    {
+     "ch": "u",
+     "start": 42.933,
+     "end": 42.96
+    },
+    {
+     "ch": " ",
+     "start": 45.44,
+     "end": 45.44
+    },
+    {
+     "ch": "t",
+     "start": 43.0,
+     "end": 43.02
+    },
+    {
+     "ch": "o",
+     "start": 43.02,
+     "end": 43.04
+    },
+    {
+     "ch": " ",
+     "start": 45.44,
+     "end": 45.44
+    },
+    {
+     "ch": "p",
+     "start": 43.12,
+     "end": 43.2
+    },
+    {
+     "ch": "a",
+     "start": 43.2,
+     "end": 43.28
+    },
+    {
+     "ch": "y",
+     "start": 43.28,
+     "end": 43.36
+    },
+    {
+     "ch": ".",
+     "start": 43.36,
+     "end": 43.44
+    },
+    {
+     "ch": " ",
+     "start": 45.44,
+     "end": 45.44
+    },
+    {
+     "ch": "T",
+     "start": 43.92,
+     "end": 43.96
+    },
+    {
+     "ch": "h",
+     "start": 43.96,
+     "end": 44.0
+    },
+    {
+     "ch": "a",
+     "start": 44.0,
+     "end": 44.04
+    },
+    {
+     "ch": "t",
+     "start": 44.04,
+     "end": 44.08
+    },
+    {
+     "ch": "'",
+     "start": 44.08,
+     "end": 44.12
+    },
+    {
+     "ch": "s",
+     "start": 44.12,
+     "end": 44.16
+    },
+    {
+     "ch": " ",
+     "start": 45.44,
+     "end": 45.44
+    },
+    {
+     "ch": "t",
+     "start": 44.24,
+     "end": 44.267
+    },
+    {
+     "ch": "h",
+     "start": 44.267,
+     "end": 44.293
+    },
+    {
+     "ch": "e",
+     "start": 44.293,
+     "end": 44.32
+    },
+    {
+     "ch": " ",
+     "start": 45.44,
+     "end": 45.44
+    },
+    {
+     "ch": "w",
+     "start": 44.44,
+     "end": 44.464
+    },
+    {
+     "ch": "h",
+     "start": 44.464,
+     "end": 44.488
+    },
+    {
+     "ch": "o",
+     "start": 44.488,
+     "end": 44.512
+    },
+    {
+     "ch": "l",
+     "start": 44.512,
+     "end": 44.536
+    },
+    {
+     "ch": "e",
+     "start": 44.536,
+     "end": 44.56
+    },
+    {
+     "ch": " ",
+     "start": 45.44,
+     "end": 45.44
+    },
+    {
+     "ch": "c",
+     "start": 44.64,
+     "end": 44.72
+    },
+    {
+     "ch": "o",
+     "start": 44.72,
+     "end": 44.8
+    },
+    {
+     "ch": "s",
+     "start": 44.8,
+     "end": 44.88
+    },
+    {
+     "ch": "t",
+     "start": 44.88,
+     "end": 44.96
+    },
+    {
+     "ch": "u",
+     "start": 44.96,
+     "end": 45.013
+    },
+    {
+     "ch": "m",
+     "start": 45.013,
+     "end": 45.067
+    },
+    {
+     "ch": "e",
+     "start": 45.067,
+     "end": 45.12
+    },
+    {
+     "ch": ".",
+     "start": 45.12,
+     "end": 45.44
+    }
+   ]
+  },
+  {
+   "id": "05_action",
+   "sceneId": "s5_action",
+   "speaker": "narrator",
+   "text": "So don't tap it. Open the delivery company's own app, or type their website yourself, and look for your parcel there.",
+   "start": 47.76,
+   "end": 54.56,
+   "dur": 6.8,
+   "words": [
+    {
+     "text": "So",
+     "start": 47.76,
+     "end": 47.92
+    },
+    {
+     "text": "don't",
+     "start": 48.08,
+     "end": 48.32
+    },
+    {
+     "text": "tap",
+     "start": 48.48,
+     "end": 48.64
+    },
+    {
+     "text": "it.",
+     "start": 48.76,
+     "end": 49.08
+    },
+    {
+     "text": "Open",
+     "start": 49.28,
+     "end": 49.52
+    },
+    {
+     "text": "the",
+     "start": 49.547,
+     "end": 49.573
+    },
+    {
+     "text": "delivery",
+     "start": 49.6,
+     "end": 50.0
+    },
+    {
+     "text": "company's",
+     "start": 50.08,
+     "end": 50.56
+    },
+    {
+     "text": "own",
+     "start": 50.64,
+     "end": 50.8
+    },
+    {
+     "text": "app,",
+     "start": 50.88,
+     "end": 51.28
+    },
+    {
+     "text": "or",
+     "start": 51.36,
+     "end": 51.52
+    },
+    {
+     "text": "type",
+     "start": 51.6,
+     "end": 51.84
+    },
+    {
+     "text": "their",
+     "start": 51.92,
+     "end": 52.0
+    },
+    {
+     "text": "website",
+     "start": 52.16,
+     "end": 52.32
+    },
+    {
+     "text": "yourself,",
+     "start": 52.44,
+     "end": 53.04
+    },
+    {
+     "text": "and",
+     "start": 53.12,
+     "end": 53.2
+    },
+    {
+     "text": "look",
+     "start": 53.28,
+     "end": 53.36
+    },
+    {
+     "text": "for",
+     "start": 53.44,
+     "end": 53.52
+    },
+    {
+     "text": "your",
+     "start": 53.6,
+     "end": 53.68
+    },
+    {
+     "text": "parcel",
+     "start": 53.88,
+     "end": 54.08
+    },
+    {
+     "text": "there.",
+     "start": 54.24,
+     "end": 54.64
+    }
+   ],
+   "cues": [
+    {
+     "id": "05_action_c01",
+     "start": 47.76,
+     "end": 51.52,
+     "text": "So don't tap it. Open the delivery company's own app, or",
+     "words": [
+      {
+       "text": "So",
+       "start": 47.76,
+       "end": 47.92
+      },
+      {
+       "text": "don't",
+       "start": 48.08,
+       "end": 48.32
+      },
+      {
+       "text": "tap",
+       "start": 48.48,
+       "end": 48.64
+      },
+      {
+       "text": "it.",
+       "start": 48.76,
+       "end": 49.08
+      },
+      {
+       "text": "Open",
+       "start": 49.28,
+       "end": 49.52
+      },
+      {
+       "text": "the",
+       "start": 49.547,
+       "end": 49.573
+      },
+      {
+       "text": "delivery",
+       "start": 49.6,
+       "end": 50.0
+      },
+      {
+       "text": "company's",
+       "start": 50.08,
+       "end": 50.56
+      },
+      {
+       "text": "own",
+       "start": 50.64,
+       "end": 50.8
+      },
+      {
+       "text": "app,",
+       "start": 50.88,
+       "end": 51.28
+      },
+      {
+       "text": "or",
+       "start": 51.36,
+       "end": 51.52
+      }
+     ]
+    },
+    {
+     "id": "05_action_c02",
+     "start": 51.6,
+     "end": 54.08,
+     "text": "type their website yourself, and look for your parcel",
+     "words": [
+      {
+       "text": "type",
+       "start": 51.6,
+       "end": 51.84
+      },
+      {
+       "text": "their",
+       "start": 51.92,
+       "end": 52.0
+      },
+      {
+       "text": "website",
+       "start": 52.16,
+       "end": 52.32
+      },
+      {
+       "text": "yourself,",
+       "start": 52.44,
+       "end": 53.04
+      },
+      {
+       "text": "and",
+       "start": 53.12,
+       "end": 53.2
+      },
+      {
+       "text": "look",
+       "start": 53.28,
+       "end": 53.36
+      },
+      {
+       "text": "for",
+       "start": 53.44,
+       "end": 53.52
+      },
+      {
+       "text": "your",
+       "start": 53.6,
+       "end": 53.68
+      },
+      {
+       "text": "parcel",
+       "start": 53.88,
+       "end": 54.08
+      }
+     ]
+    },
+    {
+     "id": "05_action_c03",
+     "start": 54.24,
+     "end": 54.64,
+     "text": "there.",
+     "words": [
+      {
+       "text": "there.",
+       "start": 54.24,
+       "end": 54.64
+      }
+     ]
+    }
+   ],
+   "talkEnv": [
+    0.493,
+    0.806,
+    0.659,
+    0.515,
+    1.0,
+    0.847,
+    0.289,
+    0.545,
+    0.712,
+    0.783,
+    0.3,
+    0.313,
+    0.208,
+    0.179,
+    0.104,
+    0.066,
+    0.055,
+    0.071,
+    1.0,
+    0.587,
+    1.0,
+    0.861,
+    0.596,
+    0.991,
+    0.964,
+    0.585,
+    0.853,
+    0.271,
+    0.761,
+    0.353,
+    0.699,
+    0.77,
+    0.525,
+    0.099,
+    0.766,
+    1.0,
+    0.699,
+    0.386,
+    0.441,
+    0.267,
+    0.185,
+    0.597,
+    0.309,
+    0.786,
+    0.912,
+    0.708,
+    0.522,
+    0.933,
+    0.736,
+    0.737,
+    0.945,
+    1.0,
+    0.641,
+    0.802,
+    0.79,
+    0.64,
+    0.676,
+    0.705,
+    0.96,
+    0.51,
+    0.231,
+    0.258,
+    0.185,
+    0.424,
+    0.799,
+    0.722,
+    0.984,
+    0.568,
+    0.35,
+    0.807,
+    0.731,
+    0.591,
+    0.751,
+    0.663,
+    0.6,
+    0.569,
+    0.518,
+    0.591,
+    0.281,
+    0.23,
+    0.074
+   ],
+   "timingMethod": "elevenlabs-character-alignment",
+   "chars": [
+    {
+     "ch": "S",
+     "start": 47.76,
+     "end": 47.88
+    },
+    {
+     "ch": "o",
+     "start": 47.88,
+     "end": 47.92
+    },
+    {
+     "ch": " ",
+     "start": 54.64,
+     "end": 54.64
+    },
+    {
+     "ch": "d",
+     "start": 48.08,
+     "end": 48.107
+    },
+    {
+     "ch": "o",
+     "start": 48.107,
+     "end": 48.133
+    },
+    {
+     "ch": "n",
+     "start": 48.133,
+     "end": 48.16
+    },
+    {
+     "ch": "'",
+     "start": 48.16,
+     "end": 48.24
+    },
+    {
+     "ch": "t",
+     "start": 48.24,
+     "end": 48.32
+    },
+    {
+     "ch": " ",
+     "start": 54.64,
+     "end": 54.64
+    },
+    {
+     "ch": "t",
+     "start": 48.48,
+     "end": 48.533
+    },
+    {
+     "ch": "a",
+     "start": 48.533,
+     "end": 48.587
+    },
+    {
+     "ch": "p",
+     "start": 48.587,
+     "end": 48.64
+    },
+    {
+     "ch": " ",
+     "start": 54.64,
+     "end": 54.64
+    },
+    {
+     "ch": "i",
+     "start": 48.76,
+     "end": 48.82
+    },
+    {
+     "ch": "t",
+     "start": 48.82,
+     "end": 48.88
+    },
+    {
+     "ch": ".",
+     "start": 48.88,
+     "end": 49.08
+    },
+    {
+     "ch": " ",
+     "start": 54.64,
+     "end": 54.64
+    },
+    {
+     "ch": "O",
+     "start": 49.28,
+     "end": 49.34
+    },
+    {
+     "ch": "p",
+     "start": 49.34,
+     "end": 49.4
+    },
+    {
+     "ch": "e",
+     "start": 49.4,
+     "end": 49.46
+    },
+    {
+     "ch": "n",
+     "start": 49.46,
+     "end": 49.52
+    },
+    {
+     "ch": " ",
+     "start": 54.64,
+     "end": 54.64
+    },
+    {
+     "ch": "t",
+     "start": 49.547,
+     "end": 49.556
+    },
+    {
+     "ch": "h",
+     "start": 49.556,
+     "end": 49.564
+    },
+    {
+     "ch": "e",
+     "start": 49.564,
+     "end": 49.573
+    },
+    {
+     "ch": " ",
+     "start": 54.64,
+     "end": 54.64
+    },
+    {
+     "ch": "d",
+     "start": 49.6,
+     "end": 49.65
+    },
+    {
+     "ch": "e",
+     "start": 49.65,
+     "end": 49.7
+    },
+    {
+     "ch": "l",
+     "start": 49.7,
+     "end": 49.75
+    },
+    {
+     "ch": "i",
+     "start": 49.75,
+     "end": 49.8
+    },
+    {
+     "ch": "v",
+     "start": 49.8,
+     "end": 49.85
+    },
+    {
+     "ch": "e",
+     "start": 49.85,
+     "end": 49.9
+    },
+    {
+     "ch": "r",
+     "start": 49.9,
+     "end": 49.95
+    },
+    {
+     "ch": "y",
+     "start": 49.95,
+     "end": 50.0
+    },
+    {
+     "ch": " ",
+     "start": 54.64,
+     "end": 54.64
+    },
+    {
+     "ch": "c",
+     "start": 50.08,
+     "end": 50.126
+    },
+    {
+     "ch": "o",
+     "start": 50.126,
+     "end": 50.171
+    },
+    {
+     "ch": "m",
+     "start": 50.171,
+     "end": 50.217
+    },
+    {
+     "ch": "p",
+     "start": 50.217,
+     "end": 50.263
+    },
+    {
+     "ch": "a",
+     "start": 50.263,
+     "end": 50.309
+    },
+    {
+     "ch": "n",
+     "start": 50.309,
+     "end": 50.354
+    },
+    {
+     "ch": "y",
+     "start": 50.354,
+     "end": 50.4
+    },
+    {
+     "ch": "'",
+     "start": 50.4,
+     "end": 50.48
+    },
+    {
+     "ch": "s",
+     "start": 50.48,
+     "end": 50.56
+    },
+    {
+     "ch": " ",
+     "start": 54.64,
+     "end": 54.64
+    },
+    {
+     "ch": "o",
+     "start": 50.64,
+     "end": 50.693
+    },
+    {
+     "ch": "w",
+     "start": 50.693,
+     "end": 50.747
+    },
+    {
+     "ch": "n",
+     "start": 50.747,
+     "end": 50.8
+    },
+    {
+     "ch": " ",
+     "start": 54.64,
+     "end": 54.64
+    },
+    {
+     "ch": "a",
+     "start": 50.88,
+     "end": 50.987
+    },
+    {
+     "ch": "p",
+     "start": 50.987,
+     "end": 51.093
+    },
+    {
+     "ch": "p",
+     "start": 51.093,
+     "end": 51.2
+    },
+    {
+     "ch": ",",
+     "start": 51.2,
+     "end": 51.28
+    },
+    {
+     "ch": " ",
+     "start": 54.64,
+     "end": 54.64
+    },
+    {
+     "ch": "o",
+     "start": 51.36,
+     "end": 51.44
+    },
+    {
+     "ch": "r",
+     "start": 51.44,
+     "end": 51.52
+    },
+    {
+     "ch": " ",
+     "start": 54.64,
+     "end": 54.64
+    },
+    {
+     "ch": "t",
+     "start": 51.6,
+     "end": 51.66
+    },
+    {
+     "ch": "y",
+     "start": 51.66,
+     "end": 51.72
+    },
+    {
+     "ch": "p",
+     "start": 51.72,
+     "end": 51.78
+    },
+    {
+     "ch": "e",
+     "start": 51.78,
+     "end": 51.84
+    },
+    {
+     "ch": " ",
+     "start": 54.64,
+     "end": 54.64
+    },
+    {
+     "ch": "t",
+     "start": 51.92,
+     "end": 51.936
+    },
+    {
+     "ch": "h",
+     "start": 51.936,
+     "end": 51.952
+    },
+    {
+     "ch": "e",
+     "start": 51.952,
+     "end": 51.968
+    },
+    {
+     "ch": "i",
+     "start": 51.968,
+     "end": 51.984
+    },
+    {
+     "ch": "r",
+     "start": 51.984,
+     "end": 52.0
+    },
+    {
+     "ch": " ",
+     "start": 54.64,
+     "end": 54.64
+    },
+    {
+     "ch": "w",
+     "start": 52.16,
+     "end": 52.183
+    },
+    {
+     "ch": "e",
+     "start": 52.183,
+     "end": 52.206
+    },
+    {
+     "ch": "b",
+     "start": 52.206,
+     "end": 52.229
+    },
+    {
+     "ch": "s",
+     "start": 52.229,
+     "end": 52.251
+    },
+    {
+     "ch": "i",
+     "start": 52.251,
+     "end": 52.274
+    },
+    {
+     "ch": "t",
+     "start": 52.274,
+     "end": 52.297
+    },
+    {
+     "ch": "e",
+     "start": 52.297,
+     "end": 52.32
+    },
+    {
+     "ch": " ",
+     "start": 54.64,
+     "end": 54.64
+    },
+    {
+     "ch": "y",
+     "start": 52.44,
+     "end": 52.47
+    },
+    {
+     "ch": "o",
+     "start": 52.47,
+     "end": 52.5
+    },
+    {
+     "ch": "u",
+     "start": 52.5,
+     "end": 52.53
+    },
+    {
+     "ch": "r",
+     "start": 52.53,
+     "end": 52.56
+    },
+    {
+     "ch": "s",
+     "start": 52.56,
+     "end": 52.64
+    },
+    {
+     "ch": "e",
+     "start": 52.64,
+     "end": 52.72
+    },
+    {
+     "ch": "l",
+     "start": 52.72,
+     "end": 52.8
+    },
+    {
+     "ch": "f",
+     "start": 52.8,
+     "end": 52.88
+    },
+    {
+     "ch": ",",
+     "start": 52.88,
+     "end": 53.04
+    },
+    {
+     "ch": " ",
+     "start": 54.64,
+     "end": 54.64
+    },
+    {
+     "ch": "a",
+     "start": 53.12,
+     "end": 53.147
+    },
+    {
+     "ch": "n",
+     "start": 53.147,
+     "end": 53.173
+    },
+    {
+     "ch": "d",
+     "start": 53.173,
+     "end": 53.2
+    },
+    {
+     "ch": " ",
+     "start": 54.64,
+     "end": 54.64
+    },
+    {
+     "ch": "l",
+     "start": 53.28,
+     "end": 53.3
+    },
+    {
+     "ch": "o",
+     "start": 53.3,
+     "end": 53.32
+    },
+    {
+     "ch": "o",
+     "start": 53.32,
+     "end": 53.34
+    },
+    {
+     "ch": "k",
+     "start": 53.34,
+     "end": 53.36
+    },
+    {
+     "ch": " ",
+     "start": 54.64,
+     "end": 54.64
+    },
+    {
+     "ch": "f",
+     "start": 53.44,
+     "end": 53.467
+    },
+    {
+     "ch": "o",
+     "start": 53.467,
+     "end": 53.493
+    },
+    {
+     "ch": "r",
+     "start": 53.493,
+     "end": 53.52
+    },
+    {
+     "ch": " ",
+     "start": 54.64,
+     "end": 54.64
+    },
+    {
+     "ch": "y",
+     "start": 53.6,
+     "end": 53.62
+    },
+    {
+     "ch": "o",
+     "start": 53.62,
+     "end": 53.64
+    },
+    {
+     "ch": "u",
+     "start": 53.64,
+     "end": 53.66
+    },
+    {
+     "ch": "r",
+     "start": 53.66,
+     "end": 53.68
+    },
+    {
+     "ch": " ",
+     "start": 54.64,
+     "end": 54.64
+    },
+    {
+     "ch": "p",
+     "start": 53.88,
+     "end": 53.913
+    },
+    {
+     "ch": "a",
+     "start": 53.913,
+     "end": 53.947
+    },
+    {
+     "ch": "r",
+     "start": 53.947,
+     "end": 53.98
+    },
+    {
+     "ch": "c",
+     "start": 53.98,
+     "end": 54.013
+    },
+    {
+     "ch": "e",
+     "start": 54.013,
+     "end": 54.047
+    },
+    {
+     "ch": "l",
+     "start": 54.047,
+     "end": 54.08
+    },
+    {
+     "ch": " ",
+     "start": 54.64,
+     "end": 54.64
+    },
+    {
+     "ch": "t",
+     "start": 54.24,
+     "end": 54.272
+    },
+    {
+     "ch": "h",
+     "start": 54.272,
+     "end": 54.304
+    },
+    {
+     "ch": "e",
+     "start": 54.304,
+     "end": 54.336
+    },
+    {
+     "ch": "r",
+     "start": 54.336,
+     "end": 54.368
+    },
+    {
+     "ch": "e",
+     "start": 54.368,
+     "end": 54.4
+    },
+    {
+     "ch": ".",
+     "start": 54.4,
+     "end": 54.64
+    }
+   ]
+  },
+  {
+   "id": "06_cta",
+   "sceneId": "s6_cta",
+   "speaker": "narrator",
+   "text": "Slick, your box has legs. Send this to someone who's always waiting for a delivery.",
+   "start": 56.96,
+   "end": 63.04,
+   "dur": 6.08,
+   "words": [
+    {
+     "text": "Slick,",
+     "start": 57.52,
+     "end": 58.4
+    },
+    {
+     "text": "your",
+     "start": 58.48,
+     "end": 58.64
+    },
+    {
+     "text": "box",
+     "start": 58.72,
+     "end": 58.96
+    },
+    {
+     "text": "has",
+     "start": 59.04,
+     "end": 59.2
+    },
+    {
+     "text": "legs.",
+     "start": 59.36,
+     "end": 60.12
+    },
+    {
+     "text": "Send",
+     "start": 60.4,
+     "end": 60.56
+    },
+    {
+     "text": "this",
+     "start": 60.64,
+     "end": 60.72
+    },
+    {
+     "text": "to",
+     "start": 60.8,
+     "end": 60.88
+    },
+    {
+     "text": "someone",
+     "start": 61.0,
+     "end": 61.12
+    },
+    {
+     "text": "who's",
+     "start": 61.16,
+     "end": 61.44
+    },
+    {
+     "text": "always",
+     "start": 61.52,
+     "end": 61.84
+    },
+    {
+     "text": "waiting",
+     "start": 62.0,
+     "end": 62.16
+    },
+    {
+     "text": "for",
+     "start": 62.2,
+     "end": 62.24
+    },
+    {
+     "text": "a",
+     "start": 62.32,
+     "end": 62.36
+    },
+    {
+     "text": "delivery.",
+     "start": 62.4,
+     "end": 63.12
+    }
+   ],
+   "cues": [
+    {
+     "id": "06_cta_c01",
+     "start": 57.52,
+     "end": 61.44,
+     "text": "Slick, your box has legs. Send this to someone who's",
+     "words": [
+      {
+       "text": "Slick,",
+       "start": 57.52,
+       "end": 58.4
+      },
+      {
+       "text": "your",
+       "start": 58.48,
+       "end": 58.64
+      },
+      {
+       "text": "box",
+       "start": 58.72,
+       "end": 58.96
+      },
+      {
+       "text": "has",
+       "start": 59.04,
+       "end": 59.2
+      },
+      {
+       "text": "legs.",
+       "start": 59.36,
+       "end": 60.12
+      },
+      {
+       "text": "Send",
+       "start": 60.4,
+       "end": 60.56
+      },
+      {
+       "text": "this",
+       "start": 60.64,
+       "end": 60.72
+      },
+      {
+       "text": "to",
+       "start": 60.8,
+       "end": 60.88
+      },
+      {
+       "text": "someone",
+       "start": 61.0,
+       "end": 61.12
+      },
+      {
+       "text": "who's",
+       "start": 61.16,
+       "end": 61.44
+      }
+     ]
+    },
+    {
+     "id": "06_cta_c02",
+     "start": 61.52,
+     "end": 63.12,
+     "text": "always waiting for a delivery.",
+     "words": [
+      {
+       "text": "always",
+       "start": 61.52,
+       "end": 61.84
+      },
+      {
+       "text": "waiting",
+       "start": 62.0,
+       "end": 62.16
+      },
+      {
+       "text": "for",
+       "start": 62.2,
+       "end": 62.24
+      },
+      {
+       "text": "a",
+       "start": 62.32,
+       "end": 62.36
+      },
+      {
+       "text": "delivery.",
+       "start": 62.4,
+       "end": 63.12
+      }
+     ]
+    }
+   ],
+   "talkEnv": [
+    0.105,
+    0.193,
+    0.197,
+    0.167,
+    0.951,
+    0.285,
+    0.749,
+    0.759,
+    0.568,
+    0.557,
+    0.795,
+    0.494,
+    0.292,
+    0.139,
+    0.12,
+    0.145,
+    0.145,
+    0.179,
+    0.409,
+    1.0,
+    0.712,
+    0.706,
+    0.651,
+    0.506,
+    0.66,
+    1.0,
+    0.714,
+    0.588,
+    0.611,
+    0.73,
+    0.653,
+    0.688,
+    0.286,
+    0.4,
+    0.31,
+    0.086,
+    0.124,
+    0.134,
+    0.121,
+    0.107,
+    0.109,
+    0.623,
+    1.0,
+    0.521,
+    0.686,
+    0.49,
+    0.871,
+    0.749,
+    0.874,
+    0.805,
+    0.832,
+    0.844,
+    0.538,
+    0.101,
+    0.646,
+    0.888,
+    0.862,
+    1.0,
+    0.685,
+    0.719,
+    0.847,
+    0.651,
+    0.473,
+    0.46,
+    0.603,
+    0.431,
+    0.491,
+    0.484,
+    0.232,
+    0.311,
+    0.298,
+    0.196
+   ],
+   "timingMethod": "elevenlabs-character-alignment",
+   "chars": [
+    {
+     "ch": "S",
+     "start": 57.52,
+     "end": 57.6
+    },
+    {
+     "ch": "l",
+     "start": 57.6,
+     "end": 57.7
+    },
+    {
+     "ch": "i",
+     "start": 57.7,
+     "end": 57.8
+    },
+    {
+     "ch": "c",
+     "start": 57.8,
+     "end": 57.9
+    },
+    {
+     "ch": "k",
+     "start": 57.9,
+     "end": 58.0
+    },
+    {
+     "ch": ",",
+     "start": 58.0,
+     "end": 58.4
+    },
+    {
+     "ch": " ",
+     "start": 63.12,
+     "end": 63.12
+    },
+    {
+     "ch": "y",
+     "start": 58.48,
+     "end": 58.52
+    },
+    {
+     "ch": "o",
+     "start": 58.52,
+     "end": 58.56
+    },
+    {
+     "ch": "u",
+     "start": 58.56,
+     "end": 58.6
+    },
+    {
+     "ch": "r",
+     "start": 58.6,
+     "end": 58.64
+    },
+    {
+     "ch": " ",
+     "start": 63.12,
+     "end": 63.12
+    },
+    {
+     "ch": "b",
+     "start": 58.72,
+     "end": 58.8
+    },
+    {
+     "ch": "o",
+     "start": 58.8,
+     "end": 58.88
+    },
+    {
+     "ch": "x",
+     "start": 58.88,
+     "end": 58.96
+    },
+    {
+     "ch": " ",
+     "start": 63.12,
+     "end": 63.12
+    },
+    {
+     "ch": "h",
+     "start": 59.04,
+     "end": 59.093
+    },
+    {
+     "ch": "a",
+     "start": 59.093,
+     "end": 59.147
+    },
+    {
+     "ch": "s",
+     "start": 59.147,
+     "end": 59.2
+    },
+    {
+     "ch": " ",
+     "start": 63.12,
+     "end": 63.12
+    },
+    {
+     "ch": "l",
+     "start": 59.36,
+     "end": 59.48
+    },
+    {
+     "ch": "e",
+     "start": 59.48,
+     "end": 59.6
+    },
+    {
+     "ch": "g",
+     "start": 59.6,
+     "end": 59.72
+    },
+    {
+     "ch": "s",
+     "start": 59.72,
+     "end": 59.84
+    },
+    {
+     "ch": ".",
+     "start": 59.84,
+     "end": 60.12
+    },
+    {
+     "ch": " ",
+     "start": 63.12,
+     "end": 63.12
+    },
+    {
+     "ch": "S",
+     "start": 60.4,
+     "end": 60.44
+    },
+    {
+     "ch": "e",
+     "start": 60.44,
+     "end": 60.48
+    },
+    {
+     "ch": "n",
+     "start": 60.48,
+     "end": 60.52
+    },
+    {
+     "ch": "d",
+     "start": 60.52,
+     "end": 60.56
+    },
+    {
+     "ch": " ",
+     "start": 63.12,
+     "end": 63.12
+    },
+    {
+     "ch": "t",
+     "start": 60.64,
+     "end": 60.66
+    },
+    {
+     "ch": "h",
+     "start": 60.66,
+     "end": 60.68
+    },
+    {
+     "ch": "i",
+     "start": 60.68,
+     "end": 60.7
+    },
+    {
+     "ch": "s",
+     "start": 60.7,
+     "end": 60.72
+    },
+    {
+     "ch": " ",
+     "start": 63.12,
+     "end": 63.12
+    },
+    {
+     "ch": "t",
+     "start": 60.8,
+     "end": 60.84
+    },
+    {
+     "ch": "o",
+     "start": 60.84,
+     "end": 60.88
+    },
+    {
+     "ch": " ",
+     "start": 63.12,
+     "end": 63.12
+    },
+    {
+     "ch": "s",
+     "start": 61.0,
+     "end": 61.017
+    },
+    {
+     "ch": "o",
+     "start": 61.017,
+     "end": 61.034
+    },
+    {
+     "ch": "m",
+     "start": 61.034,
+     "end": 61.051
+    },
+    {
+     "ch": "e",
+     "start": 61.051,
+     "end": 61.069
+    },
+    {
+     "ch": "o",
+     "start": 61.069,
+     "end": 61.086
+    },
+    {
+     "ch": "n",
+     "start": 61.086,
+     "end": 61.103
+    },
+    {
+     "ch": "e",
+     "start": 61.103,
+     "end": 61.12
+    },
+    {
+     "ch": " ",
+     "start": 63.12,
+     "end": 63.12
+    },
+    {
+     "ch": "w",
+     "start": 61.16,
+     "end": 61.173
+    },
+    {
+     "ch": "h",
+     "start": 61.173,
+     "end": 61.187
+    },
+    {
+     "ch": "o",
+     "start": 61.187,
+     "end": 61.2
+    },
+    {
+     "ch": "'",
+     "start": 61.2,
+     "end": 61.32
+    },
+    {
+     "ch": "s",
+     "start": 61.32,
+     "end": 61.44
+    },
+    {
+     "ch": " ",
+     "start": 63.12,
+     "end": 63.12
+    },
+    {
+     "ch": "a",
+     "start": 61.52,
+     "end": 61.573
+    },
+    {
+     "ch": "l",
+     "start": 61.573,
+     "end": 61.627
+    },
+    {
+     "ch": "w",
+     "start": 61.627,
+     "end": 61.68
+    },
+    {
+     "ch": "a",
+     "start": 61.68,
+     "end": 61.733
+    },
+    {
+     "ch": "y",
+     "start": 61.733,
+     "end": 61.787
+    },
+    {
+     "ch": "s",
+     "start": 61.787,
+     "end": 61.84
+    },
+    {
+     "ch": " ",
+     "start": 63.12,
+     "end": 63.12
+    },
+    {
+     "ch": "w",
+     "start": 62.0,
+     "end": 62.023
+    },
+    {
+     "ch": "a",
+     "start": 62.023,
+     "end": 62.046
+    },
+    {
+     "ch": "i",
+     "start": 62.046,
+     "end": 62.069
+    },
+    {
+     "ch": "t",
+     "start": 62.069,
+     "end": 62.091
+    },
+    {
+     "ch": "i",
+     "start": 62.091,
+     "end": 62.114
+    },
+    {
+     "ch": "n",
+     "start": 62.114,
+     "end": 62.137
+    },
+    {
+     "ch": "g",
+     "start": 62.137,
+     "end": 62.16
+    },
+    {
+     "ch": " ",
+     "start": 63.12,
+     "end": 63.12
+    },
+    {
+     "ch": "f",
+     "start": 62.2,
+     "end": 62.213
+    },
+    {
+     "ch": "o",
+     "start": 62.213,
+     "end": 62.227
+    },
+    {
+     "ch": "r",
+     "start": 62.227,
+     "end": 62.24
+    },
+    {
+     "ch": " ",
+     "start": 63.12,
+     "end": 63.12
+    },
+    {
+     "ch": "a",
+     "start": 62.32,
+     "end": 62.36
+    },
+    {
+     "ch": " ",
+     "start": 63.12,
+     "end": 63.12
+    },
+    {
+     "ch": "d",
+     "start": 62.4,
+     "end": 62.46
+    },
+    {
+     "ch": "e",
+     "start": 62.46,
+     "end": 62.52
+    },
+    {
+     "ch": "l",
+     "start": 62.52,
+     "end": 62.58
+    },
+    {
+     "ch": "i",
+     "start": 62.58,
+     "end": 62.64
+    },
+    {
+     "ch": "v",
+     "start": 62.64,
+     "end": 62.7
+    },
+    {
+     "ch": "e",
+     "start": 62.7,
+     "end": 62.76
+    },
+    {
+     "ch": "r",
+     "start": 62.76,
+     "end": 62.82
+    },
+    {
+     "ch": "y",
+     "start": 62.82,
+     "end": 62.88
+    },
+    {
+     "ch": ".",
+     "start": 62.88,
+     "end": 63.12
+    }
+   ]
+  }
+ ],
+ "pauses": [],
+ "anchors": {
+  "scenes": {
+   "s1_hook": {
+    "start": 0.0,
+    "end": 7.6
+   },
+   "s2_chase": {
+    "start": 7.6,
+    "end": 17.52
+   },
+   "s3_chase": {
+    "start": 17.52,
+    "end": 36.56
+   },
+   "s4_tell": {
+    "start": 36.56,
+    "end": 46.56
+   },
+   "s5_action": {
+    "start": 46.56,
+    "end": 55.76
+   },
+   "s6_cta": {
+    "start": 55.76,
+    "end": 65.44
+   }
+  },
+  "lines": {
+   "01_hook": {
+    "start": 1.2,
+    "end": 6.4
+   },
+   "02_chase": {
+    "start": 8.8,
+    "end": 16.32
+   },
+   "03_chase": {
+    "start": 18.72,
+    "end": 35.36
+   },
+   "04_tell": {
+    "start": 37.76,
+    "end": 45.36
+   },
+   "05_action": {
+    "start": 47.76,
+    "end": 54.56
+   },
+   "06_cta": {
+    "start": 56.96,
+    "end": 63.04
+   }
+  },
+  "pauses": {}
+ },
+ "timingMethod": "elevenlabs-character-alignment"
 }
