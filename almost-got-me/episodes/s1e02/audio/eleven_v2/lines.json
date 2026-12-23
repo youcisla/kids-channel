@@ -1,0 +1,32 @@
+[
+ {
+  "id": "01_hook",
+  "tts": "[whispers] Urgent favour. Buy five gift cards. Tell no one.",
+  "text": "Urgent favour. Buy five gift cards. Tell no one."
+ },
+ {
+  "id": "02_chase",
+  "tts": "It's Monday morning, and Nora's boss needs her. [curious] Strange... her boss is at the dentist.",
+  "text": "It's Monday morning, and Nora's boss needs her. Strange... her boss is at the dentist."
+ },
+ {
+  "id": "03_chase",
+  "tts": "But the message sounds important, and Nora likes being helpful. That's exactly what Slick is counting on. He says he's stuck in a meeting. He can't talk. He needs the card numbers, photographed, right now. [sarcastic] Very normal. Every office runs on gift cards.",
+  "text": "But the message sounds important, and Nora likes being helpful. That's exactly what Slick is counting on. He says he's stuck in a meeting. He can't talk. He needs the card numbers, photographed, right now. Very normal. Every office runs on gift cards."
+ },
+ {
+  "id": "04_tell",
+  "tts": "Look at what he's asking for. Urgent, secret, and paid in gift cards. Once those numbers are sent, the money is very hard to get back.",
+  "text": "Look at what he's asking for. Urgent, secret, and paid in gift cards. Once those numbers are sent, the money is very hard to get back."
+ },
+ {
+  "id": "05_action",
+  "tts": "Stop. Call your boss on a number you ALREADY have, or walk over and ask. One awkward question beats five empty cards.",
+  "text": "Stop. Call your boss on a number you ALREADY have, or walk over and ask. One awkward question beats five empty cards."
+ },
+ {
+  "id": "06_cta",
+  "tts": "[laughs] Enjoy the card avalanche, Slick. Follow Almost Got Me for the next trap.",
+  "text": "Enjoy the card avalanche, Slick. Follow Almost Got Me for the next trap."
+ }
+]

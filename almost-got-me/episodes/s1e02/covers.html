@@ -1,172 +1,92 @@
 <!doctype html>
-<html><head><meta charset="utf-8"><title>Almost Got Me — S1E02 Covers</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Almost Got Me · S1E02 remake · Covers</title>
 <style>
-@font-face{font-family:"Fredoka";src:url("../../assets/Fredoka.ttf") format("truetype");font-weight:300 700;font-display:block}
-html,body{margin:0;background:#fff;overflow:hidden}canvas{display:block}
-</style></head><body><canvas id="c"></canvas>
-<script type="module">
-import { drawNora, drawSlick, AGM } from "../../lib/cast.js";
-const q = new URLSearchParams(location.search);
-const cover = (q.get("cover") || "instagram").toLowerCase();
-const W = Number(q.get("w") || (cover === "youtube" ? 1280 : 1080));
-const H = Number(q.get("h") || (cover === "youtube" ? 720 : 1920));
-const c = document.getElementById("c"), x = c.getContext("2d");
-c.width = W; c.height = H;
-await Promise.all([document.fonts.load("700 80px Fredoka"), document.fonts.load("600 40px Fredoka")]).catch(() => {});
-
-const C = { white:"#FFFFFF", black:"#000000", ink:"#111111", red:"#F40000", blue:"#1667D9", sky:"#C5ECFD", tan:"#F1CD98", yellow:"#FFE45C", green:"#75FF59", purple:"#BB3EE0", orange:"#F7BA61", grey:"#666666", cream:"#FFF9EC", cardCols:["#F40000","#1667D9","#F7BA61","#75FF59","#BB3EE0","#FFE45C"] };
-const HEAD = "'Comic Sans MS', 'Fredoka', 'Trebuchet MS', sans-serif";
-const FONT = "Fredoka, 'Trebuchet MS', sans-serif";
-
-function rr(a,b,w,h,r,fill,stroke=null,lw=0){ x.save(); x.beginPath(); x.roundRect(a,b,w,h,r); if(fill){x.fillStyle=fill; x.fill();} if(stroke){x.strokeStyle=stroke; x.lineWidth=lw; x.lineJoin="round"; x.stroke();} x.restore(); }
-function circ(cx,cy,r,fill,stroke=null,lw=0){ x.save(); x.beginPath(); x.arc(cx,cy,r,0,Math.PI*2); if(fill){x.fillStyle=fill; x.fill();} if(stroke){x.strokeStyle=stroke; x.lineWidth=lw; x.stroke();} x.restore(); }
-function txt(s,px,py,size,weight,color,align="left",maxW=null,font=HEAD){ x.save(); x.font=`${weight} ${size}px ${font}`; if(maxW){ const m=x.measureText(s).width; if(m>maxW) x.font=`${weight} ${Math.floor(size*maxW/m)}px ${font}`; } x.textAlign=align; x.textBaseline="middle"; x.fillStyle=color; x.fillText(s,px,py); x.restore(); }
-function wrap(parts,y,size,weight,align="center",px=W/2,gap=0.28,maxW=W-140){
-  let fontPx=size; const measure=()=>{ x.font=`${weight} ${fontPx}px ${HEAD}`; return parts.map(p=>x.measureText(p[0]).width); };
-  let ws=measure(); let total=ws.reduce((a,b)=>a+b,0)+gap*fontPx*(parts.length-1);
-  if(total>maxW){ fontPx=Math.floor(fontPx*maxW/total); ws=measure(); total=ws.reduce((a,b)=>a+b,0)+gap*fontPx*(parts.length-1); }
-  let cx = align==="center"?px-total/2:align==="right"?px-total:px; x.font=`${weight} ${fontPx}px ${HEAD}`; x.textBaseline="middle"; x.textAlign="left";
-  parts.forEach((p,i)=>{ x.fillStyle=p[1]; x.fillText(p[0],cx,y); cx+=ws[i]+gap*fontPx; });
-}
-function wavy(x0,x1,y,col,lw,amp=4){ x.save(); x.strokeStyle=col; x.lineWidth=lw; x.lineCap="round"; x.beginPath(); const n=Math.max(3,Math.round((x1-x0)/42)); for(let i=0;i<=n;i++){ const px=x0+(x1-x0)*i/n, py=y+Math.sin(i*1.9)*amp; i?x.lineTo(px,py):x.moveTo(px,py); } x.stroke(); x.restore(); }
-function giftCard(cx,cy,w,h,rot,col,label="GIFT"){
-  x.save(); x.translate(cx,cy); x.rotate(rot);
-  rr(-w/2,-h/2,w,h,w*0.1,col,"#111111",Math.max(3,w*0.05));
-  x.fillStyle="#fff"; x.fillRect(-w*0.4,-h*0.13,w*0.68,h*0.34); x.strokeStyle="#111"; x.lineWidth=Math.max(2,w*0.035); x.strokeRect(-w*0.4,-h*0.13,w*0.68,h*0.34);
-  txt(label,-w*0.06,h*0.04,Math.max(10,Math.floor(h*0.22)),700,"#111","center");
-  circ(w*0.27,-h*0.29,w*0.075,C.yellow,"#111",Math.max(2,w*0.03));
-  for(let i=0;i<5;i++){ x.fillStyle="#111"; x.fillRect(-w*0.34+i*w*0.14,h*0.34,w*0.05,h*0.15); }
-  x.restore();
-}
-function badge(x0,y0,rot=-0.1,s=1){ x.save(); x.translate(x0,y0); x.rotate(rot); x.scale(s,s); rr(-40,-26,80,52,4,C.white,C.ink,4); txt("BOSS",0,1,26,700,C.red,"center"); x.restore(); }
-function flatShadow(cx,cy,rx,a=0.15){ x.save(); x.globalAlpha*=a; x.translate(cx,cy); x.scale(1,0.22); x.beginPath(); x.arc(0,0,rx,0,7); x.fillStyle="#000"; x.fill(); x.restore(); }
-function chrome(){
-  const k = cover === "youtube" ? 0.62 : W/1080;
-  x.fillStyle=C.white; x.fillRect(0,0,W,H);
-  x.strokeStyle=C.black; x.lineWidth=Math.max(4,8*k); x.strokeRect(4,4,W-8,H-8);
-  const th=Math.max(40,76*k);
-  x.fillStyle="#F5F5F5"; x.fillRect(8,8,W-16,th-4); x.strokeStyle=C.black; x.lineWidth=4; x.beginPath(); x.moveTo(8,4+th); x.lineTo(W-8,4+th); x.stroke();
-  const bx0=30*k, bw=42*k, gap=58*k, by=20*k;
-  for(let i=0;i<6;i++){ const bx=bx0+i*gap; rr(bx,by,bw,bw*0.86,3,C.white,C.ink,3); if(i===0){ x.beginPath(); x.moveTo(bx+10*k,by+28*k); x.lineTo(bx+21*k,by+9*k); x.lineTo(bx+32*k,by+28*k); x.closePath(); x.fillStyle=C.ink; x.fill(); } else if(i===1) rr(bx+8*k,by+9*k,26*k,18*k,2,C.sky,C.ink,3); else if(i===2) circ(bx+21*k,by+18*k,10*k,null,C.ink,3); else if(i===3){ x.strokeStyle=C.ink; x.lineWidth=3; x.beginPath(); x.moveTo(bx+8*k,by+8*k); x.lineTo(bx+34*k,by+28*k); x.moveTo(bx+34*k,by+8*k); x.lineTo(bx+8*k,by+28*k); x.stroke(); } else if(i===4){ x.fillStyle=C.ink; x.fillRect(bx+8*k,by+10*k,26*k,5*k); x.fillRect(bx+8*k,by+21*k,26*k,5*k); } else { x.fillStyle=C.yellow; x.fillRect(bx+8*k,by+8*k,26*k,22*k); x.strokeStyle=C.ink; x.lineWidth=3; x.strokeRect(bx+8*k,by+8*k,26*k,22*k); } }
-  txt("case02_boss.paint — Paint", 430*k, 4+th/2, Math.max(14,20*k), 700, "#555", "left");
-  if(cover === "youtube"){
-    circ(W-162, 4+th/2, 7, C.red, C.ink, 3);
-    txt("ALMOST GOT ME", W-148, 4+th/2+1, 16, 700, C.black, "left", null, FONT);
-  } else {
-    circ(W-208*k, 4+th/2, 9*k, C.red, C.ink, 3);
-    txt("ALMOST GOT ME", W-186*k, 4+th/2+1, Math.max(15,22*k), 700, C.black, "left", null, FONT);
-  }
-  const sy=4+th+36*k;
-  circ(62*k, sy, Math.max(7,9*k), C.red, C.ink, 3);
-  txt("ALMOST GOT ME", 82*k, sy+1, Math.max(16,25*k), 700, C.black, "left", null, FONT);
-  x.save(); x.translate(W-250*k, sy); x.rotate(-0.025); rr(-214*k,-22*k,428*k,44*k,5,C.white,C.ink,4); x.fillStyle=C.yellow; x.fillRect(-202*k,10*k,404*k,6*k); txt("CASE 02 — THE BOSS WHO WASN'T",0,-2,Math.max(12,19*k),700,C.black,"center"); x.restore();
-  x.strokeStyle=C.black; x.lineWidth=4; x.beginPath(); x.moveTo(40, sy+32*k); x.lineTo(W-40, sy+32*k); x.stroke();
-}
-function phoneBubble(px,py,w,h){
-  rr(px,py,w,h,26,C.white,C.ink,7);
-  x.beginPath(); x.moveTo(px+50,py+h); x.lineTo(px+34,py+h+46); x.lineTo(px+104,py+h+2); x.closePath(); x.fillStyle=C.white; x.fill(); x.strokeStyle=C.ink; x.lineWidth=7; x.lineJoin="round"; x.stroke();
-  x.fillStyle=C.white; x.fillRect(px+48,py+h-10,58,12);
-  txt("BOSS (?)", px+28, py+38, 24, 700, C.red, "left");
-  txt("Urgent favor.", px+28, py+92, 40, 700, C.ink, "left");
-  txt("Buy five gift cards. Tell no one.", px+28, py+144, 25, 700, C.ink, "left", w-56);
-}
-function caseTag(){
-  const k=W/1920;
-  x.save(); x.translate(W-340*k, H-56*k); x.rotate(-0.01);
-  txt("CASE 02 · THE BOSS WHO WASN'T", 0, 0, Math.max(14,24*k), 600, C.grey, "center", null, FONT);
-  x.restore();
-}
-
-function coverInstagram(){
-  chrome();
-  wrap([["URGENT",C.black],["FAVOR.",C.black]], 252, 128, 700, "center", W/2, 0.25);
-  const y2=360; x.fillStyle=C.yellow; x.fillRect(96, y2-42, 888, 84);
-  wrap([["BUY",C.black],["5",C.red],["GIFT",C.black],["CARDS.",C.black]], y2, 92, 700, "center", W/2, 0.24);
-  wrap([["TELL",C.black],["NO",C.black],["ONE.",C.black]], 476, 124, 700, "center", W/2, 0.24);
-  wavy(250, 830, 548, C.red, 9, 4);
-  txt("The “boss” text, decoded.", W/2, 606, 44, 700, C.blue, "center");
-  phoneBubble(82, 664, 520, 250);
-  const cols=C.cardCols;
-  [[640,752,-0.16,0],[728,770,-0.08,1],[816,752,0.02,2],[904,770,0.1,3],[992,752,0.18,4]].forEach(([gx,gy,r,ci])=>giftCard(gx,gy,86,124,r,cols[ci],"GIFT"));
-  flatShadow(262,1712,160); flatShadow(820,1712,160);
-  drawNora(x,{x:262,y:1705,s:1.42,t:0.5,expr:"skeptical",pose:{armL:18,armR:34}});
-  drawSlick(x,{x:820,y:1705,s:1.34,t:0.3,expr:"smooth",mask:1,pose:{armL:102,armLExtend:34,armR:74}});
-  badge(792,1418,-0.12,1.05);
-  txt("Spot the 3 red flags.", W/2, 1838, 40, 700, C.black, "center");
-  caseTag();
-}
-
-function coverFacebook(){
-  chrome();
-  wrap([["A",C.black],["“BOSS”",C.red],["TEXT?",C.black]], 250, 118, 700, "center", W/2, 0.24);
-  wrap([["IT'S",C.black],["A",C.black],["SCAM.",C.red]], 388, 124, 700, "center", W/2, 0.24);
-  // green action box
-  const bx=76, by=492, bw=W-152, bh=310;
-  rr(bx,by,bw,bh,24,C.green,C.ink,8);
-  circ(bx+86,by+bh/2,44,C.white,C.ink,6);
-  x.save(); x.strokeStyle=C.ink; x.lineWidth=11; x.lineCap="round"; x.lineJoin="round"; x.beginPath(); x.moveTo(bx+64,by+bh/2+2); x.lineTo(bx+80,by+bh/2+18); x.lineTo(bx+110,by+bh/2-16); x.stroke(); x.restore();
-  txt("Call your boss on a", bx+168, by+92, 54, 700, C.black, "left", bw-210);
-  txt("number you already have.", bx+168, by+166, 50, 700, C.black, "left", bw-200);
-  txt("NOT the one that texted you.", bx+168, by+236, 32, 700, C.red, "left", bw-210);
-  flatShadow(276,1700,180); flatShadow(852,1700,160);
-  // Nora with phone + check
-  drawNora(x,{x:270,y:1692,s:1.5,t:0.4,expr:"determined",pose:{armL:18,armR:140}});
-  x.save(); x.translate(436,1392); x.rotate(0.08); rr(-58,-98,116,196,18,"#2B2F3A",C.ink,6); rr(-46,-82,92,164,12,C.white,C.ink,4); circ(0,-10,34,C.green,C.ink,5); x.strokeStyle=C.ink; x.lineWidth=9; x.lineCap="round"; x.beginPath(); x.moveTo(-16,-10); x.lineTo(-4,4); x.lineTo(18,-24); x.stroke(); txt("BOSS",0,46,23,700,C.ink,"center"); x.restore();
-  drawSlick(x,{x:854,y:1696,s:1.18,t:0.2,expr:"busted",mask:0,pose:{armL:62,armR:52}});
-  // slipping mask prop
-  x.save(); x.translate(960,1360); x.rotate(0.5); x.beginPath(); x.ellipse(0,0,48,60,0,0,7); x.fillStyle=C.cream; x.fill(); x.strokeStyle=C.ink; x.lineWidth=6; x.stroke(); x.strokeStyle=C.ink; x.lineWidth=5; x.lineCap="round"; for(const sd of [-1,1]){ x.beginPath(); x.arc(sd*19,-10,11,Math.PI*1.12,Math.PI*1.88); x.stroke(); } x.beginPath(); x.arc(0,6,26,0.16*Math.PI,0.84*Math.PI); x.stroke(); x.restore();
-  badge(826,1370,-0.3,1.05);
-  // cards at his feet
-  giftCard(780,1580,72,98,-0.2,cols()[0]); giftCard(860,1582,72,98,0.14,cols()[1]); giftCard(820,1530,72,98,0.04,cols()[3]);
-  // footer
-  txt("Source: U.S. FTC Consumer Advice · consumer.ftc.gov · accessed 23 Dec 2026", W/2, 1802, 24, 700, "#555", "center");
-  txt("Educational only. No real brand or person is depicted as a villain.", W/2, 1838, 22, 700, "#777", "center");
-}
-function cols(){ return C.cardCols; }
-
-function coverTiktok(){
-  chrome();
-  txt("POV:", W/2, 218, 70, 700, C.blue, "center");
-  wrap([["your",C.black],["“boss”",C.red],["needs",C.black],["5",C.yellow],["gift",C.black],["cards",C.black]], 342, 98, 700, "center", W/2, 0.22);
-  wrap([["“Tell",C.black],["no",C.black],["one.”",C.black]], 458, 96, 700, "center", W/2, 0.24);
-  txt("Don't buy them. Call your boss.", W/2, 572, 46, 700, C.green, "center", W-160);
-  phoneBubble(210, 650, 660, 252);
-  flatShadow(252,1514,160); flatShadow(824,1514,160);
-  drawNora(x,{x:252,y:1508,s:1.2,t:0.4,expr:"skeptical",pose:{armL:18,armR:34}});
-  drawSlick(x,{x:824,y:1508,s:1.12,t:0.2,expr:"smooth",mask:1,pose:{armL:100,armLExtend:30,armR:72}});
-  badge(794,1262,-0.12,0.95);
-  // five gift cards fanning out between them
-  [[610,1110,-0.12,0],[684,1150,-0.05,1],[760,1176,0.02,2],[838,1180,0.1,3],[912,1138,0.17,4]].forEach(([gx,gy,r,ci])=>giftCard(gx,gy,78,112,r,C.cardCols[ci],"GIFT"));
-  txt("ALMOST GOT ME · CASE 02", W/2, 1742, 26, 600, C.grey, "center", null, FONT);
-  caseTag();
-}
-
-function coverYoutube(){
-  chrome();
-  // left stack
-  wrap([["URGENT",C.black],["FAVOR.",C.black]], 178, 84, 700, "left", 62, 0.24, 590);
-  const y2=262; x.fillStyle=C.yellow; x.fillRect(56, y2-34, 560, 68);
-  wrap([["BUY",C.black],["5",C.red],["GIFT",C.black],["CARDS.",C.black]], y2, 64, 700, "left", 62, 0.22, 580);
-  wrap([["TELL",C.black],["NO",C.black],["ONE.",C.black]], 346, 84, 700, "left", 62, 0.24, 560);
-  wavy(74, 520, 398, C.red, 7, 3);
-  wrap([["The",C.blue],["“boss”",C.blue],["text,",C.blue],["explained.",C.blue]], 440, 40, 700, "left", 66, 0.22, 560);
-  // right side phone + cast
-  rr(690, 96, 380, 192, 20, C.white, C.ink, 6);
-  txt("BOSS (?)", 712, 126, 19, 700, C.red, "left");
-  txt("Urgent favor.", 712, 164, 32, 700, C.ink, "left");
-  txt("Buy five gift cards. Tell no one.", 712, 206, 20, 700, C.ink, "left", 330);
-  txt("sender: unknown number", 712, 242, 18, 700, C.red, "left");
-  flatShadow(842, 672, 120); flatShadow(1098, 672, 120);
-  drawNora(x,{x:830,y:666,s:0.86,t:0.5,expr:"worried",pose:{armL:14,armR:116}});
-  drawSlick(x,{x:1092,y:668,s:0.8,t:0.3,expr:"smooth",mask:0.9,pose:{armL:100,armLExtend:26,armR:72}});
-  badge(1078,544,-0.12,0.7);
-  [[956,520,-0.14,0],[1004,548,-0.05,1],[1050,560,0.05,2],[1096,546,0.14,3]].forEach(([gx,gy,r,ci])=>giftCard(gx,gy,46,66,r,C.cardCols[ci],"GIFT"));
-  txt("Based on U.S. FTC Consumer Advice · consumer.ftc.gov", 66, 664, 18, 600, C.grey, "left", 560, FONT);
-}
-
-if (cover === "youtube") coverYoutube();
-else if (cover === "facebook") coverFacebook();
-else if (cover === "tiktok") coverTiktok();
-else coverInstagram();
-window.READY = true;
-</script></body></html>
+  @font-face{font-family:'Fredoka';src:url('/assets/Fredoka.ttf') format('truetype');font-weight:300 700;font-display:block}
+  *{box-sizing:border-box}
+  html,body{margin:0;background:#f7f4eb;font-family:Fredoka,'Trebuchet MS',sans-serif}
+  body.yt{width:1280px;height:720px;overflow:hidden}
+  .stage{position:relative;overflow:hidden;background:#f7f4eb}
+  .stage.v{width:1080px;height:1920px}
+  .stage.yt{width:1280px;height:720px;display:none}
+  body.yt .stage.v{display:none} body.yt .stage.yt{display:block}
+  .border{position:absolute;inset:18px;border:6px solid #111;z-index:5}
+  .stage.v .bg{position:absolute;inset:0;background:url('covers/still.jpg') 50% 55%/cover no-repeat;filter:brightness(1.04) saturate(1.04)}
+  .stage.v .shade{position:absolute;inset:0;background:linear-gradient(180deg,#f7f4eb 0%,#f7f4eb 29%,rgba(247,244,235,.98) 32%,rgba(247,244,235,.55) 35%,rgba(247,244,235,0) 39%,rgba(247,244,235,0) 82%,rgba(247,244,235,.86) 90%,#f7f4eb 100%)}
+  .top{position:absolute;top:38px;left:52px;right:52px;display:flex;justify-content:space-between;align-items:flex-start;z-index:6}
+  .brand{display:flex;flex-direction:column;gap:4px}
+  .brand .row{display:flex;align-items:center;gap:13px;color:#111;font:700 30px Georgia,serif;letter-spacing:.07em}
+  .dot{width:18px;height:18px;border-radius:50%;background:#e5483b;border:4px solid #111}
+  .brand .sub{font:700 18px Consolas,monospace;color:#2f80ed;letter-spacing:.1em}
+  .ribbon{background:#fff;color:#111;border:4px solid #111;box-shadow:5px 5px 0 #111;padding:8px 16px;font:700 19px Georgia,serif;transform:rotate(1.3deg);white-space:nowrap}
+  .vcopy{position:absolute;top:136px;left:50px;right:50px;z-index:6}
+  .kick{display:inline-block;font:700 22px Consolas,monospace;letter-spacing:.09em;color:#e5483b;background:#fff;border:3px solid #111;box-shadow:4px 4px 0 #111;padding:6px 14px;margin-bottom:12px}
+  .vcopy h1{margin:0;font:700 88px/.97 Fredoka,sans-serif;color:#111;letter-spacing:-.01em}
+  .vcopy h1 .red{display:block;color:#e5483b;font-size:134px;line-height:.9;margin-top:6px}
+  .vcopy .sub{font:italic 400 31px/1.2 Georgia,serif;color:#333;margin-top:12px}
+  .vstamp{position:absolute;right:44px;top:540px;z-index:6;border:5px solid #111;color:#111;background:#ffd43b;font:700 36px Fredoka,sans-serif;padding:8px 20px;transform:rotate(4deg);box-shadow:5px 5px 0 #111;white-space:nowrap}
+  .vhook{position:absolute;left:50px;right:50px;bottom:128px;z-index:6;background:#fff;color:#111;border:5px solid #111;box-shadow:9px 9px 0 #111;padding:18px 26px 20px;transform:rotate(-1deg)}
+  .vhook .a{font:700 21px Consolas,monospace;letter-spacing:.09em;color:#e5483b}
+  .vhook .b{font:700 54px/1.03 Fredoka,sans-serif;margin-top:4px}
+  .vhook .b span{color:#2f80ed}
+  .vhook .c{font:italic 400 27px Georgia,serif;color:#444;margin-top:5px}
+  .vfoot{position:absolute;left:50px;right:50px;bottom:44px;z-index:6;text-align:center;color:#333;font:600 21px Fredoka,sans-serif}
+  .yt .bg{position:absolute;right:0;top:0;width:760px;height:720px;background:url('covers/still_wide.jpg') 50% 55%/cover no-repeat}
+  .yt .shade{position:absolute;inset:0;background:linear-gradient(90deg,#f7f4eb 0%,#f7f4eb 34%,#f7f4eb 43%,rgba(247,244,235,.35) 52%,rgba(247,244,235,0) 62%)}
+  .yt .top{top:24px;left:40px;right:40px}
+  .yt .brand .row{font-size:23px}.yt .brand .sub{font-size:14px}.yt .dot{width:14px;height:14px;border-width:3px}
+  .yt .ribbon{font-size:16px;padding:6px 12px}
+  .ytcopy{position:absolute;left:44px;top:92px;width:620px;z-index:6}
+  .ytcopy .kick{font-size:17px;padding:5px 10px;margin-bottom:10px;border-width:2px;box-shadow:3px 3px 0 #111}
+  .ytcopy h1{margin:0;font:700 66px/.96 Fredoka,sans-serif;color:#111}
+  .ytcopy h1 .red{display:block;color:#e5483b;font-size:102px;line-height:.9;margin-top:4px}
+  .ytcopy .sub{font:italic 400 25px/1.2 Georgia,serif;color:#333;margin-top:10px}
+  .ythook{display:inline-block;margin-top:18px;background:#fff;color:#111;border:3px solid #111;box-shadow:5px 5px 0 #111;padding:10px 16px;font:700 29px Fredoka,sans-serif;transform:rotate(-1deg)}
+  .ythook span{color:#2f80ed}
+  .ytfoot{position:absolute;left:44px;bottom:26px;width:600px;color:#333;font:600 16px Fredoka,sans-serif;z-index:6}
+</style>
+</head>
+<body>
+<div class="stage v">
+  <div class="bg"></div><div class="shade"></div><div class="border"></div>
+  <div class="top">
+    <div class="brand"><div class="row"><span class="dot"></span>ALMOST GOT ME</div><div class="sub">S1E02 REMAKE · DEADPAN DOODLE · 3D CAST</div></div>
+    <div class="ribbon">THE BOSS WHO WASN'T</div>
+  </div>
+  <div class="vcopy">
+    <div class="kick">A BOSS-IMPERSONATION SCAM, EXPLAINED</div>
+    <h1>“BUY FIVE<br>GIFT CARDS.”<span class="red">TELL NO ONE?</span></h1>
+    <div class="sub">An urgent favour from “the boss.” What’s wrong here?</div>
+  </div>
+  <div class="vstamp">URGENT · SECRET</div>
+  <div class="vhook">
+    <div class="a">ONE AWKWARD QUESTION</div>
+    <div class="b" id="vhb">Beats <span>five empty cards.</span></div>
+    <div class="c">Call your boss on a number you already have.</div>
+  </div>
+  <div class="vfoot">Based on U.S. FTC Consumer Advice on gift-card scams · Educational only</div>
+</div>
+<div class="stage yt">
+  <div class="bg"></div><div class="shade"></div><div class="border"></div>
+  <div class="top">
+    <div class="brand"><div class="row"><span class="dot"></span>ALMOST GOT ME</div><div class="sub">S1E02 REMAKE · DEADPAN DOODLE · 3D CAST</div></div>
+    <div class="ribbon">THE BOSS WHO WASN'T</div>
+  </div>
+  <div class="ytcopy">
+    <div class="kick">A BOSS-IMPERSONATION SCAM, EXPLAINED</div>
+    <h1>“BUY FIVE GIFT CARDS.”<span class="red">TELL NO ONE?</span></h1>
+    <div class="sub">One awkward question beats five empty cards.</div>
+    <div class="ythook">Call your boss on a <span>known number.</span></div>
+  </div>
+  <div class="ytfoot">Based on U.S. FTC Consumer Advice on gift-card scams · Educational only</div>
+</div>
+<script>
+  const p = new URLSearchParams(location.search).get('p') || 'facebook';
+  if (p === 'youtube') document.body.classList.add('yt');
+  if (p === 'tiktok') document.getElementById('vhb').innerHTML = 'POV: your “boss” <span>needs 5 cards.</span>';
+  if (p === 'instagram') document.getElementById('vhb').innerHTML = 'Urgent + secret + <span>gift cards = trap.</span>';
+</script>
+</body>
+</html>
