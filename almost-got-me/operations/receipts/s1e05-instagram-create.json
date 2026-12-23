@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-28T18:00:00+01:00",
+  "platform": "instagram",
+  "idempotencyKey": "agm-s1e05-virus-instagram-2026-12-28",
+  "options": {
+    "instagram": {
+      "publishAs": "feed",
+      "aiGenerated": true
+    }
+  },
+  "response": {
+    "post": {
+      "id": "5fe20a29-34e3-4083-ab7d-27c4da994c4e",
+      "status": "scheduled",
+      "caption": "\"WARNING! Virus detected! Call this number immediately!\"\n\nA fake pop-up + a scary countdown + a 'helpful technician' in a lab coat = the whole tech-support scam. He only needs to connect to your computer... just for a moment. Then come the 'terrible problems', each with a price — and sometimes a request to see your bank page.\n\nThe tell: real security warnings don't ask you to call a number. Close the browser. If it's stuck, restart the computer. Never give remote access to an unexpected caller.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSources: U.S. FTC Consumer Advice (consumer.ftc.gov) and Microsoft Support (support.microsoft.com). Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #TechSupportScam #PopUpScam #RemoteAccessScam #ConsumerTips",
+      "title": null,
+      "firstComment": null,
+      "linkUrl": null,
+      "mediaAssetIds": [
+        "4e868486-a8bc-46af-9ef9-d38a90e7da99"
+      ],
+      "scheduledAt": "2026-12-28T17:00:00.000Z",
+      "proposedPublishAt": null,
+      "publishedAt": null,
+      "attentionResolvedAt": null,
+      "createdAt": "2026-12-23T11:20:02.467Z",
+      "updatedAt": "2026-12-23T11:20:03.052Z",
+      "createdVia": {
+        "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+        "name": "Claude Code kids-channel"
+      },
+      "channels": [
+        {
+          "accountId": "a008b60e-c274-418d-b21c-70bd9c9ee86f",
+          "platform": "instagram",
+          "handle": "daily_news_003",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-28T17:00:00.000Z",
+          "publishedAt": null,
+          "url": null,
+          "error": null,
+          "warnings": [],
+          "queuePosition": null,
+          "queueId": null,
+          "caption": "\"WARNING! Virus detected! Call this number immediately!\"\n\nA fake pop-up + a scary countdown + a 'helpful technician' in a lab coat = the whole tech-support scam. He only needs to connect to your computer... just for a moment. Then come the 'terrible problems', each with a price — and sometimes a request to see your bank page.\n\nThe tell: real security warnings don't ask you to call a number. Close the browser. If it's stuck, restart the computer. Never give remote access to an unexpected caller.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSources: U.S. FTC Consumer Advice (consumer.ftc.gov) and Microsoft Support (support.microsoft.com). Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #TechSupportScam #PopUpScam #RemoteAccessScam #ConsumerTips",
+          "title": null,
+          "firstComment": null,
+          "boardId": null,
+          "options": {
+            "instagram": {
+              "aiGenerated": true,
+              "publishAs": "feed"
+            }
+          }
+        }
+      ]
+    },
+    "routed": "enacted"
+  }
+}

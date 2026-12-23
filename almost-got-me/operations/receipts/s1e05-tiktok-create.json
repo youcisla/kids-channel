@@ -1,0 +1,76 @@
+{
+  "at": "2026-12-28T19:00:00+01:00",
+  "platform": "tiktok",
+  "idempotencyKey": "agm-s1e05-virus-tiktok-2026-12-28",
+  "options": {
+    "tiktok": {
+      "privacyLevel": "PUBLIC_TO_EVERYONE",
+      "allowComment": true,
+      "allowDuet": true,
+      "allowStitch": true,
+      "disclose": false,
+      "brandOrganic": false,
+      "brandContent": false,
+      "aiGenerated": true,
+      "coverMs": 59200,
+      "autoAddMusic": false
+    }
+  },
+  "response": {
+    "post": {
+      "id": "082b6041-9b00-46dc-93db-04de4147974f",
+      "status": "scheduled",
+      "caption": "POV: a pop-up says your computer has a virus and tells you to call a number.\n\nIt's a fake tech-support pop-up. Real security warnings don't ask you to call. Close the browser — if it's stuck, restart the computer — and never let an unexpected caller take control of your screen.\n\nSources: U.S. FTC Consumer Advice — \"Seemingly urgent security messages could lead to tech support scams\" (https://consumer.ftc.gov/consumer-alerts/2025/04/seemingly-urgent-security-messages-could-lead-tech-support-scams); Microsoft Support — \"Protect yourself from tech support scams\". Accessed 23 Dec 2026. Educational only.\n\n#AlmostGotMe #ScamAwareness #TechSupportScam #PopUpScam #ScamTok",
+      "title": null,
+      "firstComment": null,
+      "linkUrl": null,
+      "mediaAssetIds": [
+        "4e868486-a8bc-46af-9ef9-d38a90e7da99"
+      ],
+      "scheduledAt": "2026-12-28T18:00:00.000Z",
+      "proposedPublishAt": null,
+      "publishedAt": null,
+      "attentionResolvedAt": null,
+      "createdAt": "2026-12-23T11:20:03.744Z",
+      "updatedAt": "2026-12-23T11:20:04.840Z",
+      "createdVia": {
+        "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+        "name": "Claude Code kids-channel"
+      },
+      "channels": [
+        {
+          "accountId": "0c9351b6-4005-4c84-87b9-08bf54c27b22",
+          "platform": "tiktok",
+          "handle": "WonderSprouts",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-28T18:00:00.000Z",
+          "publishedAt": null,
+          "url": null,
+          "error": null,
+          "warnings": [],
+          "queuePosition": null,
+          "queueId": null,
+          "caption": "POV: a pop-up says your computer has a virus and tells you to call a number.\n\nIt's a fake tech-support pop-up. Real security warnings don't ask you to call. Close the browser — if it's stuck, restart the computer — and never let an unexpected caller take control of your screen.\n\nSources: U.S. FTC Consumer Advice — \"Seemingly urgent security messages could lead to tech support scams\" (https://consumer.ftc.gov/consumer-alerts/2025/04/seemingly-urgent-security-messages-could-lead-tech-support-scams); Microsoft Support — \"Protect yourself from tech support scams\". Accessed 23 Dec 2026. Educational only.\n\n#AlmostGotMe #ScamAwareness #TechSupportScam #PopUpScam #ScamTok",
+          "title": null,
+          "firstComment": null,
+          "boardId": null,
+          "options": {
+            "tiktok": {
+              "privacyLevel": "PUBLIC_TO_EVERYONE",
+              "allowComment": true,
+              "allowDuet": true,
+              "allowStitch": true,
+              "disclose": false,
+              "brandOrganic": false,
+              "brandContent": false,
+              "aiGenerated": true,
+              "coverMs": 59200,
+              "autoAddMusic": false
+            }
+          }
+        }
+      ]
+    },
+    "routed": "enacted"
+  }
+}

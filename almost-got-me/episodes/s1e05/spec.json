@@ -1,0 +1,217 @@
+{
+ "schemaVersion": "2.0",
+ "productionId": "agm-s1e05-virus",
+ "episodeId": "s1e05",
+ "season": 1,
+ "episodeNumber": 5,
+ "format": "short",
+ "brand": "Almost Got Me",
+ "title": "Your Computer Is Screaming | Almost Got Me",
+ "language": "en",
+ "style": "satire-punch-explainer",
+ "styleKey": "A",
+ "audience": {
+  "minAge": 18,
+  "maxAge": 99,
+  "madeForKids": false
+ },
+ "topic": {
+  "category": "scams",
+  "subcategory": "tech support scams and fake virus pop-ups",
+  "title": "Your Computer Is Screaming",
+  "sourceOrg": "U.S. Federal Trade Commission (FTC) Consumer Advice; Microsoft Support",
+  "tell": "Real security warnings don't ask you to call a number.",
+  "action": "Don't call. Close the browser. If it's stuck, restart the computer. And never let an unexpected caller take control of your screen.",
+  "keyFacts": [
+   "Scammers use fake urgent security pop-ups that impersonate trusted companies and tell you to call a phone number.",
+   "Clicking links or calling the number can lead to bogus claims that your device is infected and pitches for overpriced or useless services.",
+   "Scammers may ask to connect to your computer remotely, invent problems with a price, or ask to see your bank page.",
+   "Real security warnings do not ask you to call a phone number; close the browser, restart if stuck, and never give remote access to an unexpected caller."
+  ]
+ },
+ "cast": [
+  "nora",
+  "slick"
+ ],
+ "render": {
+  "aspect": "9:16",
+  "aspects": [
+   "9:16"
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "captions": "burned_in+srt"
+ },
+ "audio": {
+  "profile": "music_voice_sfx",
+  "defaultMood": "mystery",
+  "voices": {
+   "narrator": {
+    "engine": "elevenlabs",
+    "voice": "VCgLBmBjldJmfphyB8sZ",
+    "speed": 1.0,
+    "pitch": 1.0,
+    "model": "eleven_v4",
+    "stability": 0.5,
+    "similarity": 0.75,
+    "source": "ElevenLabs API v2 (tts_eleven.py)"
+   }
+  }
+ },
+ "research": {
+  "sources": [
+   {
+    "publisher": "U.S. Federal Trade Commission (FTC) Consumer Advice",
+    "title": "Seemingly urgent security messages could lead to tech support scams",
+    "url": "https://consumer.ftc.gov/consumer-alerts/2025/04/seemingly-urgent-security-messages-could-lead-tech-support-scams",
+    "accessed": "2026-12-23"
+   },
+   {
+    "publisher": "Microsoft Support",
+    "title": "Protect yourself from tech support scams",
+    "url": "https://support.microsoft.com/en-us/office/protect-yourself-from-tech-support-scams",
+    "accessed": "2026-12-23"
+   }
+  ],
+  "disclaimer": "Educational only. Not financial or investment advice. No real person or brand is depicted as a villain."
+ },
+ "scenes": [
+  {
+   "id": "s1_hook",
+   "type": "story",
+   "environment": "computer_desk",
+   "music": {
+    "mood": "alarm"
+   },
+   "leadIn": 1.2,
+   "tailGap": 1.2,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "01_hook",
+     "speaker": "narrator",
+     "text": "WARNING! Virus detected! Call this number immediately!"
+    }
+   ]
+  },
+  {
+   "id": "s2_chase",
+   "type": "story",
+   "environment": "computer_desk",
+   "music": {
+    "mood": "alarm"
+   },
+   "leadIn": 1.2,
+   "tailGap": 1.2,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "02_chase",
+     "speaker": "narrator",
+     "text": "One loud beep, a flashing red screen, and Nora's sandwich hits the ceiling."
+    }
+   ]
+  },
+  {
+   "id": "s3_chase",
+   "type": "story",
+   "environment": "computer_desk",
+   "music": {
+    "mood": "curious"
+   },
+   "leadIn": 1.2,
+   "tailGap": 1.2,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "03_chase",
+     "speaker": "narrator",
+     "text": "The window won't close. A countdown says her photos are next. And who's that in the lab coat? A helpful technician, naturally. He only needs to connect to her computer... just for a moment. After that he'll find terrible problems, and every one of them has a price. Some will ask to see her bank page too."
+    }
+   ]
+  },
+  {
+   "id": "s4_tell",
+   "type": "story",
+   "environment": "computer_desk",
+   "music": {
+    "mood": "action"
+   },
+   "leadIn": 1.2,
+   "tailGap": 1.2,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "04_tell",
+     "speaker": "narrator",
+     "text": "Read the warning twice. It's shouting, and it wants you to phone someone. Real security warnings don't ask you to call a number."
+    }
+   ]
+  },
+  {
+   "id": "s5_action",
+   "type": "story",
+   "environment": "computer_desk",
+   "music": {
+    "mood": "action"
+   },
+   "leadIn": 1.2,
+   "tailGap": 1.2,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "05_action",
+     "speaker": "narrator",
+     "text": "Don't call. Close the browser. If it's stuck, restart the computer. And never let an unexpected caller take control of your screen."
+    }
+   ]
+  },
+  {
+   "id": "s6_cta",
+   "type": "story",
+   "environment": "computer_desk",
+   "music": {
+    "mood": "playful"
+   },
+   "leadIn": 1.2,
+   "tailGap": 2.4,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "06_cta",
+     "speaker": "narrator",
+     "text": "One Slick closed, seven to go. Which trick should he try next?"
+    }
+   ]
+  }
+ ],
+ "sfxCues": [],
+ "publication": {
+  "approvalRequired": false,
+  "status": "scheduled",
+  "scheduleDateLocal": "2026-12-28",
+  "timezone": "Europe/Paris",
+  "targets": {
+   "facebook": {
+    "time": "15:00"
+   },
+   "instagram": {
+    "time": "18:00"
+   },
+   "tiktok": {
+    "time": "19:00"
+   },
+   "youtube": {
+    "time": "22:00"
+   }
+  },
+  "description": "\"WARNING! Virus detected! Call this number immediately!\" That's a tech-support scam — a fake security pop-up with a phone number.\n\nOne loud beep, a flashing red screen, and Nora's sandwich hits the ceiling. The pop-up won't close, a countdown claims her photos are next, and a \"helpful technician\" in a lab coat only needs to connect to her computer... just for a moment. Then he finds terrible problems — every one with a price — and some will ask to see her bank page too.\n\nRead the warning twice: real security warnings don't ask you to call a number.\n\nDon't call. Close the browser. If it's stuck, restart the computer. And never let an unexpected caller take control of your screen.\n\nEducational only. Not financial or investment advice. No real person or brand is depicted as a villain.\n\nOfficial sources: U.S. Federal Trade Commission (FTC) Consumer Advice - \"Seemingly urgent security messages could lead to tech support scams\": https://consumer.ftc.gov/consumer-alerts/2025/04/seemingly-urgent-security-messages-could-lead-tech-support-scams and Microsoft Support - \"Protect yourself from tech support scams\": https://support.microsoft.com/en-us/office/protect-yourself-from-tech-support-scams . Accessed 23 Dec 2026.\n\nAlmost Got Me - cartoon explainers about scams and money traps."
+ }
+}

@@ -1,0 +1,32 @@
+[
+ {
+  "id": "01_hook",
+  "tts": "[excited] WARNING! Virus detected! Call this number immediately!",
+  "text": "WARNING! Virus detected! Call this number immediately!"
+ },
+ {
+  "id": "02_chase",
+  "tts": "One loud beep, a flashing red screen, and Nora's sandwich hits the ceiling.",
+  "text": "One loud beep, a flashing red screen, and Nora's sandwich hits the ceiling."
+ },
+ {
+  "id": "03_chase",
+  "tts": "The window won't close. A countdown says her photos are next. [mischievously] And who's that in the lab coat? A helpful technician, naturally. He only needs to connect to her computer... just for a moment. After that he'll find terrible problems, and every one of them has a price. [sighs] Some will ask to see her bank page too.",
+  "text": "The window won't close. A countdown says her photos are next. And who's that in the lab coat? A helpful technician, naturally. He only needs to connect to her computer... just for a moment. After that he'll find terrible problems, and every one of them has a price. Some will ask to see her bank page too."
+ },
+ {
+  "id": "04_tell",
+  "tts": "Read the warning twice. It's shouting, and it wants you to phone someone. Real security warnings don't ask you to call a number.",
+  "text": "Read the warning twice. It's shouting, and it wants you to phone someone. Real security warnings don't ask you to call a number."
+ },
+ {
+  "id": "05_action",
+  "tts": "Don't call. Close the browser. If it's stuck, restart the computer. And never let an unexpected caller take control of your screen.",
+  "text": "Don't call. Close the browser. If it's stuck, restart the computer. And never let an unexpected caller take control of your screen."
+ },
+ {
+  "id": "06_cta",
+  "tts": "[laughs] One Slick closed, seven to go. Which trick should he try next?",
+  "text": "One Slick closed, seven to go. Which trick should he try next?"
+ }
+]

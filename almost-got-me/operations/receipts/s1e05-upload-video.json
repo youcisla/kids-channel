@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-23T11:19:59.143Z",
+  "sha256": "8310fe3527fa6b27c80c784fa233cf7c29d445591a61e2ab1c47298773468aa2",
+  "mediaAssetId": "4e868486-a8bc-46af-9ef9-d38a90e7da99",
+  "response": {
+    "id": "4e868486-a8bc-46af-9ef9-d38a90e7da99",
+    "mediaType": "video",
+    "contentType": "video/mp4",
+    "sizeBytes": 77068786,
+    "width": 1080,
+    "height": 1920,
+    "durationSec": 66.16,
+    "altText": "Almost Got Me animated short: Your Computer Is Screaming",
+    "processingStatus": "pending",
+    "uploadedAt": "2026-12-23T11:19:54.320Z",
+    "createdAt": "2026-12-23T11:19:25.659Z"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-23T11:20:02.031Z",
+  "platform": "facebook",
+  "response": {
+    "id": "9e7c03ff-eff2-4467-ae26-9b937c6c3db4",
+    "status": "scheduled",
+    "caption": "\"WARNING! Virus detected! Call this number immediately!\" That's a fake tech-support pop-up.\n\nOne loud beep, a flashing red screen, and Nora's sandwich hits the ceiling. The window won't close, a countdown says her photos are next, and a \"helpful technician\" in a lab coat only needs to connect to her computer... just for a moment. After that he finds terrible problems — and every one of them has a price. Some will ask to see her bank page too.\n\nRead the warning twice: it's shouting, and it wants you to phone someone. Real security warnings don't ask you to call a number.\n\nDon't call. Close the browser. If it's stuck, restart the computer. And never let an unexpected caller take control of your screen.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSources: U.S. FTC Consumer Advice — \"Seemingly urgent security messages could lead to tech support scams\" (https://consumer.ftc.gov/consumer-alerts/2025/04/seemingly-urgent-security-messages-could-lead-tech-support-scams) and Microsoft Support — \"Protect yourself from tech support scams\" (https://support.microsoft.com/en-us/office/protect-yourself-from-tech-support-scams). Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #TechSupportScam #PopUpScam",
+    "title": null,
+    "firstComment": null,
+    "linkUrl": null,
+    "mediaAssetIds": [
+      "4e868486-a8bc-46af-9ef9-d38a90e7da99"
+    ],
+    "scheduledAt": "2026-12-28T14:00:00.000Z",
+    "proposedPublishAt": null,
+    "publishedAt": null,
+    "attentionResolvedAt": null,
+    "createdAt": "2026-12-23T11:20:01.353Z",
+    "updatedAt": "2026-12-23T11:20:01.691Z",
+    "createdVia": {
+      "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+      "name": "Claude Code kids-channel"
+    },
+    "channels": [
+      {
+        "accountId": "5bf7dd9d-ad2a-4e08-a95a-b6c97510b189",
+        "platform": "facebook",
+        "handle": "Daily News",
+        "status": "scheduled",
+        "scheduledAt": "2026-12-28T14:00:00.000Z",
+        "publishedAt": null,
+        "url": null,
+        "error": null,
+        "warnings": [],
+        "queuePosition": null,
+        "queueId": null,
+        "caption": "\"WARNING! Virus detected! Call this number immediately!\" That's a fake tech-support pop-up.\n\nOne loud beep, a flashing red screen, and Nora's sandwich hits the ceiling. The window won't close, a countdown says her photos are next, and a \"helpful technician\" in a lab coat only needs to connect to her computer... just for a moment. After that he finds terrible problems — and every one of them has a price. Some will ask to see her bank page too.\n\nRead the warning twice: it's shouting, and it wants you to phone someone. Real security warnings don't ask you to call a number.\n\nDon't call. Close the browser. If it's stuck, restart the computer. And never let an unexpected caller take control of your screen.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSources: U.S. FTC Consumer Advice — \"Seemingly urgent security messages could lead to tech support scams\" (https://consumer.ftc.gov/consumer-alerts/2025/04/seemingly-urgent-security-messages-could-lead-tech-support-scams) and Microsoft Support — \"Protect yourself from tech support scams\" (https://support.microsoft.com/en-us/office/protect-yourself-from-tech-support-scams). Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #TechSupportScam #PopUpScam",
+        "title": null,
+        "firstComment": null,
+        "boardId": null,
+        "options": {
+          "facebook": {
+            "publishAs": "reel",
+            "aiGenerated": true
+          }
+        }
+      }
+    ]
+  }
+}

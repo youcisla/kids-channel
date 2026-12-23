@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-28T22:00:00+01:00",
+  "platform": "youtube",
+  "idempotencyKey": "agm-s1e05-virus-youtube-2026-12-28",
+  "options": {
+    "youtube": {
+      "privacyStatus": "public",
+      "madeForKids": false,
+      "containsSyntheticMedia": true,
+      "categoryId": "27",
+      "tags": [
+        "almost got me",
+        "scam awareness",
+        "tech support scam",
+        "fake virus popup",
+        "pop-up scam",
+        "remote access scam",
+        "computer virus scam",
+        "consumer protection",
+        "ftc consumer advice",
+        "microsoft support",
+        "scam explained",
+        "money traps",
+        "animated explainer",
+        "shorts"
+      ],
+      "thumbnail": {
+        "assetId": "82fc701c-7c92-4609-830e-255c760ab3e7"
+      }
+    }
+  },
+  "response": {
+    "post": {
+      "id": "66874231-1fac-4a18-9a42-2eead472c3a3",
+      "status": "scheduled",
+      "caption": "\"WARNING! Virus detected! Call this number immediately!\" That's a fake tech-support pop-up — not a real security warning.\n\nOne loud beep, a flashing red screen, and Nora's sandwich hits the ceiling. The pop-up won't close, a countdown claims her photos are next, and a 'helpful technician' in a lab coat offers to connect to her computer 'just for a moment'. Then he finds a list of terrible problems — every one with a price — and asks to see her bank page.\n\nRead the warning twice: it's shouting, and it wants you to phone someone. Real security warnings don't ask you to call a number.\n\nDon't call. Close the browser. If it's stuck, restart the computer. And never let an unexpected caller take control of your screen.\n\nSources: U.S. FTC Consumer Advice — \"Seemingly urgent security messages could lead to tech support scams\" (https://consumer.ftc.gov/consumer-alerts/2025/04/seemingly-urgent-security-messages-could-lead-tech-support-scams) and Microsoft Support — \"Protect yourself from tech support scams\" (https://support.microsoft.com/en-us/office/protect-yourself-from-tech-support-scams). Accessed 23 Dec 2026.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\n#AlmostGotMe #ScamAwareness #TechSupportScam #PopUpScam",
+      "title": null,
+      "firstComment": null,
+      "linkUrl": null,
+      "mediaAssetIds": [
+        "4e868486-a8bc-46af-9ef9-d38a90e7da99"
+      ],
+      "scheduledAt": "2026-12-28T21:00:00.000Z",
+      "proposedPublishAt": null,
+      "publishedAt": null,
+      "attentionResolvedAt": null,
+      "createdAt": "2026-12-23T11:20:05.532Z",
+      "updatedAt": "2026-12-23T11:20:06.343Z",
+      "createdVia": {
+        "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+        "name": "Claude Code kids-channel"
+      },
+      "channels": [
+        {
+          "accountId": "5bfaf9bb-2c5e-42b7-8864-7e6221a97212",
+          "platform": "youtube",
+          "handle": "WonderSprouts",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-28T21:00:00.000Z",
+          "publishedAt": null,
+          "url": null,
+          "error": null,
+          "warnings": [],
+          "queuePosition": null,
+          "queueId": null,
+          "caption": "\"WARNING! Virus detected! Call this number immediately!\" That's a fake tech-support pop-up — not a real security warning.\n\nOne loud beep, a flashing red screen, and Nora's sandwich hits the ceiling. The pop-up won't close, a countdown claims her photos are next, and a 'helpful technician' in a lab coat offers to connect to her computer 'just for a moment'. Then he finds a list of terrible problems — every one with a price — and asks to see her bank page.\n\nRead the warning twice: it's shouting, and it wants you to phone someone. Real security warnings don't ask you to call a number.\n\nDon't call. Close the browser. If it's stuck, restart the computer. And never let an unexpected caller take control of your screen.\n\nSources: U.S. FTC Consumer Advice — \"Seemingly urgent security messages could lead to tech support scams\" (https://consumer.ftc.gov/consumer-alerts/2025/04/seemingly-urgent-security-messages-could-lead-tech-support-scams) and Microsoft Support — \"Protect yourself from tech support scams\" (https://support.microsoft.com/en-us/office/protect-yourself-from-tech-support-scams). Accessed 23 Dec 2026.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\n#AlmostGotMe #ScamAwareness #TechSupportScam #PopUpScam",
+          "title": "A 'Virus' Pop-Up With a Phone Number? Don't Call It | Almost Got Me #Shorts",
+          "firstComment": null,
+          "boardId": null,
+          "options": {
+            "youtube": {
+              "privacyStatus": "public",
+              "madeForKids": false,
+              "containsSyntheticMedia": true,
+              "tags": [
+                "almost got me",
+                "scam awareness",
+                "tech support scam",
+                "fake virus popup",
+                "pop-up scam",
+                "remote access scam",
+                "computer virus scam",
+                "consumer protection",
+                "ftc consumer advice",
+                "microsoft support",
+                "scam explained",
+                "money traps",
+                "animated explainer",
+                "shorts"
+              ],
+              "categoryId": "27",
+              "thumbnail": {
+                "assetId": "82fc701c-7c92-4609-830e-255c760ab3e7"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "routed": "enacted"
+  }
+}
