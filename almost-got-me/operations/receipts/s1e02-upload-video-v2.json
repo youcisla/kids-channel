@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-23T10:15:13.859Z",
-  "sha256": "688cacdd5b376399e2a200e8d97d1705adbca9dcfbc4085e76806c6e025b9db4",
-  "mediaAssetId": "42ba66bc-e4c3-43fe-be3d-e49ae0ba1ad5",
+  "at": "2026-12-23T14:14:22.520Z",
+  "sha256": "1364380a8ec494ebf9bfaa431b526bfeed3ba3982a901d483b8789d30778631d",
+  "mediaAssetId": "d3334ed6-ec8c-4b87-9377-a2457d8d76dc",
   "response": {
-    "id": "42ba66bc-e4c3-43fe-be3d-e49ae0ba1ad5",
+    "id": "d3334ed6-ec8c-4b87-9377-a2457d8d76dc",
     "mediaType": "video",
     "contentType": "video/mp4",
-    "sizeBytes": 68677402,
+    "sizeBytes": 68610863,
     "width": 1080,
     "height": 1920,
     "durationSec": 64.56,
     "altText": "Almost Got Me animated short (v2 remake): The Boss Who Wasn't",
     "processingStatus": "pending",
-    "uploadedAt": "2026-12-23T10:15:08.507Z",
-    "createdAt": "2026-12-23T10:14:34.772Z"
+    "uploadedAt": "2026-12-23T14:14:17.423Z",
+    "createdAt": "2026-12-23T14:13:12.172Z"
   }
 }

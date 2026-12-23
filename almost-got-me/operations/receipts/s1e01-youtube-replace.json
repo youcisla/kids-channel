@@ -1,8 +1,8 @@
 {
-  "at": "2026-12-23T13:54:44.204Z",
+  "at": "2026-12-23T14:09:56.174Z",
   "platform": "youtube",
   "postId": "56b6dd26-b7d5-4dea-9637-72376713bc2f",
-  "oldMediaAssetId": "07b8e4d3-7be1-4161-ba6d-649b69c59e81",
+  "oldMediaAssetId": "86871199-c4af-43c1-99a3-90d814470fa6",
   "newMediaAssetId": "86871199-c4af-43c1-99a3-90d814470fa6",
   "before": {
     "status": "scheduled",
@@ -17,14 +17,14 @@
       "firstComment": null,
       "linkUrl": null,
       "mediaAssetIds": [
-        "07b8e4d3-7be1-4161-ba6d-649b69c59e81"
+        "86871199-c4af-43c1-99a3-90d814470fa6"
       ],
       "scheduledAt": null,
       "proposedPublishAt": null,
       "publishedAt": null,
       "attentionResolvedAt": null,
       "createdAt": "2026-12-22T22:50:43.375Z",
-      "updatedAt": "2026-12-23T13:54:44.493Z",
+      "updatedAt": "2026-12-23T14:09:56.689Z",
       "createdVia": {
         "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
         "name": "Claude Code kids-channel"
@@ -93,7 +93,7 @@
       "publishedAt": null,
       "attentionResolvedAt": null,
       "createdAt": "2026-12-22T22:50:43.375Z",
-      "updatedAt": "2026-12-23T13:54:44.854Z",
+      "updatedAt": "2026-12-23T14:09:57.298Z",
       "createdVia": {
         "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
         "name": "Claude Code kids-channel"
@@ -137,7 +137,7 @@
               ],
               "categoryId": "27",
               "thumbnail": {
-                "assetId": "5d8026a7-63ca-46b3-9d28-8865f8ddf0fe"
+                "assetId": "68675c00-0d00-40bb-b17a-0ab42c15d0e6"
               }
             }
           }
@@ -162,7 +162,7 @@
       "publishedAt": null,
       "attentionResolvedAt": null,
       "createdAt": "2026-12-22T22:50:43.375Z",
-      "updatedAt": "2026-12-23T13:54:46.100Z",
+      "updatedAt": "2026-12-23T14:09:58.753Z",
       "createdVia": {
         "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
         "name": "Claude Code kids-channel"
@@ -206,7 +206,7 @@
               ],
               "categoryId": "27",
               "thumbnail": {
-                "assetId": "5d8026a7-63ca-46b3-9d28-8865f8ddf0fe"
+                "assetId": "68675c00-0d00-40bb-b17a-0ab42c15d0e6"
               }
             }
           }
@@ -230,7 +230,7 @@
     "publishedAt": null,
     "attentionResolvedAt": null,
     "createdAt": "2026-12-22T22:50:43.375Z",
-    "updatedAt": "2026-12-23T13:54:46.100Z",
+    "updatedAt": "2026-12-23T14:09:58.753Z",
     "createdVia": {
       "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
       "name": "Claude Code kids-channel"
@@ -274,7 +274,7 @@
             ],
             "categoryId": "27",
             "thumbnail": {
-              "assetId": "5d8026a7-63ca-46b3-9d28-8865f8ddf0fe"
+              "assetId": "68675c00-0d00-40bb-b17a-0ab42c15d0e6"
             }
           }
         }

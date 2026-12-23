@@ -1,30 +1,30 @@
 {
-  "at": "2026-12-23T10:15:23.399Z",
+  "at": "2026-12-23T14:14:30.359Z",
   "platform": "youtube",
   "postId": "5d08830a-30dc-4b77-9fe7-648fa4194b88",
-  "oldMediaAssetId": "bb3a34a9-15a9-40c0-b9dc-92726a7848f6",
-  "newMediaAssetId": "42ba66bc-e4c3-43fe-be3d-e49ae0ba1ad5",
+  "oldMediaAssetId": "42ba66bc-e4c3-43fe-be3d-e49ae0ba1ad5",
+  "newMediaAssetId": "d3334ed6-ec8c-4b87-9377-a2457d8d76dc",
   "before": {
     "status": "scheduled",
-    "scheduledAt": "2026-12-25T21:00:00.000Z"
+    "scheduledAt": "2026-12-24T21:00:00.000Z"
   },
   "cancel": {
     "post": {
       "id": "5d08830a-30dc-4b77-9fe7-648fa4194b88",
       "status": "draft",
-      "caption": "Nora's phone says the boss needs her. Her boss is, in fact, at the dentist. Pause right there: urgent, secret, paid in gift cards. Stop. Call your boss on a number you already have.\n\nEducational only. Not financial or investment advice. No real person or brand is depicted as a villain.\n\nOfficial source: U.S. Federal Trade Commission (FTC) Consumer Advice — \"No, that's not your boss asking you to buy gift cards\": https://consumer.ftc.gov/consumer-alerts/2026/01/no-thats-not-your-boss-asking-you-buy-gift-cards and \"Avoid gift card scams this Mother's Day\": https://consumer.ftc.gov/consumer-alerts/2025/05/avoid-gift-card-scams-mothers-day (accessed 23 Dec 2026).\n\nAlmost Got Me — cartoon explainers about scams and money traps.\n\n#AlmostGotMe #Shorts #ScamAwareness #GiftCardScam",
-      "title": null,
+      "caption": "\"Urgent favour. Buy five gift cards. Tell no one.\" It sounds like the boss — but look at what he's asking for: urgent, secret, and paid in gift cards.\n\nScammers impersonate bosses and ask employees to buy gift cards in a hurry and send photos of the numbers. Once those numbers are sent, the money is very hard to get back.\n\nStop. Call your boss on a number you ALREADY have, or walk over and ask. One awkward question beats five empty cards.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — \"No, that's not your boss asking you to buy gift cards\" (https://consumer.ftc.gov/consumer-alerts/2026/01/no-thats-not-your-boss-asking-you-buy-gift-cards) and \"Avoid gift card scams this Mother's Day\" (https://consumer.ftc.gov/consumer-alerts/2025/05/avoid-gift-card-scams-mothers-day). Accessed 23 Dec 2026.\n\n#AlmostGotMe #Shorts #ScamAwareness #GiftCardScam",
+      "title": "A 'Boss' Text Asking for Gift Cards? The 3 Red Flags | Almost Got Me #Shorts",
       "firstComment": null,
       "linkUrl": null,
       "mediaAssetIds": [
-        "bb3a34a9-15a9-40c0-b9dc-92726a7848f6"
+        "42ba66bc-e4c3-43fe-be3d-e49ae0ba1ad5"
       ],
       "scheduledAt": null,
       "proposedPublishAt": null,
       "publishedAt": null,
       "attentionResolvedAt": null,
       "createdAt": "2026-12-22T23:28:01.645Z",
-      "updatedAt": "2026-12-23T10:15:23.790Z",
+      "updatedAt": "2026-12-23T14:14:30.827Z",
       "createdVia": {
         "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
         "name": "Claude Code kids-channel"
@@ -42,7 +42,7 @@
           "warnings": [],
           "queuePosition": null,
           "queueId": null,
-          "caption": "Nora's phone says the boss needs her. Her boss is, in fact, at the dentist. Pause right there: urgent, secret, paid in gift cards. Stop. Call your boss on a number you already have.\n\nEducational only. Not financial or investment advice. No real person or brand is depicted as a villain.\n\nOfficial source: U.S. Federal Trade Commission (FTC) Consumer Advice — \"No, that's not your boss asking you to buy gift cards\": https://consumer.ftc.gov/consumer-alerts/2026/01/no-thats-not-your-boss-asking-you-buy-gift-cards and \"Avoid gift card scams this Mother's Day\": https://consumer.ftc.gov/consumer-alerts/2025/05/avoid-gift-card-scams-mothers-day (accessed 23 Dec 2026).\n\nAlmost Got Me — cartoon explainers about scams and money traps.\n\n#AlmostGotMe #Shorts #ScamAwareness #GiftCardScam",
+          "caption": "\"Urgent favour. Buy five gift cards. Tell no one.\" It sounds like the boss — but look at what he's asking for: urgent, secret, and paid in gift cards.\n\nScammers impersonate bosses and ask employees to buy gift cards in a hurry and send photos of the numbers. Once those numbers are sent, the money is very hard to get back.\n\nStop. Call your boss on a number you ALREADY have, or walk over and ask. One awkward question beats five empty cards.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — \"No, that's not your boss asking you to buy gift cards\" (https://consumer.ftc.gov/consumer-alerts/2026/01/no-thats-not-your-boss-asking-you-buy-gift-cards) and \"Avoid gift card scams this Mother's Day\" (https://consumer.ftc.gov/consumer-alerts/2025/05/avoid-gift-card-scams-mothers-day). Accessed 23 Dec 2026.\n\n#AlmostGotMe #Shorts #ScamAwareness #GiftCardScam",
           "title": "A 'Boss' Text Asking for Gift Cards? The 3 Red Flags | Almost Got Me #Shorts",
           "firstComment": null,
           "boardId": null,
@@ -55,9 +55,9 @@
                 "almost got me",
                 "scam awareness",
                 "gift card scam",
-                "boss imposter scam",
-                "fake boss text",
-                "gift card scams",
+                "boss impersonation",
+                "boss text scam",
+                "gift card text scam",
                 "consumer protection",
                 "ftc consumer advice",
                 "scam explained",
@@ -67,7 +67,7 @@
               ],
               "categoryId": "27",
               "thumbnail": {
-                "assetId": "1e40c4c4-4ba6-4b3a-94fa-ed5156290ee0"
+                "assetId": "a03347f2-41fd-42ff-bf8a-4f13b452c7f9"
               }
             }
           }
@@ -85,14 +85,14 @@
       "firstComment": null,
       "linkUrl": null,
       "mediaAssetIds": [
-        "42ba66bc-e4c3-43fe-be3d-e49ae0ba1ad5"
+        "d3334ed6-ec8c-4b87-9377-a2457d8d76dc"
       ],
       "scheduledAt": null,
       "proposedPublishAt": null,
       "publishedAt": null,
       "attentionResolvedAt": null,
       "createdAt": "2026-12-22T23:28:01.645Z",
-      "updatedAt": "2026-12-23T10:15:24.215Z",
+      "updatedAt": "2026-12-23T14:14:31.158Z",
       "createdVia": {
         "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
         "name": "Claude Code kids-channel"
@@ -153,14 +153,14 @@
       "firstComment": null,
       "linkUrl": null,
       "mediaAssetIds": [
-        "42ba66bc-e4c3-43fe-be3d-e49ae0ba1ad5"
+        "d3334ed6-ec8c-4b87-9377-a2457d8d76dc"
       ],
-      "scheduledAt": "2026-12-25T21:00:00.000Z",
+      "scheduledAt": "2026-12-24T21:00:00.000Z",
       "proposedPublishAt": null,
       "publishedAt": null,
       "attentionResolvedAt": null,
       "createdAt": "2026-12-22T23:28:01.645Z",
-      "updatedAt": "2026-12-23T10:15:25.582Z",
+      "updatedAt": "2026-12-23T14:14:32.078Z",
       "createdVia": {
         "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
         "name": "Claude Code kids-channel"
@@ -171,7 +171,7 @@
           "platform": "youtube",
           "handle": "WonderSprouts",
           "status": "scheduled",
-          "scheduledAt": "2026-12-25T21:00:00.000Z",
+          "scheduledAt": "2026-12-24T21:00:00.000Z",
           "publishedAt": null,
           "url": null,
           "error": null,
@@ -220,14 +220,14 @@
     "firstComment": null,
     "linkUrl": null,
     "mediaAssetIds": [
-      "42ba66bc-e4c3-43fe-be3d-e49ae0ba1ad5"
+      "d3334ed6-ec8c-4b87-9377-a2457d8d76dc"
     ],
-    "scheduledAt": "2026-12-25T21:00:00.000Z",
+    "scheduledAt": "2026-12-24T21:00:00.000Z",
     "proposedPublishAt": null,
     "publishedAt": null,
     "attentionResolvedAt": null,
     "createdAt": "2026-12-22T23:28:01.645Z",
-    "updatedAt": "2026-12-23T10:15:25.582Z",
+    "updatedAt": "2026-12-23T14:14:32.078Z",
     "createdVia": {
       "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
       "name": "Claude Code kids-channel"
@@ -238,7 +238,7 @@
         "platform": "youtube",
         "handle": "WonderSprouts",
         "status": "scheduled",
-        "scheduledAt": "2026-12-25T21:00:00.000Z",
+        "scheduledAt": "2026-12-24T21:00:00.000Z",
         "publishedAt": null,
         "url": null,
         "error": null,

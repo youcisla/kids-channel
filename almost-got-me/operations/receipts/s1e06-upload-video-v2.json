@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-23T14:12:08.728Z",
+  "sha256": "f82b706ccb40c64713aff405a46a9921287a8b5bd4b9bd4e58786dd53d3fedee",
+  "mediaAssetId": "8ab4379b-84f2-4bcd-a7bc-480ee00f8ade",
+  "response": {
+    "id": "8ab4379b-84f2-4bcd-a7bc-480ee00f8ade",
+    "mediaType": "video",
+    "contentType": "video/mp4",
+    "sizeBytes": 68196303,
+    "width": 1080,
+    "height": 1920,
+    "durationSec": 64,
+    "altText": "Almost Got Me animated short (v2 remake): The Prize You Never Entered",
+    "processingStatus": "pending",
+    "uploadedAt": "2026-12-23T14:12:03.949Z",
+    "createdAt": "2026-12-23T14:10:35.975Z"
+  }
+}

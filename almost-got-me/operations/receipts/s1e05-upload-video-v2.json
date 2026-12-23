@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-23T14:09:41.112Z",
+  "sha256": "f4e22eb9ab613b038cb6f781b9985b1fabeb7b42d75576816dd6f4d035bdff84",
+  "mediaAssetId": "3d93e597-0f71-41a2-9eab-20f1c54f5739",
+  "response": {
+    "id": "3d93e597-0f71-41a2-9eab-20f1c54f5739",
+    "mediaType": "video",
+    "contentType": "video/mp4",
+    "sizeBytes": 76971076,
+    "width": 1080,
+    "height": 1920,
+    "durationSec": 66.16,
+    "altText": "Almost Got Me animated short (v2 remake): Your Computer Is Screaming",
+    "processingStatus": "pending",
+    "uploadedAt": "2026-12-23T14:09:35.446Z",
+    "createdAt": "2026-12-23T14:08:20.667Z"
+  }
+}

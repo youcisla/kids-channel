@@ -1,0 +1,284 @@
+{
+  "at": "2026-12-23T14:12:18.365Z",
+  "platform": "youtube",
+  "postId": "3e4b259b-94c5-4167-b6f0-7d5a45e68097",
+  "oldMediaAssetId": "7c339a4f-76dc-4096-9c61-fdbc4a261dc4",
+  "newMediaAssetId": "8ab4379b-84f2-4bcd-a7bc-480ee00f8ade",
+  "before": {
+    "status": "scheduled",
+    "scheduledAt": "2026-12-29T21:00:00.000Z"
+  },
+  "cancel": {
+    "post": {
+      "id": "3e4b259b-94c5-4167-b6f0-7d5a45e68097",
+      "status": "draft",
+      "caption": "\"Congratulations! You've WON! Just pay a small processing fee.\" That's a prize scam — not a real sweepstakes.\n\nNora has won a contest she has never heard of. Slick rolls out a golden trophy with a drum roll, confetti, and a certificate... then there's a fee. Then a delivery charge. Then a tax that absolutely must be paid today. Every time she pays, one more tiny step appears between her and the prize.\n\nCheck the small print: you're being asked to pay to receive something free — and how did you win something you never entered? Real prizes are free, and legitimate sweepstakes require you to enter.\n\nDon't pay, don't reply, delete it. If a company you know is named, look them up yourself and contact them through their real website. Report prize scams to ReportFraud.ftc.gov.\n\nSource: U.S. FTC Consumer Advice — \"Fake Prize, Sweepstakes, and Lottery Scams\" (https://consumer.ftc.gov/articles/fake-prize-sweepstakes-and-lottery-scams). Accessed 23 Dec 2026.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\n#AlmostGotMe #ScamAwareness #PrizeScam #SweepstakesScam",
+      "title": null,
+      "firstComment": null,
+      "linkUrl": null,
+      "mediaAssetIds": [
+        "7c339a4f-76dc-4096-9c61-fdbc4a261dc4"
+      ],
+      "scheduledAt": null,
+      "proposedPublishAt": null,
+      "publishedAt": null,
+      "attentionResolvedAt": null,
+      "createdAt": "2026-12-23T11:45:59.117Z",
+      "updatedAt": "2026-12-23T14:12:18.675Z",
+      "createdVia": {
+        "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+        "name": "Claude Code kids-channel"
+      },
+      "channels": [
+        {
+          "accountId": "5bfaf9bb-2c5e-42b7-8864-7e6221a97212",
+          "platform": "youtube",
+          "handle": "WonderSprouts",
+          "status": "draft",
+          "scheduledAt": null,
+          "publishedAt": null,
+          "url": null,
+          "error": null,
+          "warnings": [],
+          "queuePosition": null,
+          "queueId": null,
+          "caption": "\"Congratulations! You've WON! Just pay a small processing fee.\" That's a prize scam — not a real sweepstakes.\n\nNora has won a contest she has never heard of. Slick rolls out a golden trophy with a drum roll, confetti, and a certificate... then there's a fee. Then a delivery charge. Then a tax that absolutely must be paid today. Every time she pays, one more tiny step appears between her and the prize.\n\nCheck the small print: you're being asked to pay to receive something free — and how did you win something you never entered? Real prizes are free, and legitimate sweepstakes require you to enter.\n\nDon't pay, don't reply, delete it. If a company you know is named, look them up yourself and contact them through their real website. Report prize scams to ReportFraud.ftc.gov.\n\nSource: U.S. FTC Consumer Advice — \"Fake Prize, Sweepstakes, and Lottery Scams\" (https://consumer.ftc.gov/articles/fake-prize-sweepstakes-and-lottery-scams). Accessed 23 Dec 2026.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\n#AlmostGotMe #ScamAwareness #PrizeScam #SweepstakesScam",
+          "title": "Won a Prize You Never Entered? The 'Processing Fee' Scam | Almost Got Me #Shorts",
+          "firstComment": null,
+          "boardId": null,
+          "options": {
+            "youtube": {
+              "privacyStatus": "public",
+              "madeForKids": false,
+              "containsSyntheticMedia": true,
+              "tags": [
+                "almost got me",
+                "scam awareness",
+                "prize scam",
+                "sweepstakes scam",
+                "lottery scam",
+                "fake prize",
+                "processing fee scam",
+                "consumer protection",
+                "ftc consumer advice",
+                "scam explained",
+                "money traps",
+                "animated explainer",
+                "shorts"
+              ],
+              "categoryId": "27",
+              "thumbnail": {
+                "assetId": "5719bf83-6173-4472-b146-e51a6ad8992e"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "routed": "draft"
+  },
+  "update": {
+    "post": {
+      "id": "3e4b259b-94c5-4167-b6f0-7d5a45e68097",
+      "status": "draft",
+      "caption": "\"Congratulations! You've WON! Just pay a small processing fee.\" That's a prize scam — not a real sweepstakes.\n\nNora has won a contest she has never heard of. Slick rolls out a golden trophy with a drum roll, confetti, and a certificate... then there's a fee. Then a delivery charge. Then a tax that absolutely must be paid today. Every time she pays, one more tiny step appears between her and the prize.\n\nCheck the small print: you're being asked to pay to receive something free — and how did you win something you never entered? Real prizes are free, and legitimate sweepstakes require you to enter.\n\nDon't pay, don't reply, delete it. If a company you know is named, look them up yourself and contact them through their real website. Report prize scams to ReportFraud.ftc.gov.\n\nSource: U.S. FTC Consumer Advice — \"Fake Prize, Sweepstakes, and Lottery Scams\" (https://consumer.ftc.gov/articles/fake-prize-sweepstakes-and-lottery-scams). Accessed 23 Dec 2026.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\n#AlmostGotMe #ScamAwareness #PrizeScam #SweepstakesScam",
+      "title": "Won a Prize You Never Entered? The 'Processing Fee' Scam | Almost Got Me #Shorts",
+      "firstComment": null,
+      "linkUrl": null,
+      "mediaAssetIds": [
+        "8ab4379b-84f2-4bcd-a7bc-480ee00f8ade"
+      ],
+      "scheduledAt": null,
+      "proposedPublishAt": null,
+      "publishedAt": null,
+      "attentionResolvedAt": null,
+      "createdAt": "2026-12-23T11:45:59.117Z",
+      "updatedAt": "2026-12-23T14:12:19.128Z",
+      "createdVia": {
+        "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+        "name": "Claude Code kids-channel"
+      },
+      "channels": [
+        {
+          "accountId": "5bfaf9bb-2c5e-42b7-8864-7e6221a97212",
+          "platform": "youtube",
+          "handle": "WonderSprouts",
+          "status": "draft",
+          "scheduledAt": null,
+          "publishedAt": null,
+          "url": null,
+          "error": null,
+          "warnings": [],
+          "queuePosition": null,
+          "queueId": null,
+          "caption": "\"Congratulations! You've WON! Just pay a small processing fee.\" That's a prize scam — not a real sweepstakes.\n\nNora has won a contest she has never heard of. Slick rolls out a golden trophy with a drum roll, confetti, and a certificate... then there's a fee. Then a delivery charge. Then a tax that absolutely must be paid today. Every time she pays, one more tiny step appears between her and the prize.\n\nCheck the small print: you're being asked to pay to receive something free — and how did you win something you never entered? Real prizes are free, and legitimate sweepstakes require you to enter.\n\nDon't pay, don't reply, delete it. If a company you know is named, look them up yourself and contact them through their real website. Report prize scams to ReportFraud.ftc.gov.\n\nSource: U.S. FTC Consumer Advice — \"Fake Prize, Sweepstakes, and Lottery Scams\" (https://consumer.ftc.gov/articles/fake-prize-sweepstakes-and-lottery-scams). Accessed 23 Dec 2026.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\n#AlmostGotMe #ScamAwareness #PrizeScam #SweepstakesScam",
+          "title": "Won a Prize You Never Entered? The 'Processing Fee' Scam | Almost Got Me #Shorts",
+          "firstComment": null,
+          "boardId": null,
+          "options": {
+            "youtube": {
+              "privacyStatus": "public",
+              "madeForKids": false,
+              "containsSyntheticMedia": true,
+              "tags": [
+                "almost got me",
+                "scam awareness",
+                "prize scam",
+                "sweepstakes scam",
+                "lottery scam",
+                "fake prize",
+                "processing fee scam",
+                "consumer protection",
+                "ftc consumer advice",
+                "scam explained",
+                "money traps",
+                "animated explainer",
+                "shorts"
+              ],
+              "categoryId": "27",
+              "thumbnail": {
+                "assetId": "3873f818-c2e5-4aa0-9d41-1f3e35c39f4e"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "routed": "draft"
+  },
+  "schedule": {
+    "post": {
+      "id": "3e4b259b-94c5-4167-b6f0-7d5a45e68097",
+      "status": "scheduled",
+      "caption": "\"Congratulations! You've WON! Just pay a small processing fee.\" That's a prize scam — not a real sweepstakes.\n\nNora has won a contest she has never heard of. Slick rolls out a golden trophy with a drum roll, confetti, and a certificate... then there's a fee. Then a delivery charge. Then a tax that absolutely must be paid today. Every time she pays, one more tiny step appears between her and the prize.\n\nCheck the small print: you're being asked to pay to receive something free — and how did you win something you never entered? Real prizes are free, and legitimate sweepstakes require you to enter.\n\nDon't pay, don't reply, delete it. If a company you know is named, look them up yourself and contact them through their real website. Report prize scams to ReportFraud.ftc.gov.\n\nSource: U.S. FTC Consumer Advice — \"Fake Prize, Sweepstakes, and Lottery Scams\" (https://consumer.ftc.gov/articles/fake-prize-sweepstakes-and-lottery-scams). Accessed 23 Dec 2026.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\n#AlmostGotMe #ScamAwareness #PrizeScam #SweepstakesScam",
+      "title": "Won a Prize You Never Entered? The 'Processing Fee' Scam | Almost Got Me #Shorts",
+      "firstComment": null,
+      "linkUrl": null,
+      "mediaAssetIds": [
+        "8ab4379b-84f2-4bcd-a7bc-480ee00f8ade"
+      ],
+      "scheduledAt": "2026-12-29T21:00:00.000Z",
+      "proposedPublishAt": null,
+      "publishedAt": null,
+      "attentionResolvedAt": null,
+      "createdAt": "2026-12-23T11:45:59.117Z",
+      "updatedAt": "2026-12-23T14:12:20.692Z",
+      "createdVia": {
+        "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+        "name": "Claude Code kids-channel"
+      },
+      "channels": [
+        {
+          "accountId": "5bfaf9bb-2c5e-42b7-8864-7e6221a97212",
+          "platform": "youtube",
+          "handle": "WonderSprouts",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-29T21:00:00.000Z",
+          "publishedAt": null,
+          "url": null,
+          "error": null,
+          "warnings": [],
+          "queuePosition": null,
+          "queueId": null,
+          "caption": "\"Congratulations! You've WON! Just pay a small processing fee.\" That's a prize scam — not a real sweepstakes.\n\nNora has won a contest she has never heard of. Slick rolls out a golden trophy with a drum roll, confetti, and a certificate... then there's a fee. Then a delivery charge. Then a tax that absolutely must be paid today. Every time she pays, one more tiny step appears between her and the prize.\n\nCheck the small print: you're being asked to pay to receive something free — and how did you win something you never entered? Real prizes are free, and legitimate sweepstakes require you to enter.\n\nDon't pay, don't reply, delete it. If a company you know is named, look them up yourself and contact them through their real website. Report prize scams to ReportFraud.ftc.gov.\n\nSource: U.S. FTC Consumer Advice — \"Fake Prize, Sweepstakes, and Lottery Scams\" (https://consumer.ftc.gov/articles/fake-prize-sweepstakes-and-lottery-scams). Accessed 23 Dec 2026.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\n#AlmostGotMe #ScamAwareness #PrizeScam #SweepstakesScam",
+          "title": "Won a Prize You Never Entered? The 'Processing Fee' Scam | Almost Got Me #Shorts",
+          "firstComment": null,
+          "boardId": null,
+          "options": {
+            "youtube": {
+              "privacyStatus": "public",
+              "madeForKids": false,
+              "containsSyntheticMedia": true,
+              "tags": [
+                "almost got me",
+                "scam awareness",
+                "prize scam",
+                "sweepstakes scam",
+                "lottery scam",
+                "fake prize",
+                "processing fee scam",
+                "consumer protection",
+                "ftc consumer advice",
+                "scam explained",
+                "money traps",
+                "animated explainer",
+                "shorts"
+              ],
+              "categoryId": "27",
+              "thumbnail": {
+                "assetId": "3873f818-c2e5-4aa0-9d41-1f3e35c39f4e"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "routed": "enacted"
+  },
+  "readback": {
+    "id": "3e4b259b-94c5-4167-b6f0-7d5a45e68097",
+    "status": "scheduled",
+    "caption": "\"Congratulations! You've WON! Just pay a small processing fee.\" That's a prize scam — not a real sweepstakes.\n\nNora has won a contest she has never heard of. Slick rolls out a golden trophy with a drum roll, confetti, and a certificate... then there's a fee. Then a delivery charge. Then a tax that absolutely must be paid today. Every time she pays, one more tiny step appears between her and the prize.\n\nCheck the small print: you're being asked to pay to receive something free — and how did you win something you never entered? Real prizes are free, and legitimate sweepstakes require you to enter.\n\nDon't pay, don't reply, delete it. If a company you know is named, look them up yourself and contact them through their real website. Report prize scams to ReportFraud.ftc.gov.\n\nSource: U.S. FTC Consumer Advice — \"Fake Prize, Sweepstakes, and Lottery Scams\" (https://consumer.ftc.gov/articles/fake-prize-sweepstakes-and-lottery-scams). Accessed 23 Dec 2026.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\n#AlmostGotMe #ScamAwareness #PrizeScam #SweepstakesScam",
+    "title": "Won a Prize You Never Entered? The 'Processing Fee' Scam | Almost Got Me #Shorts",
+    "firstComment": null,
+    "linkUrl": null,
+    "mediaAssetIds": [
+      "8ab4379b-84f2-4bcd-a7bc-480ee00f8ade"
+    ],
+    "scheduledAt": "2026-12-29T21:00:00.000Z",
+    "proposedPublishAt": null,
+    "publishedAt": null,
+    "attentionResolvedAt": null,
+    "createdAt": "2026-12-23T11:45:59.117Z",
+    "updatedAt": "2026-12-23T14:12:20.692Z",
+    "createdVia": {
+      "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+      "name": "Claude Code kids-channel"
+    },
+    "channels": [
+      {
+        "accountId": "5bfaf9bb-2c5e-42b7-8864-7e6221a97212",
+        "platform": "youtube",
+        "handle": "WonderSprouts",
+        "status": "scheduled",
+        "scheduledAt": "2026-12-29T21:00:00.000Z",
+        "publishedAt": null,
+        "url": null,
+        "error": null,
+        "warnings": [],
+        "queuePosition": null,
+        "queueId": null,
+        "caption": "\"Congratulations! You've WON! Just pay a small processing fee.\" That's a prize scam — not a real sweepstakes.\n\nNora has won a contest she has never heard of. Slick rolls out a golden trophy with a drum roll, confetti, and a certificate... then there's a fee. Then a delivery charge. Then a tax that absolutely must be paid today. Every time she pays, one more tiny step appears between her and the prize.\n\nCheck the small print: you're being asked to pay to receive something free — and how did you win something you never entered? Real prizes are free, and legitimate sweepstakes require you to enter.\n\nDon't pay, don't reply, delete it. If a company you know is named, look them up yourself and contact them through their real website. Report prize scams to ReportFraud.ftc.gov.\n\nSource: U.S. FTC Consumer Advice — \"Fake Prize, Sweepstakes, and Lottery Scams\" (https://consumer.ftc.gov/articles/fake-prize-sweepstakes-and-lottery-scams). Accessed 23 Dec 2026.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\n#AlmostGotMe #ScamAwareness #PrizeScam #SweepstakesScam",
+        "title": "Won a Prize You Never Entered? The 'Processing Fee' Scam | Almost Got Me #Shorts",
+        "firstComment": null,
+        "boardId": null,
+        "options": {
+          "youtube": {
+            "privacyStatus": "public",
+            "madeForKids": false,
+            "containsSyntheticMedia": true,
+            "tags": [
+              "almost got me",
+              "scam awareness",
+              "prize scam",
+              "sweepstakes scam",
+              "lottery scam",
+              "fake prize",
+              "processing fee scam",
+              "consumer protection",
+              "ftc consumer advice",
+              "scam explained",
+              "money traps",
+              "animated explainer",
+              "shorts"
+            ],
+            "categoryId": "27",
+            "thumbnail": {
+              "assetId": "3873f818-c2e5-4aa0-9d41-1f3e35c39f4e"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

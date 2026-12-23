@@ -1,30 +1,30 @@
 {
-  "at": "2026-12-23T10:15:17.136Z",
+  "at": "2026-12-23T14:14:25.008Z",
   "platform": "instagram",
   "postId": "b3967357-b829-4130-8502-41756d9d17ab",
-  "oldMediaAssetId": "bb3a34a9-15a9-40c0-b9dc-92726a7848f6",
-  "newMediaAssetId": "42ba66bc-e4c3-43fe-be3d-e49ae0ba1ad5",
+  "oldMediaAssetId": "42ba66bc-e4c3-43fe-be3d-e49ae0ba1ad5",
+  "newMediaAssetId": "d3334ed6-ec8c-4b87-9377-a2457d8d76dc",
   "before": {
     "status": "scheduled",
-    "scheduledAt": "2026-12-25T17:00:00.000Z"
+    "scheduledAt": "2026-12-24T17:00:00.000Z"
   },
   "cancel": {
     "post": {
       "id": "b3967357-b829-4130-8502-41756d9d17ab",
       "status": "draft",
-      "caption": "Urgent favor. Buy five gift cards. Tell no one.\n\nThat's the giveaway: urgent, secret, paid in gift cards.\n\nStop. Call your boss on a number you already have. Not the number that texted you.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nOfficial source: U.S. FTC Consumer Advice — consumer.ftc.gov: \"No, that's not your boss asking you to buy gift cards\" and \"Avoid gift card scams this Mother's Day\" (accessed 23 Dec 2026).\n\n#AlmostGotMe #ScamAwareness #GiftCardScam #BossImposterScam #ConsumerTips",
+      "caption": "Urgent. Secret. Paid in gift cards.\n\nA message that sounds like your boss asks you to buy five gift cards and send photos of the numbers, right now. It isn't greed that makes this work — it's politeness.\n\nStop. Call your boss on a number you already have, or walk over and ask.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — No, that's not your boss asking you to buy gift cards (consumer.ftc.gov). Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #GiftCardScam #BossScam #ConsumerTips",
       "title": null,
       "firstComment": null,
       "linkUrl": null,
       "mediaAssetIds": [
-        "bb3a34a9-15a9-40c0-b9dc-92726a7848f6"
+        "42ba66bc-e4c3-43fe-be3d-e49ae0ba1ad5"
       ],
       "scheduledAt": null,
       "proposedPublishAt": null,
       "publishedAt": null,
       "attentionResolvedAt": null,
       "createdAt": "2026-12-22T23:27:58.097Z",
-      "updatedAt": "2026-12-23T10:15:17.630Z",
+      "updatedAt": "2026-12-23T14:14:25.413Z",
       "createdVia": {
         "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
         "name": "Claude Code kids-channel"
@@ -42,7 +42,7 @@
           "warnings": [],
           "queuePosition": null,
           "queueId": null,
-          "caption": "Urgent favor. Buy five gift cards. Tell no one.\n\nThat's the giveaway: urgent, secret, paid in gift cards.\n\nStop. Call your boss on a number you already have. Not the number that texted you.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nOfficial source: U.S. FTC Consumer Advice — consumer.ftc.gov: \"No, that's not your boss asking you to buy gift cards\" and \"Avoid gift card scams this Mother's Day\" (accessed 23 Dec 2026).\n\n#AlmostGotMe #ScamAwareness #GiftCardScam #BossImposterScam #ConsumerTips",
+          "caption": "Urgent. Secret. Paid in gift cards.\n\nA message that sounds like your boss asks you to buy five gift cards and send photos of the numbers, right now. It isn't greed that makes this work — it's politeness.\n\nStop. Call your boss on a number you already have, or walk over and ask.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — No, that's not your boss asking you to buy gift cards (consumer.ftc.gov). Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #GiftCardScam #BossScam #ConsumerTips",
           "title": null,
           "firstComment": null,
           "boardId": null,
@@ -66,14 +66,14 @@
       "firstComment": null,
       "linkUrl": null,
       "mediaAssetIds": [
-        "42ba66bc-e4c3-43fe-be3d-e49ae0ba1ad5"
+        "d3334ed6-ec8c-4b87-9377-a2457d8d76dc"
       ],
       "scheduledAt": null,
       "proposedPublishAt": null,
       "publishedAt": null,
       "attentionResolvedAt": null,
       "createdAt": "2026-12-22T23:27:58.097Z",
-      "updatedAt": "2026-12-23T10:15:18.248Z",
+      "updatedAt": "2026-12-23T14:14:25.806Z",
       "createdVia": {
         "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
         "name": "Claude Code kids-channel"
@@ -115,14 +115,14 @@
       "firstComment": null,
       "linkUrl": null,
       "mediaAssetIds": [
-        "42ba66bc-e4c3-43fe-be3d-e49ae0ba1ad5"
+        "d3334ed6-ec8c-4b87-9377-a2457d8d76dc"
       ],
-      "scheduledAt": "2026-12-25T17:00:00.000Z",
+      "scheduledAt": "2026-12-24T17:00:00.000Z",
       "proposedPublishAt": null,
       "publishedAt": null,
       "attentionResolvedAt": null,
       "createdAt": "2026-12-22T23:27:58.097Z",
-      "updatedAt": "2026-12-23T10:15:19.872Z",
+      "updatedAt": "2026-12-23T14:14:26.556Z",
       "createdVia": {
         "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
         "name": "Claude Code kids-channel"
@@ -133,7 +133,7 @@
           "platform": "instagram",
           "handle": "daily_news_003",
           "status": "scheduled",
-          "scheduledAt": "2026-12-25T17:00:00.000Z",
+          "scheduledAt": "2026-12-24T17:00:00.000Z",
           "publishedAt": null,
           "url": null,
           "error": null,
@@ -163,14 +163,14 @@
     "firstComment": null,
     "linkUrl": null,
     "mediaAssetIds": [
-      "42ba66bc-e4c3-43fe-be3d-e49ae0ba1ad5"
+      "d3334ed6-ec8c-4b87-9377-a2457d8d76dc"
     ],
-    "scheduledAt": "2026-12-25T17:00:00.000Z",
+    "scheduledAt": "2026-12-24T17:00:00.000Z",
     "proposedPublishAt": null,
     "publishedAt": null,
     "attentionResolvedAt": null,
     "createdAt": "2026-12-22T23:27:58.097Z",
-    "updatedAt": "2026-12-23T10:15:19.872Z",
+    "updatedAt": "2026-12-23T14:14:26.556Z",
     "createdVia": {
       "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
       "name": "Claude Code kids-channel"
@@ -181,7 +181,7 @@
         "platform": "instagram",
         "handle": "daily_news_003",
         "status": "scheduled",
-        "scheduledAt": "2026-12-25T17:00:00.000Z",
+        "scheduledAt": "2026-12-24T17:00:00.000Z",
         "publishedAt": null,
         "url": null,
         "error": null,
