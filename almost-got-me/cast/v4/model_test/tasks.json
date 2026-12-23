@@ -1,0 +1,80 @@
+{
+ "kf_shot04_h3": {
+  "taskId": "7484316d7e6718952682c7297b3cb54d",
+  "model": "minimax-h3/image-to-video",
+  "out": "C:\\Users\\Y.CHEHBOUB\\PERSONAL__DO_NOT_TOUCH\\kids-channel\\almost-got-me\\cast\\v4\\model_test\\kf_shot04_h3.mp4",
+  "status": "success",
+  "units": 5,
+  "unit_type": "second-768P",
+  "unit_cost": 0.04,
+  "note": "H3 768P 5s",
+  "prompt": "The adult woman in the teal coat and yellow scarf stands at the shop counter, she presses her hand gently to her heart and clutches her phone to her chest; her eyes glisten with emotion, she gives a soft touched smile and a small sigh, breathing softly with a slight head tilt; the warm lamp light flickers gently and rain streaks on the window behind shimmer slowly. Fixed camera with a subtle slow push-in. Hand-painted 2D cartoon animation, gentle quiet acting. No text, no captions, no speech.",
+  "file": "C:\\Users\\Y.CHEHBOUB\\PERSONAL__DO_NOT_TOUCH\\kids-channel\\almost-got-me\\cast\\v4\\model_test\\kf_shot04_h3.mp4",
+  "bytes": 919990
+ },
+ "kf_shot04_wan": {
+  "taskId": "21d9d937969dee3a328773b70b7915b9",
+  "model": "wan/3-0-video",
+  "out": "C:\\Users\\Y.CHEHBOUB\\PERSONAL__DO_NOT_TOUCH\\kids-channel\\almost-got-me\\cast\\v4\\model_test\\kf_shot04_wan.mp4",
+  "status": "success",
+  "units": 5,
+  "unit_type": "second-720P",
+  "unit_cost": 0.08,
+  "note": "Wan 3.0 720P 5s",
+  "prompt": "The adult woman in the teal coat and yellow scarf stands at the shop counter, she presses her hand gently to her heart and clutches her phone to her chest; her eyes glisten with emotion, she gives a soft touched smile and a small sigh, breathing softly with a slight head tilt; the warm lamp light flickers gently and rain streaks on the window behind shimmer slowly. Fixed camera with a subtle slow push-in. Hand-painted 2D cartoon animation, gentle quiet acting. No text, no captions, no speech.",
+  "file": "C:\\Users\\Y.CHEHBOUB\\PERSONAL__DO_NOT_TOUCH\\kids-channel\\almost-got-me\\cast\\v4\\model_test\\kf_shot04_wan.mp4",
+  "bytes": 9519463
+ },
+ "kf_shot04_kling": {
+  "taskId": "6005c32a77a5064c5626e78f6ce84941",
+  "model": "kling-4.0/keyframe-to-video",
+  "out": "C:\\Users\\Y.CHEHBOUB\\PERSONAL__DO_NOT_TOUCH\\kids-channel\\almost-got-me\\cast\\v4\\model_test\\kf_shot04_kling.mp4",
+  "status": "success",
+  "units": 5,
+  "unit_type": "second-720p",
+  "unit_cost": 0.1425,
+  "note": "Kling 4.0 keyframe-to-video 720p 5s",
+  "prompt": "Starting from @first_frame: The adult woman in the teal coat and yellow scarf stands at the shop counter, she presses her hand gently to her heart and clutches her phone to her chest; her eyes glisten with emotion, she gives a soft touched smile and a small sigh, breathing softly with a slight head tilt; the warm lamp light flickers gently and rain streaks on the window behind shimmer slowly. Fixed camera with a subtle slow push-in. Hand-painted 2D cartoon animation, gentle quiet acting. No text, no captions, no speech.",
+  "file": "C:\\Users\\Y.CHEHBOUB\\PERSONAL__DO_NOT_TOUCH\\kids-channel\\almost-got-me\\cast\\v4\\model_test\\kf_shot04_kling.mp4",
+  "bytes": 7627358
+ },
+ "kf_shot11_h3": {
+  "taskId": "0a7eea34adfa22babb7eccde55d55290",
+  "model": "minimax-h3/image-to-video",
+  "out": "C:\\Users\\Y.CHEHBOUB\\PERSONAL__DO_NOT_TOUCH\\kids-channel\\almost-got-me\\cast\\v4\\model_test\\kf_shot11_h3.mp4",
+  "status": "success",
+  "units": 5,
+  "unit_type": "second-768P",
+  "unit_cost": 0.04,
+  "note": "H3 768P 5s",
+  "prompt": "The tall violet trickster in the oversized suit staggers backward, his huge coral tie snagged on the wire gift-card rack behind him; the rack tilts further and further as he windmills his arms, then it tips over and hundreds of blank coloured gift cards pour out and scatter over him until they pile up and bury him. Fixed camera with a slight shake on the crash, snappy cartoon timing, clear anticipation before the fall, hand-painted 2D cartoon animation. No text, no captions, no speech.",
+  "file": "C:\\Users\\Y.CHEHBOUB\\PERSONAL__DO_NOT_TOUCH\\kids-channel\\almost-got-me\\cast\\v4\\model_test\\kf_shot11_h3.mp4",
+  "bytes": 2119860
+ },
+ "kf_shot11_wan": {
+  "taskId": "bd5132c23caa7721ba209724c9dc88b0",
+  "model": "wan/3-0-video",
+  "out": "C:\\Users\\Y.CHEHBOUB\\PERSONAL__DO_NOT_TOUCH\\kids-channel\\almost-got-me\\cast\\v4\\model_test\\kf_shot11_wan.mp4",
+  "status": "success",
+  "units": 5,
+  "unit_type": "second-720P",
+  "unit_cost": 0.08,
+  "note": "Wan 3.0 720P 5s",
+  "prompt": "The tall violet trickster in the oversized suit staggers backward, his huge coral tie snagged on the wire gift-card rack behind him; the rack tilts further and further as he windmills his arms, then it tips over and hundreds of blank coloured gift cards pour out and scatter over him until they pile up and bury him. Fixed camera with a slight shake on the crash, snappy cartoon timing, clear anticipation before the fall, hand-painted 2D cartoon animation. No text, no captions, no speech.",
+  "file": "C:\\Users\\Y.CHEHBOUB\\PERSONAL__DO_NOT_TOUCH\\kids-channel\\almost-got-me\\cast\\v4\\model_test\\kf_shot11_wan.mp4",
+  "bytes": 12560179
+ },
+ "kf_shot11_kling": {
+  "taskId": "83044488a6b557882d3c4419b16f42b2",
+  "model": "kling-4.0/keyframe-to-video",
+  "out": "C:\\Users\\Y.CHEHBOUB\\PERSONAL__DO_NOT_TOUCH\\kids-channel\\almost-got-me\\cast\\v4\\model_test\\kf_shot11_kling.mp4",
+  "status": "success",
+  "units": 5,
+  "unit_type": "second-720p",
+  "unit_cost": 0.1425,
+  "note": "Kling 4.0 keyframe-to-video 720p 5s",
+  "prompt": "Starting from @first_frame: The tall violet trickster in the oversized suit staggers backward, his huge coral tie snagged on the wire gift-card rack behind him; the rack tilts further and further as he windmills his arms, then it tips over and hundreds of blank coloured gift cards pour out and scatter over him until they pile up and bury him. Fixed camera with a slight shake on the crash, snappy cartoon timing, clear anticipation before the fall, hand-painted 2D cartoon animation. No text, no captions, no speech.",
+  "file": "C:\\Users\\Y.CHEHBOUB\\PERSONAL__DO_NOT_TOUCH\\kids-channel\\almost-got-me\\cast\\v4\\model_test\\kf_shot11_kling.mp4",
+  "bytes": 7912622
+ }
+}
