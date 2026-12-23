@@ -1,0 +1,594 @@
+[
+ {
+  "name": "MiniMax H3 image-to-video",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.04",
+  "price_basis": "768P: 8 credits/s = $0.04; 2K: 13 credits/s = $0.065",
+  "input_support": "image-to-video (first_frame_url), audio always included",
+  "notes": "TESTED by us: 5 s 768P clip = 40 credits, kept painted mask and design"
+ },
+ {
+  "name": "Wan 3.0 video",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.04",
+  "price_basis": "480P: $0.04; 720P: $0.08; 1080P: $0.16",
+  "input_support": "image-to-video (first_frame_url)",
+  "notes": "TESTED by us at 720P: $0.08/s"
+ },
+ {
+  "name": "wan3.0 video prime",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.0612",
+  "price_basis": "from $0.0612/s (lowest tier)",
+  "input_support": "video generation (image/first-frame modes per Wan 3.0 family)",
+  "notes": ""
+ },
+ {
+  "name": "wan 2.7 video",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.08",
+  "price_basis": "from $0.08/s (lowest tier)",
+  "input_support": "video generation",
+  "notes": ""
+ },
+ {
+  "name": "Wan 2.2 A14B Turbo API image to Video",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.04",
+  "price_basis": "from $0.04/s",
+  "input_support": "image-to-video",
+  "notes": ""
+ },
+ {
+  "name": "wan 2.2 Animate",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.03",
+  "price_basis": "from $0.03/s",
+  "input_support": "character animation from image",
+  "notes": ""
+ },
+ {
+  "name": "Kling 4.0",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.0425",
+  "price_basis": "pricing page from $0.0425/s; model page keyframe-to-video 720p: 28.5 cr/s = $0.1425",
+  "input_support": "keyframe/reference-to-video",
+  "notes": "TESTED by us: keyframe-to-video 720p = $0.1425/s"
+ },
+ {
+  "name": "kling 4.0 flash",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.0565",
+  "price_basis": "from $0.0565/s",
+  "input_support": "video generation (Kling 4.0 flash)",
+  "notes": ""
+ },
+ {
+  "name": "kling 4.5 preview",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.059",
+  "price_basis": "from $0.059/s",
+  "input_support": "video generation",
+  "notes": ""
+ },
+ {
+  "name": "Kling 3.0",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.0755",
+  "price_basis": "from $0.0755/s",
+  "input_support": "video generation",
+  "notes": ""
+ },
+ {
+  "name": "kling 3.0 turbo",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.101",
+  "price_basis": "from $0.101/s",
+  "input_support": "video generation",
+  "notes": ""
+ },
+ {
+  "name": "kling 3.0 omni",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.0755",
+  "price_basis": "from $0.0755/s",
+  "input_support": "video generation",
+  "notes": ""
+ },
+ {
+  "name": "kling 3.0 motion control",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.1135",
+  "price_basis": "from $0.1135/s",
+  "input_support": "motion control",
+  "notes": ""
+ },
+ {
+  "name": "kling 2.6 motion control",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.063",
+  "price_basis": "from $0.063/s",
+  "input_support": "motion control",
+  "notes": ""
+ },
+ {
+  "name": "bytedance/seedance-2",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.057",
+  "price_basis": "from $0.057/s (entry tier resolution not stated)",
+  "input_support": "video generation",
+  "notes": ""
+ },
+ {
+  "name": "bytedance/seedance-2 fast",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.034",
+  "price_basis": "from $0.034/s (entry tier resolution not stated)",
+  "input_support": "video generation",
+  "notes": ""
+ },
+ {
+  "name": "bytedance/seedance-2-5",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.085",
+  "price_basis": "from $0.085/s",
+  "input_support": "video generation",
+  "notes": ""
+ },
+ {
+  "name": "bytedance/seedance-2-5-flash",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.0575",
+  "price_basis": "from $0.0575/s",
+  "input_support": "video generation",
+  "notes": ""
+ },
+ {
+  "name": "bytedance/seedance-2-6",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.2025",
+  "price_basis": "from $0.2025/s",
+  "input_support": "video generation",
+  "notes": ""
+ },
+ {
+  "name": "bytedance/seedance-2-6-flash",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.0825",
+  "price_basis": "from $0.0825/s",
+  "input_support": "video generation",
+  "notes": ""
+ },
+ {
+  "name": "bytedance/seedance-2-mini",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.012",
+  "price_basis": "from $0.012/s (entry tier; resolution not stated)",
+  "input_support": "video generation",
+  "notes": ""
+ },
+ {
+  "name": "bytedance/seedance-v1-lite",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.01",
+  "price_basis": "from $0.01/s (entry tier; resolution not stated)",
+  "input_support": "video generation",
+  "notes": ""
+ },
+ {
+  "name": "bytedance/seedance-v1-pro",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.014",
+  "price_basis": "from $0.014/s (entry tier; resolution not stated)",
+  "input_support": "video generation",
+  "notes": ""
+ },
+ {
+  "name": "gemini-omni-video",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.045",
+  "price_basis": "from $0.045/s",
+  "input_support": "video generation (Gemini Omni)",
+  "notes": ""
+ },
+ {
+  "name": "google/gemini-omni-flash-1-1",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.02",
+  "price_basis": "from $0.02/s",
+  "input_support": "video generation (Gemini Omni Flash)",
+  "notes": ""
+ },
+ {
+  "name": "google/gemini-omni-flash-1-2",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.02",
+  "price_basis": "from $0.02/s",
+  "input_support": "video generation (Gemini Omni Flash)",
+  "notes": ""
+ },
+ {
+  "name": "grok-imagine",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.012",
+  "price_basis": "from $0.012/s",
+  "input_support": "video generation",
+  "notes": ""
+ },
+ {
+  "name": "grok-imagine-video-1-5-preview",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.012",
+  "price_basis": "from $0.012/s",
+  "input_support": "video generation",
+  "notes": ""
+ },
+ {
+  "name": "pixverse-v6",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.02",
+  "price_basis": "from $0.02/s",
+  "input_support": "image-to-video capable (PixVerse V6 family)",
+  "notes": ""
+ },
+ {
+  "name": "pixverse-v6-max",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.024",
+  "price_basis": "from $0.024/s",
+  "input_support": "image-to-video capable (PixVerse V6 family)",
+  "notes": ""
+ },
+ {
+  "name": "pixverse-v7",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.036",
+  "price_basis": "from $0.036/s",
+  "input_support": "video generation",
+  "notes": ""
+ },
+ {
+  "name": "Vidu Q4",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.036",
+  "price_basis": "from $0.036/s",
+  "input_support": "video generation",
+  "notes": ""
+ },
+ {
+  "name": "volcengine",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.04",
+  "price_basis": "from $0.04/s",
+  "input_support": "video generation",
+  "notes": ""
+ },
+ {
+  "name": "HappyWan",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.05",
+  "price_basis": "from $0.05/s",
+  "input_support": "video generation",
+  "notes": ""
+ },
+ {
+  "name": "HappyWan Prime",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.0408",
+  "price_basis": "from $0.0408/s",
+  "input_support": "video generation",
+  "notes": ""
+ },
+ {
+  "name": "HappyHorse-1.0",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.14",
+  "price_basis": "from $0.14/s",
+  "input_support": "video generation",
+  "notes": ""
+ },
+ {
+  "name": "HappyHorse-1.1",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.1125",
+  "price_basis": "from $0.1125/s",
+  "input_support": "video generation",
+  "notes": ""
+ },
+ {
+  "name": "LTX 2.5 Fast",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.054",
+  "price_basis": "from $0.054/s",
+  "input_support": "video generation",
+  "notes": ""
+ },
+ {
+  "name": "LTX 2.5 Pro",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.072",
+  "price_basis": "from $0.072/s",
+  "input_support": "video generation",
+  "notes": ""
+ },
+ {
+  "name": "Muse Video 2.0",
+  "provider": "kie.ai",
+  "price_per_second_lowest_usd": "0.03",
+  "price_basis": "from $0.03/s",
+  "input_support": "video generation",
+  "notes": ""
+ },
+ {
+  "name": "H3 Max Image to Video",
+  "provider": "fal.ai",
+  "price_per_second_lowest_usd": "0.08",
+  "price_basis": "$0.08/s (example 5 s 768p = $0.40)",
+  "input_support": "image-to-video",
+  "notes": "listed on fal.ai/pricing 23 Dec 2026"
+ },
+ {
+  "name": "H3 Max Turbo Image to Video",
+  "provider": "fal.ai",
+  "price_per_second_lowest_usd": "0.04",
+  "price_basis": "$0.04/s (example 5 s 768p = $0.20)",
+  "input_support": "image-to-video",
+  "notes": "listed on fal.ai/pricing 23 Dec 2026"
+ },
+ {
+  "name": "Kling Video v3 Image to Video [Standard]",
+  "provider": "fal.ai",
+  "price_per_second_lowest_usd": "0.13",
+  "price_basis": "$0.13/s (with audio)",
+  "input_support": "image-to-video",
+  "notes": "listed on fal.ai/pricing 23 Dec 2026"
+ },
+ {
+  "name": "Kling Video v3 Image to Video [Pro]",
+  "provider": "fal.ai",
+  "price_per_second_lowest_usd": "0.17",
+  "price_basis": "$0.17/s (with audio)",
+  "input_support": "image-to-video",
+  "notes": "listed on fal.ai/pricing 23 Dec 2026"
+ },
+ {
+  "name": "Kling O3 Image to Video [Standard]",
+  "provider": "fal.ai",
+  "price_per_second_lowest_usd": "0.084",
+  "price_basis": "$0.084/s (no audio)",
+  "input_support": "image-to-video",
+  "notes": "listed on fal.ai/pricing 23 Dec 2026"
+ },
+ {
+  "name": "Kling O3 Image to Video [Pro]",
+  "provider": "fal.ai",
+  "price_per_second_lowest_usd": "0.11",
+  "price_basis": "$0.11/s (no audio)",
+  "input_support": "image-to-video",
+  "notes": "listed on fal.ai/pricing 23 Dec 2026"
+ },
+ {
+  "name": "Kling Video v2.6 Image to Video",
+  "provider": "fal.ai",
+  "price_per_second_lowest_usd": "0.14",
+  "price_basis": "$0.14/s (with audio)",
+  "input_support": "image-to-video",
+  "notes": "listed on fal.ai/pricing 23 Dec 2026"
+ },
+ {
+  "name": "Kling Video",
+  "provider": "fal.ai",
+  "price_per_second_lowest_usd": "0.07",
+  "price_basis": "$0.07/s",
+  "input_support": "video generation (Kling Video)",
+  "notes": "listed on fal.ai/pricing 23 Dec 2026"
+ },
+ {
+  "name": "Grok Imagine Video (image-to-video)",
+  "provider": "fal.ai",
+  "price_per_second_lowest_usd": "0.07",
+  "price_basis": "$0.07/s (example 6 s 720p = $0.42)",
+  "input_support": "image-to-video",
+  "notes": "listed on fal.ai/pricing 23 Dec 2026"
+ },
+ {
+  "name": "Grok Imagine Reference to Video",
+  "provider": "fal.ai",
+  "price_per_second_lowest_usd": "0.05",
+  "price_basis": "$0.05/s (example 8 s 480p = $0.40)",
+  "input_support": "reference-to-video",
+  "notes": "listed on fal.ai/pricing 23 Dec 2026"
+ },
+ {
+  "name": "Seedance 2.0 Fast Image to Video",
+  "provider": "fal.ai",
+  "price_per_second_lowest_usd": "0.24",
+  "price_basis": "$0.24/s (example 5 s 720p = $1.22)",
+  "input_support": "image-to-video",
+  "notes": "listed on fal.ai/pricing 23 Dec 2026"
+ },
+ {
+  "name": "Seedance 2.0 Mini Image to Video",
+  "provider": "fal.ai",
+  "price_per_second_lowest_usd": "0.15",
+  "price_basis": "$0.15/s (example 5 s 720p = $0.76)",
+  "input_support": "image-to-video",
+  "notes": "listed on fal.ai/pricing 23 Dec 2026"
+ },
+ {
+  "name": "Seedance 2.5 Image to Video",
+  "provider": "fal.ai",
+  "price_per_second_lowest_usd": "0.47",
+  "price_basis": "$0.47/s (example 5 s 720p = $2.33)",
+  "input_support": "image-to-video",
+  "notes": "listed on fal.ai/pricing 23 Dec 2026"
+ },
+ {
+  "name": "Veo 3.1 Fast Image to Video",
+  "provider": "fal.ai",
+  "price_per_second_lowest_usd": "0.15",
+  "price_basis": "$0.15/s (example 8 s 720p audio = $1.20)",
+  "input_support": "image-to-video",
+  "notes": "listed on fal.ai/pricing 23 Dec 2026"
+ },
+ {
+  "name": "Veo 3.1 Fast First/Last Frame to Video",
+  "provider": "fal.ai",
+  "price_per_second_lowest_usd": "0.15",
+  "price_basis": "$0.15/s (8 s 720p audio = $1.20)",
+  "input_support": "first/last frame to video",
+  "notes": "listed on fal.ai/pricing 23 Dec 2026"
+ },
+ {
+  "name": "PixVerse V6 Image To Video",
+  "provider": "fal.ai",
+  "price_per_second_lowest_usd": "0.045",
+  "price_basis": "$0.045/s (example 5 s 720p = $0.23)",
+  "input_support": "image-to-video",
+  "notes": "listed on fal.ai/pricing 23 Dec 2026"
+ },
+ {
+  "name": "PixVerse V6 Extend",
+  "provider": "fal.ai",
+  "price_per_second_lowest_usd": "0.045",
+  "price_basis": "$0.045/s (5 s 720p = $0.23)",
+  "input_support": "video extension",
+  "notes": "listed on fal.ai/pricing 23 Dec 2026"
+ },
+ {
+  "name": "Wan 3.0 image-to-video",
+  "provider": "fal.ai",
+  "price_per_second_lowest_usd": "0.20",
+  "price_basis": "$0.20/s (example 5 s 1080p = $1.00)",
+  "input_support": "image-to-video",
+  "notes": "listed on fal.ai/pricing 23 Dec 2026"
+ },
+ {
+  "name": "Wan 3.0 reference-to-video",
+  "provider": "fal.ai",
+  "price_per_second_lowest_usd": "0.20",
+  "price_basis": "$0.20/s (5 s 1080p = $1.00)",
+  "input_support": "reference-to-video",
+  "notes": "listed on fal.ai/pricing 23 Dec 2026"
+ },
+ {
+  "name": "Wan 3.0 Prime",
+  "provider": "fal.ai",
+  "price_per_second_lowest_usd": "0.28",
+  "price_basis": "$0.28/s (5 s 1080p = $1.40)",
+  "input_support": "video generation",
+  "notes": "listed on fal.ai/pricing 23 Dec 2026"
+ },
+ {
+  "name": "FLUX 3 Max Image to Video",
+  "provider": "fal.ai",
+  "price_per_second_lowest_usd": "0.17",
+  "price_basis": "$0.17/s (5 s 720p = $0.85)",
+  "input_support": "image-to-video",
+  "notes": "listed on fal.ai/pricing 23 Dec 2026"
+ },
+ {
+  "name": "Kling O3 Reference to Video [Standard]",
+  "provider": "fal.ai",
+  "price_per_second_lowest_usd": "0.084",
+  "price_basis": "$0.084/s (no audio)",
+  "input_support": "reference-to-video",
+  "notes": "listed on fal.ai/pricing 23 Dec 2026"
+ },
+ {
+  "name": "Kling O3 Reference to Video [Pro]",
+  "provider": "fal.ai",
+  "price_per_second_lowest_usd": "0.11",
+  "price_basis": "$0.11/s (no audio)",
+  "input_support": "reference-to-video",
+  "notes": "listed on fal.ai/pricing 23 Dec 2026"
+ },
+ {
+  "name": "Kling 4.5",
+  "provider": "higgsfield.ai",
+  "price_per_second_lowest_usd": "not published",
+  "price_basis": "credit plans: Starter $19/270 cr ($0.070/cr); Plus annual $30/1200 ($0.025/cr); Ultra 9000 annual $119/9000 ($0.0132/cr); per-model credit price not published",
+  "input_support": "video generation (platform model; image/video modes vary)",
+  "notes": "pricing.md last updated 2026-12-23; credits-only"
+ },
+ {
+  "name": "Kling 3.0",
+  "provider": "higgsfield.ai",
+  "price_per_second_lowest_usd": "not published",
+  "price_basis": "credit plans: Starter $19/270 cr ($0.070/cr); Plus annual $30/1200 ($0.025/cr); Ultra 9000 annual $119/9000 ($0.0132/cr); per-model credit price not published",
+  "input_support": "video generation (platform model; image/video modes vary)",
+  "notes": "pricing.md last updated 2026-12-23; credits-only"
+ },
+ {
+  "name": "Veo 3.1",
+  "provider": "higgsfield.ai",
+  "price_per_second_lowest_usd": "not published",
+  "price_basis": "credit plans: Starter $19/270 cr ($0.070/cr); Plus annual $30/1200 ($0.025/cr); Ultra 9000 annual $119/9000 ($0.0132/cr); per-model credit price not published",
+  "input_support": "video generation (platform model; image/video modes vary)",
+  "notes": "pricing.md last updated 2026-12-23; credits-only"
+ },
+ {
+  "name": "Seedance 2.0",
+  "provider": "higgsfield.ai",
+  "price_per_second_lowest_usd": "not published",
+  "price_basis": "credit plans: Starter $19/270 cr ($0.070/cr); Plus annual $30/1200 ($0.025/cr); Ultra 9000 annual $119/9000 ($0.0132/cr); per-model credit price not published",
+  "input_support": "video generation (platform model; image/video modes vary)",
+  "notes": "pricing.md last updated 2026-12-23; credits-only"
+ },
+ {
+  "name": "Seedance 2.6",
+  "provider": "higgsfield.ai",
+  "price_per_second_lowest_usd": "not published",
+  "price_basis": "credit plans: Starter $19/270 cr ($0.070/cr); Plus annual $30/1200 ($0.025/cr); Ultra 9000 annual $119/9000 ($0.0132/cr); per-model credit price not published",
+  "input_support": "video generation (platform model; image/video modes vary)",
+  "notes": "pricing.md last updated 2026-12-23; credits-only"
+ },
+ {
+  "name": "Wan 2.6",
+  "provider": "higgsfield.ai",
+  "price_per_second_lowest_usd": "not published",
+  "price_basis": "credit plans: Starter $19/270 cr ($0.070/cr); Plus annual $30/1200 ($0.025/cr); Ultra 9000 annual $119/9000 ($0.0132/cr); per-model credit price not published",
+  "input_support": "video generation (platform model; image/video modes vary)",
+  "notes": "pricing.md last updated 2026-12-23; credits-only"
+ },
+ {
+  "name": "Sora 2",
+  "provider": "higgsfield.ai",
+  "price_per_second_lowest_usd": "not published",
+  "price_basis": "credit plans: Starter $19/270 cr ($0.070/cr); Plus annual $30/1200 ($0.025/cr); Ultra 9000 annual $119/9000 ($0.0132/cr); per-model credit price not published",
+  "input_support": "video generation (platform model; image/video modes vary)",
+  "notes": "pricing.md last updated 2026-12-23; credits-only"
+ },
+ {
+  "name": "Muse 2",
+  "provider": "higgsfield.ai",
+  "price_per_second_lowest_usd": "not published",
+  "price_basis": "credit plans: Starter $19/270 cr ($0.070/cr); Plus annual $30/1200 ($0.025/cr); Ultra 9000 annual $119/9000 ($0.0132/cr); per-model credit price not published",
+  "input_support": "video generation (platform model; image/video modes vary)",
+  "notes": "pricing.md last updated 2026-12-23; credits-only"
+ },
+ {
+  "name": "Soul Cinema",
+  "provider": "higgsfield.ai",
+  "price_per_second_lowest_usd": "not published",
+  "price_basis": "credit plans: Starter $19/270 cr ($0.070/cr); Plus annual $30/1200 ($0.025/cr); Ultra 9000 annual $119/9000 ($0.0132/cr); per-model credit price not published",
+  "input_support": "video generation (platform model; image/video modes vary)",
+  "notes": "pricing.md last updated 2026-12-23; credits-only"
+ },
+ {
+  "name": "DoP (Higgsfield)",
+  "provider": "higgsfield.ai",
+  "price_per_second_lowest_usd": "not published",
+  "price_basis": "credit plans: Starter $19/270 cr ($0.070/cr); Plus annual $30/1200 ($0.025/cr); Ultra 9000 annual $119/9000 ($0.0132/cr); per-model credit price not published",
+  "input_support": "video generation (platform model; image/video modes vary)",
+  "notes": "pricing.md last updated 2026-12-23; credits-only"
+ },
+ {
+  "name": "Higgsfield Genjutsu",
+  "provider": "higgsfield.ai",
+  "price_per_second_lowest_usd": "not published",
+  "price_basis": "credit plans: Starter $19/270 cr ($0.070/cr); Plus annual $30/1200 ($0.025/cr); Ultra 9000 annual $119/9000 ($0.0132/cr); per-model credit price not published",
+  "input_support": "video generation (platform model; image/video modes vary)",
+  "notes": "pricing.md last updated 2026-12-23; credits-only"
+ }
+]
