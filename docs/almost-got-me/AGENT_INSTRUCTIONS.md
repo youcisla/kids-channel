@@ -1,4 +1,7 @@
 # Instructions for Claude Code: Almost Got Me (version 2, 23 Dec 2026)
+> **SUPERSEDED (23 Dec 2026): follow `docs/almost-got-me/UPGRADE_PLAN_V4.md`.** V4 replaces every conflicting rule below (no-approval rule, 62-85 s length, four rotating styles). Publishing stays frozen until the owner types `APPROVED S1E0X` in chat.
+
+
 
 Replaces version 1 and any earlier handoff. season1_scripts.md stays for dates, styles and visual gags.
 Its narration lines are replaced by speech_shorts.txt and speech_long.txt.
