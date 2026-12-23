@@ -143,7 +143,7 @@ const HELD = {
   paid: phoneScreen('PAYMENTS MADE', '#f08c2e', ['£4.99 fee', '£12.50 delivery', '£87.00 tax', 'TOTAL £104.49'], 'winning is expensive'),
   del: phoneScreen('MESSAGE', '#2f80ed', ["DON'T PAY", "DON'T REPLY", 'DELETE IT'], 'your move, Nora'),
   deleted: phoneScreen('DELETED ✓', '#3bb273', ['Gone.', 'Nothing paid.'], 'nice one, Nora'),
-  web: phoneScreen('BROWSER', '#2f80ed', ['type the real', 'website yourself', 'company.com ✓'], 'find them yourself'),
+  web: phoneScreen('BROWSER', '#2f80ed', ['type the real', 'website yourself', 'company.example ✓'], 'find them yourself'),
 };
 const phone = new THREE.Group(); scene.add(phone);
 {

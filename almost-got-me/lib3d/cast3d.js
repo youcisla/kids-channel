@@ -93,7 +93,7 @@ export function makeNora(){
     const breathe=Math.sin(t*2.4)*.012;
     body.scale.set(1+squash*.12-breathe*.5,1-squash*.14+breathe,1+squash*.12);body.rotation.z=lean;
     head.rotation.set(0,headTurn,headTilt);
-    if(walk!=null)nLegs.forEach(({draw,shoe,s})=>{const ph=walk+(s>0?0:Math.PI),sw=Math.sin(ph),lift=Math.max(0,Math.cos(ph))*.12;
+    nLegs.forEach(({draw,shoe,s})=>{const ph=(walk??0)+(s>0?0:Math.PI),sw=walk==null?0:Math.sin(ph),lift=walk==null?0:Math.max(0,Math.cos(ph))*.12;
       draw(V(s*.24,.75,0),V(s*.27,.45,.02+sw*.12),V(s*.27+s*sw*.13,.17+lift,.02+sw*.24));shoe.position.set(s*.29+s*sw*.13,.13+lift,.12+sw*.24);shoe.rotation.x=sw*.25;shoe.rotation.z=s*sw*.12;});
     [handL,handR].forEach((h,i)=>{const {draw,hand,s}=arms[i],a=V(s*.36,1.68,0),c=V(...h);
       draw(a,a.clone().lerp(c,.5).add(V(s*.28,-.16,.05)),c);hand.position.copy(c);});
@@ -132,7 +132,7 @@ export function makeSlick(){
     return {draw,hand,s};});
   root.pose=({t=0,handL=[-1.25,2.3,.2],handR=[1.25,2.3,.2],bendL=.35,bendR=-.35,lean=0,headTilt=0,headTurn=0,maskSlip=0,squash=0,walk=null,...f}={})=>{
     body.scale.set(1+squash*.1,1-squash*.12,1+squash*.1);body.rotation.z=lean;head.rotation.set(0,headTurn,headTilt);
-    if(walk!=null)sLegs.forEach(({draw,shoe,s})=>{const ph=walk+(s>0?0:Math.PI),sw=Math.sin(ph),lift=Math.max(0,Math.cos(ph))*.16;
+    sLegs.forEach(({draw,shoe,s})=>{const ph=(walk??0)+(s>0?0:Math.PI),sw=walk==null?0:Math.sin(ph),lift=walk==null?0:Math.max(0,Math.cos(ph))*.16;
       draw(V(s*.14,1.45,0),V(s*.45,.82,.1+sw*.12),V(s*.34+s*sw*.12,.16+lift,sw*.28));shoe.position.set(s*.38+s*sw*.12,.1+lift,.18+sw*.28);shoe.rotation.x=sw*.25;shoe.rotation.z=s*sw*.10;});
     [handL,handR].forEach((h,i)=>{const {draw,hand,s}=arms[i],a=V(s*.3,2.48,0),c=V(...h),bend=i?bendR:bendL;
       const wob=Math.sin(t*5+i*2)*.05;draw(a,a.clone().lerp(c,.5).add(V(0,bend+wob,.1)),c);hand.position.copy(c);hand.rotation.z=-s*.5;});

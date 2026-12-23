@@ -114,7 +114,7 @@ function alertTex(on) {
     sans(g, 'VIRUS DETECTED!', 450, 250, 82, '#FFE14D', 700, 'center');
     sans(g, 'Call this number immediately:', 450, 322, 44, '#ffe9e6', 700, 'center');
     g.fillStyle = '#fff'; g.beginPath(); g.roundRect(120, 352, 660, 104, 22); g.fill();
-    sans(g, '0800 555 0199', 450, 406, 74, '#b31414', 700, 'center');
+    sans(g, '08081 570199', 450, 406, 74, '#b31414', 700, 'center');
     mono(g, 'DO NOT CLOSE THIS WINDOW', 450, 526, 30, 'rgba(255,255,255,.9)', 700, 'center');
   });
 }
@@ -125,7 +125,7 @@ TEX.countdown = scr('#1a0b0e', '#ff5d47', 'COUNTDOWN · POP-UP', '#ffb3a8', (g, 
   sans(g, 'ARE NEXT', 450, 238, 94, '#ff5d47', 700, 'center');
   g.fillStyle = '#2a0f14'; g.strokeStyle = '#ff5d47'; g.lineWidth = 6; g.beginPath(); g.roundRect(120, 300, 660, 116, 20); g.fill(); g.stroke();
   mono(g, 'DELETING IN 00:04', 450, 360, 56, '#FFE14D', 700, 'center');
-  sans(g, 'CALL NOW: 0800 555 0199', 450, 482, 46, '#fff', 700, 'center');
+  sans(g, 'CALL NOW: 08081 570199', 450, 482, 46, '#fff', 700, 'center');
   mono(g, 'DO NOT CLOSE THIS WINDOW', 450, 552, 26, 'rgba(255,255,255,.85)', 700, 'center');
 });
 TEX.tech = scr('#0c1322', '#5fe6ef', 'REMOTE ACCESS · REQUEST', '#9feff5', (g, w, h) => {
@@ -231,7 +231,7 @@ const POP_TEX = canvasTex(600, 440, (g, w, h) => {
   sans(g, 'VIRUS!', 262, 122, 60, '#FFE14D', 700, 'left');
   sans(g, 'DETECTED!', 262, 190, 54, '#fff', 700, 'left');
   mono(g, 'CALL NOW:', 262, 268, 38, '#ffe9e6', 700, 'left');
-  mono(g, '0800 555 0199', 262, 326, 38, '#FFE14D', 700, 'left');
+  mono(g, '08081 570199', 262, 326, 38, '#FFE14D', 700, 'left');
   g.fillStyle = 'rgba(0,0,0,.28)'; g.fillRect(0, 392, w, 48);
   mono(g, 'DO NOT CLOSE THIS WINDOW', 300, 416, 24, 'rgba(255,255,255,.9)', 700, 'center');
 });

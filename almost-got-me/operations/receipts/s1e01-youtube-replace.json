@@ -1,30 +1,30 @@
 {
-  "at": "2026-12-23T02:18:17.115Z",
+  "at": "2026-12-23T13:54:44.204Z",
   "platform": "youtube",
   "postId": "56b6dd26-b7d5-4dea-9637-72376713bc2f",
-  "oldMediaAssetId": "4f1ed457-bf8b-4ffd-ba41-6720b9886177",
-  "newMediaAssetId": "07b8e4d3-7be1-4161-ba6d-649b69c59e81",
+  "oldMediaAssetId": "07b8e4d3-7be1-4161-ba6d-649b69c59e81",
+  "newMediaAssetId": "86871199-c4af-43c1-99a3-90d814470fa6",
   "before": {
     "status": "scheduled",
-    "scheduledAt": "2026-12-24T21:00:00.000Z"
+    "scheduledAt": "2026-12-23T21:00:00.000Z"
   },
   "cancel": {
     "post": {
       "id": "56b6dd26-b7d5-4dea-9637-72376713bc2f",
       "status": "draft",
-      "caption": "Nora is waiting for shoes when a surprise text says her parcel is stuck and asks for a tiny fee through a link. Here's the giveaway — and the one thing to do.\n\nEducational only. Not financial or investment advice. No real person or brand is depicted as a villain.\n\nOfficial source: U.S. Federal Trade Commission (FTC) Consumer Advice — \"Think that text message is from USPS? It could be a scam\": https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam and \"Is that unexpected text a scam?\": https://consumer.ftc.gov/consumer-alerts/2025/04/unexpected-text-scam (accessed 22 Dec 2026).\n\nAlmost Got Me — cartoon explainers about scams and money traps.\n\n#AlmostGotMe #Shorts #ScamAwareness #DeliveryScam",
-      "title": null,
+      "caption": "\"Your parcel is stuck. Pay one tiny fee.\" That's a delivery-text scam.\n\nNora IS waiting for shoes, so the text lands at the perfect moment. But they didn't know — they send the same message to thousands of people and wait for someone expecting a box. The link looks close enough. The fee looks small enough. Then the page wants her card number.\n\nPause right there: a surprise text, a little panic, and a link asking you to pay. Don't tap it. Open the delivery company's own app, or type their website yourself, and check your parcel there.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — \"Think that text message is from USPS? It could be a scam\" (https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam). Accessed 23 Dec 2026.\n\n#AlmostGotMe #Shorts #ScamAwareness #DeliveryScam",
+      "title": "Your Parcel Is 'Stuck'? The 'Tiny Fee' Text, Explained | Almost Got Me #Shorts",
       "firstComment": null,
       "linkUrl": null,
       "mediaAssetIds": [
-        "4f1ed457-bf8b-4ffd-ba41-6720b9886177"
+        "07b8e4d3-7be1-4161-ba6d-649b69c59e81"
       ],
       "scheduledAt": null,
       "proposedPublishAt": null,
       "publishedAt": null,
       "attentionResolvedAt": null,
       "createdAt": "2026-12-22T22:50:43.375Z",
-      "updatedAt": "2026-12-23T02:18:17.525Z",
+      "updatedAt": "2026-12-23T13:54:44.493Z",
       "createdVia": {
         "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
         "name": "Claude Code kids-channel"
@@ -42,7 +42,7 @@
           "warnings": [],
           "queuePosition": null,
           "queueId": null,
-          "caption": "Nora is waiting for shoes when a surprise text says her parcel is stuck and asks for a tiny fee through a link. Here's the giveaway — and the one thing to do.\n\nEducational only. Not financial or investment advice. No real person or brand is depicted as a villain.\n\nOfficial source: U.S. Federal Trade Commission (FTC) Consumer Advice — \"Think that text message is from USPS? It could be a scam\": https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam and \"Is that unexpected text a scam?\": https://consumer.ftc.gov/consumer-alerts/2025/04/unexpected-text-scam (accessed 22 Dec 2026).\n\nAlmost Got Me — cartoon explainers about scams and money traps.\n\n#AlmostGotMe #Shorts #ScamAwareness #DeliveryScam",
+          "caption": "\"Your parcel is stuck. Pay one tiny fee.\" That's a delivery-text scam.\n\nNora IS waiting for shoes, so the text lands at the perfect moment. But they didn't know — they send the same message to thousands of people and wait for someone expecting a box. The link looks close enough. The fee looks small enough. Then the page wants her card number.\n\nPause right there: a surprise text, a little panic, and a link asking you to pay. Don't tap it. Open the delivery company's own app, or type their website yourself, and check your parcel there.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — \"Think that text message is from USPS? It could be a scam\" (https://consumer.ftc.gov/consumer-alerts/2025/04/think-text-message-usps-it-could-be-scam). Accessed 23 Dec 2026.\n\n#AlmostGotMe #Shorts #ScamAwareness #DeliveryScam",
           "title": "Your Parcel Is 'Stuck'? The 'Tiny Fee' Text, Explained | Almost Got Me #Shorts",
           "firstComment": null,
           "boardId": null,
@@ -68,7 +68,7 @@
               ],
               "categoryId": "27",
               "thumbnail": {
-                "assetId": "7c48423d-b168-4a7a-8f4c-75c8c92ac2c1"
+                "assetId": "5d8026a7-63ca-46b3-9d28-8865f8ddf0fe"
               }
             }
           }
@@ -86,14 +86,14 @@
       "firstComment": null,
       "linkUrl": null,
       "mediaAssetIds": [
-        "07b8e4d3-7be1-4161-ba6d-649b69c59e81"
+        "86871199-c4af-43c1-99a3-90d814470fa6"
       ],
       "scheduledAt": null,
       "proposedPublishAt": null,
       "publishedAt": null,
       "attentionResolvedAt": null,
       "createdAt": "2026-12-22T22:50:43.375Z",
-      "updatedAt": "2026-12-23T02:18:17.986Z",
+      "updatedAt": "2026-12-23T13:54:44.854Z",
       "createdVia": {
         "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
         "name": "Claude Code kids-channel"
@@ -155,14 +155,14 @@
       "firstComment": null,
       "linkUrl": null,
       "mediaAssetIds": [
-        "07b8e4d3-7be1-4161-ba6d-649b69c59e81"
+        "86871199-c4af-43c1-99a3-90d814470fa6"
       ],
-      "scheduledAt": "2026-12-24T21:00:00.000Z",
+      "scheduledAt": "2026-12-23T21:00:00.000Z",
       "proposedPublishAt": null,
       "publishedAt": null,
       "attentionResolvedAt": null,
       "createdAt": "2026-12-22T22:50:43.375Z",
-      "updatedAt": "2026-12-23T02:18:19.254Z",
+      "updatedAt": "2026-12-23T13:54:46.100Z",
       "createdVia": {
         "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
         "name": "Claude Code kids-channel"
@@ -173,7 +173,7 @@
           "platform": "youtube",
           "handle": "WonderSprouts",
           "status": "scheduled",
-          "scheduledAt": "2026-12-24T21:00:00.000Z",
+          "scheduledAt": "2026-12-23T21:00:00.000Z",
           "publishedAt": null,
           "url": null,
           "error": null,
@@ -223,14 +223,14 @@
     "firstComment": null,
     "linkUrl": null,
     "mediaAssetIds": [
-      "07b8e4d3-7be1-4161-ba6d-649b69c59e81"
+      "86871199-c4af-43c1-99a3-90d814470fa6"
     ],
-    "scheduledAt": "2026-12-24T21:00:00.000Z",
+    "scheduledAt": "2026-12-23T21:00:00.000Z",
     "proposedPublishAt": null,
     "publishedAt": null,
     "attentionResolvedAt": null,
     "createdAt": "2026-12-22T22:50:43.375Z",
-    "updatedAt": "2026-12-23T02:18:19.254Z",
+    "updatedAt": "2026-12-23T13:54:46.100Z",
     "createdVia": {
       "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
       "name": "Claude Code kids-channel"
@@ -241,7 +241,7 @@
         "platform": "youtube",
         "handle": "WonderSprouts",
         "status": "scheduled",
-        "scheduledAt": "2026-12-24T21:00:00.000Z",
+        "scheduledAt": "2026-12-23T21:00:00.000Z",
         "publishedAt": null,
         "url": null,
         "error": null,

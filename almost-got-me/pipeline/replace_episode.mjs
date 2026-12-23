@@ -215,11 +215,12 @@ if (yt && (!only || only.has("youtube"))) {
   console.log("YouTube v2 thumbnail asset", thumbId);
 }
 
+const RUN_STAMP = new Date().toISOString().replace(/[-:.TZ]/g, "");
 const results = [];
 const rows = readLedger();
 for (const t of targets) {
   const pl = t.platform, p = pub.platforms[pl];
-  const base = `${p.idempotencyKey || `agm-${pub.episodeId}-${pl}-${pub.scheduleDateLocal}`}-v2`;
+  const base = `${p.idempotencyKey || `agm-${pub.episodeId}-${pl}-${pub.scheduleDateLocal}`}-v2-${RUN_STAMP}`;
   const rec = { at: new Date().toISOString(), platform: pl, postId: t.postId, oldMediaAssetId: t.oldAsset, newMediaAssetId: newVideoAssetId };
   try {
     const before = unwrap(await mcpCall("social_get_post", { postId: t.postId }));

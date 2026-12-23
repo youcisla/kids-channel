@@ -85,8 +85,8 @@ function phoneScreen(tag, lines, accent, foot) {
   });
 }
 const PHONE_TEX = {
-  msg: phoneScreen('MESSAGES · UNKNOWN SENDER', ['Your parcel', 'is stuck.', 'Pay £1.99 →', 'track-parcel-fast.site'], '#ff7059', 'tap the link'),
-  link: phoneScreen('track-parcel-fast.site', ['PARCEL ON HOLD', 'Pay £1.99', 'Tap to pay now'], '#ff7059', 'looks close enough?'),
+  msg: phoneScreen('MESSAGES · UNKNOWN SENDER', ['Your parcel', 'is stuck.', 'Pay £1.99 →', 'track-parcel.example'], '#ff7059', 'tap the link'),
+  link: phoneScreen('track-parcel.example', ['PARCEL ON HOLD', 'Pay £1.99', 'Tap to pay now'], '#ff7059', 'looks close enough?'),
   card: phoneScreen('PARCEL ON HOLD · PAY £1.99', ['Enter card', 'CARD NUMBER', '•••• •••• ••••', 'EXPIRY · CVV'], '#ff7059', 'the page wants her card'),
   app: phoneScreen('CARRIER APP · OPENED BY NORA', ['OUT FOR', 'DELIVERY', 'NO FEE', '✓ ON ITS WAY'], '#5ee08a', 'checked yourself'),
   tell: phoneScreen('THE WHOLE COSTUME', ['SURPRISE TEXT', '+ A LITTLE PANIC', '+ A PAY LINK', '= THE WHOLE COSTUME'], '#FFE14D', 'pause right there'),
@@ -102,7 +102,7 @@ const phoneBoard = new THREE.Group(); phoneBoard.position.set(0, 1.78, -2.25); s
 // Held phone prop
 const heldTex = {
   msg: canvasTex(360, 680, (g, w, h) => { g.fillStyle = '#0c1220'; g.fillRect(0, 0, w, h); g.fillStyle = '#16233c'; g.beginPath(); g.roundRect(14, 14, w - 28, h - 28, 36); g.fill(); g.strokeStyle = '#ff7059'; g.lineWidth = 8; g.stroke(); mono(g, 'UNKNOWN SENDER', w / 2, 70, 26, '#ff7059', 700, 'center'); sans(g, 'PARCEL STUCK', w / 2, 200, 44, '#fff', 700, 'center'); sans(g, 'PAY £1.99', w / 2, 290, 56, '#FFE14D', 700, 'center'); sans(g, 'tap the link →', w / 2, 410, 34, '#f3e6c9', 700, 'center'); }),
-  link: canvasTex(360, 680, (g, w, h) => { g.fillStyle = '#0c1220'; g.fillRect(0, 0, w, h); g.fillStyle = '#16233c'; g.beginPath(); g.roundRect(14, 14, w - 28, h - 28, 36); g.fill(); g.strokeStyle = '#ff7059'; g.lineWidth = 8; g.stroke(); mono(g, 'track-parcel-fast.site', w / 2, 70, 23, '#ff7059', 700, 'center'); sans(g, 'PARCEL ON HOLD', w / 2, 190, 36, '#fff', 700, 'center'); sans(g, 'Pay £1.99', w / 2, 276, 52, '#FFE14D', 700, 'center'); sans(g, 'tap to pay →', w / 2, 390, 34, '#f3e6c9', 700, 'center'); }),
+  link: canvasTex(360, 680, (g, w, h) => { g.fillStyle = '#0c1220'; g.fillRect(0, 0, w, h); g.fillStyle = '#16233c'; g.beginPath(); g.roundRect(14, 14, w - 28, h - 28, 36); g.fill(); g.strokeStyle = '#ff7059'; g.lineWidth = 8; g.stroke(); mono(g, 'track-parcel.example', w / 2, 70, 23, '#ff7059', 700, 'center'); sans(g, 'PARCEL ON HOLD', w / 2, 190, 36, '#fff', 700, 'center'); sans(g, 'Pay £1.99', w / 2, 276, 52, '#FFE14D', 700, 'center'); sans(g, 'tap to pay →', w / 2, 390, 34, '#f3e6c9', 700, 'center'); }),
   card: canvasTex(360, 680, (g, w, h) => { g.fillStyle = '#0c1220'; g.fillRect(0, 0, w, h); g.fillStyle = '#16233c'; g.beginPath(); g.roundRect(14, 14, w - 28, h - 28, 36); g.fill(); g.strokeStyle = '#ff7059'; g.lineWidth = 10; g.stroke(); mono(g, 'PARCEL ON HOLD', w / 2, 70, 26, '#ff7059', 700, 'center'); sans(g, 'CARD NUMBER', w / 2, 186, 36, '#fff', 700, 'center'); sans(g, '•••• ••••', w / 2, 256, 48, '#FFE14D', 700, 'center'); sans(g, 'EXPIRY · CVV', w / 2, 344, 32, '#f3e6c9', 700, 'center'); sans(g, 'wants her card', w / 2, 460, 32, '#ff7059', 700, 'center'); }),
   app: canvasTex(360, 680, (g, w, h) => { g.fillStyle = '#0c1220'; g.fillRect(0, 0, w, h); g.fillStyle = '#16233c'; g.beginPath(); g.roundRect(14, 14, w - 28, h - 28, 36); g.fill(); g.strokeStyle = '#5ee08a'; g.lineWidth = 8; g.stroke(); mono(g, 'CARRIER APP', w / 2, 70, 28, '#5ee08a', 700, 'center'); sans(g, 'OUT FOR', w / 2, 206, 48, '#fff', 700, 'center'); sans(g, 'DELIVERY', w / 2, 270, 48, '#fff', 700, 'center'); sans(g, 'NO FEE', w / 2, 380, 56, '#5ee08a', 700, 'center'); sans(g, '✓ on its way', w / 2, 486, 34, '#f3e6c9', 700, 'center'); }),
 };

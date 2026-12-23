@@ -1,0 +1,7 @@
+{
+  "name": "almost-got-me",
+  "private": true,
+  "devDependencies": {
+    "hyperframes": "0.7.65"
+  }
+}

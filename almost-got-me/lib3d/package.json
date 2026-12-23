@@ -1,0 +1,8 @@
+{
+  "name": "agm-lib3d",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "three": "0.188.0"
+  }
+}

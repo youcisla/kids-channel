@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-23T02:18:09.891Z",
-  "sha256": "ab564f2f44e284f996bfbd9949253966701d45fd6b41a82d3efae4e5e45ce220",
-  "mediaAssetId": "07b8e4d3-7be1-4161-ba6d-649b69c59e81",
+  "at": "2026-12-23T13:52:03.630Z",
+  "sha256": "47afe58e4bb238bb04623927ff82e5bafd2b1e9f829899266cdd2aef1927176e",
+  "mediaAssetId": "86871199-c4af-43c1-99a3-90d814470fa6",
   "response": {
-    "id": "07b8e4d3-7be1-4161-ba6d-649b69c59e81",
+    "id": "86871199-c4af-43c1-99a3-90d814470fa6",
     "mediaType": "video",
     "contentType": "video/mp4",
-    "sizeBytes": 73823500,
+    "sizeBytes": 73707379,
     "width": 1080,
     "height": 1920,
     "durationSec": 65.44,
     "altText": "Almost Got Me animated short (v2 remake): The Parcel That Wasn't",
     "processingStatus": "pending",
-    "uploadedAt": "2026-12-23T02:18:04.029Z",
-    "createdAt": "2026-12-23T02:17:53.638Z"
+    "uploadedAt": "2026-12-23T13:51:57.086Z",
+    "createdAt": "2026-12-23T13:49:24.205Z"
   }
 }
