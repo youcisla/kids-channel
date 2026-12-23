@@ -4,7 +4,7 @@ Purpose: hand-off of everything produced for "Almost Got Me" (v2 rules) so an in
 
 Repo: `kids-channel` (GitHub `youcisla/kids-channel`, branch `master`). Project folder: `almost-got-me/`. Nothing in this handoff is secret; no API keys, tokens or credentials are stored in the repo.
 
-> **UPDATE 2026-12-23 ~13:05 UTC — P1 RESOLVED (schedule now starts today).** Owner replied *"Start today"*. E01 moved from 24 Dec to **today 23 Dec** (FB 15:00, IG 18:00, TT 19:00, YT 22:00 Paris); E02 moved 25→24 Dec; E03 moved 26→25 Dec; E04 moved 27→26 Dec. L1 (Sun 27 Dec 16:00) and E05 (28 Dec) / E06 (29 Dec) are unchanged. Same post IDs, same media assets, same copy; only `scheduledAt` changed via `pipeline/reschedule_episode.mjs` (get → cancel → update draft → schedule → get). Receipts `operations/receipts/<ep>-<platform>-reschedule.json`; ledger rows updated (date, scheduled_at, notes); `publication.json` + `spec.json` dates updated. Re-listed on Brightbean after the change: 28 posts, 7 per account, all `scheduled`, no duplicates. Idempotency keys still contain the original dates (kept so post identity/ledger stays traceable).
+> **UPDATE 2026-12-23 ~12:57 UTC — P1 RESOLVED (schedule now starts today).** Owner replied *"Start today"*. E01 moved from 24 Dec to **today 23 Dec** (FB 15:00, IG 18:00, TT 19:00, YT 22:00 Paris); E02 moved 25→24 Dec; E03 moved 26→25 Dec; E04 moved 27→26 Dec. L1 (Sun 27 Dec 16:00) and E05 (28 Dec) / E06 (29 Dec) are unchanged. Same post IDs, same media assets, same copy; only `scheduledAt` changed via `pipeline/reschedule_episode.mjs` (get → cancel → update draft → schedule → get). Receipts `operations/receipts/<ep>-<platform>-reschedule.json`; ledger rows updated (date, scheduled_at, notes); `publication.json` + `spec.json` dates updated. Re-listed on Brightbean after the change: 28 posts, 7 per account, all `scheduled`, no duplicates. Idempotency keys still contain the original dates (kept so post identity/ledger stays traceable).
 
 ---
 
@@ -13,7 +13,7 @@ Repo: `kids-channel` (GitHub `youcisla/kids-channel`, branch `master`). Project 
 - 7 productions were built / rebuilt under v2 rules (3D cast, ElevenLabs v2 voice, real-audio timing, HyperFrames render): S1E01–S1E06 (9:16 shorts) and L1 (16:9 long episode).
 - S1E01–S1E03 are **remakes** that replaced the earlier v1-era scheduled posts **in place** (same post IDs, new media). S1E04, L1, S1E05, S1E06 are new posts.
 - 28 posts (7 productions x 4 platforms) exist in Brightbean with status `scheduled`, verified by API readback on 2026-12-23. **None is published/live yet.**
-- **P1 (schedule start date) — RESOLVED 2026-12-23 ~13:05 UTC.** Originally everything started 2026-12-24 15:00 Paris; the owner said it had to start today and then confirmed *"Start today"*. E01 is now scheduled **today 23 Dec** 15:00/18:00/19:00/22:00 Paris; E02→24 Dec, E03→25 Dec, E04→26 Dec; L1 stays Sun 27 Dec 16:00; E05 28 Dec; E06 29 Dec. Auditor: verify the new times/receipts (§4, §7).
+- **P1 (schedule start date) — RESOLVED 2026-12-23 ~12:57 UTC.** Originally everything started 2026-12-24 15:00 Paris; the owner said it had to start today and then confirmed *"Start today"*. E01 is now scheduled **today 23 Dec** 15:00/18:00/19:00/22:00 Paris; E02→24 Dec, E03→25 Dec, E04→26 Dec; L1 stays Sun 27 Dec 16:00; E05 28 Dec; E06 29 Dec. Auditor: verify the new times/receipts (§4, §7).
 - Everything that belongs to Almost Got Me is committed and pushed to GitHub. The rendered MP4s are **not** in git (ignored `**/out/`, `**/*.mp4`); they live on Brightbean media and on the local disk (`almost-got-me/episodes/<ep>/out/video_v2.mp4`), and Brightbean holds the uploaded media assets listed in §4.
 - Audio has only been **measured**, never auditioned by a human/model. Official-source facts were verified through web-search summaries because direct page fetches were blocked in the environment (§8).
 
@@ -236,7 +236,7 @@ Also stored in each episode's `spec.json` (`research.sources` / `topic.keyFacts`
 
 - **Before:** the earliest post was 2026-12-24 14:00 UTC (S1E01 Facebook, 15:00 Paris), so all profiles were empty on 23 Dec.
 - **Owner decision (2026-12-23 ~12:55 UTC):** *"Start today"*.
-- **Action taken (~13:00 UTC):** `pipeline/reschedule_episode.mjs` was run with `--yes` for `episodes/s1e01` … `episodes/s1e04` (get → cancel → update draft with the existing media/copy/options → schedule at new time → get readback). No media was re-uploaded; post IDs did not change. Receipts: `operations/receipts/<ep>-<platform>-reschedule.json` (16 files).
+- **Action taken (~12:55 UTC):** `pipeline/reschedule_episode.mjs` was run with `--yes` for `episodes/s1e01` … `episodes/s1e04` (get → cancel → update draft with the existing media/copy/options → schedule at new time → get readback). No media was re-uploaded; post IDs did not change. Receipts: `operations/receipts/<ep>-<platform>-reschedule.json` (16 files).
 - **New calendar (Europe/Paris; FB 15:00, IG 18:00, TikTok 19:00, YouTube 22:00 unless noted):**
   - Wed 23 Dec — S1E01 (four posts; UTC 14:00 / 17:00 / 18:00 / 21:00)
   - Thu 24 Dec — S1E02
@@ -245,7 +245,7 @@ Also stored in each episode's `spec.json` (`research.sources` / `topic.keyFacts`
   - Sun 27 Dec — L1 long episode at 16:00 (all four; unchanged)
   - Mon 28 Dec — S1E05 (unchanged)
   - Tue 29 Dec — S1E06 (unchanged)
-- Post-reschedule Brightbean list readback (23 Dec ~13:05 UTC): 28 open posts, all `scheduled`, 7 per account, no duplicates.
+- Post-reschedule Brightbean list readback (23 Dec ~12:57 UTC): 28 open posts, all `scheduled`, 7 per account, no duplicates.
 - Idempotency keys were intentionally left as originally generated (they embed the old dates, e.g. `…-2026-12-24`); ledger rows now carry the new `date` / `scheduled_at` plus note `rescheduled to <date> (was <old>); original idempotency key kept`.
 - Platforms still receive each post at its scheduled minute; the public profiles will fill from 23 Dec 15:00 Paris onward. Auditors should check after each slot that the platform actually shows the post and that the ledger row can be marked `published`.
 
