@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080, height=1920">
+<title>Almost Got Me · S1E03 · Grandma, It's Me (v2)</title>
+<script type="importmap">{"imports":{"three":"/lib3d/node_modules/three/build/three.module.js"}}</script>
+<style>
+  @font-face{font-family:'Fredoka';src:url('/assets/Fredoka.ttf') format('truetype');font-weight:300 700;font-display:block}
+  *{box-sizing:border-box}
+  html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0f1730}
+  #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#f1efe7;font-family:Fredoka,'Trebuchet MS',sans-serif}
+  #stage{position:absolute;left:0;top:0;width:1080px;height:1920px;display:block}
+  #chrome-top{position:absolute;top:0;left:0;right:0;height:72px;background:#0f1730;z-index:8;pointer-events:none}
+  #titlebar{position:absolute;top:22px;left:22px;right:22px;height:48px;background:#1b2438;border:3px solid #0a0f1f;border-bottom:none;border-radius:14px 14px 0 0;display:flex;align-items:center;padding:0 18px;gap:12px}
+  .tl{width:15px;height:15px;border-radius:50%;border:2px solid rgba(0,0,0,.35)}
+  .tl.r{background:#ff5f57}.tl.y{background:#febc2e}.tl.g{background:#28c840}
+  #titletext{margin-left:14px;font:700 18px Consolas,'Courier New',monospace;color:#dbe4f5;letter-spacing:.02em;white-space:nowrap}
+  #zoom{margin-left:auto;font:700 15px Consolas,'Courier New',monospace;color:#8fa3c8}
+  #chrome-left{position:absolute;top:70px;left:0;bottom:0;width:88px;background:#0f1730;z-index:8;pointer-events:none}
+  #toolbar{position:absolute;left:22px;top:0;bottom:24px;width:63px;background:#16203a;border:3px solid #0a0f1f;border-top:none;border-bottom:none;display:flex;flex-direction:column;align-items:center;padding-top:15px;gap:13px}
+  .ticon{width:36px;height:36px;border-radius:7px;border:2px solid #5b6b8c;color:#9fb2d4;display:flex;align-items:center;justify-content:center;font:700 18px Consolas,monospace}
+  .ticon.on{background:#5fe6ef;border-color:#5fe6ef;color:#0f1730;box-shadow:0 0 0 2px rgba(95,230,239,.25)}
+  #chrome-right{position:absolute;top:70px;right:0;bottom:0;width:22px;background:#0f1730;z-index:8;pointer-events:none}
+  #chrome-bottom{position:absolute;left:0;right:0;bottom:0;height:24px;background:#0f1730;z-index:8;pointer-events:none}
+  #window-border{position:absolute;left:22px;top:22px;right:22px;bottom:24px;border:3px solid #0a0f1f;border-radius:14px;z-index:9;pointer-events:none}
+  #casetab{position:absolute;top:92px;right:38px;z-index:12;background:#fff;border:3px solid #0f172a;box-shadow:4px 4px 0 rgba(15,23,42,.45);padding:6px 12px;font:700 16px Consolas,'Courier New',monospace;color:#1d6fdb;transform:rotate(1.2deg);white-space:nowrap;pointer-events:none}
+  #chapter{position:absolute;top:96px;left:108px;width:700px;z-index:11;background:rgba(255,255,255,.94);border:3px solid #0f172a;box-shadow:6px 6px 0 rgba(15,23,42,.32);border-radius:10px;padding:9px 18px 11px 18px;transform:rotate(-.3deg);pointer-events:none}
+  #chapter-kicker{font:700 18px Consolas,'Courier New',monospace;letter-spacing:.05em;color:#1d6fdb}
+  #chapter-title{font:700 40px/1.04 Fredoka,'Trebuchet MS',sans-serif;color:#0f172a;margin-top:3px}
+  #chapter-sub{font:italic 400 21px/1.2 Georgia,serif;color:#475569;margin-top:4px}
+  #stamp{position:absolute;left:108px;bottom:236px;z-index:13;padding:8px 20px;border:5px solid #e5483b;color:#e5483b;background:#fff;font:700 35px Fredoka,'Trebuchet MS',sans-serif;letter-spacing:.02em;transform:rotate(-2.6deg);display:none;box-shadow:5px 5px 0 #0f172a;white-space:nowrap}
+  #captions{position:absolute;left:calc(50% + 34px);bottom:122px;transform:translateX(-50%);z-index:20;display:none;max-width:920px;background:#0f172a;border:3px solid #0a0f1f;border-radius:24px;padding:12px 28px 14px;font-family:Fredoka,'Trebuchet MS',sans-serif;font-weight:700;font-size:44px;line-height:1.12;color:#fff;text-align:center;white-space:nowrap;box-shadow:5px 5px 0 rgba(15,23,42,.25)}
+  #captions .cw{display:inline-block;margin:0 .10em}
+  #captions .cw.active{color:#FFE14D}
+  #footer{position:absolute;left:108px;right:44px;bottom:54px;z-index:12;text-align:center;color:#334155;font:600 14px/1.25 Fredoka,'Trebuchet MS',sans-serif;padding:0 10px;pointer-events:none}
+  #footer .dim{color:#64748b;font-size:13px}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="s1e03" data-start="0" data-duration="66.64" data-width="1080" data-height="1920">
+  <canvas id="stage" width="1080" height="1920"></canvas>
+  <div id="chrome-top">
+    <div id="titlebar">
+      <span class="tl r"></span><span class="tl y"></span><span class="tl g"></span>
+      <span id="titletext">case03_grandma.stick — Almost Got Me Studio</span>
+      <span id="zoom">100%</span>
+    </div>
+  </div>
+  <div id="chrome-left">
+    <div id="toolbar">
+      <div class="ticon on">▲</div><div class="ticon">□</div><div class="ticon">○</div><div class="ticon">✕</div><div class="ticon">≡</div><div class="ticon">?</div><div class="ticon">■</div>
+    </div>
+  </div>
+  <div id="chrome-right"></div>
+  <div id="chrome-bottom"></div>
+  <div id="window-border"></div>
+  <div id="casetab">CASE 03 · VOICE CLONE</div>
+  <div id="chapter">
+    <div id="chapter-kicker">S1E03 · COLD OPEN</div>
+    <div id="chapter-title">“Grandma, it's me. I'm in trouble.”</div>
+    <div id="chapter-sub">Please send money… don't tell Mum.</div>
+  </div>
+  <div id="stamp"></div>
+  <div id="captions"></div>
+  <div id="footer">
+    Source: U.S. FTC Consumer Advice — “Grandpa, I need your help!” &amp; AI family-emergency scams · FBI Elder Fraud · accessed 23 Dec 2026<br>
+    <span class="dim">Educational only. Not financial or investment advice. No real brand or person is depicted as a villain.</span>
+  </div>
+</div>
+<script type="module" src="/episodes/s1e03/hf/stage.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+[
+ {
+  "id": "01_hook",
+  "tts": "[crying] Grandma, it's me. I'm in trouble. Please send money... don't tell Mum.",
+  "text": "Grandma, it's me. I'm in trouble. Please send money... don't tell Mum."
+ },
+ {
+  "id": "02_chase",
+  "tts": "Nora's gran picks up. The voice sounds scared, familiar, and a little too rehearsed.",
+  "text": "Nora's gran picks up. The voice sounds scared, familiar, and a little too rehearsed."
+ },
+ {
+  "id": "03_chase",
+  "tts": "Her heart is racing. Of course it is. [curious] But listen. He never says which grandchild he is. He waits for her to guess a name... then becomes that person. And today, software can even copy a real voice from a short recording. [sighs] So sounding right isn't proof anymore.",
+  "text": "Her heart is racing. Of course it is. But listen. He never says which grandchild he is. He waits for her to guess a name... then becomes that person. And today, software can even copy a real voice from a short recording. So sounding right isn't proof anymore."
+ },
+ {
+  "id": "04_tell",
+  "tts": "Notice this. Panic, secrecy, and money right now. Three things that stop you from checking.",
+  "text": "Notice this. Panic, secrecy, and money right now. Three things that stop you from checking."
+ },
+ {
+  "id": "05_action",
+  "tts": "Hang up. Call that person on their usual number, or ring someone else in the family. Even better, agree a safe word today, before you ever need it.",
+  "text": "Hang up. Call that person on their usual number, or ring someone else in the family. Even better, agree a safe word today, before you ever need it."
+ },
+ {
+  "id": "06_cta",
+  "tts": "[laughs] Wrong wig, Slick. Send this to your family, and pick your safe word.",
+  "text": "Wrong wig, Slick. Send this to your family, and pick your safe word."
+ }
+]

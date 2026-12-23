@@ -7,7 +7,7 @@
   "format": "short",
   "scheduleDateLocal": "2026-12-26",
   "timezone": "Europe/Paris",
-  "videoFile": "episodes/s1e03/out/video.mp4",
+  "videoFile": "episodes/s1e03/out/video_v2.mp4",
   "source": {
     "publisher": "U.S. Federal Trade Commission (FTC) Consumer Advice; FBI Elder Fraud guidance",
     "title1": "“Grandpa, I need your help!” How to spot and avoid grandkid scams",
@@ -26,8 +26,15 @@
       "scheduledAt": "2026-12-26T15:00:00+01:00",
       "idempotencyKey": "agm-s1e03-grandma-facebook-2026-12-26",
       "title": "A panicked 'grandkid' call? Don't trust the voice. | Almost Got Me",
-      "caption": "A panicked call from a \"grandkid\" in trouble? Don't trust the voice.\n\nScammers can clone a loved one's voice from a short audio clip — then add panic, urgency and secrecy. The giveaway: a panicked voice plus secrecy plus money right now.\n\nHang up. Call the person back on a number you know. Or agree a family safe word.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nOfficial source: U.S. FTC Consumer Advice — \"Grandpa, I need your help!\" How to spot and avoid grandkid scams (https://consumer.ftc.gov/consumer-alerts/2026/11/grandpa-i-need-your-help-how-spot-and-avoid-grandkid-scams) and \"Scammers use AI to enhance their family emergency schemes\" (https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes). Shared family password guidance: FBI Elder Fraud (https://www.fbi.gov/how-we-can-help-you/common-frauds-and-scams/elder-fraud). Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #FamilyEmergencyScam",
-      "tags": ["Almost Got Me", "scam awareness", "family emergency scam", "grandparent scam", "voice cloning scam", "consumer protection"],
+      "caption": "\"Grandma, it's me. I'm in trouble. Please send money... don't tell Mum.\" That's a family emergency scam — and the voice may not be who it sounds like.\n\nScammers count on panic. They may never say which grandchild they are — they wait for you to guess a name. And software can copy a real voice from a short recording, so sounding right isn't proof anymore.\n\nHang up. Call that person on their usual number, or ring someone else in the family. Even better: agree a safe word today, before you ever need it.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSources: U.S. FTC Consumer Advice — \"Grandpa, I need your help!\" How to spot and avoid grandkid scams (https://consumer.ftc.gov/consumer-alerts/2026/11/grandpa-i-need-your-help-how-spot-and-avoid-grandkid-scams) and \"Scammers use AI to enhance their family emergency schemes\" (https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes). Shared family safe-word guidance: FBI Elder Fraud (https://www.fbi.gov/how-we-can-help-you/common-frauds-and-scams/elder-fraud). Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #FamilyEmergencyScam",
+      "tags": [
+        "Almost Got Me",
+        "scam awareness",
+        "family emergency scam",
+        "grandparent scam",
+        "voice cloning scam",
+        "consumer protection"
+      ],
       "cover": "episodes/s1e03/covers/facebook.jpg",
       "options": {
         "facebook": {
@@ -40,9 +47,15 @@
       "accountId": "a008b60e-c274-418d-b21c-70bd9c9ee86f",
       "scheduledAt": "2026-12-26T18:00:00+01:00",
       "idempotencyKey": "agm-s1e03-grandma-instagram-2026-12-26",
-      "title": "It's me. I'm in trouble. | Almost Got Me",
-      "caption": "\"It's me. I'm in trouble. Send money, don't tell Mum.\"\n\nA panicked voice, secrecy and money right now — those are the three red flags.\n\nHang up and call that person on a number you already have, or agree a family safe word.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nOfficial source: U.S. FTC Consumer Advice — consumer.ftc.gov: \"Grandpa, I need your help!\" How to spot and avoid grandkid scams and \"Scammers use AI to enhance their family emergency schemes\"; shared family password guidance from FBI Elder Fraud (fbi.gov), accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #VoiceCloningScam #FamilyEmergencyScam #ConsumerTips",
-      "tags": ["#AlmostGotMe", "#ScamAwareness", "#VoiceCloningScam", "#FamilyEmergencyScam", "#ConsumerTips"],
+      "title": "Grandma, it's me. Send money. Don't tell Mum. | Almost Got Me",
+      "caption": "“Grandma, it's me. I'm in trouble. Please send money… don't tell Mum.”\n\nPanic + secrecy + money right now = three things that stop you from checking. The caller may wait for you to guess a name, and software can copy a real voice from a short recording.\n\nHang up. Call that person on their usual number, or ring someone else in the family. Agree a safe word today.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSource: U.S. FTC Consumer Advice — grandkid scams & AI family-emergency schemes (consumer.ftc.gov); FBI Elder Fraud. Accessed 23 Dec 2026.\n\n#AlmostGotMe #ScamAwareness #VoiceCloningScam #FamilyEmergencyScam #ConsumerTips",
+      "tags": [
+        "#AlmostGotMe",
+        "#ScamAwareness",
+        "#VoiceCloningScam",
+        "#FamilyEmergencyScam",
+        "#ConsumerTips"
+      ],
       "cover": "episodes/s1e03/covers/instagram.jpg",
       "options": {
         "instagram": {
@@ -56,10 +69,15 @@
       "scheduledAt": "2026-12-26T19:00:00+01:00",
       "idempotencyKey": "agm-s1e03-grandma-tiktok-2026-12-26",
       "title": "POV: your 'grandkid' calls for money | Almost Got Me",
-      "caption": "POV: your \"grandkid\" calls in trouble and says don't tell Mum.\n\nPanicked voice + secrecy + money right now = scam. Hang up and call them back on a number you know.\n\nSource: U.S. FTC Consumer Advice (consumer.ftc.gov) and FBI Elder Fraud guidance (fbi.gov), accessed 23 Dec 2026. Educational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\n#AlmostGotMe #ScamAwareness #VoiceCloningScam #ScamTok",
-      "tags": ["#AlmostGotMe", "#ScamAwareness", "#VoiceCloningScam", "#ScamTok"],
+      "caption": "POV: a panicked call from \"grandma's grandkid\" asks for money — and says don't tell Mum.\n\nThe voice sounds familiar, but sounding right isn't proof anymore. Panic + secrecy + money right now = the trap. Hang up and call back on the usual number — or agree a family safe word.\n\nSource: U.S. FTC Consumer Advice (consumer.ftc.gov); FBI Elder Fraud. Accessed 23 Dec 2026. Educational only.\n\n#AlmostGotMe #ScamAwareness #VoiceCloningScam #ScamTok",
+      "tags": [
+        "#AlmostGotMe",
+        "#ScamAwareness",
+        "#VoiceCloningScam",
+        "#ScamTok"
+      ],
       "cover": "episodes/s1e03/covers/tiktok.jpg",
-      "coverMs": 38000,
+      "coverMs": 59500,
       "options": {
         "tiktok": {
           "privacyLevel": "PUBLIC_TO_EVERYONE",
@@ -70,7 +88,7 @@
           "brandOrganic": false,
           "brandContent": false,
           "aiGenerated": true,
-          "coverMs": 38000,
+          "coverMs": 59500,
           "autoAddMusic": false
         }
       }
@@ -80,8 +98,23 @@
       "scheduledAt": "2026-12-26T22:00:00+01:00",
       "idempotencyKey": "agm-s1e03-grandma-youtube-2026-12-26",
       "title": "A 'Grandkid' Call Asking for Money? Don't Trust the Voice | Almost Got Me #Shorts",
-      "caption": "Nora's gran picks up. The voice sounds scared, familiar, and a little too rehearsed. Notice this: a panicked voice plus secrecy plus money right now. Hang up and call that person, or agree a family safe word.\n\nEducational only. Not financial or investment advice. No real person or brand is depicted as a villain.\n\nOfficial source: U.S. Federal Trade Commission (FTC) Consumer Advice — \"Grandpa, I need your help!\" How to spot and avoid grandkid scams: https://consumer.ftc.gov/consumer-alerts/2026/11/grandpa-i-need-your-help-how-spot-and-avoid-grandkid-scams ; \"Scammers use AI to enhance their family emergency schemes\": https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes ; and \"Scammers Use Fake Emergencies To Steal Your Money\": https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money . Shared family password/phrase guidance: FBI Elder Fraud: https://www.fbi.gov/how-we-can-help-you/common-frauds-and-scams/elder-fraud . Accessed 23 Dec 2026.\n\nAlmost Got Me — cartoon explainers about scams and money traps.\n\n#AlmostGotMe #Shorts #ScamAwareness #VoiceCloningScam",
-      "tags": ["almost got me", "scam awareness", "family emergency scam", "grandparent scam", "voice cloning scam", "ai voice scam", "fake grandkid call", "consumer protection", "ftc consumer advice", "scam explained", "money traps", "animated explainer", "shorts"],
+      "caption": "\"Grandma, it's me. I'm in trouble. Please send money... don't tell Mum.\" It sounds like a panicked grandchild — but notice the pattern: panic, secrecy, and money right now.\n\nThe caller may never say which grandchild they are; they wait for you to guess a name. And software can copy a real voice from a short recording, so sounding right isn't proof anymore.\n\nHang up. Call that person on their usual number, or ring someone else in the family. Even better: agree a safe word today, before you ever need it.\n\nEducational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\nSources: U.S. FTC Consumer Advice — \"Grandpa, I need your help!\" How to spot and avoid grandkid scams (https://consumer.ftc.gov/consumer-alerts/2026/11/grandpa-i-need-your-help-how-spot-and-avoid-grandkid-scams) and \"Scammers use AI to enhance their family emergency schemes\" (https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes). Shared family safe-word guidance: FBI Elder Fraud (https://www.fbi.gov/how-we-can-help-you/common-frauds-and-scams/elder-fraud). Accessed 23 Dec 2026.\n\n#AlmostGotMe #Shorts #ScamAwareness #FamilyEmergencyScam",
+      "tags": [
+        "almost got me",
+        "scam awareness",
+        "family emergency scam",
+        "grandparent scam",
+        "voice cloning scam",
+        "ai voice scam",
+        "fake grandkid call",
+        "safe word",
+        "consumer protection",
+        "ftc consumer advice",
+        "scam explained",
+        "money traps",
+        "animated explainer",
+        "shorts"
+      ],
       "cover": "episodes/s1e03/covers/youtube.jpg",
       "options": {
         "youtube": {
@@ -89,10 +122,32 @@
           "madeForKids": false,
           "containsSyntheticMedia": true,
           "categoryId": "27",
-          "tags": ["almost got me", "scam awareness", "family emergency scam", "grandparent scam", "voice cloning scam", "ai voice scam", "fake grandkid call", "consumer protection", "ftc consumer advice", "scam explained", "money traps", "animated explainer", "shorts"],
+          "tags": [
+            "almost got me",
+            "scam awareness",
+            "family emergency scam",
+            "grandparent scam",
+            "voice cloning scam",
+            "ai voice scam",
+            "fake grandkid call",
+            "safe word",
+            "consumer protection",
+            "ftc consumer advice",
+            "scam explained",
+            "money traps",
+            "animated explainer",
+            "shorts"
+          ],
           "thumbnail": {}
         }
       }
     }
+  },
+  "remake": {
+    "version": 2,
+    "voice": "eleven_v4 VCgLBmBjldJmfphyB8sZ",
+    "cast": "lib3d Nora + Slick",
+    "style": "desktop-stickman-studio",
+    "replaces": "v1 scheduled posts"
   }
 }

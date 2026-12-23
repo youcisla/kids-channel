@@ -1,174 +1,230 @@
 {
-  "schemaVersion": "2.0",
-  "productionId": "agm-s1e03-grandma",
-  "episodeId": "s1e03",
-  "season": 1,
-  "episodeNumber": 3,
-  "format": "short",
-  "brand": "Almost Got Me",
-  "title": "Grandma, It's Me | Almost Got Me",
-  "language": "en",
-  "style": "desktop-stickman-studio",
-  "styleKey": "C",
-  "audience": {
-    "minAge": 18,
-    "maxAge": 99,
-    "madeForKids": false
-  },
-  "topic": {
-    "category": "scams",
-    "subcategory": "family emergency and voice cloning scams",
-    "title": "Grandma, It's Me",
-    "sourceOrg": "U.S. Federal Trade Commission (FTC) Consumer Advice; FBI Elder Fraud guidance",
-    "tell": "A panicked voice plus secrecy plus money right now.",
-    "action": "Hang up and call that person, or agree a family safe word.",
-    "keyFacts": [
-      "Scammers call pretending to be a relative in trouble and pressure you to send money right away.",
-      "A short audio clip can be enough to clone a loved one's voice, so do not trust the voice alone.",
-      "Scammers ask you to keep it secret so you do not check with family.",
-      "Hang up and call the person back on a number you know is theirs; check with another family member or friend.",
-      "Agree a shared verbal family password or phrase that only you and your loved ones know."
-    ]
-  },
-  "cast": ["nora", "slick"],
-  "render": {
-    "aspect": "9:16",
-    "aspects": ["9:16"],
-    "width": 1080,
-    "height": 1920,
-    "fps": 30,
-    "captions": "burned_in+srt"
-  },
-  "audio": {
-    "profile": "music_voice_sfx",
-    "defaultMood": "curious",
-    "voices": {
-      "narrator": {
-        "engine": "elevenlabs",
-        "voice": "VCgLBmBjldJmfphyB8sZ",
-        "speed": 1.0,
-        "pitch": 1.0,
-        "model": "eleven_v4",
-        "stability": 0.5,
-        "similarity": 0.75,
-        "source": "ElevenLabs web Text to Speech"
-      }
-    }
-  },
-  "research": {
-    "sources": [
-      {
-        "publisher": "U.S. Federal Trade Commission (Consumer Advice)",
-        "title": "“Grandpa, I need your help!” How to spot and avoid grandkid scams",
-        "url": "https://consumer.ftc.gov/consumer-alerts/2026/11/grandpa-i-need-your-help-how-spot-and-avoid-grandkid-scams",
-        "accessed": "2026-12-23"
-      },
-      {
-        "publisher": "U.S. Federal Trade Commission (Consumer Advice)",
-        "title": "Scammers use AI to enhance their family emergency schemes",
-        "url": "https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes",
-        "accessed": "2026-12-23"
-      },
-      {
-        "publisher": "U.S. Federal Trade Commission (Consumer Advice)",
-        "title": "Scammers Use Fake Emergencies To Steal Your Money",
-        "url": "https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money",
-        "accessed": "2026-12-23"
-      },
-      {
-        "publisher": "Federal Bureau of Investigation (FBI)",
-        "title": "Elder Fraud",
-        "url": "https://www.fbi.gov/how-we-can-help-you/common-frauds-and-scams/elder-fraud",
-        "accessed": "2026-12-23",
-        "note": "Supports shared verbal family password/phrase; page fetch returned HTTP 403 in browser, phrase confirmed from official search result snippet"
-      }
-    ],
-    "disclaimer": "Educational only. Not financial or investment advice. No real person or brand is depicted as a villain."
-  },
-  "scenes": [
-    {
-      "id": "s1_hook",
-      "type": "story",
-      "environment": "editor_stage",
-      "music": { "mood": "mystery" },
-      "leadIn": 0.15,
-      "tailGap": 0.5,
-      "gapAfter": 0.3,
-      "beats": [
-        { "kind": "say", "id": "01_hook", "speaker": "narrator", "text": "It's me. I'm in trouble. Send money, don't tell Mum.", "emote": "hook" },
-        { "kind": "pause", "id": "s1_hook_g1", "dur": 5.4, "prompt": " ", "hint": " ", "visualGag": "unknown voice call pop-up + family photo with gran" }
-      ]
-    },
-    {
-      "id": "s2_chase",
-      "type": "story",
-      "environment": "editor_stage",
-      "music": { "mood": "playful" },
-      "leadIn": 0.5,
-      "tailGap": 0.6,
-      "gapAfter": 0.35,
-      "beats": [
-        { "kind": "say", "id": "02_chase", "speaker": "narrator", "text": "Nora's gran picks up. The voice sounds scared, familiar, and a little too rehearsed.", "emote": "chase" },
-        { "kind": "pause", "id": "s2_chase_g1", "dur": 4.6, "prompt": " ", "hint": " ", "visualGag": "Slick juggles wigs and voice changers" },
-        { "kind": "pause", "id": "s2_chase_g2", "dur": 2.6, "prompt": " ", "hint": " ", "visualGag": "wrong wig and voice changer misfire" },
-        { "kind": "pause", "id": "s2_chase_g3", "dur": 4.4, "prompt": " ", "hint": " ", "visualGag": "prop voice changer sprays static on Slick" }
-      ]
-    },
-    {
-      "id": "s3_tell",
-      "type": "story",
-      "environment": "editor_stage",
-      "music": { "mood": "curious" },
-      "leadIn": 0.5,
-      "tailGap": 0.6,
-      "gapAfter": 0.35,
-      "beats": [
-        { "kind": "pause", "id": "s3_tell_g1", "dur": 1.4, "prompt": " ", "hint": " ", "visualGag": "freeze frame with selection marquee" },
-        { "kind": "say", "id": "03_tell", "speaker": "narrator", "text": "Notice this. A panicked voice plus secrecy plus money right now.", "emote": "tell" },
-        { "kind": "pause", "id": "s3_tell_g2", "dur": 6.4, "prompt": " ", "hint": " ", "visualGag": "three red flags: PANICKED VOICE, SECRECY, MONEY RIGHT NOW" }
-      ]
-    },
-    {
-      "id": "s4_action",
-      "type": "story",
-      "environment": "editor_stage",
-      "music": { "mood": "quiz" },
-      "leadIn": 0.5,
-      "tailGap": 0.6,
-      "gapAfter": 0.35,
-      "beats": [
-        { "kind": "pause", "id": "s4_action_g1", "dur": 1.2, "prompt": " ", "hint": " ", "visualGag": "cursor hovers over call-back button" },
-        { "kind": "say", "id": "04_action", "speaker": "narrator", "text": "Hang up and call that person, or agree a family safe word.", "emote": "action" },
-        { "kind": "pause", "id": "s4_action_g2", "dur": 6.4, "prompt": " ", "hint": " ", "visualGag": "hang up, call saved GRAN contact, safe word check" }
-      ]
-    },
-    {
-      "id": "s5_gag_cta",
-      "type": "story",
-      "environment": "editor_stage",
-      "music": { "mood": "celebrate" },
-      "leadIn": 0.5,
-      "tailGap": 2.2,
-      "gapAfter": 0.35,
-      "beats": [
-        { "kind": "pause", "id": "s5_gag_cta_g1", "dur": 8.4, "prompt": " ", "hint": " ", "visualGag": "voice changer prop backfires and wigs bury Slick" },
-        { "kind": "say", "id": "05_cta", "speaker": "narrator", "text": "Which trick should Slick try next? Tell us.", "emote": "cta" },
-        { "kind": "pause", "id": "s5_gag_cta_g2", "dur": 3.8, "prompt": " ", "hint": " ", "visualGag": "comment prompt hold" }
-      ]
-    }
+ "schemaVersion": "2.0",
+ "productionId": "agm-s1e03-grandma",
+ "episodeId": "s1e03",
+ "season": 1,
+ "episodeNumber": 3,
+ "format": "short",
+ "brand": "Almost Got Me",
+ "title": "Grandma, It's Me | Almost Got Me",
+ "language": "en",
+ "style": "desktop-stickman-studio",
+ "styleKey": "C",
+ "audience": {
+  "minAge": 18,
+  "maxAge": 99,
+  "madeForKids": false
+ },
+ "topic": {
+  "category": "scams",
+  "subcategory": "family emergency scam, grandparent scam, voice cloning",
+  "title": "Grandma, It's Me",
+  "sourceOrg": "U.S. Federal Trade Commission (FTC) Consumer Advice; FBI Elder Fraud guidance",
+  "tell": "Panic, secrecy, and money right now. Three things that stop you from checking.",
+  "action": "Hang up. Call that person on their usual number, or ring someone else in the family. Agree a safe word today.",
+  "keyFacts": [
+   "Scammers impersonate a grandchild in trouble and ask for money urgently, while telling the victim not to tell anyone.",
+   "The caller may wait for the victim to guess a name, then becomes that person.",
+   "Software can copy a real voice from a short recording, so sounding right is not proof.",
+   "Hang up and call the person on their usual number, or ring another family member; agree a family safe word before you need it."
+  ]
+ },
+ "cast": [
+  "nora",
+  "slick"
+ ],
+ "render": {
+  "aspect": "9:16",
+  "aspects": [
+   "9:16"
   ],
-  "sfxCues": [],
-  "publication": {
-    "approvalRequired": false,
-    "status": "scheduled",
-    "scheduleDateLocal": "2026-12-26",
-    "timezone": "Europe/Paris",
-    "targets": {
-      "facebook": { "time": "15:00" },
-      "instagram": { "time": "18:00" },
-      "tiktok": { "time": "19:00" },
-      "youtube": { "time": "22:00" }
-    },
-    "description": "Nora's gran picks up. The voice sounds scared, familiar, and a little too rehearsed. Notice this: a panicked voice plus secrecy plus money right now. Hang up and call that person, or agree a family safe word.\n\nEducational only. Not financial or investment advice. No real person or brand is depicted as a villain.\n\nOfficial source: U.S. Federal Trade Commission (FTC) Consumer Advice - \"Grandpa, I need your help!\" How to spot and avoid grandkid scams: https://consumer.ftc.gov/consumer-alerts/2026/11/grandpa-i-need-your-help-how-spot-and-avoid-grandkid-scams , \"Scammers use AI to enhance their family emergency schemes\": https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes , and \"Scammers Use Fake Emergencies To Steal Your Money\": https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money . Shared family password/phrase guidance: FBI Elder Fraud, https://www.fbi.gov/how-we-can-help-you/common-frauds-and-scams/elder-fraud . Accessed 23 Dec 2026.\n\nAlmost Got Me - cartoon explainers about scams and money traps."
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "captions": "burned_in+srt"
+ },
+ "audio": {
+  "profile": "music_voice_sfx",
+  "defaultMood": "mystery",
+  "voices": {
+   "narrator": {
+    "engine": "elevenlabs",
+    "voice": "VCgLBmBjldJmfphyB8sZ",
+    "speed": 1.0,
+    "pitch": 1.0,
+    "model": "eleven_v4",
+    "stability": 0.5,
+    "similarity": 0.75,
+    "source": "ElevenLabs API v2 (tts_eleven.py)"
+   }
   }
+ },
+ "research": {
+  "sources": [
+   {
+    "publisher": "U.S. Federal Trade Commission (Consumer Advice)",
+    "title": "“Grandpa, I need your help!” How to spot and avoid grandkid scams",
+    "url": "https://consumer.ftc.gov/consumer-alerts/2026/11/grandpa-i-need-your-help-how-spot-and-avoid-grandkid-scams",
+    "accessed": "2026-12-23"
+   },
+   {
+    "publisher": "U.S. Federal Trade Commission (Consumer Advice)",
+    "title": "Scammers use AI to enhance their family emergency schemes",
+    "url": "https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes",
+    "accessed": "2026-12-23"
+   },
+   {
+    "publisher": "U.S. Federal Trade Commission (Consumer Advice)",
+    "title": "Scammers Use Fake Emergencies To Steal Your Money",
+    "url": "https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money",
+    "accessed": "2026-12-23"
+   },
+   {
+    "publisher": "Federal Bureau of Investigation (FBI)",
+    "title": "Elder Fraud",
+    "url": "https://www.fbi.gov/how-we-can-help-you/common-frauds-and-scams/elder-fraud",
+    "accessed": "2026-12-23",
+    "note": "Supports shared verbal family password/phrase; page fetch returned HTTP 403 in browser, phrase confirmed from official search result snippet"
+   }
+  ],
+  "disclaimer": "Educational only. Not financial or investment advice. No real person or brand is depicted as a villain."
+ },
+ "scenes": [
+  {
+   "id": "s1_hook",
+   "type": "story",
+   "environment": "studio_desktop",
+   "music": {
+    "mood": "mystery"
+   },
+   "leadIn": 1.2,
+   "tailGap": 1.2,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "01_hook",
+     "speaker": "narrator",
+     "text": "Grandma, it's me. I'm in trouble. Please send money... don't tell Mum."
+    }
+   ]
+  },
+  {
+   "id": "s2_chase",
+   "type": "story",
+   "environment": "studio_desktop",
+   "music": {
+    "mood": "curious"
+   },
+   "leadIn": 1.2,
+   "tailGap": 1.2,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "02_chase",
+     "speaker": "narrator",
+     "text": "Nora's gran picks up. The voice sounds scared, familiar, and a little too rehearsed."
+    }
+   ]
+  },
+  {
+   "id": "s3_chase",
+   "type": "story",
+   "environment": "studio_desktop",
+   "music": {
+    "mood": "curious"
+   },
+   "leadIn": 1.2,
+   "tailGap": 1.2,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "03_chase",
+     "speaker": "narrator",
+     "text": "Her heart is racing. Of course it is. But listen. He never says which grandchild he is. He waits for her to guess a name... then becomes that person. And today, software can even copy a real voice from a short recording. So sounding right isn't proof anymore."
+    }
+   ]
+  },
+  {
+   "id": "s4_tell",
+   "type": "story",
+   "environment": "studio_desktop",
+   "music": {
+    "mood": "action"
+   },
+   "leadIn": 1.2,
+   "tailGap": 1.2,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "04_tell",
+     "speaker": "narrator",
+     "text": "Notice this. Panic, secrecy, and money right now. Three things that stop you from checking."
+    }
+   ]
+  },
+  {
+   "id": "s5_action",
+   "type": "story",
+   "environment": "studio_desktop",
+   "music": {
+    "mood": "action"
+   },
+   "leadIn": 1.2,
+   "tailGap": 1.2,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "05_action",
+     "speaker": "narrator",
+     "text": "Hang up. Call that person on their usual number, or ring someone else in the family. Even better, agree a safe word today, before you ever need it."
+    }
+   ]
+  },
+  {
+   "id": "s6_cta",
+   "type": "story",
+   "environment": "studio_desktop",
+   "music": {
+    "mood": "playful"
+   },
+   "leadIn": 1.2,
+   "tailGap": 2.4,
+   "gapAfter": 0.3,
+   "beats": [
+    {
+     "kind": "say",
+     "id": "06_cta",
+     "speaker": "narrator",
+     "text": "Wrong wig, Slick. Send this to your family, and pick your safe word."
+    }
+   ]
+  }
+ ],
+ "sfxCues": [],
+ "publication": {
+  "approvalRequired": false,
+  "status": "scheduled",
+  "scheduleDateLocal": "2026-12-26",
+  "timezone": "Europe/Paris",
+  "targets": {
+   "facebook": {
+    "time": "15:00"
+   },
+   "instagram": {
+    "time": "18:00"
+   },
+   "tiktok": {
+    "time": "19:00"
+   },
+   "youtube": {
+    "time": "22:00"
+   }
+  },
+  "description": "\"Grandma, it's me. I'm in trouble. Please send money... don't tell Mum.\" That's a family emergency scam — and the voice may not be who it sounds like.\n\nScammers count on panic. They may never say which grandchild they are — they wait for you to guess a name. And software can copy a real voice from a short recording, so sounding right isn't proof anymore.\n\nHang up. Call that person on their usual number, or ring someone else in the family. Even better: agree a safe word today, before you ever need it.\n\nEducational only. Not financial or investment advice. No real person or brand is depicted as a villain.\n\nOfficial sources: U.S. Federal Trade Commission (FTC) Consumer Advice - \"Grandpa, I need your help!\" How to spot and avoid grandkid scams: https://consumer.ftc.gov/consumer-alerts/2026/11/grandpa-i-need-your-help-how-spot-and-avoid-grandkid-scams and \"Scammers use AI to enhance their family emergency schemes\": https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes . Shared family safe-word guidance: FBI Elder Fraud, https://www.fbi.gov/how-we-can-help-you/common-frauds-and-scams/elder-fraud . Accessed 23 Dec 2026.\n\nAlmost Got Me - cartoon explainers about scams and money traps."
+ }
 }

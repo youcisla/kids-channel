@@ -1,173 +1,94 @@
 <!doctype html>
-<html><head><meta charset="utf-8"><title>Almost Got Me — S1E03 Covers</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Almost Got Me · S1E03 remake · Covers</title>
 <style>
-@font-face{font-family:"Fredoka";src:url("../../assets/Fredoka.ttf") format("truetype");font-weight:300 700;font-display:block}
-html,body{margin:0;background:#141A33;overflow:hidden}canvas{display:block}
-</style></head><body><canvas id="c"></canvas>
-<script type="module">
-import { drawNora, drawSlick, AGM } from "../../lib/cast.js";
-const q = new URLSearchParams(location.search);
-const cover = (q.get("cover") || "instagram").toLowerCase();
-const isYT = cover === "youtube";
-const W = Number(q.get("w") || (isYT ? 1280 : 1080));
-const H = Number(q.get("h") || (isYT ? 720 : 1920));
-const c = document.getElementById("c"), x = c.getContext("2d");
-c.width = W; c.height = H;
-await Promise.all([document.fonts.load("700 80px Fredoka"), document.fonts.load("600 40px Fredoka")]).catch(() => {});
-
-const C = { ink:"#05060C", win:"#0E1220", bar:"#1C2338", canvas:"#EEF0E7", white:"#F8F8F4", sky:"#8FE7EE", cyan:"#5DDDE5", blue:"#3D8CFF", red:"#FF5F57", redDark:"#D7263D", yellow:"#FEBC2E", green:"#28C840", purple:"#9B7BD4", grey:"#7C88A6", panel:"#151B30", dark:"#11162A", wigGrey:"#C9CDD6", wigPink:"#F58DB3", wigBlue:"#3D8CFF", wigBrown:"#B8734A", wigBlonde:"#F2CB6B" };
-const FONT = "Fredoka, 'Trebuchet MS', sans-serif";
-const HEAD = "'Comic Sans MS', 'Fredoka', 'Trebuchet MS', sans-serif";
-const MONO = "Consolas, 'Courier New', monospace";
-const CX = isYT ? 340 : 540;
-
-function rr(a,b,w,h,r,fill,stroke=null,lw=0){ x.save(); x.beginPath(); x.roundRect(a,b,w,h,r); if(fill){x.fillStyle=fill; x.fill();} if(stroke){x.strokeStyle=stroke; x.lineWidth=lw; x.lineJoin="round"; x.stroke();} x.restore(); }
-function circ(cx,cy,r,fill,stroke=null,lw=0){ x.save(); x.beginPath(); x.arc(cx,cy,r,0,7); if(fill){x.fillStyle=fill; x.fill();} if(stroke){x.strokeStyle=stroke; x.lineWidth=lw; x.stroke();} x.restore(); }
-function ln(x0,y0,x1,y1,col=C.ink,lw=5){ x.save(); x.strokeStyle=col; x.lineWidth=lw; x.lineCap="round"; x.beginPath(); x.moveTo(x0,y0); x.lineTo(x1,y1); x.stroke(); x.restore(); }
-function txt(s,px,py,size,weight,color,align="left",maxW=null,font=FONT){ x.save(); x.font=`${weight} ${size}px ${font}`; if(maxW){ const m=x.measureText(s).width; if(m>maxW) x.font=`${weight} ${Math.floor(size*maxW/m)}px ${font}`; } x.textAlign=align; x.textBaseline="middle"; x.fillStyle=color; x.fillText(s,px,py); x.restore(); }
-function wrap(parts,y,size,weight,align="center",px=CX,gap=0.26,maxW=W-90){ let fp=size; const meas=()=>{ x.font=`${weight} ${fp}px ${FONT}`; return parts.map(p=>x.measureText(p[0]).width); }; let ws=meas(); let total=ws.reduce((a,b)=>a+b,0)+gap*fp*(parts.length-1); if(total>maxW){ fp=Math.floor(fp*maxW/total); ws=meas(); total=ws.reduce((a,b)=>a+b,0)+gap*fp*(parts.length-1); } let cx=align==="center"?px-total/2:align==="right"?px-total:px; x.font=`${weight} ${fp}px ${FONT}`; x.textBaseline="middle"; x.textAlign="left"; parts.forEach((p,i)=>{ x.fillStyle=p[1]; x.fillText(p[0],cx,y); cx+=ws[i]+gap*fp; }); }
-function marquee(mx,my,mw,mh,col=C.blue,lw=4){ x.save(); x.strokeStyle=col; x.lineWidth=lw; x.setLineDash([12,8]); x.strokeRect(mx,my,mw,mh); x.setLineDash([]); for(const [hx,hy] of [[mx,my],[mx+mw,my],[mx,my+mh],[mx+mw,my+mh]]){ x.fillStyle=C.white; x.fillRect(hx-7,hy-7,14,14); x.strokeStyle=col; x.lineWidth=3; x.strokeRect(hx-7,hy-7,14,14); } x.restore(); }
-function cursor(px,py,s=1){ x.save(); x.translate(px,py); x.rotate(-0.15); x.scale(s,s); x.fillStyle=C.white; x.strokeStyle=C.ink; x.lineWidth=5; x.lineJoin="round"; x.beginPath(); x.moveTo(0,0); x.lineTo(0,58); x.lineTo(15,43); x.lineTo(28,68); x.lineTo(41,61); x.lineTo(28,37); x.lineTo(49,34); x.closePath(); x.fill(); x.stroke(); x.restore(); }
-function flatShadow(cx,cy,rx,a=0.14){ x.save(); x.globalAlpha*=a; x.translate(cx,cy); x.scale(1,0.22); x.beginPath(); x.arc(0,0,rx,0,7); x.fillStyle="#000"; x.fill(); x.restore(); }
-
-function drawGran(px,py,s=1,o={}){ const { phone=false, expr="worried" }=o; x.save(); x.translate(px,py); x.scale(s,s);
-  x.strokeStyle=C.ink; x.lineWidth=12; x.lineCap="round";
-  for(const side of [-1,1]){ x.beginPath(); x.moveTo(side*22,-122); x.lineTo(side*26,-30); x.lineTo(side*34,-10); x.stroke(); x.save(); x.translate(side*39,-8); x.scale(1,.55); x.beginPath(); x.arc(0,0,26,0,7); x.fillStyle="#4C4664"; x.fill(); x.restore(); }
-  x.beginPath(); x.moveTo(-50,-272); x.quadraticCurveTo(-70,-200,-60,-118); x.quadraticCurveTo(0,-100,60,-118); x.quadraticCurveTo(70,-200,50,-272); x.quadraticCurveTo(0,-288,-50,-272); x.closePath(); x.fillStyle=C.purple; x.fill(); x.strokeStyle=C.ink; x.lineWidth=7; x.stroke();
-  x.beginPath(); x.moveTo(-18,-276); x.lineTo(0,-238); x.lineTo(18,-276); x.closePath(); x.fillStyle=C.white; x.fill(); x.strokeStyle=C.ink; x.lineWidth=5; x.stroke();
-  ln(0,-236,0,-108,"#6C55B5",4); for(let i=0;i<4;i++) circ(10,-212+i*28,5,C.yellow,C.ink,3);
-  for(let i=0;i<7;i++) circ(-34+i*11,-264+Math.abs(i-3)*3,4.5,C.white,C.ink,2);
-  x.strokeStyle=C.purple; x.lineWidth=13; x.lineCap="round";
-  x.beginPath(); x.moveTo(-52,-252); x.quadraticCurveTo(-82,-206,-86,-164); x.stroke(); circ(-87,-154,13,"#F2C6A0",C.ink,5);
-  if(phone){ x.beginPath(); x.moveTo(52,-252); x.quadraticCurveTo(82,-282,60,-326); x.stroke(); x.save(); x.translate(60,-328); x.rotate(.1); rr(-14,-32,28,64,8,"#232A44",C.ink,4); rr(-9,-24,18,42,4,C.sky,C.ink,3); x.restore(); circ(37,-320,13,"#F2C6A0",C.ink,5); }
-  else { x.beginPath(); x.moveTo(52,-252); x.quadraticCurveTo(82,-206,86,-164); x.stroke(); circ(87,-154,13,"#F2C6A0",C.ink,5); }
-  const hy=-318; circ(-50,hy-4,14,C.wigGrey,C.ink,5); circ(50,hy-4,14,C.wigGrey,C.ink,5);
-  x.save(); x.beginPath(); x.ellipse(0,hy-18,55,42,0,Math.PI,7); x.fillStyle=C.wigGrey; x.fill(); x.strokeStyle=C.ink; x.lineWidth=6; x.stroke(); x.restore();
-  circ(0,hy-56,24,C.wigGrey,C.ink,6); circ(0,hy,52,"#F2C6A0",C.ink,6);
-  circ(-22,hy-4,17,null,"#6C4AB6",6); circ(22,hy-4,17,null,"#6C4AB6",6); ln(-5,hy-4,5,hy-4,"#6C4AB6",6);
-  for(const sd of [-1,1]) circ(sd*22+(expr==="worried"?sd*2:0),hy-4,5,C.ink);
-  ln(-30,hy-30,-14,hy-26,"#8E7A88",4); ln(30,hy-30,14,hy-26,"#8E7A88",4);
-  if(expr==="worried"){ x.beginPath(); x.ellipse(0,hy+28,12,14,0,0,7); x.fillStyle="#5A2A3A"; x.fill(); x.strokeStyle=C.ink; x.lineWidth=5; x.stroke(); }
-  else { x.strokeStyle=C.ink; x.lineWidth=6; x.lineCap="round"; x.beginPath(); x.moveTo(-16,hy+28); x.quadraticCurveTo(0,hy+36,16,hy+28); x.stroke(); }
-  x.restore(); }
-function drawWig(cx,cy,s=1,rot=0,style="bun",col=C.wigGrey){ x.save(); x.translate(cx,cy); x.rotate(rot); x.scale(s,s); x.strokeStyle=C.ink; x.lineWidth=6; x.lineJoin="round";
-  if(style==="bun"){ x.beginPath(); x.ellipse(0,8,66,48,0,Math.PI,7); x.lineTo(58,18); x.lineTo(-58,18); x.closePath(); x.fillStyle=col; x.fill(); x.stroke(); circ(0,-42,26,col,C.ink,6); circ(-48,22,17,col,C.ink,5); circ(48,22,17,col,C.ink,5); ln(-18,-46,16,-52,C.sky,5); ln(18,-46,-16,-52,C.sky,5); }
-  else if(style==="punk"){ x.beginPath(); x.moveTo(-62,22); for(let i=0;i<7;i++){ const x0=-62+i*18; x.lineTo(x0+9,-62-(i%2?26:6)); x.lineTo(x0+18,4-i*2); } x.lineTo(62,30); x.lineTo(-62,30); x.closePath(); x.fillStyle=col; x.fill(); x.stroke(); }
-  else if(style==="bob"){ x.beginPath(); x.moveTo(-66,34); x.quadraticCurveTo(-74,-56,0,-62); x.quadraticCurveTo(74,-56,66,34); x.lineTo(48,42); x.quadraticCurveTo(40,-10,0,-14); x.quadraticCurveTo(-40,-10,-48,42); x.closePath(); x.fillStyle=col; x.fill(); x.stroke(); }
-  else { for(const [px,py,r] of [[-50,10,26],[-26,-26,28],[8,-40,28],[42,-18,27],[56,14,22],[-20,16,26],[22,16,26],[0,-8,26]]) circ(px,py,r,col,C.ink,5); }
-  x.restore(); }
-function drawVoiceChanger(cx,cy,s=1,rot=0){ x.save(); x.translate(cx,cy); x.rotate(rot); x.scale(s,s);
-  rr(-15,78,30,64,10,"#232A44",C.ink,6); rr(-68,-94,136,176,18,"#39405E",C.ink,7);
-  circ(0,-36,38,"#101420",C.cyan,5);
-  x.save(); x.strokeStyle="rgba(93,221,229,0.55)"; x.lineWidth=4; for(let i=-2;i<=2;i++){ x.beginPath(); x.moveTo(-24,-36+i*10); x.lineTo(24,-36+i*10); x.stroke(); } x.restore();
-  circ(0,34,19,C.sky,C.ink,5); ln(0,34,12,23,C.red,5); txt("VOICE 3000",0,64,13,700,C.sky,"center",null,MONO);
-  ln(44,-84,66,-124,C.ink,5); circ(66,-126,7,C.red,C.ink,3);
-  for(let i=0;i<5;i++){ const a=-Math.PI*.85+i*.75; x.save(); x.strokeStyle=C.cyan; x.lineWidth=4; x.lineCap="round"; x.beginPath(); x.moveTo(Math.cos(a)*80,Math.sin(a)*80-20); x.lineTo(Math.cos(a)*108,Math.sin(a)*108-20); x.lineTo(Math.cos(a+.12)*132,Math.sin(a+.12)*132-20); x.stroke(); x.restore(); }
-  x.restore(); }
-function wallpaper(){ const g=x.createLinearGradient(0,0,0,H); g.addColorStop(0,"#141A33"); g.addColorStop(.55,"#2A2B58"); g.addColorStop(1,"#4C3A62"); x.fillStyle=g; x.fillRect(0,0,W,H);
-  x.fillStyle="#1B2142"; x.beginPath(); x.moveTo(0,H*.82); x.lineTo(W*.16,H*.72); x.lineTo(W*.34,H*.80); x.lineTo(W*.57,H*.71); x.lineTo(W*.78,H*.81); x.lineTo(W,H*.73); x.lineTo(W,H); x.lineTo(0,H); x.closePath(); x.fill();
-  x.fillStyle="#14162E"; x.beginPath(); x.moveTo(0,H*.88); x.lineTo(W*.25,H*.81); x.lineTo(W*.5,H*.89); x.lineTo(W*.75,H*.80); x.lineTo(W,H*.88); x.lineTo(W,H); x.lineTo(0,H); x.closePath(); x.fill();
-  for(let i=0;i<26;i++){ const sx=(i*173+53)%W, sy=(i*97+20)%Math.max(120,H*.12); x.globalAlpha=.25+.35*Math.abs(Math.sin(i*1.7)); x.fillStyle="#B9C7FF"; x.fillRect(sx,sy,2.4,2.4); } x.globalAlpha=1;
-  circ(isYT?40:60, isYT?38:68, isYT?7:10, C.red, C.ink, 3);
-  txt("ALMOST GOT ME", isYT?56:80, isYT?39:69, isYT?19:28, 700, C.white, "left", null, FONT);
-  txt(isYT?"S1E03 · DESKTOP STICKMAN STUDIO":"S1E03 · DESKTOP STICKMAN STUDIO", isYT?58:84, isYT?62:104, isYT?12:16, 700, C.sky, "left", null, MONO);
-  txt("CASE 03 — GRANDMA, IT'S ME", W-(isYT?28:64), isYT?39:69, isYT?17:23, 700, C.sky, "right", null, FONT);
-}
-function windowFrame(y0, h){ rr(26, y0, W-52, h, 20, C.win, C.ink, 8);
-  rr(28, y0+2, W-56, 58, 18, C.bar, null, 0); x.fillStyle=C.bar; x.fillRect(30, y0+30, W-60, 30); ln(28, y0+60, W-28, y0+60, C.ink, 5);
-  for(let i=0;i<3;i++) circ(60+i*28, y0+31, 8, [C.red,C.yellow,C.green][i], C.ink, 3);
-  txt("case03_grandma.stick — Almost Got Me Studio", 152, y0+31, 17, 700, "#C9D2E8", "left", null, MONO);
-  rr(28, y0+62, 54, h-62, 0, C.bar, null, 0); ln(82, y0+62, 82, y0+h, C.ink, 5);
-  for(let i=0;i<7;i++){ const bx=42, by=y0+86+i*58; rr(bx,by,26,26,6, i===0?"#12384A":null, i===0?C.cyan:C.grey, 3); if(i===0){ x.fillStyle=C.cyan; x.beginPath(); x.moveTo(bx+6,by+19); x.lineTo(bx+13,by+6); x.lineTo(bx+20,by+19); x.closePath(); x.fill(); } else if(i===2) circ(bx+13,by+13,7,null,C.grey,3); else if(i===3){ ln(bx+6,by+6,bx+20,by+20,C.grey,3); ln(bx+20,by+6,bx+6,by+20,C.grey,3); } else circ(bx+13,by+13,6,C.grey); }
-  x.fillStyle=C.canvas; x.fillRect(84, y0+62, W-112, h-62); ln(84, y0+62, 84, y0+h, C.ink, 5);
-}
-function callCard(px,py,w,h,k=1){ rr(px,py,w,h,20*k,C.panel,C.ink,7);
-  txt("INCOMING CALL", px+26*k, py+34*k, 19*k, 700, C.red, "left", null, MONO);
-  txt("UNKNOWN NUMBER", px+26*k, py+74*k, 28*k, 700, C.white, "left");
-  circ(px+w-42*k, py+48*k, 27*k, "#2A3355", C.cyan, 4); txt("?", px+w-42*k, py+50*k, 28*k, 700, C.cyan, "center", null, MONO);
-  x.save(); x.strokeStyle=C.cyan; x.lineWidth=5*k; x.lineCap="round";
-  for(let i=0;i<Math.max(12,Math.floor(w/18));i++){ const cx=px+26*k+i*15*k; if(cx>px+w-26*k) break; const hh=(8+Math.abs(Math.sin(i*.9))*36)*k; x.beginPath(); x.moveTo(cx,py+h*.56-hh/2); x.lineTo(cx,py+h*.56+hh/2); x.stroke(); } x.restore();
-  txt("“It's me. I'm in trouble.”", px+26*k, py+h-54*k, 21*k, 700, C.sky, "left", w-52*k, MONO);
-  txt("“Send money, don't tell Mum.”", px+26*k, py+h-26*k, 19*k, 700, "#C9D2E8", "left", w-52*k, MONO); }
-
-function coverInstagram(){
-  wallpaper(); windowFrame(160, 1560);
-  wrap([["IT'S",C.dark],["ME.",C.dark]], 276, 84, 700, "center", 540, .25, 860);
-  wrap([["I'M",C.dark],["IN",C.dark],["TROUBLE.",C.dark]], 376, 78, 700, "center", 540, .25, 880);
-  wrap([["SEND",C.redDark],["MONEY,",C.redDark]], 478, 84, 700, "center", 540, .25, 860);
-  wrap([["DON'T",C.blue],["TELL",C.blue],["MUM.",C.blue]], 580, 84, 700, "center", 540, .25, 860);
-  marquee(196, 236, 690, 90);
-  txt("The voice sounded just like her.", 540, 668, 36, 700, C.blue, "center", 860);
-  callCard(118, 716, 470, 268, 1);
-  flatShadow(222, 1672, 100); flatShadow(485, 1672, 95); flatShadow(828, 1672, 105);
-  drawGran(220, 1666, 1.18, { phone: true, expr: "worried" });
-  drawNora(x, { x: 485, y: 1666, s: 1.12, expr: "skeptical", t: 0.5, pose: { armL: 18, armR: 58 } });
-  drawSlick(x, { x: 828, y: 1666, s: 1.1, expr: "smooth", mask: 1, t: 0.2, pose: { armL: 112, armLExtend: 14, armR: 64 } });
-  drawVoiceChanger(734, 1332, 0.62, -0.14);
-  drawWig(832, 1666 - 386 * 1.1, 1.0, 0.04, "bun", C.wigGrey);
-  marquee(682, 1160, 300, 400);
-  cursor(972, 1120, 0.8);
-  txt("Spot the 3 red flags.", 540, 1830, 34, 700, C.white, "center");
-}
-function coverFacebook(){
-  wallpaper(); windowFrame(160, 1560);
-  wrap([["A",C.dark],["PANICKED",C.redDark],["CALL?",C.dark]], 276, 88, 700, "center", 540, .22, 880);
-  wrap([["DON'T",C.dark],["TRUST",C.dark],["THE",C.dark],["VOICE.",C.blue]], 386, 92, 700, "center", 540, .22, 880);
-  const bx=76, by=470, bw=W-152, bh=310;
-  rr(bx, by, bw, bh, 22, "#16352A", C.green, 7);
-  circ(bx+78, by+bh/2, 44, C.green, C.ink, 6);
-  x.save(); x.strokeStyle=C.ink; x.lineWidth=10; x.lineCap="round"; x.lineJoin="round"; x.beginPath(); x.moveTo(bx+56,by+bh/2+2); x.lineTo(bx+72,by+bh/2+18); x.lineTo(bx+100,by+bh/2-16); x.stroke(); x.restore();
-  txt("Hang up. Call back on a", bx+152, by+84, 48, 700, C.white, "left", bw-190);
-  txt("number you know.", bx+152, by+154, 52, 700, C.white, "left", bw-190);
-  txt("Or agree a family safe word.", bx+152, by+228, 38, 700, C.sky, "left", bw-190);
-  flatShadow(214, 1660, 100); flatShadow(482, 1660, 95); flatShadow(838, 1660, 105);
-  drawGran(212, 1654, 1.22, { phone: true, expr: "worried" });
-  drawNora(x, { x: 482, y: 1654, s: 1.14, expr: "determined", t: 0.4, pose: { armL: 18, armR: 124 } });
-  drawSlick(x, { x: 838, y: 1654, s: 1.08, expr: "busted", mask: 0, t: 0.2, pose: { armL: 58, armR: 52 } });
-  drawWig(812, 1370, 0.66, 0.16, "punk", C.wigBlue);
-  drawWig(884, 1412, 0.62, -0.2, "bob", C.wigPink);
-  drawVoiceChanger(772, 1404, 0.5, 0.1);
-  txt("Source: U.S. FTC Consumer Advice; FBI Elder Fraud guidance · consumer.ftc.gov · fbi.gov · accessed 23 Dec 2026", 540, 1784, 20, 700, "#C9D2E8", "center", 950);
-  txt("Educational only. No real brand or person is depicted as a villain.", 540, 1822, 22, 700, "#9AA6C4", "center", 950);
-}
-function coverTiktok(){
-  wallpaper(); windowFrame(160, 1560);
-  txt("POV:", 540, 250, 64, 700, C.blue, "center");
-  wrap([["your",C.dark],["“grandkid”",C.redDark],["calls",C.dark]], 360, 88, 700, "center", 540, .22, 860);
-  wrap([["“Send",C.dark],["money.",C.dark],["Don’t",C.dark],["tell",C.dark],["Mum.”",C.dark]], 476, 78, 700, "center", 540, .2, 880);
-  txt("Hang up. Call them back.", 540, 584, 46, 700, C.blue, "center", 860);
-  callCard(202, 656, 600, 286, 1.18);
-  flatShadow(236, 1548, 100); flatShadow(508, 1548, 95); flatShadow(826, 1548, 100);
-  drawGran(234, 1542, 1.08, { phone: true, expr: "deadpan" });
-  drawNora(x, { x: 506, y: 1542, s: 1.02, expr: "skeptical", t: 0.4, pose: { armL: 18, armR: 46 } });
-  drawSlick(x, { x: 824, y: 1542, s: 1.02, expr: "smooth", mask: 1, t: 0.2, pose: { armL: 108, armLExtend: 16, armR: 72 } });
-  drawVoiceChanger(736, 1252, 0.56, -0.12);
-  drawWig(828, 1542 - 386 * 1.02, 0.94, 0.05, "bun", C.wigGrey);
-  marquee(684, 1088, 276, 360);
-  txt("ALMOST GOT ME · CASE 03", 540, 1800, 24, 700, C.sky, "center", 860, MONO);
-}
-function coverYoutube(){
-  wallpaper(); windowFrame(86, 610);
-  wrap([["IT'S",C.dark],["ME.",C.dark]], 192, 52, 700, "left", 116, .24, 520);
-  wrap([["I'M",C.dark],["IN",C.dark],["TROUBLE.",C.dark]], 250, 52, 700, "left", 116, .22, 540);
-  wrap([["SEND",C.redDark],["MONEY,",C.redDark]], 312, 56, 700, "left", 116, .22, 520);
-  wrap([["DON'T",C.blue],["TELL",C.blue],["MUM.",C.blue]], 374, 56, 700, "left", 116, .22, 540);
-  wrap([["The",C.dark],["voice-clone",C.dark],["call,",C.dark],["explained.",C.dark]], 446, 32, 700, "left", 116, .18, 550);
-  marquee(102, 162, 252, 64);
-  callCard(742, 162, 400, 180, 0.88);
-  flatShadow(800, 654, 82); flatShadow(1004, 654, 78); flatShadow(1178, 654, 78);
-  drawGran(800, 650, 0.66, { phone: true, expr: "worried" });
-  drawNora(x, { x: 1004, y: 650, s: 0.63, expr: "skeptical", t: 0.5, pose: { armL: 18, armR: 50 } });
-  drawSlick(x, { x: 1180, y: 650, s: 0.58, expr: "smooth", mask: 1, t: 0.2, pose: { armL: 108, armLExtend: 12, armR: 36 } });
-  drawVoiceChanger(1112, 552, 0.32, -0.12);
-  drawWig(1182, 650 - 386 * 0.58, 0.55, 0.04, "bun", C.wigGrey);
-  marquee(738, 390, 484, 286);
-  txt("Based on U.S. FTC Consumer Advice & FBI Elder Fraud guidance", 110, 666, 16, 700, "#55607A", "left", 580, MONO);
-}
-
-if (cover === "youtube") coverYoutube();
-else if (cover === "facebook") coverFacebook();
-else if (cover === "tiktok") coverTiktok();
-else coverInstagram();
-window.READY = true;
-</script></body></html>
+  @font-face{font-family:'Fredoka';src:url('/assets/Fredoka.ttf') format('truetype');font-weight:300 700;font-display:block}
+  *{box-sizing:border-box}
+  html,body{margin:0;background:#0f1730;font-family:Fredoka,'Trebuchet MS',sans-serif}
+  body.yt{width:1280px;height:720px;overflow:hidden}
+  .stage{position:relative;overflow:hidden;background:#0f1730}
+  .stage.v{width:1080px;height:1920px}
+  .stage.yt{width:1280px;height:720px;display:none}
+  body.yt .stage.v{display:none} body.yt .stage.yt{display:block}
+  .tbar{position:absolute;top:22px;left:22px;right:22px;height:48px;background:#1b2438;border:3px solid #0a0f1f;border-bottom:none;border-radius:14px 14px 0 0;display:flex;align-items:center;padding:0 18px;gap:12px;z-index:6}
+  .tl{width:15px;height:15px;border-radius:50%;border:2px solid rgba(0,0,0,.35)}
+  .tl.r{background:#ff5f57}.tl.y{background:#febc2e}.tl.g{background:#28c840}
+  .tt{margin-left:14px;font:700 18px Consolas,monospace;color:#dbe4f5}
+  .zoom{margin-left:auto;font:700 15px Consolas,monospace;color:#8fa3c8}
+  .lbar{position:absolute;left:22px;top:70px;bottom:24px;width:63px;background:#16203a;border:3px solid #0a0f1f;border-top:none;border-bottom:none;display:flex;flex-direction:column;align-items:center;padding-top:15px;gap:13px;z-index:5}
+  .ti{width:36px;height:36px;border-radius:7px;border:2px solid #5b6b8c;color:#9fb2d4;display:flex;align-items:center;justify-content:center;font:700 18px Consolas,monospace}
+  .ti.on{background:#5fe6ef;border-color:#5fe6ef;color:#0f1730}
+  .view{position:absolute;left:88px;top:72px;right:22px;bottom:24px;overflow:hidden;background:#f1efe7;z-index:2}
+  .view img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+  .wborder{position:absolute;left:22px;top:22px;right:22px;bottom:24px;border:3px solid #0a0f1f;border-radius:14px;z-index:7;pointer-events:none}
+  .ctab{position:absolute;top:92px;right:38px;z-index:9;background:#fff;border:3px solid #0f172a;box-shadow:4px 4px 0 rgba(15,23,42,.45);padding:6px 12px;font:700 16px Consolas,monospace;color:#1d6fdb;transform:rotate(1.2deg);white-space:nowrap}
+  .vcard{position:absolute;top:96px;left:108px;width:700px;z-index:8;background:rgba(255,255,255,.96);border:3px solid #0f172a;box-shadow:6px 6px 0 rgba(15,23,42,.32);border-radius:10px;padding:13px 20px 15px}
+  .kick{display:inline-block;font:700 18px Consolas,monospace;letter-spacing:.06em;color:#1d6fdb}
+  .vcard h1{margin:5px 0 0;font:700 64px/.98 Fredoka,sans-serif;color:#0f172a;letter-spacing:-.01em}
+  .vcard h1 .red{display:block;color:#e5483b;font-size:100px;line-height:.9;margin-top:4px}
+  .vcard .sub{font:italic 400 25px/1.2 Georgia,serif;color:#475569;margin-top:8px}
+  .vstamp{position:absolute;left:108px;top:455px;z-index:8;border:5px solid #e5483b;color:#e5483b;background:#fff;font:700 37px Fredoka,sans-serif;padding:8px 22px;transform:rotate(-3deg);box-shadow:5px 5px 0 #0f172a;white-space:nowrap}
+  .vhook{position:absolute;left:108px;right:44px;bottom:128px;z-index:8;background:#fff;color:#0f172a;border:3px solid #0f172a;box-shadow:7px 7px 0 rgba(15,23,42,.4);padding:15px 24px 17px;transform:rotate(-.7deg)}
+  .vhook .a{font:700 19px Consolas,monospace;letter-spacing:.07em;color:#1d6fdb}
+  .vhook .b{font:700 49px/1.03 Fredoka,sans-serif;margin-top:3px}
+  .vhook .b span{color:#e5483b}
+  .vhook .c{font:italic 400 24px Georgia,serif;color:#475569;margin-top:4px}
+  .vfoot{position:absolute;left:108px;right:44px;bottom:56px;z-index:8;text-align:center;color:#334155;font:600 19px Fredoka,sans-serif}
+  .ytcopy{position:absolute;left:48px;top:66px;width:610px;z-index:6}
+  .ytcopy .kick{font-size:18px;color:#5fe6ef}
+  .ytcopy h1{margin:10px 0 0;font:700 70px/.95 Fredoka,sans-serif;color:#fff}
+  .ytcopy h1 .red{display:block;color:#ff7059;font-size:96px;line-height:.9;margin-top:4px}
+  .ytcopy .sub{font:italic 400 27px/1.2 Georgia,serif;color:#e6dccb;margin-top:10px}
+  .ythook{display:inline-block;margin-top:18px;background:#fff;color:#0f172a;border:3px solid #0a0f1f;box-shadow:5px 5px 0 rgba(0,0,0,.45);padding:10px 16px;font:700 29px Fredoka,sans-serif;transform:rotate(-1deg)}
+  .ythook span{color:#1d6fdb}
+  .ytfoot{position:absolute;left:48px;bottom:26px;width:600px;color:#9fb2d4;font:600 16px Fredoka,sans-serif;z-index:6}
+  .ytwin{position:absolute;right:36px;top:30px;width:560px;height:660px;background:#f1efe7;border:3px solid #0a0f1f;border-radius:14px;overflow:hidden;box-shadow:8px 8px 0 rgba(0,0,0,.35);z-index:4}
+  .ytwin .bar{height:44px;background:#1b2438;display:flex;align-items:center;gap:9px;padding:0 14px}
+  .ytwin .bar .tl{width:12px;height:12px}
+  .ytwin .bar .tt{font-size:14px;margin-left:8px}
+  .ytwin img{position:absolute;left:0;right:0;top:44px;width:100%;height:616px;object-fit:cover;object-position:50% 58%}
+</style>
+</head>
+<body>
+<div class="stage v">
+  <div class="view"><img src="covers/still.jpg" alt=""></div>
+  <div class="tbar"><span class="tl r"></span><span class="tl y"></span><span class="tl g"></span><span class="tt">case03_grandma.stick — Almost Got Me Studio</span><span class="zoom">100%</span></div>
+  <div class="lbar"><div class="ti on">▲</div><div class="ti">□</div><div class="ti">○</div><div class="ti">✕</div><div class="ti">≡</div><div class="ti">?</div><div class="ti">■</div></div>
+  <div class="wborder"></div>
+  <div class="ctab">CASE 03 · VOICE CLONE</div>
+  <div class="vcard">
+    <div class="kick">S1E03 REMAKE · FAMILY EMERGENCY SCAM</div>
+    <h1>“GRANDMA, IT'S ME.”<span class="red">SEND MONEY?</span></h1>
+    <div class="sub" id="vsub">The voice sounds familiar… and a little too rehearsed.</div>
+  </div>
+  <div class="vstamp" id="vstamp">TOO REHEARSED</div>
+  <div class="vhook">
+    <div class="a">PANIC + SECRECY + MONEY NOW</div>
+    <div class="b" id="vhb">Hang up. <span>Call their usual number.</span></div>
+    <div class="c">Even better: pick a family safe word today.</div>
+  </div>
+  <div class="vfoot">Based on U.S. FTC Consumer Advice &amp; FBI Elder Fraud guidance · Educational only</div>
+</div>
+<div class="stage yt">
+  <div class="ytcopy">
+    <div class="kick">S1E03 REMAKE · FAMILY EMERGENCY SCAM</div>
+    <h1>“GRANDMA, IT'S ME.”<span class="red">SEND MONEY?</span></h1>
+    <div class="sub">Panic + secrecy + money now = the whole trap.</div>
+    <div class="ythook">Hang up. Call their <span>usual number.</span></div>
+  </div>
+  <div class="ytwin">
+    <div class="bar"><span class="tl r"></span><span class="tl y"></span><span class="tl g"></span><span class="tt">case03_grandma.stick — Almost Got Me Studio</span></div>
+    <img src="covers/still_wide.jpg" alt="">
+  </div>
+  <div class="ytfoot">Based on U.S. FTC Consumer Advice &amp; FBI Elder Fraud guidance · Educational only</div>
+</div>
+<script>
+  const p = new URLSearchParams(location.search).get('p') || 'facebook';
+  if (p === 'youtube') document.body.classList.add('yt');
+  if (p === 'tiktok') { document.getElementById('vstamp').textContent = 'PANIC + SECRECY'; document.getElementById('vhb').innerHTML = 'Hang up. <span>Pick a safe word.</span>'; }
+  if (p === 'instagram') { document.getElementById('vstamp').textContent = 'SOUNDING RIGHT ≠ PROOF'; document.getElementById('vhb').innerHTML = 'A familiar voice <span>isn’t proof.</span>'; }
+</script>
+</body>
+</html>

@@ -1,0 +1,236 @@
+{
+  "at": "2026-12-23T10:37:12.939Z",
+  "platform": "tiktok",
+  "postId": "d9a99d41-397e-4843-99b1-6c68f376528b",
+  "oldMediaAssetId": "b4194f68-aea4-4195-a7c4-48c1d9119049",
+  "newMediaAssetId": "3214604d-c96e-4dcb-9b2d-6a9e2ad0a2a6",
+  "before": {
+    "status": "scheduled",
+    "scheduledAt": "2026-12-26T18:00:00.000Z"
+  },
+  "cancel": {
+    "post": {
+      "id": "d9a99d41-397e-4843-99b1-6c68f376528b",
+      "status": "draft",
+      "caption": "POV: your \"grandkid\" calls in trouble and says don't tell Mum.\n\nPanicked voice + secrecy + money right now = scam. Hang up and call them back on a number you know.\n\nSource: U.S. FTC Consumer Advice (consumer.ftc.gov) and FBI Elder Fraud guidance (fbi.gov), accessed 23 Dec 2026. Educational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\n#AlmostGotMe #ScamAwareness #VoiceCloningScam #ScamTok",
+      "title": null,
+      "firstComment": null,
+      "linkUrl": null,
+      "mediaAssetIds": [
+        "b4194f68-aea4-4195-a7c4-48c1d9119049"
+      ],
+      "scheduledAt": null,
+      "proposedPublishAt": null,
+      "publishedAt": null,
+      "attentionResolvedAt": null,
+      "createdAt": "2026-12-22T23:51:32.691Z",
+      "updatedAt": "2026-12-23T10:37:13.335Z",
+      "createdVia": {
+        "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+        "name": "Claude Code kids-channel"
+      },
+      "channels": [
+        {
+          "accountId": "0c9351b6-4005-4c84-87b9-08bf54c27b22",
+          "platform": "tiktok",
+          "handle": "WonderSprouts",
+          "status": "draft",
+          "scheduledAt": null,
+          "publishedAt": null,
+          "url": null,
+          "error": null,
+          "warnings": [],
+          "queuePosition": null,
+          "queueId": null,
+          "caption": "POV: your \"grandkid\" calls in trouble and says don't tell Mum.\n\nPanicked voice + secrecy + money right now = scam. Hang up and call them back on a number you know.\n\nSource: U.S. FTC Consumer Advice (consumer.ftc.gov) and FBI Elder Fraud guidance (fbi.gov), accessed 23 Dec 2026. Educational only. Not financial or investment advice. No real brand or person is depicted as a villain.\n\n#AlmostGotMe #ScamAwareness #VoiceCloningScam #ScamTok",
+          "title": null,
+          "firstComment": null,
+          "boardId": null,
+          "options": {
+            "tiktok": {
+              "privacyLevel": "PUBLIC_TO_EVERYONE",
+              "allowComment": true,
+              "allowDuet": true,
+              "allowStitch": true,
+              "disclose": false,
+              "brandOrganic": false,
+              "brandContent": false,
+              "aiGenerated": true,
+              "coverMs": 38000,
+              "autoAddMusic": false
+            }
+          }
+        }
+      ]
+    },
+    "routed": "draft"
+  },
+  "update": {
+    "post": {
+      "id": "d9a99d41-397e-4843-99b1-6c68f376528b",
+      "status": "draft",
+      "caption": "POV: a panicked call from \"grandma's grandkid\" asks for money — and says don't tell Mum.\n\nThe voice sounds familiar, but sounding right isn't proof anymore. Panic + secrecy + money right now = the trap. Hang up and call back on the usual number — or agree a family safe word.\n\nSource: U.S. FTC Consumer Advice (consumer.ftc.gov); FBI Elder Fraud. Accessed 23 Dec 2026. Educational only.\n\n#AlmostGotMe #ScamAwareness #VoiceCloningScam #ScamTok",
+      "title": null,
+      "firstComment": null,
+      "linkUrl": null,
+      "mediaAssetIds": [
+        "3214604d-c96e-4dcb-9b2d-6a9e2ad0a2a6"
+      ],
+      "scheduledAt": null,
+      "proposedPublishAt": null,
+      "publishedAt": null,
+      "attentionResolvedAt": null,
+      "createdAt": "2026-12-22T23:51:32.691Z",
+      "updatedAt": "2026-12-23T10:37:13.769Z",
+      "createdVia": {
+        "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+        "name": "Claude Code kids-channel"
+      },
+      "channels": [
+        {
+          "accountId": "0c9351b6-4005-4c84-87b9-08bf54c27b22",
+          "platform": "tiktok",
+          "handle": "WonderSprouts",
+          "status": "draft",
+          "scheduledAt": null,
+          "publishedAt": null,
+          "url": null,
+          "error": null,
+          "warnings": [],
+          "queuePosition": null,
+          "queueId": null,
+          "caption": "POV: a panicked call from \"grandma's grandkid\" asks for money — and says don't tell Mum.\n\nThe voice sounds familiar, but sounding right isn't proof anymore. Panic + secrecy + money right now = the trap. Hang up and call back on the usual number — or agree a family safe word.\n\nSource: U.S. FTC Consumer Advice (consumer.ftc.gov); FBI Elder Fraud. Accessed 23 Dec 2026. Educational only.\n\n#AlmostGotMe #ScamAwareness #VoiceCloningScam #ScamTok",
+          "title": null,
+          "firstComment": null,
+          "boardId": null,
+          "options": {
+            "tiktok": {
+              "privacyLevel": "PUBLIC_TO_EVERYONE",
+              "allowComment": true,
+              "allowDuet": true,
+              "allowStitch": true,
+              "disclose": false,
+              "brandOrganic": false,
+              "brandContent": false,
+              "aiGenerated": true,
+              "coverMs": 59500,
+              "autoAddMusic": false
+            }
+          }
+        }
+      ]
+    },
+    "routed": "draft"
+  },
+  "schedule": {
+    "post": {
+      "id": "d9a99d41-397e-4843-99b1-6c68f376528b",
+      "status": "scheduled",
+      "caption": "POV: a panicked call from \"grandma's grandkid\" asks for money — and says don't tell Mum.\n\nThe voice sounds familiar, but sounding right isn't proof anymore. Panic + secrecy + money right now = the trap. Hang up and call back on the usual number — or agree a family safe word.\n\nSource: U.S. FTC Consumer Advice (consumer.ftc.gov); FBI Elder Fraud. Accessed 23 Dec 2026. Educational only.\n\n#AlmostGotMe #ScamAwareness #VoiceCloningScam #ScamTok",
+      "title": null,
+      "firstComment": null,
+      "linkUrl": null,
+      "mediaAssetIds": [
+        "3214604d-c96e-4dcb-9b2d-6a9e2ad0a2a6"
+      ],
+      "scheduledAt": "2026-12-26T18:00:00.000Z",
+      "proposedPublishAt": null,
+      "publishedAt": null,
+      "attentionResolvedAt": null,
+      "createdAt": "2026-12-22T23:51:32.691Z",
+      "updatedAt": "2026-12-23T10:37:15.307Z",
+      "createdVia": {
+        "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+        "name": "Claude Code kids-channel"
+      },
+      "channels": [
+        {
+          "accountId": "0c9351b6-4005-4c84-87b9-08bf54c27b22",
+          "platform": "tiktok",
+          "handle": "WonderSprouts",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-26T18:00:00.000Z",
+          "publishedAt": null,
+          "url": null,
+          "error": null,
+          "warnings": [],
+          "queuePosition": null,
+          "queueId": null,
+          "caption": "POV: a panicked call from \"grandma's grandkid\" asks for money — and says don't tell Mum.\n\nThe voice sounds familiar, but sounding right isn't proof anymore. Panic + secrecy + money right now = the trap. Hang up and call back on the usual number — or agree a family safe word.\n\nSource: U.S. FTC Consumer Advice (consumer.ftc.gov); FBI Elder Fraud. Accessed 23 Dec 2026. Educational only.\n\n#AlmostGotMe #ScamAwareness #VoiceCloningScam #ScamTok",
+          "title": null,
+          "firstComment": null,
+          "boardId": null,
+          "options": {
+            "tiktok": {
+              "privacyLevel": "PUBLIC_TO_EVERYONE",
+              "allowComment": true,
+              "allowDuet": true,
+              "allowStitch": true,
+              "disclose": false,
+              "brandOrganic": false,
+              "brandContent": false,
+              "aiGenerated": true,
+              "coverMs": 59500,
+              "autoAddMusic": false
+            }
+          }
+        }
+      ]
+    },
+    "routed": "enacted"
+  },
+  "readback": {
+    "id": "d9a99d41-397e-4843-99b1-6c68f376528b",
+    "status": "scheduled",
+    "caption": "POV: a panicked call from \"grandma's grandkid\" asks for money — and says don't tell Mum.\n\nThe voice sounds familiar, but sounding right isn't proof anymore. Panic + secrecy + money right now = the trap. Hang up and call back on the usual number — or agree a family safe word.\n\nSource: U.S. FTC Consumer Advice (consumer.ftc.gov); FBI Elder Fraud. Accessed 23 Dec 2026. Educational only.\n\n#AlmostGotMe #ScamAwareness #VoiceCloningScam #ScamTok",
+    "title": null,
+    "firstComment": null,
+    "linkUrl": null,
+    "mediaAssetIds": [
+      "3214604d-c96e-4dcb-9b2d-6a9e2ad0a2a6"
+    ],
+    "scheduledAt": "2026-12-26T18:00:00.000Z",
+    "proposedPublishAt": null,
+    "publishedAt": null,
+    "attentionResolvedAt": null,
+    "createdAt": "2026-12-22T23:51:32.691Z",
+    "updatedAt": "2026-12-23T10:37:15.307Z",
+    "createdVia": {
+      "credentialId": "64a07c11-1a19-48a4-ba8a-e164a12a9190",
+      "name": "Claude Code kids-channel"
+    },
+    "channels": [
+      {
+        "accountId": "0c9351b6-4005-4c84-87b9-08bf54c27b22",
+        "platform": "tiktok",
+        "handle": "WonderSprouts",
+        "status": "scheduled",
+        "scheduledAt": "2026-12-26T18:00:00.000Z",
+        "publishedAt": null,
+        "url": null,
+        "error": null,
+        "warnings": [],
+        "queuePosition": null,
+        "queueId": null,
+        "caption": "POV: a panicked call from \"grandma's grandkid\" asks for money — and says don't tell Mum.\n\nThe voice sounds familiar, but sounding right isn't proof anymore. Panic + secrecy + money right now = the trap. Hang up and call back on the usual number — or agree a family safe word.\n\nSource: U.S. FTC Consumer Advice (consumer.ftc.gov); FBI Elder Fraud. Accessed 23 Dec 2026. Educational only.\n\n#AlmostGotMe #ScamAwareness #VoiceCloningScam #ScamTok",
+        "title": null,
+        "firstComment": null,
+        "boardId": null,
+        "options": {
+          "tiktok": {
+            "privacyLevel": "PUBLIC_TO_EVERYONE",
+            "allowComment": true,
+            "allowDuet": true,
+            "allowStitch": true,
+            "disclose": false,
+            "brandOrganic": false,
+            "brandContent": false,
+            "aiGenerated": true,
+            "coverMs": 59500,
+            "autoAddMusic": false
+          }
+        }
+      }
+    ]
+  }
+}
